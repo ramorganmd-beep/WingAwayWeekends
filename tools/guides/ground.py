@@ -9,6 +9,7 @@ the month it was checked and a reminder to call the FBO, because crew cars and
 perks change often. Idempotent: the block sits between <!--wa-ground--> markers.
 """
 import json
+import urllib.parse
 import re
 import sys
 from pathlib import Path
@@ -180,7 +181,7 @@ def esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 
 
-def block(g):
+def block(g, slug=''):
     rows = ''.join(f'<dt>{label}</dt><dd>{esc(g[k])}</dd>' for k, label in ROWS if g.get(k))
     return ('<!--wa-ground-->' + STYLE + '<div class="wa-ground" aria-label="Getting into town"><h3>Getting into town</h3>'
             f'<dl>{rows}</dl>'
@@ -188,8 +189,27 @@ def block(g):
                if g.get('nocars') else
                f'<p>Checked {esc(g["checked"])}. Crew cars and pilot perks change often: call the FBO before you go. '
                '<a href="../rental-cars/">How to have a rental car waiting at the FBO</a> · ')
-            + 'Know something we missed? <a href="mailto:hello@wingawayweekends.com?subject=Getting%20into%20town">Tell us</a>.</p>'
+            + report(slug) + '</p>'
             '</div><!--/wa-ground-->')
+
+
+_DEST = None
+
+
+def report(slug):
+    """'Flown here? Send a pilot report' mailto, with the guide and airport in the subject and short prompts in the body."""
+    global _DEST
+    if _DEST is None:
+        t = (Path(__file__).resolve().parents[2] / 'docs/destinations.js').read_text()
+        _DEST = {d['guide'].strip('/'): d for d in json.loads(t[t.index('['):t.rindex(']') + 1]) if d.get('guide')}
+    d = _DEST.get(slug, {})
+    where = f"{d['name']} ({d['airport']})" if d else 'this guide'
+    body = ('Thanks for helping other pilots. Answer what you can:\n\n'
+            'When you flew in:\nFuel (type, self-serve or full-service, price):\nFBO and crew car:\n'
+            'Getting to town (walk, taxi, Uber/Lyft, rentals):\nLanding or parking fees:\nTips for other pilots:\n\n'
+            'Your name and airplane (optional). May we credit you by name? Yes / No\n')
+    href = 'mailto:hello@wingawayweekends.com?' + urllib.parse.urlencode({'subject': 'Pilot report: ' + where, 'body': body}, quote_via=urllib.parse.quote)
+    return f'Flown here? <a href="{esc(href)}">Send a pilot report</a>.'
 
 
 NEEDS_CAR = re.compile(r'rental|\bcar\b', re.I)
@@ -229,8 +249,7 @@ def auto_block(s, slug=''):
     return ('<!--wa-ground-->' + STYLE + '<div class="wa-ground" aria-label="Getting into town"><h3>Getting into town</h3>'
             f'<dl>{dl}</dl>'
             '<p>Crew cars change often: call the FBO before you go. '
-            '<a href="../rental-cars/">How to have a rental car waiting at the FBO</a> · Know something we missed? '
-            '<a href="mailto:hello@wingawayweekends.com?subject=Getting%20into%20town">Tell us</a>.</p>'
+            '<a href="../rental-cars/">How to have a rental car waiting at the FBO</a> · ' + report(slug) + '</p>'
             '</div><!--/wa-ground-->')
 
 
@@ -247,7 +266,7 @@ def main(paths):
         if k < 0:
             print('ground: skipped (no aviation section):', p)
             continue
-        b = block(GROUND[key]) if key in GROUND else auto_block(s, key)
+        b = block(GROUND[key], key) if key in GROUND else auto_block(s, key)
         if not b:
             print('ground: skipped (no FBO or transport found):', p)
             continue
