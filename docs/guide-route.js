@@ -102,22 +102,27 @@
 })();
 
 // "Back to map": when the visitor came from the destination map (or the weekend weather map),
-// show a small floating button that returns to the same map view (region kept in the map's URL).
+// show a floating button that returns to the same map view (region kept in the map's URL).
 (function () {
   try {
     var r = document.referrer;
     if (!r) return;
     var u = new URL(r);
     if (u.origin !== location.origin || !/\/(weekend-)?map\/?$/.test(u.pathname)) return;
-    var a = document.createElement('a');
-    a.href = r;
-    a.textContent = '← Back to map';
-    a.setAttribute('style', 'position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:1000;' +
-      'background:#102d40;color:#fff;font:600 15px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;' +
-      'padding:12px 16px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(16,45,64,.35)');
-    a.addEventListener('click', function (e) {
-      if (history.length > 1) { e.preventDefault(); history.back(); }
-    });
-    document.body.appendChild(a);
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = '\u2190 Back to map';
+    b.setAttribute('aria-label', 'Back to the map');
+    b.setAttribute('style', 'position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:2147483000;' +
+      'display:block;min-width:170px;min-height:52px;margin:0;border:0;cursor:pointer;touch-action:manipulation;' +
+      '-webkit-tap-highlight-color:rgba(255,255,255,.2);-webkit-appearance:none;appearance:none;' +
+      'background:#102d40;color:#fff;font:600 16px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;' +
+      'padding:16px 22px;border-radius:999px;text-align:center;box-shadow:0 4px 14px rgba(16,45,64,.35)');
+    var go = function (e) {
+      if (e) { e.preventDefault(); e.stopPropagation(); }
+      if (history.length > 1) history.back(); else location.href = r;
+    };
+    b.addEventListener('click', go);
+    document.body.appendChild(b);
   } catch (e) { /* no button */ }
 })();
