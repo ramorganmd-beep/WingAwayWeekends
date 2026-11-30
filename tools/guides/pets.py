@@ -150,6 +150,36 @@ PETS = {
     'rehoboth-lewes': {
         'Dogfish Inn': 'Seven dog-friendly rooms; give advance notice.',
     },
+    "nashville": {
+        "The Hermitage Hotel": "Pet-friendly; ask about the pet fee when you book.",
+        "Germantown Inn": "Two suites (The Adams and The Parks) welcome up to 2 dogs, $50 per stay, no breed or weight limits.",
+        "Union Station Hotel": "Pets welcome; a fee and a signed waiver are required.",
+    },
+    "new-orleans": {
+        "Windsor Court Hotel": "Pets welcome through its Pampered Pets program.",
+        "Hotel Monteleone": "Dogs and cats welcome, with no weight limit.",
+    },
+    "oxford": {
+        "The Oliver Hotel": "Dog-friendly rooms available.",
+    },
+    "birmingham": {
+        "The Inn at Pursell Farms": "Pet-friendly rooms with advance notice.",
+    },
+    "memphis": {
+        "The Peabody Memphis": "Pets welcome; see the hotel’s pet policy for guidelines.",
+        "Big Cypress Lodge": "Dog-friendly; see the lodge’s dog-friendly details.",
+    },
+    "tullahoma": {
+        "Lynchburg Country Inn": "Pets allowed; charges may apply.",
+    },
+    "lake-oconee": {
+        "The Lodge on Lake Oconee": "A limited number of pet-friendly rooms; fee applies.",
+        "The Ritz-Carlton Reynolds, Lake Oconee": "Up to 2 dogs in ground-floor rooms, $150 per stay.",
+    },
+    "brandywine-valley": {
+        "Hotel du Pont": "Pet-friendly; a pet fee applies.",
+        "Inn at Montchanin Village": "Dogs welcome, $100 per night.",
+    },
 }
 MARK = re.compile(r'<p class="wa-pet"[^>]*>.*?</p>', re.S)
 

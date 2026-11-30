@@ -17,6 +17,7 @@ window.WINGAWAY_DESTINATIONS=[
    "No rental car"
   ],
   "guide": "nashville/",
+  "pets": true,
   "stateCode": "TN",
   "region": "Southeast",
   "family": true,
@@ -1566,6 +1567,7 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "new-orleans/",
+ "pets": true,
  "stateCode": "LA",
  "region": "Southeast",
  "family": false,
@@ -1603,6 +1605,7 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "oxford/",
+ "pets": true,
  "stateCode": "MS",
  "region": "Southeast",
  "family": false,
@@ -1738,6 +1741,7 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "birmingham/",
+ "pets": true,
  "stateCode": "AL",
  "region": "Southeast",
  "family": false,
@@ -1756,6 +1760,7 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "memphis/",
+ "pets": true,
  "stateCode": "TN",
  "region": "Southeast",
  "family": false,
@@ -3490,6 +3495,7 @@ window.WINGAWAY_DESTINATIONS=[
   "Scenic views"
  ],
  "guide": "brandywine-valley/",
+ "pets": true,
  "stateCode": "DE",
  "region": "Mid-Atlantic",
  "family": false,
@@ -5966,6 +5972,7 @@ window.WINGAWAY_DESTINATIONS=[
   "Dining"
  ],
  "guide": "tullahoma/",
+ "pets": true,
  "stateCode": "TN",
  "region": "Southeast",
  "family": true,
@@ -6440,6 +6447,7 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "lake-oconee/",
+ "pets": true,
  "stateCode": "GA",
  "region": "Southeast",
  "photo": {"slug": "lake-oconee-ross", "alt": "Lake Oconee from a pontoon boat: a lakefront house among tall trees, with boat docks along the shore"}
