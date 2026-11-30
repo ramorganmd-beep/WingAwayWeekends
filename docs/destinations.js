@@ -4198,7 +4198,7 @@ window.WINGAWAY_DESTINATIONS=[
  "photo": {"slug": "hood-river-valley-mt-hood", "alt": "Mount Hood rising above forests and the Hood River Valley in summer"}
 },
 {
- "name": "Willamette Valley Wine Country",
+ "name": "Willamette Valley Wine & the Spruce Goose",
  "state": "Oregon",
  "airport": "KMMV", "rwy": 5420,
  "lat": 45.2098,

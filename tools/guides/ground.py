@@ -76,6 +76,15 @@ GROUND = {
         'norental': 'No: plan on a car for the lake, golf and Madison',
         'checked': 'Nov 2026',
     },
+    'willamette-valley': {
+        'fbo': 'Trimble Aviation · 971-901-2034',
+        'crew': 'Not confirmed; ask when you call ahead',
+        'rental': 'Enterprise is in McMinnville on Highway 99W; ask about pickup at the airport',
+        'ride': 'Uber serves McMinnville; drivers can be few at the airport, so book ahead',
+        'town': 'About 10 minutes to downtown McMinnville; the aerospace museum and its Aviator Café are next to the airport',
+        'norental': 'Possible for the museum and downtown McMinnville; you’ll want a car or a wine-tour driver for the Dundee Hills',
+        'checked': 'Nov 2026',
+    },
     'asheville': {
         'fbo': 'Signature Asheville',
         'crew': 'Listed by Signature; ask when you call ahead',
