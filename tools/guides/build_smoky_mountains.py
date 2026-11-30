@@ -69,6 +69,8 @@ P.append('<section id="explore">' + head('04', 'Things to do', 'Into the park.',
             'The Great Smoky Arts & Crafts Community outside Gatlinburg has dozens of working studios along an eight-mile loop: pottery, woodwork, brooms and quilts.') +
     explore(5, 'Dollywood',
             'Dolly Parton’s theme park in Pigeon Forge, known for its mountain setting, crafts and seasonal festivals. A fun day if the weather turns.') +
+    explore(6, 'Tennessee Museum of Aviation',
+            'Right on the airport at 135 Air Museum Way: airworthy warbirds and aviation memorabilia, a natural first stop before you pick up the car. Open Tuesday to Saturday, 10 a.m. to 5 p.m.; 865-908-0171.') +
     '</div></section>')
 
 P.append('<section id="events">' + head('05', 'What’s happening', 'Sometimes the season is the reason to fly.',
@@ -88,7 +90,7 @@ P.append('<section id="itinerary">' + head('06', 'Suggested itinerary', 'Friday 
     '<div class="days">' +
     day('FRI', 'Arrive & unwind', [
         ('Late-morning arrival', 'Land at KGKT, subject to weather and your actual flight plan, and pick up the rental car.'),
-        ('Afternoon', 'Drive to your inn, then wander the arts and crafts loop.'),
+        ('Afternoon', 'The Tennessee Museum of Aviation on the field (Tuesday to Saturday), then drive to your inn and wander the arts and crafts loop.'),
         ('Evening', 'Dinner at The Peddler.')]) +
     day('SAT', 'Into the park', [
         ('Sunrise', 'Drive the Cades Cove loop while the wildlife is out.'),
