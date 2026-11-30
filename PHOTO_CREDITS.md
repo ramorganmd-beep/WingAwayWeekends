@@ -2312,3 +2312,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Tatiana Colhoun on Unsplash — https://unsplash.com/photos/leafless-tree-on-the-beach-under-blue-sky-u3riYujpOuQ
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Harbour Island, The Bahamas (Unsplash location tag)
+
+## George Town & the Exumas
+
+- Photo by Lee Robinson on Unsplash — https://unsplash.com/photos/body-of-water-under-white-clouds-at-daytime-n4rPtycA-EM
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Exuma, The Bahamas (Unsplash location tag)

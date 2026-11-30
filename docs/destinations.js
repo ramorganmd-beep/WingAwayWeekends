@@ -6528,6 +6528,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "exumas/",
  "stateCode": "BS",
  "region": "Bahamas",
- "photo": {"slug": "exumas", "alt": "placeholder"}
+ "photo": {"slug": "exumas", "remote": "https://images.unsplash.com/photo-1561385025-99b621d73ced?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY3NTg2fA&ixlib=rb-4.1.0", "alt": "Aerial view of a wide white sandbar in shallow turquoise water in the Exumas, with two people walking on the sand", "pos": "50% 50%"}
 }
 ];
