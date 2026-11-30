@@ -11,7 +11,7 @@ GUIDE = {
     'description': 'The hub of the Abacos, about 175 nm from Palm Beach: clear customs and buy fuel at Marsh Harbour, stay on the harbor, and take the ferry to Hope Town’s candy-striped lighthouse, beach bars and quiet cays.',
     'lede': 'Sailboats, ferries and a candy-striped lighthouse.',
     'intro': 'Marsh Harbour is the main town of the Abacos, a chain of islands and cays in the northern Bahamas, about 175 nm from Palm Beach. Its airport, Leonard M. Thompson International (MYAM), is an airport of entry with fuel and an FBO, so it’s an easy first stop in the Bahamas. Abaco was hit hard by Hurricane Dorian in 2019 and has been rebuilding since. Stay on the harbor in town, rent a car (they drive on the left), and take the ferry to Hope Town on Elbow Cay for its lighthouse, beaches and pastel cottages. Before you go, read our <a href="../flying-to-the-bahamas/">Flying to the Bahamas</a> checklist.',
-    'pills': ['International', 'Beach', 'Sailing'],
+    'pills': ['International', 'Beach', 'Ferry to Elbow Cay'],
     'flight': {
         'title': 'An airport of entry with fuel and an FBO.',
         'intro': 'MYAM has one paved runway, 9/27, about 6,100 ft long, close to sea level. Customs and immigration are on the field, and the Bahamas lists 100LL avgas here. Customs hours are listed as 1400 to 2200Z, with other hours on request; night operations need prior permission.',
@@ -21,7 +21,7 @@ GUIDE = {
                   'The route from Palm Beach crosses about 175 nm, mostly over water: plan the Gulf Stream crossing for good weather, and consider a life raft.',
                   'Summer brings afternoon thunderstorms, and June to November is hurricane season.'],
         'around_title': 'Drive on the left; ferry to the cays.',
-        'around': 'Rental car companies serve the airport, about 10 minutes from the harbor. To reach Hope Town on Elbow Cay or Man-O-War Cay, take a ferry from the Crossing Beach dock in Marsh Harbour, then golf carts or walking on the cays.',
+        'around': 'Rental car companies serve the airport, about 10 minutes from the harbor. To get to Elbow Cay and Hope Town, or to Man-O-War Cay, take a taxi or drive to the Crossing Beach dock in Marsh Harbour and catch the ferry (G&L Ferry runs both routes). On the cays, walk or rent a golf cart.',
     },
     'stay': {
         'title': 'On the harbor, or across the water in Hope Town.',
@@ -48,8 +48,8 @@ GUIDE = {
         'title': 'The lighthouse, the cays and the beaches.',
         'intro': 'Most of the best of Abaco is a ferry or boat ride from Marsh Harbour.',
         'items': [
+            ('Ferry to Elbow Cay & Hope Town', 'The best day trip from Marsh Harbour: a short ferry ride across the Sea of Abaco to Elbow Cay (say “key”) and the village of Hope Town, with its harbor, lighthouse, pastel cottages and ocean beaches. Ferries leave from the Crossing Beach dock in Marsh Harbour; take a taxi or drive there and park. In Hope Town, walk the village or rent a golf cart for the beaches. Check the schedule for the last ferry back, or stay the night.', 'https://gandlferry.com/', 'G&L Ferry: schedules'),
             ('Elbow Reef Lighthouse', 'Hope Town’s famous candy-striped lighthouse, one of the last hand-wound, kerosene-burning lighthouses in the world. Climb to the top for the view.', 'https://www.elbowreeflighthousesociety.com/', 'Elbow Reef Lighthouse Society'),
-            ('Ferries to the cays', 'G&L ferries run from the Crossing Beach dock in Marsh Harbour to Hope Town and Man-O-War Cay.', 'https://gandlferry.com/', 'G&L Transportation'),
             ('Nipper’s on Great Guana Cay', 'A famous beach bar on Great Guana Cay, with an ocean beach and reef just offshore. Reach it by boat or ferry.', 'https://www.nippersbar.com/', 'Nipper’s'),
             ('Rent a boat', 'The Sea of Abaco is sheltered and shallow, with cays to explore. Several companies in Marsh Harbour and Hope Town rent small boats by the day.', 'https://www.bahamas.com/islands/abacos', 'Bahamas.com'),
         ],
