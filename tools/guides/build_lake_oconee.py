@@ -44,7 +44,7 @@ GUIDE = {
         'intro': 'A lake day, a golf day and a morning of history.',
         'items': [
             ('Reynolds Lake Oconee golf', 'Several championship courses around the lake, including Great Waters and The National. Tee times through Reynolds; resort guests get access.', 'https://www.reynoldslakeoconee.com/', 'Reynolds Lake Oconee'),
-            ('A boat on the lake', 'Rent a pontoon or other boat for the afternoon on Lake Oconee.', 'https://yhwatersports.com/lake-oconee/lake-oconee-boat-rentals-jet-ski-rentals-44-bridge/', 'Young Harris Water Sports'),
+            ('A pontoon on the lake', 'Rent a pontoon from Oconee Wild Watersports on Lake Oconee Parkway and cruise the lake for the afternoon; jet skis too. A WingAway pilot’s favorite, and the rental The Lodge on Lake Oconee recommends.', 'https://www.oconeewildwatersports.com/', 'Oconee Wild Watersports'),
             ('Historic Madison', 'One of Georgia’s best-preserved antebellum towns: walk the historic district and its 19th-century homes.', 'https://visitmadisonga.com/', 'Visit Madison'),
             ('Heritage Hall', 'A historic house museum on Main Street in Madison, with docent-led tours of about 45 minutes; the Historical Society also shows the Rogers House and Rose Cottage.', 'https://mchistorical.com/', 'Morgan County Historical Society'),
         ],
@@ -62,7 +62,7 @@ GUIDE = {
         'days': [
             ('DAY 1', 'Arrive & the lake', [
                 ('Arrival', 'Land at KCPP, subject to weather and your actual flight plan; pick up the car.'),
-                ('Afternoon', 'Check in and take a boat out on the lake.'),
+                ('Afternoon', 'Check in, then rent a pontoon from Oconee Wild Watersports and cruise the lake.'),
                 ('Evening', 'Dinner at the Italian Chophouse.')]),
             ('DAY 2', 'Golf or the spa', [
                 ('Morning', 'A round at Reynolds Lake Oconee, or the spa at the Ritz-Carlton.'),
