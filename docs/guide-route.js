@@ -100,3 +100,24 @@
     });
   });
 })();
+
+// "Back to map": when the visitor came from the destination map (or the weekend weather map),
+// show a small floating button that returns to the same map view (region kept in the map's URL).
+(function () {
+  try {
+    var r = document.referrer;
+    if (!r) return;
+    var u = new URL(r);
+    if (u.origin !== location.origin || !/\/(weekend-)?map\/?$/.test(u.pathname)) return;
+    var a = document.createElement('a');
+    a.href = r;
+    a.textContent = '← Back to map';
+    a.setAttribute('style', 'position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:1000;' +
+      'background:#102d40;color:#fff;font:600 15px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;' +
+      'padding:12px 16px;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(16,45,64,.35)');
+    a.addEventListener('click', function (e) {
+      if (history.length > 1) { e.preventDefault(); history.back(); }
+    });
+    document.body.appendChild(a);
+  } catch (e) { /* no button */ }
+})();
