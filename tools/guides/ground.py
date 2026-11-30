@@ -67,6 +67,15 @@ GROUND = {
         'norental': 'Yes: walk or take a taxi into town, then rent bikes or a scooter',
         'checked': 'Nov 2026; pilot report from a Cirrus SR20 owner',
     },
+    'lake-oconee': {
+        'fbo': 'Spirit Aviation · 706-453-2715',
+        'crew': 'Not confirmed; ask when you call ahead',
+        'rental': 'Arrange through the FBO before you land',
+        'ride': 'Rideshare is thin in rural Greene County; arrange a ride ahead',
+        'town': 'About 20 to 25 minutes to the lake hotels; Madison about 25 minutes west',
+        'norental': 'No: plan on a car for the lake, golf and Madison',
+        'checked': 'Nov 2026',
+    },
     'asheville': {
         'fbo': 'Signature Asheville',
         'crew': 'Listed by Signature; ask when you call ahead',

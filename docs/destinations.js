@@ -6423,5 +6423,25 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "CA",
  "region": "Central California",
  "photo": {"slug": "halter-ranch", "remote": "https://images.unsplash.com/photo-1596695346787-be03f89b1cdd?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk1NTIyODc3fA&ixlib=rb-4.1.0", "alt": "Rows of vineyards curving over the hills near Paso Robles, seen from the air", "pos": "50% 50%"}
+},
+{
+ "name": "Lake Oconee & Reynolds",
+ "state": "Georgia",
+ "airport": "KCPP",
+ "rwy": 5500,
+ "lat": 33.598,
+ "lon": -83.1382,
+ "desc": "Lakefront hotels, Reynolds Lake Oconee golf, Italian by the water and historic Madison, from an easy field with approaches.",
+ "tags": [
+  "Lake",
+  "Golf",
+  "History",
+  "Dining",
+  "Stays"
+ ],
+ "guide": "lake-oconee/",
+ "stateCode": "GA",
+ "region": "Southeast",
+ "photo": {"slug": "lake-oconee", "remote": "https://images.unsplash.com/photo-1794563874203-e7b48678cada?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDI3MTcwfA&ixlib=rb-4.1.0", "alt": "A wooden pier on a calm Georgia lake reflecting autumn trees", "pos": "50% 55%"}
 }
 ];

@@ -2283,3 +2283,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Venti Views on Unsplash — https://unsplash.com/photos/aerial-view-of-green-field-during-daytime-cP1dce__FeY
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Paso Robles, CA (Unsplash location tag); not specific to Halter Ranch
+
+## Lake Oconee
+
+- Photo by Wally Holden on Unsplash — https://unsplash.com/photos/wooden-pier-on-autumn-lake-oTEYtFTp_V0
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Fort Yargo Lake, Winder, GA (Unsplash location tag); illustrative, not Lake Oconee
