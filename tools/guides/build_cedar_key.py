@@ -24,7 +24,7 @@ GUIDE = dict(
                ('Downtown · Historic', 'The Downtown Historic Island Hotel', 'Rooms in an 1859 building on Second Street, now rented as suites. Confirm current arrangements when you book.'),
                ('Explore more', 'Visit Cedar Key', 'Cottages, condos and small inns around the island.', 'https://www.cedarkey.org/')]),
     eat=dict(title='Chowder, clams and a Gulf view.', intro='Hours change with the seasons and storm repairs; confirm before you go.',
-        cards=[('Dinner · Local clams', 'Steamers Clam Bar & Grill', 'Steamed Cedar Key clams and oysters; after a 2024 fire it moved to Second Street. Confirm hours.', 'https://www.steamerscedarkey.com/'),
+        cards=[('Breakfast or lunch · Local favorite', 'Annie’s Cafe', 'Breakfast, sandwiches and seafood in a cottage-style café with outdoor seating, on Sixth Street on the way into town from the airport. Google lists it open Thursday to Monday, 8 a.m. to 3:30 p.m.; closed Tuesday and Wednesday. 352-543-6141.'), ('Dinner · Local clams', 'Steamers Clam Bar & Grill', 'Steamed Cedar Key clams and oysters; after a 2024 fire it moved to Second Street. Confirm hours.', 'https://www.steamerscedarkey.com/'),
                ('Sunset · Dock Street', 'Dock Street at sunset', 'Several Dock Street restaurants were rebuilding after recent storms. Ask locally which waterfront decks are open, and go for the sunset.')]),
     explore=dict(title='Islands, birds and sunsets.', intro='Slow down. This is Old Florida.',
         items=[('Kayak to Atsena Otie Key', 'Paddle or take a boat to the ruins of an old town on a nearby island.'),

@@ -85,6 +85,14 @@ GROUND = {
         'norental': 'Possible for the museum and downtown McMinnville; you’ll want a car or a wine-tour driver for the Dundee Hills',
         'checked': 'Nov 2026',
     },
+    'cedar-key': {
+        'fbo': 'No FBO, no fuel; the airport is unattended',
+        'crew': 'None',
+        'rental': 'Golf carts: Gulf Kart Company (352-543-5090) or Cedar Key Adventures (727-410-2112); ask about meeting you at the airport',
+        'town': 'About a mile to downtown and Dock Street: a short cart ride or a 20-minute walk',
+        'norental': 'Yes: a golf cart, bikes or your feet are all you need',
+        'checked': 'Nov 2026',
+    },
     'asheville': {
         'fbo': 'Signature Asheville',
         'crew': 'Listed by Signature; ask when you call ahead',
