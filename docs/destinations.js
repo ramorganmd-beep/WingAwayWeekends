@@ -6490,5 +6490,25 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "marsh-harbour", "remote": "https://images.unsplash.com/photo-1695465076282-8c91dc4fe01c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY0ODczfA&ixlib=rb-4.1.0", "alt": "Sailboats and docks in a calm marina in Marsh Harbour, Abaco, under a blue sky", "pos": "50% 55%"}
+},
+{
+ "name": "Harbour Island & North Eleuthera",
+ "state": "Bahamas",
+ "airport": "MYEH",
+ "rwy": 6019,
+ "lat": 25.4764,
+ "lon": -76.6826,
+ "desc": "Clear customs and buy fuel at North Eleuthera, then a water taxi to Harbour Island: Pink Sands Beach, pastel Dunmore Town and golf carts.",
+ "tags": [
+  "Beach",
+  "Romance",
+  "Dining",
+  "Stays",
+  "No rental car"
+ ],
+ "guide": "harbour-island/",
+ "stateCode": "BS",
+ "region": "Bahamas",
+ "photo": {"slug": "harbour-island", "remote": "https://images.unsplash.com/photo-1581807809103-e10fab52de83?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY1MzA1fA&ixlib=rb-4.1.0", "alt": "A lone bare tree standing in clear, shallow turquoise water off Harbour Island under a blue sky", "pos": "50% 50%"}
 }
 ];

@@ -2306,3 +2306,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Rinald Rolle on Unsplash — https://unsplash.com/photos/a-body-of-water-with-a-bunch-of-boats-in-it-pJnRPILX8Hk
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Marsh Harbour, Abaco, The Bahamas (Unsplash location tag)
+
+## Harbour Island & North Eleuthera
+
+- Photo by Tatiana Colhoun on Unsplash — https://unsplash.com/photos/leafless-tree-on-the-beach-under-blue-sky-u3riYujpOuQ
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Harbour Island, The Bahamas (Unsplash location tag)

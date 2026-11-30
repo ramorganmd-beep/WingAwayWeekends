@@ -85,6 +85,15 @@ GROUND = {
         'norental': 'Possible for the museum and downtown McMinnville; you’ll want a car or a wine-tour driver for the Dundee Hills',
         'checked': 'Nov 2026',
     },
+    'harbour-island': {
+        'fbo': 'White Crown Aviation · 242-335-1650; Bahamas Customs and Immigration on the field',
+        'crew': 'None; you won’t need one',
+        'rental': 'Golf carts on Harbour Island, such as Dunmore Rentals (242-557-7897)',
+        'ride': 'Taxis meet flights for the short ride to the Three Island Dock',
+        'town': 'A short taxi ride and a water taxi across to Dunmore Town',
+        'norental': 'Yes: taxi, water taxi, then a golf cart or your feet',
+        'checked': 'Nov 2026',
+    },
     'marsh-harbour': {
         'fbo': 'Cherokee Aviation · 242-367-1900; Bahamas Customs and Immigration on the field',
         'crew': 'Not confirmed; ask Cherokee Aviation',

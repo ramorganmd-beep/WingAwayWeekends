@@ -426,6 +426,13 @@ PLANS = {
         'extra': [('Morning', 'Polo in Wellington in season.'),
                   ('Afternoon', 'The Norton Museum of Art.'),
                   ('Evening', 'Dinner on Clematis Street in West Palm Beach.')]},
+    'harbour-island': {
+        'day': [('Arrive', 'Land at MYEH during customs hours and clear customs.'),
+                ('Midday', 'Water taxi to Harbour Island and lunch at Sip Sip.'),
+                ('Afternoon', 'Pink Sands Beach, then back across, fuel up and fly home to a U.S. airport of entry.')],
+        'extra': [('Morning', 'A swim on Pink Sands Beach.'),
+                  ('Afternoon', 'A golf-cart loop of Dunmore Town.'),
+                  ('Evening', 'Dinner on Bay Street.')]},
     'marsh-harbour': {
         'day': [('Arrive', 'Land at MYAM during customs hours and clear customs.'),
                 ('Midday', 'Lunch on the harbor in Marsh Harbour.'),
