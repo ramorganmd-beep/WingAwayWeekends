@@ -2289,3 +2289,8 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Wally Holden on Unsplash — https://unsplash.com/photos/wooden-pier-on-autumn-lake-oTEYtFTp_V0
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Fort Yargo Lake, Winder, GA (Unsplash location tag); illustrative, not Lake Oconee
+
+## Lake Oconee (replaces the illustrative Unsplash photo)
+
+- Photo by Ross A. Morgan, MD (site owner), taken on Lake Oconee
+- Changes: cropped to 4:3, resized, converted to WebP/JPEG

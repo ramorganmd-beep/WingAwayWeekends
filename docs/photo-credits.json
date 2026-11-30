@@ -10513,19 +10513,44 @@
  },
  {
   "destination": "Lake Oconee",
-  "title": "A Georgia lake in autumn · Illustrative, not Lake Oconee",
-  "photographer": "Wally Holden",
-  "source_page_url": "https://unsplash.com/photos/wooden-pier-on-autumn-lake-oTEYtFTp_V0",
-  "original_image_url": "https://images.unsplash.com/photo-1794563874203-e7b48678cada?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDI3MTcwfA&ixlib=rb-4.1.0",
-  "license": "Unsplash License",
-  "license_url": "https://unsplash.com/license",
+  "title": "Lake Oconee from a pontoon",
+  "photographer": "Ross A. Morgan, MD (site owner)",
+  "source_page_url": "https://wingawayweekends.com/lake-oconee/",
+  "license": "Owner’s own photo",
   "commercial_reuse_verified": true,
   "verification_date": "2026-11-30",
-  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
-  "changes": "Not copied; served from Unsplash with crop parameters.",
-  "alt": "A wooden pier on a calm Georgia lake reflecting autumn trees",
-  "date_taken": null,
-  "files": [],
-  "location": "Fort Yargo Lake, Winder, GA (Unsplash location tag); illustrative, not Lake Oconee"
+  "changes": "Cropped to 4:3, resized to 480 and 960 pixels wide, converted to WebP and progressive JPEG.",
+  "alt": "Lake Oconee from a pontoon boat: a lakefront house among tall trees, with boat docks along the shore",
+  "files": [
+   {
+    "path": "dist/assets/destinations/lake-oconee-ross-480.webp",
+    "width": 480,
+    "height": 360,
+    "bytes": 44386,
+    "sha256": "91d15420363ee5ee4e6bfebef9a912bea274cb888843d820958c47c71f0212fc"
+   },
+   {
+    "path": "dist/assets/destinations/lake-oconee-ross-480.jpg",
+    "width": 480,
+    "height": 360,
+    "bytes": 49898,
+    "sha256": "f4d3a9a58cf3aa5a710162e17c2ccc48030390cc2086411b43a7def526578342"
+   },
+   {
+    "path": "dist/assets/destinations/lake-oconee-ross-960.webp",
+    "width": 960,
+    "height": 720,
+    "bytes": 126142,
+    "sha256": "7529a3491906425c99f8e0e1fb7136da5f32347a4e85d1075c03557ac81841a3"
+   },
+   {
+    "path": "dist/assets/destinations/lake-oconee-ross-960.jpg",
+    "width": 960,
+    "height": 720,
+    "bytes": 163297,
+    "sha256": "90dcffc9cc05ec8a986227be3df4d53f9a49f8f2cef46d69c546257ae8b7eb67"
+   }
+  ],
+  "location": "Lake Oconee, Georgia"
  }
 ]

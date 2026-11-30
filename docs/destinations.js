@@ -6442,6 +6442,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "lake-oconee/",
  "stateCode": "GA",
  "region": "Southeast",
- "photo": {"slug": "lake-oconee", "remote": "https://images.unsplash.com/photo-1794563874203-e7b48678cada?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDI3MTcwfA&ixlib=rb-4.1.0", "alt": "A wooden pier on a calm Georgia lake reflecting autumn trees", "pos": "50% 55%"}
+ "photo": {"slug": "lake-oconee-ross", "alt": "Lake Oconee from a pontoon boat: a lakefront house among tall trees, with boat docks along the shore"}
 }
 ];
