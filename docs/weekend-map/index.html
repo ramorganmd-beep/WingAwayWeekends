@@ -167,4 +167,4 @@ Promise.all([d3.json('../map/states-10m.json'),getJSON(LIVE+'run.json').catch(()
   if(Date.now()-Date.parse(run.run)>30*H){$('count').textContent='The forecast is out of date right now. Please check back soon.';return}
   draw()}).catch(()=>{$('count').textContent='The forecast couldn’t be loaded. Please try again.'});
 })();
-</script><script src="/contact.js" defer></script></body></html>
+</script><script src="/contact.js" defer></script><script>/* Returning with Back: reload so no dot stays highlighted or stuck (the region is kept in the URL). */window.addEventListener("pageshow",function(e){if(e.persisted)location.reload()});</script></body></html>
