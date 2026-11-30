@@ -426,6 +426,13 @@ PLANS = {
         'extra': [('Morning', 'Polo in Wellington in season.'),
                   ('Afternoon', 'The Norton Museum of Art.'),
                   ('Evening', 'Dinner on Clematis Street in West Palm Beach.')]},
+    'grand-bahama': {
+        'day': [('Arrive', 'Land at MYGF and clear customs.'),
+                ('Midday', 'Lunch and conch salad at Port Lucaya.'),
+                ('Afternoon', 'Fuel up, clear out and fly home to a U.S. airport of entry.')],
+        'extra': [('Morning', 'Lucayan National Park and Gold Rock Beach.'),
+                  ('Afternoon', 'Taino Beach.'),
+                  ('Evening', 'Dinner at Flying Fish.')]},
     'exumas': {
         'day': [('Arrive', 'Land at MYEF during customs hours and clear customs.'),
                 ('Midday', 'Water taxi to Stocking Island and lunch at Chat ’N’ Chill.'),

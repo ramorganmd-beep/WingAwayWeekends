@@ -85,6 +85,15 @@ GROUND = {
         'norental': 'Possible for the museum and downtown McMinnville; you’ll want a car or a wine-tour driver for the Dundee Hills',
         'checked': 'Nov 2026',
     },
+    'grand-bahama': {
+        'fbo': 'Freeport Flight Centre · 242-350-4233; Bahamas Customs and Immigration on the field',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Hertz, Avis and local companies at or near the airport, such as Brad’s Car Rental (242-352-7930); traffic keeps left',
+        'ride': 'Taxis meet flights',
+        'town': 'About 15 minutes to Lucaya and Port Lucaya',
+        'norental': 'Possible if you stay in Lucaya and use taxis; rent a car for the national park',
+        'checked': 'Nov 2026',
+    },
     'exumas': {
         'fbo': 'Odyssey Aviation · 242-702-0261; Bahamas Customs and Immigration on the field',
         'crew': 'Not confirmed; ask Odyssey Aviation',

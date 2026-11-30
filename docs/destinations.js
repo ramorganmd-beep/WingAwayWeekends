@@ -6529,5 +6529,23 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "exumas", "remote": "https://images.unsplash.com/photo-1561385025-99b621d73ced?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY3NTg2fA&ixlib=rb-4.1.0", "alt": "Aerial view of a wide white sandbar in shallow turquoise water in the Exumas, with two people walking on the sand", "pos": "50% 50%"}
+},
+{
+ "name": "Freeport & Lucaya, Grand Bahama",
+ "state": "Bahamas",
+ "airport": "MYGF",
+ "rwy": 11018,
+ "lat": 26.5587,
+ "lon": -78.6956,
+ "desc": "An easy first crossing: a long lighted runway with a tower, customs and fuel, then Lucaya’s beaches, the marketplace and Lucayan National Park.",
+ "tags": [
+  "Beach",
+  "Outdoors",
+  "Dining"
+ ],
+ "guide": "grand-bahama/",
+ "stateCode": "BS",
+ "region": "Bahamas",
+ "photo": {"slug": "grand-bahama", "remote": "https://images.unsplash.com/photo-1578280705875-9ed34f079e50?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDc5NDcyfA&ixlib=rb-4.1.0", "alt": "Illustrative photo: an aerial view of a long white beach and turquoise water in the Bahamas (Tropic of Cancer Beach, Exuma, not Grand Bahama)", "pos": "50% 50%"}
 }
 ];
