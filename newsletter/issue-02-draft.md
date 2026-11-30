@@ -1,0 +1,55 @@
+Subject: Issue #2: A lake weekend, pilot reports and what's really open
+
+Preview text: Lake Oconee from a pontoon, Block Island tips from an SR20 owner, and every restaurant checked.
+
+---
+
+Thanks for reading the first issue. Here's what's new for December.
+
+## This month's getaway: Lake Oconee, Georgia
+
+![Lake Oconee from a pontoon](https://wingawayweekends.com/assets/destinations/lake-oconee-ross-960.jpg)
+
+This one is personal: My wife and I flew to Lake Oconee and loved it. Land at Greene County Regional (KCPP): 5,500 feet, lighted, with GPS and localizer approaches, and a friendly FBO. You're 20 minutes from the water.
+
+We stayed lakefront at **The Lodge on Lake Oconee**, had dinner next door at the **Italian Chophouse**, and spent an afternoon cruising the lake on a pontoon from **Oconee Wild Watersports**. Add a round at Reynolds Lake Oconee and a morning among the antebellum homes of **Madison**, and it's an easy two nights.
+
+**Pilot note:** the FBO is open 8 to 5, and deer like the runway at dawn and dusk.
+
+[Read the Lake Oconee guide →](https://wingawayweekends.com/lake-oconee/)
+
+## From a reader: Block Island, the way pilots fly it
+
+An SR20 owner from Long Island sent notes on Block Island (KBID) that no amount of research would have caught: **no avgas on the island, no crew cars**, taxis meet the planes, and town is a pleasant 20-minute walk. He also warned that many "Block Island" hotel listings are actually on the mainland. If the address isn't New Shoreham, it isn't on the island.
+
+We updated the guide the same day, added the same mainland warning to our other fly-or-ferry islands (Nantucket, Martha's Vineyard, Mackinac, Catalina and more), and found that the airport diner has changed hands: **Ellen's at the Airport** is now open in the terminal.
+
+[Read the Block Island guide →](https://wingawayweekends.com/block-island/)
+
+## Send us a pilot report
+
+Every guide now has a **"Send a pilot report"** link in its Getting into town section. It opens an email with the airport filled in and a few prompts: fuel, crew car, getting to town, fees, tips. Answer whatever you know; even one line helps. We credit you by name only if you say so.
+
+## What's really open
+
+A reader told us the first restaurant he clicked had closed. He was right, so we fixed it properly: **every restaurant and hotel on the site, nearly 2,000 places, is now checked against Google's open/closed status every month.** The first pass removed about 50 places that had closed or couldn't be found, and we added well-reviewed, verified replacements where a guide came up short. Each Fly to Lunch card also has a "Closed or changed? Tell us" link.
+
+## Holiday ideas for the family
+
+Grandkids visiting? Our [Family fly-ins](https://wingawayweekends.com/family/) now include **Walt Disney World** (land at Kissimmee Gateway, KISM, home to a Cirrus service center) and **Disneyland** (Fullerton, KFUL: a short, 3,121-ft runway, so run your numbers). Seventeen weekends in all, each with best ages and plain airport heads-ups.
+
+## Also new
+
+- **Per-leg heads-ups on multi-stop trips:** Class B airspace, high terrain, high-elevation fields and short runways, plus one-tap **Open in ForeFlight** and **Copy route**. [Try a trip →](https://wingawayweekends.com/trips/)
+- **New guides:** San Luis Obispo and Pismo Beach, Harris Ranch (an overnight stop with its own airstrip and a steakhouse), and Halter Ranch, a fly-in winery in Paso Robles (prior permission required).
+- **The $100 Hamburger** moved from the top menu into the trip-length list on the homepage. Pick it and you're on Fly to Lunch.
+
+## Your turn
+
+Flown somewhere we should know about, or found something we got wrong? Reply to this email or write hello@wingawayweekends.com.
+
+Happy holidays and blue skies,
+Ross
+WingAway Weekends
+
+*Always check weather, NOTAMs, the chart supplement and your aircraft's performance before you go. Details change; call ahead.*
