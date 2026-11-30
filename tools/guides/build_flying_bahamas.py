@@ -41,7 +41,7 @@ def build(out):
             '<div class="intro" style="padding-top:26px"><span class="eyebrow">International flight · Pilot checklist</span><h1>Flying to the Bahamas</h1>'
             '<p class="lede">Fly your own plane to the islands: the paperwork, step by step.</p>'
             '<p>The closest Bahamas islands are less than an hour from the Florida coast, and thousands of private pilots make the trip every year. It takes some paperwork on both sides: U.S. Customs and Border Protection (CBP) and the FCC before you go and on the way home, and Bahamas Customs and Immigration when you arrive. This checklist puts it in order.</p>'
-            '<p style="font-size:14px;color:#526471">Thanks to Kristy at Arista, a Cirrus seller, who suggested we add the Bahamas.</p>'
+            '<p style="font-size:14px;color:#526471">Thanks to Kristy, Aerista’s Cirrus Specialist, who suggested we add the Bahamas.</p>'
             f'<p style="font-size:14px;color:#8a3b12;font-weight:600">Checked {BAHAMAS_CHECKED} against the Bahamas Ministry of Tourism & Aviation, Bahamas Customs and CBP. Rules and fees change; confirm with the official sources before every trip.</p></div>'
             + sec('Step 1', 'Before you go', '<ul>' + li(BS_BEFORE) + '</ul>')
             + sec('Step 2', 'Flying into the Bahamas', '<ul>' + li(BS_GOING) + '</ul>')
