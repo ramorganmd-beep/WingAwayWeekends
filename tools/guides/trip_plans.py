@@ -426,6 +426,13 @@ PLANS = {
         'extra': [('Morning', 'Polo in Wellington in season.'),
                   ('Afternoon', 'The Norton Museum of Art.'),
                   ('Evening', 'Dinner on Clematis Street in West Palm Beach.')]},
+    'marsh-harbour': {
+        'day': [('Arrive', 'Land at MYAM during customs hours and clear customs.'),
+                ('Midday', 'Lunch on the harbor in Marsh Harbour.'),
+                ('Afternoon', 'Fuel up, clear out and fly home to a U.S. airport of entry.')],
+        'extra': [('Morning', 'Ferry to Hope Town and climb the lighthouse.'),
+                  ('Afternoon', 'Beaches on Elbow Cay, or a boat to Great Guana Cay.'),
+                  ('Evening', 'Sunset on the harbor.')]},
     'bimini': {
         'day': [('Arrive', 'Land at MYBS during customs hours and clear customs.'),
                 ('Midday', 'Water taxi to Alice Town and conch salad.'),

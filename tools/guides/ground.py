@@ -85,6 +85,15 @@ GROUND = {
         'norental': 'Possible for the museum and downtown McMinnville; you’ll want a car or a wine-tour driver for the Dundee Hills',
         'checked': 'Nov 2026',
     },
+    'marsh-harbour': {
+        'fbo': 'Cherokee Aviation · 242-367-1900; Bahamas Customs and Immigration on the field',
+        'crew': 'Not confirmed; ask Cherokee Aviation',
+        'rental': 'Several rental car companies serve the airport, such as Abaco Cars (242-816-2277) or Rental Wheels (242-367-4643); traffic keeps left',
+        'ride': 'Taxis at the airport',
+        'town': 'About 10 minutes to the harbor; ferries to Hope Town leave from the Crossing Beach dock',
+        'norental': 'Possible: taxi to the harbor and ferries to the cays; rent a car to explore Great Abaco',
+        'checked': 'Nov 2026',
+    },
     'bimini': {
         'fbo': 'No FBO and no fuel; Bahamas Customs and Immigration at the airport · 242-347-3101',
         'crew': 'None',

@@ -6471,5 +6471,24 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "bimini", "remote": "https://images.unsplash.com/photo-1580173668755-1274fa3ef3ba?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY0MTY5fA&ixlib=rb-4.1.0", "alt": "Boats and docks along the harbor in Bimini, The Bahamas, under a clear sky", "pos": "50% 60%"}
+},
+{
+ "name": "Marsh Harbour & Hope Town, Abaco",
+ "state": "Bahamas",
+ "airport": "MYAM",
+ "rwy": 6100,
+ "lat": 26.5114,
+ "lon": -77.0836,
+ "desc": "The hub of the Abacos: an airport of entry with fuel, harbor-front hotels, and ferries to Hope Town’s candy-striped lighthouse and quiet cays.",
+ "tags": [
+  "Beach",
+  "Outdoors",
+  "Dining",
+  "Scenic views"
+ ],
+ "guide": "marsh-harbour/",
+ "stateCode": "BS",
+ "region": "Bahamas",
+ "photo": {"slug": "marsh-harbour", "remote": "https://images.unsplash.com/photo-1695465076282-8c91dc4fe01c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY0ODczfA&ixlib=rb-4.1.0", "alt": "Sailboats and docks in a calm marina in Marsh Harbour, Abaco, under a blue sky", "pos": "50% 55%"}
 }
 ];

@@ -2300,3 +2300,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Antonio Scant on Unsplash — https://unsplash.com/photos/white-and-brown-concrete-building-near-body-of-water-during-daytime-DgdEIojxSak
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Bimini, The Bahamas (Unsplash location tag)
+
+## Marsh Harbour & Hope Town, Abaco
+
+- Photo by Rinald Rolle on Unsplash — https://unsplash.com/photos/a-body-of-water-with-a-bunch-of-boats-in-it-pJnRPILX8Hk
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Marsh Harbour, Abaco, The Bahamas (Unsplash location tag)
