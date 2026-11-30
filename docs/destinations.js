@@ -6510,5 +6510,24 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "harbour-island", "remote": "https://images.unsplash.com/photo-1581807809103-e10fab52de83?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY1MzA1fA&ixlib=rb-4.1.0", "alt": "A lone bare tree standing in clear, shallow turquoise water off Harbour Island under a blue sky", "pos": "50% 50%"}
+},
+{
+ "name": "George Town & the Exumas",
+ "state": "Bahamas",
+ "airport": "MYEF",
+ "rwy": 7000,
+ "lat": 23.5636,
+ "lon": -75.8738,
+ "desc": "An airport of entry with fuel on Great Exuma: water taxis to Stocking Island, beach bars, and boat trips through the cays to the swimming pigs.",
+ "tags": [
+  "Beach",
+  "Outdoors",
+  "Scenic views",
+  "Dining"
+ ],
+ "guide": "exumas/",
+ "stateCode": "BS",
+ "region": "Bahamas",
+ "photo": {"slug": "exumas", "alt": "placeholder"}
 }
 ];

@@ -85,6 +85,15 @@ GROUND = {
         'norental': 'Possible for the museum and downtown McMinnville; you’ll want a car or a wine-tour driver for the Dundee Hills',
         'checked': 'Nov 2026',
     },
+    'exumas': {
+        'fbo': 'Odyssey Aviation · 242-702-0261; Bahamas Customs and Immigration on the field',
+        'crew': 'Not confirmed; ask Odyssey Aviation',
+        'rental': 'Rental cars at the airport, such as Out Island Car Rentals (242-826-9796); traffic keeps left',
+        'ride': 'Taxis at the airport',
+        'town': 'About 15 to 20 minutes south to George Town; water taxis to Stocking Island',
+        'norental': 'Possible if you stay in George Town and use taxis and water taxis; a car makes the island easier',
+        'checked': 'Nov 2026',
+    },
     'harbour-island': {
         'fbo': 'White Crown Aviation · 242-335-1650; Bahamas Customs and Immigration on the field',
         'crew': 'None; you won’t need one',

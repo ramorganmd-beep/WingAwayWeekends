@@ -426,6 +426,13 @@ PLANS = {
         'extra': [('Morning', 'Polo in Wellington in season.'),
                   ('Afternoon', 'The Norton Museum of Art.'),
                   ('Evening', 'Dinner on Clematis Street in West Palm Beach.')]},
+    'exumas': {
+        'day': [('Arrive', 'Land at MYEF during customs hours and clear customs.'),
+                ('Midday', 'Water taxi to Stocking Island and lunch at Chat ’N’ Chill.'),
+                ('Afternoon', 'Fuel up, clear out and fly home to a U.S. airport of entry.')],
+        'extra': [('All day', 'A boat tour through the Exuma Cays to the swimming pigs.'),
+                  ('Afternoon', 'The Tropic of Cancer Beach on Little Exuma.'),
+                  ('Evening', 'Sunset over Elizabeth Harbour.')]},
     'harbour-island': {
         'day': [('Arrive', 'Land at MYEH during customs hours and clear customs.'),
                 ('Midday', 'Water taxi to Harbour Island and lunch at Sip Sip.'),

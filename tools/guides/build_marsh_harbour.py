@@ -30,6 +30,7 @@ GUIDE = {
             ('Resort & marina · Marsh Harbour', 'Abaco Beach Resort', 'A waterfront resort with a marina, pool and beach, and Colors by the Sea restaurant.', 'https://www.abacobeachresort.com/'),
             ('Harbor hotel · Marsh Harbour', 'The Conch Inn Hotel & Marina', 'A small, highly rated hotel on the harbor, a short walk from Snappas and the waterfront.', 'https://www.conchinn.com/'),
             ('Inn & marina · Hope Town', 'Hope Town Inn & Marina', 'Rooms and cottages by the harbor in Hope Town, across from the lighthouse. Reached by ferry.', 'https://www.hopetownmarina.com/'),
+            ('Inn on the beach · Elbow Cay', 'The Abaco Inn', 'A small, much-loved inn on Elbow Cay, a couple of miles south of Hope Town village, set between the ocean beach and the Sea of Abaco, with a restaurant and bar. Take the ferry to Hope Town, then a short golf-cart or taxi ride south. Phone 242-699-1368.', 'https://www.abacoinn.com/'),
             ('Small hotel · Marsh Harbour', 'Island Breezes Hotel', 'A simple, friendly hotel on Bay Street, close to the harbor.', 'https://www.islandbreezeshotel.com/'),
         ],
     },
