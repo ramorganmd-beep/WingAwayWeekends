@@ -6451,5 +6451,25 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "GA",
  "region": "Southeast",
  "photo": {"slug": "lake-oconee-ross", "alt": "Lake Oconee from a pontoon boat: a lakefront house among tall trees, with boat docks along the shore"}
+},
+{
+ "name": "Bimini, Bahamas",
+ "state": "Bahamas",
+ "airport": "MYBS",
+ "rwy": 5400,
+ "lat": 25.7014,
+ "lon": -79.2726,
+ "desc": "The closest Bahamas island to Florida: clear customs where you land, then water taxis, golf carts, conch salad and turquoise water.",
+ "tags": [
+  "Beach",
+  "Outdoors",
+  "Dining",
+  "History",
+  "No rental car"
+ ],
+ "guide": "bimini/",
+ "stateCode": "BS",
+ "region": "Bahamas",
+ "photo": {"slug": "bimini", "remote": "https://images.unsplash.com/photo-1580173668755-1274fa3ef3ba?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY0MTY5fA&ixlib=rb-4.1.0", "alt": "Boats and docks along the harbor in Bimini, The Bahamas, under a clear sky", "pos": "50% 60%"}
 }
 ];

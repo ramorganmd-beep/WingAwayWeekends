@@ -31,10 +31,10 @@
 <div id="list"></div>
 </main>
 <!--wa-newsletter--><style>.wa-nl{background:#eef2f4;border-top:1px solid #dbe3e9;padding:34px 16px}.wa-nl-in{max-width:760px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;justify-content:space-between}.wa-nl h2{font:400 1.5rem/1.2 Georgia,serif;color:#102d40;margin:0 0 4px}.wa-nl p{margin:0;color:#526471;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.wa-nl form{display:flex;gap:8px;flex:1 1 300px;max-width:400px}.wa-nl input[type=email]{flex:1;min-width:0;font-size:16px;padding:11px 12px;border:1px solid #bac9d4;border-radius:4px;background:#fff;color:#102d40}.wa-nl button{font:600 15px system-ui,sans-serif;padding:11px 16px;border:0;border-radius:4px;background:#102d40;color:#fff;cursor:pointer}.wa-nl button:hover{background:#ba7d2f}.wa-nl .wa-nl-note{font-size:12px;color:#7a8a96;margin-top:6px}</style><section class="wa-nl" aria-label="Newsletter signup"><div class="wa-nl-in"><div><h2>Get a new getaway in your inbox</h2><p>One fly-in weekend, a Fly to Lunch pick and the newest guides, about once a month.</p><p class="wa-nl-note">Free. Unsubscribe anytime.</p></div><form action="https://buttondown.com/api/emails/embed-subscribe/wingawayweekends" method="post" target="_blank" rel="noopener"><label for="wa-nl-email" style="position:absolute;left:-9999px">Email address</label><input id="wa-nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required><input type="hidden" name="embed" value="1"><button type="submit">Subscribe</button></form></div></section><!--/wa-newsletter--><footer><a class="brand" href="../">WingAway Weekends</a><p class="feedback"><strong>Help us improve and grow.</strong> <a href="mailto:hello@wingawayweekends.com?subject=WingAway%20feedback%3A%20Destination%20map">Suggest a destination or a correction</a></p><p>Destination map</p></footer>
-<script src="../destinations.js?v=202612010800"></script><script src="d3.min.js"></script><script src="topojson-client.min.js"></script>
+<script src="../destinations.js?v=202612011200"></script><script src="d3.min.js"></script><script src="topojson-client.min.js"></script>
 <script>
 (function(){
-const REGIONS=[['Southeast','#d9e4ea',['37','45','13','47','01','28','22']],['Florida','#cfe7e2',['12']],['Mid-Atlantic','#efd9b4',['51','54','24','34','10','11']],['Northeast','#dfe8d3',['42','36','50','33','25','09','44','23']],['Midwest','#ead7e2',['21','39','26','18','17','55']],['Heartland','#e6dcc8',['29','19','27','05']],['Texas','#f0d2c6',['48']],['Great Plains','#e4e6c3',['38','46','31','20','40']],['Mountain West','#ddd6ec',['08','35','56','16','49','04','30','32']],['Southern California','#f3e3b3',['06']],['Central California','#f3e3b3',['06']],['Northern California','#f3e3b3',['06']],['Pacific Northwest','#cfe0d6',['41','53']],['Alaska','#d6e3ef',['02']],['Hawaii','#f6dfe6',['15']],['Canada','#e2d6cc',[]]];
+const REGIONS=[['Southeast','#d9e4ea',['37','45','13','47','01','28','22']],['Florida','#cfe7e2',['12']],['Mid-Atlantic','#efd9b4',['51','54','24','34','10','11']],['Northeast','#dfe8d3',['42','36','50','33','25','09','44','23']],['Midwest','#ead7e2',['21','39','26','18','17','55']],['Heartland','#e6dcc8',['29','19','27','05']],['Texas','#f0d2c6',['48']],['Great Plains','#e4e6c3',['38','46','31','20','40']],['Mountain West','#ddd6ec',['08','35','56','16','49','04','30','32']],['Southern California','#f3e3b3',['06']],['Central California','#f3e3b3',['06']],['Northern California','#f3e3b3',['06']],['Pacific Northwest','#cfe0d6',['41','53']],['Alaska','#d6e3ef',['02']],['Hawaii','#f6dfe6',['15']],['Canada','#e2d6cc',[]],['Bahamas','#cfe2ec',[]]];
 const COLOR={};REGIONS.forEach(([n,c,ids])=>ids.forEach(i=>COLOR[i]=c));
 const preview=/[?&]preview=1/.test(location.search);
 const D=(window.WINGAWAY_DESTINATIONS||[]).filter(d=>d.guide&&(preview||!d.draft)&&isFinite(d.lat)&&isFinite(d.lon));
@@ -48,7 +48,7 @@ Promise.all([d3.json('states-10m.json'),d3.json('canada-50m.json').catch(()=>nul
 function fromHash(){const m=decodeURIComponent(location.hash.replace(/^#/,''));if([...sel.options].some(o=>o.value===m))sel.value=m;}
 window.addEventListener('hashchange',()=>{fromHash();draw();});
 sel.addEventListener('change',()=>{history.replaceState(null,'',sel.value?'#'+encodeURIComponent(sel.value):location.pathname+location.search);draw();});
-function tabWx(){const t=document.getElementById('tab-wx');if(t)t.href='../weekend-map/'+(sel.value&&sel.value!=='Canada'?'?region='+encodeURIComponent(sel.value):'');}sel.addEventListener('change',tabWx);window.addEventListener('hashchange',tabWx);setTimeout(tabWx,0);
+function tabWx(){const t=document.getElementById('tab-wx');if(t)t.href='../weekend-map/'+(sel.value&&sel.value!=='Canada'&&sel.value!=='Bahamas'?'?region='+encodeURIComponent(sel.value):'');}sel.addEventListener('change',tabWx);window.addEventListener('hashchange',tabWx);setTimeout(tabWx,0);
 function bbox(pts){let x0=180,x1=-180,y0=90,y1=-90;pts.forEach(d=>{x0=Math.min(x0,d.lon);x1=Math.max(x1,d.lon);y0=Math.min(y0,d.lat);y1=Math.max(y1,d.lat);});
   const px=Math.max(1.6,(x1-x0)*.18),py=Math.max(1.2,(y1-y0)*.18);x0-=px;x1+=px;y0-=py;y1+=py;
   return {type:'Feature',geometry:{type:'Polygon',coordinates:[[[x0,y0],[x0,y1],[x1,y1],[x1,y0],[x0,y0]]]}};}
@@ -65,7 +65,7 @@ function draw(){tabWx();
   svg.append('g').selectAll('path').data(states).join('path').attr('class','st').attr('d',path)
     .attr('fill',d=>{const c=COLOR[d.id]||'#ebe8e1';if(!r)return c;const reg=REGIONS.find(x=>x[0]===r);return reg&&reg[2].includes(d.id)?c:'#ebe8e1';});
   const g=svg.append('g');const P=[];
-  pts.forEach(d=>{const xy=(d.region==='Canada'?cproj:proj)([d.lon,d.lat]);if(!xy)return;P.push([d,xy]);});
+  pts.forEach(d=>{const xy=((d.region==='Canada'||d.region==='Bahamas')?cproj:proj)([d.lon,d.lat]);if(!xy)return;P.push([d,xy]);});
   const a=g.selectAll('a').data(P).join('a').attr('href',([d])=>'../'+d.guide+(preview?'?preview=1':'')).attr('aria-label',([d])=>d.name+', '+d.state);
   a.append('circle').attr('class','dot').attr('cx',([,p])=>p[0]).attr('cy',([,p])=>p[1]).attr('r',r?6.5:4.8)
    .on('mouseenter',(e,[d,p])=>{const b=box.getBoundingClientRect(),s=b.width/W;tip.textContent=d.name+' · '+d.airport;tip.style.left=(p[0]*s)+'px';tip.style.top=(p[1]*s)+'px';tip.style.display='block';})
@@ -75,7 +75,7 @@ function draw(){tabWx();
       const opts=[[p[0]+9,p[1]+4,'start'],[p[0]-9,p[1]+4,'end'],[p[0],p[1]-10,'middle'],[p[0],p[1]+19,'middle']];
       for(const [x,y,an] of opts){const x0=an==='start'?x:an==='end'?x-w:x-w/2;const b=[x0,y-11,x0+w,y+2];if(hit(b))continue;placed.push(b);
         g.append('text').attr('class','lbl').attr('x',x).attr('y',y).attr('text-anchor',an).text(t);break;}});}
-  document.getElementById('count').textContent=pts.length+' guide'+(pts.length===1?'':'s')+(r?' in '+r:' in all 50 states'+(D.some(d=>d.region==='Canada')?' and Canada':''));
+  document.getElementById('count').textContent=pts.length+' guide'+(pts.length===1?'':'s')+(r?' in '+(r==='Bahamas'?'the Bahamas':r):' in all 50 states'+(D.some(d=>d.region==='Canada')?', Canada':'')+(D.some(d=>d.region==='Bahamas')?' and the Bahamas':''));
   const L=document.getElementById('list');const groups=r?[[r,pts]]:REGIONS.map(([n])=>[n,D.filter(d=>d.region===n)]).filter(x=>x[1].length);
   L.innerHTML='<ul class="map-list">'+groups.map(([n,ds])=>'<li><h3>'+n+'</h3></li>'+ds.slice().sort((x,y)=>x.name.localeCompare(y.name)).map(d=>'<li><a href="../'+d.guide+(preview?'?preview=1':'')+'">'+esc(d.name)+'</a><small>'+esc(d.state)+' · '+esc(d.airport)+'</small></li>').join('')).join('')+'</ul>';
 }

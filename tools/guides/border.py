@@ -40,11 +40,46 @@ def block(slug, d):
             '<a href="https://www.aopa.org/go-fly/destinations/international-travel/canada" target="_blank" rel="noopener">AOPA’s Canada guide</a> · '
             '<a href="https://www.cbsa-asfc.gc.ca/prog/canpass/menu-eng.html" target="_blank" rel="noopener">CBSA CANPASS</a> · '
             '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a></p></div></section>' + END)
-D = dests()
-for path in map(Path, sys.argv[1:]):
+
+# ---- The Bahamas (verified Nov 30, 2026 against the Bahamas Ministry of Tourism & Aviation 2026 private pilot guide,
+# bahamas.com pilot FAQs, Bahamas Customs and CBP; see docs/flying-to-the-bahamas/) ----
+BAHAMAS_CHECKED = 'November 30, 2026'
+BS_BEFORE = ['<b>Passports</b> for everyone aboard, plus your pilot certificate and medical (the Bahamas accepts FAA BasicMed).',
+             '<b>Radio paperwork:</b> an FCC Restricted Radiotelephone Operator Permit for the pilot and an FCC aircraft radio station license for international flight. Get an FCC Registration Number in <a href="https://apps.fcc.gov/cores/userLogin.do" target="_blank" rel="noopener">FCC CORES</a>, then file online; allow time, and carry both on board.',
+             '<b>CBP user-fee decal</b> on the aircraft for the return to the U.S., bought online through CBP’s DTOPS system (listed at $38.04 for the year starting October 1, 2026).',
+             '<b>eAPIS account:</b> enroll in <a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> ahead of time.',
+             '<b>Equipment:</b> a Mode C (altitude-reporting) transponder and a U.S. Coast Guard-approved life jacket for each person aboard. A life raft is not required but is recommended.',
+             '<b>Insurance:</b> ask your insurer to confirm, in writing, that your policy covers flights to the Bahamas.',
+             '<b>Fuel plan:</b> many Bahamas airports have no fuel. Plan the round trip, or a fuel stop at an airport that sells it.']
+BS_GOING = ['File a <b>flight plan</b> (DVFR or IFR) and activate it before you leave Florida.',
+            'File your <b>outbound eAPIS</b> manifest at least 60 minutes before departure. You can file the return one at the same time.',
+            'Make your first landing at a <b>Bahamas airport of entry</b>, during customs hours (typically 9 a.m. to 5 p.m.; check with the airport).',
+            'Close your flight plan with Nassau Radio (124.2 or 128.0), or by phone after landing.',
+            'Clear <b>Bahamas Customs and Immigration</b>: the inward declaration and cruising permit (form C7A, also done online through Bahamas Customs <a href="https://www.bahamascustoms.gov.bs/imports-and-exports/about-click2clear/" target="_blank" rel="noopener">Click2Clear</a>) and an immigration card for each person. The customs processing fee is $50 per aircraft.',
+            'Keep your stamped cruising permit with you. You don’t need a flight plan between islands, except in Nassau’s airspace.']
+BS_HOME = ['Depart from a Bahamas airport of entry. File form C7 (outward), and pay the $29 departure tax for each person, pilots included.',
+           'File your <b>return eAPIS</b> at least 60 minutes before departure, and <b>call U.S. Customs</b> at your arrival airport with your ETA. A flight plan remark is not enough.',
+           'File an international flight plan. If you’re flying VFR, get a discrete transponder code from Miami Radio (126.7) <b>before</b> you enter the ADIZ.',
+           'Land first at a U.S. airport with customs, such as Fort Lauderdale Executive (KFXE), Palm Beach (KPBI) or Fort Pierce (KFPR). Confirm CBP hours before you go.',
+           'Unload all baggage and go directly to CBP with everyone aboard.']
+BS_LINKS = ('<a href="https://www.bahamas.com/getting-here/private-aviation/pilot-faqs" target="_blank" rel="noopener">Bahamas pilot FAQs</a> · '
+            '<a href="https://www.bahamascustoms.gov.bs/" target="_blank" rel="noopener">Bahamas Customs</a> · '
+            '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> · '
+            '<a href="https://www.aopa.org/travel/international-travel/bahamas" target="_blank" rel="noopener">AOPA Bahamas guide</a>')
+def bahamas_block(d):
+    return (START + '<section id="border" style="padding-top:0"><div style="background:#eef6f8;border:1px solid #c9e0e6;border-radius:3px;padding:20px 22px">'
+            '<span class="eyebrow">International flight</span><h2 style="margin:6px 0 8px">Flying to the Bahamas</h2>'
+            f'<p style="margin:0 0 10px">{d["airport"]} is a Bahamas airport of entry. Flying there takes some paperwork each way. Here is the checklist; our <a href="../flying-to-the-bahamas/">full Bahamas guide</a> has the details.</p>'
+            '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Before you go</summary><ul style="line-height:1.6">' + li(BS_BEFORE) + '</ul></details>'
+            '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Flying into the Bahamas</summary><ul style="line-height:1.6">' + li(BS_GOING) + '</ul></details>'
+            '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Coming home to the U.S.</summary><ul style="line-height:1.6">' + li(BS_HOME) + '</ul></details>'
+            f'<p style="margin:12px 0 0;font-size:14px;color:#526471">Checked {BAHAMAS_CHECKED}. Rules and fees change, so confirm before every trip: ' + BS_LINKS + '</p></div></section>' + END)
+if __name__ == '__main__':
+  D = dests()
+  for path in map(Path, sys.argv[1:]):
     slug = path.parent.name; d = D.get(slug)
     s = BLOCK.sub('', path.read_text())
-    if d and d.get('region') == 'Canada':
+    if d and d.get('region') in ('Canada', 'Bahamas'):
         i = s.find('<section id="flight"'); j = s.find('</section>', i) + len('</section>')
-        s = s[:j] + '\n' + block(slug, d) + s[j:]
+        s = s[:j] + '\n' + (block(slug, d) if d['region'] == 'Canada' else bahamas_block(d)) + s[j:]
     path.write_text(s)

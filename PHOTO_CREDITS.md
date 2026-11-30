@@ -2294,3 +2294,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 
 - Photo by Ross A. Morgan, MD (site owner), taken on Lake Oconee
 - Changes: cropped to 4:3, resized, converted to WebP/JPEG
+
+## Bimini, Bahamas
+
+- Photo by Antonio Scant on Unsplash — https://unsplash.com/photos/white-and-brown-concrete-building-near-body-of-water-during-daytime-DgdEIojxSak
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Bimini, The Bahamas (Unsplash location tag)

@@ -26,6 +26,7 @@ def destinations():
 
 # Islands reached only by air or ferry: hotel searches also show mainland hotels, so name the island's towns.
 ISLAND = {
+    'bimini': ('Alice Town, Bimini, Bahamas', 'Bimini'),
     'block-island': ('New Shoreham, Rhode Island', 'New Shoreham'),
     'nantucket': ('Nantucket, Massachusetts', 'Nantucket or Siasconset'),
     'marthas-vineyard': ('Edgartown, Massachusetts', 'Edgartown, Oak Bluffs, Vineyard Haven, West Tisbury, Chilmark or Aquinnah'),

@@ -426,6 +426,13 @@ PLANS = {
         'extra': [('Morning', 'Polo in Wellington in season.'),
                   ('Afternoon', 'The Norton Museum of Art.'),
                   ('Evening', 'Dinner on Clematis Street in West Palm Beach.')]},
+    'bimini': {
+        'day': [('Arrive', 'Land at MYBS during customs hours and clear customs.'),
+                ('Midday', 'Water taxi to Alice Town and conch salad.'),
+                ('Afternoon', 'Radio Beach, then clear out and fly home to a U.S. airport of entry.')],
+        'extra': [('Morning', 'A snorkel or dive trip.'),
+                  ('Afternoon', 'A golf-cart loop and the Dolphin House Museum.'),
+                  ('Evening', 'Sunset at a beach bar.')]},
     'cedar-key': {
         'day': [('Arrive', 'Land at KCDK mid-morning and pick up a golf cart.'),
                 ('Midday', 'Clams and lunch on Dock Street.'),

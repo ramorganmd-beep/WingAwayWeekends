@@ -85,6 +85,15 @@ GROUND = {
         'norental': 'Possible for the museum and downtown McMinnville; you’ll want a car or a wine-tour driver for the Dundee Hills',
         'checked': 'Nov 2026',
     },
+    'bimini': {
+        'fbo': 'No FBO and no fuel; Bahamas Customs and Immigration at the airport · 242-347-3101',
+        'crew': 'None',
+        'rental': 'No rental cars needed; golf carts in Alice Town, such as Green Carts (242-465-7157)',
+        'ride': 'Taxis meet flights for the short ride to the ferry dock',
+        'town': 'A short water-taxi ride across the channel to Alice Town on North Bimini',
+        'norental': 'Yes: taxi, water taxi, then a golf cart or your feet',
+        'checked': 'Nov 2026',
+    },
     'cedar-key': {
         'fbo': 'No FBO, no fuel; the airport is unattended',
         'crew': 'None',
