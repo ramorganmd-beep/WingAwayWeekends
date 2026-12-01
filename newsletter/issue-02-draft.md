@@ -20,7 +20,7 @@ We stayed lakefront at **The Lodge on Lake Oconee**, had dinner next door at the
 
 ## New: fly yourself to the Bahamas
 
-Bimini is 50 miles from Florida, closer than many weekend trips you already fly. Kristy, Aerista's Cirrus Specialist, suggested we add the islands, so we did:
+Bimini is 50 miles from Florida, closer than many weekend trips you already fly. [Kristy Bolingbroke](https://aerista.com/team/kristy-bolingbroke/), Aircraft Sales Director and Cirrus specialist at Aerista, suggested we add the islands, so we did:
 
 - **Bimini (MYBS):** customs where you land, a water taxi to Alice Town, conch salad and golf carts. No fuel on the island.
 - **Grand Bahama (MYGF):** a long lighted runway with a tower, customs and fuel: an easy first crossing.
