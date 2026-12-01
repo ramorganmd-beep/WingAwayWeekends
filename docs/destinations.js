@@ -6611,5 +6611,87 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "andros", "remote": "https://images.unsplash.com/photo-1732248261622-47d8af61d712?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDg5NDgzfA&ixlib=rb-4.1.0", "alt": "A golden sunset over waves rolling onto the shore of Andros Island, The Bahamas", "pos": "50% 50%"}
+},
+{
+ "name": "Tofino & Pacific Rim",
+ "state": "British Columbia",
+ "airport": "CYAZ",
+ "rwy": 5000,
+ "lat": 49.0798,
+ "lon": -125.7756,
+ "desc": "Canada’s surf town on Vancouver Island’s wild west coast: long beaches, rainforest, whales, winter storm watching and great food.",
+ "tags": [
+  "Beach",
+  "Outdoors",
+  "Dining",
+  "Scenic views",
+  "Romance"
+ ],
+ "guide": "tofino/",
+ "noaoe": true,
+ "stateCode": "BC",
+ "region": "Canada",
+ "photo": {"slug": "tofino", "remote": "https://images.unsplash.com/photo-1519712467346-8a7cb04d66b3?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0MDc2fA&ixlib=rb-4.1.0", "alt": "Two surfers carrying their boards along the wet sand of Cox Bay, Tofino, at sunset", "pos": "50% 60%"}
+},
+{
+ "name": "Mont-Tremblant",
+ "state": "Québec",
+ "airport": "CYFJ",
+ "rwy": 5587,
+ "lat": 46.4094,
+ "lon": -74.78,
+ "desc": "A car-free Laurentian ski village: skiing, golf, lakes, a riverside Nordic spa and Québécois food and après.",
+ "tags": [
+  "Outdoors",
+  "Spa",
+  "Golf",
+  "Dining",
+  "Stays",
+  "No rental car"
+ ],
+ "guide": "mont-tremblant/",
+ "stateCode": "QC",
+ "region": "Canada",
+ "photo": {"slug": "mont-tremblant", "remote": "https://images.unsplash.com/photo-1698389213366-0734cf5ea8b9?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0MDc3fA&ixlib=rb-4.1.0", "alt": "The colourful buildings of the Mont-Tremblant village above Lac Tremblant, with forested hills beyond", "pos": "50% 50%"}
+},
+{
+ "name": "Charlevoix & Le Manoir Richelieu",
+ "state": "Québec",
+ "airport": "CYML",
+ "rwy": 4501,
+ "lat": 47.5975,
+ "lon": -70.2239,
+ "desc": "A château hotel above the St. Lawrence, artists’ villages, river gorges and whale cruises at Tadoussac.",
+ "tags": [
+  "Scenic views",
+  "Dining",
+  "Stays",
+  "Outdoors",
+  "Romance"
+ ],
+ "guide": "charlevoix/",
+ "noaoe": true,
+ "stateCode": "QC",
+ "region": "Canada",
+ "photo": {"slug": "charlevoix", "remote": "https://images.unsplash.com/photo-1722004961070-498400df0ab9?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0MDc4fA&ixlib=rb-4.1.0", "alt": "Fall colours on the mountains of Grands-Jardins park in Charlevoix, with clouds in the valleys", "pos": "50% 50%"}
+},
+{
+ "name": "Muskoka Lakes",
+ "state": "Ontario",
+ "airport": "CYQA",
+ "rwy": 6000,
+ "lat": 44.9754,
+ "lon": -79.3065,
+ "desc": "Ontario’s cottage country: historic lake resorts, steamship cruises from Gravenhurst, craft breweries and Algonquin Park nearby.",
+ "tags": [
+  "Lake",
+  "Stays",
+  "Dining",
+  "Outdoors"
+ ],
+ "guide": "muskoka/",
+ "stateCode": "ON",
+ "region": "Canada",
+ "photo": {"slug": "muskoka", "remote": "https://images.unsplash.com/photo-1562806379-1168baa6fcbe?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0MDgwfA&ixlib=rb-4.1.0", "alt": "Five black Muskoka chairs on a lakeshore in Gravenhurst, facing a sunset over the water", "pos": "50% 60%"}
 }
 ];

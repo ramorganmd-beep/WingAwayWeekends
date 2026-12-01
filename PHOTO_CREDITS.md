@@ -2342,3 +2342,27 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by James McDonald on Unsplash — https://unsplash.com/photos/a-sunset-over-the-ocean-with-waves-coming-in-QBsTcf7kgZ0
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Andros Island, The Bahamas (Unsplash location tag)
+
+## Tofino & Pacific Rim
+
+- Photo by Shlomo Shalev on Unsplash — https://unsplash.com/photos/person-carrying-surf-board-_wM1ZSWlUIc
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Cox Bay Beach, Tofino, Canada (Unsplash location tag)
+
+## Mont-Tremblant
+
+- Photo by Naz Israyelyan on Unsplash — https://unsplash.com/photos/a-view-of-a-town-with-a-lake-in-the-background-1iDLktL-9ss
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Mont-Tremblant, QC, Canada (Unsplash location tag)
+
+## Charlevoix & Le Manoir Richelieu
+
+- Photo by Nunzio Guerrera on Unsplash — https://unsplash.com/photos/a-view-of-a-mountain-range-in-the-fall-Yt1mnx73dwI
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Parc des Grands-Jardins, Charlevoix, QC, Canada (Unsplash location tag)
+
+## Muskoka Lakes
+
+- Photo by Basil Thomas on Unsplash — https://unsplash.com/photos/five-black-adirondack-chairs-beside-beach-UC29kE3B-mU
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Muskoka Beach Rd, Gravenhurst, ON, Canada (Unsplash location tag)
