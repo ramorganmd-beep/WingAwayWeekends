@@ -15,6 +15,10 @@ RETURN = {'niagara-on-the-lake': 'Niagara Falls International (KIAG) or Buffalo 
 def dests():
     s = (ROOT / 'docs/destinations.js').read_text(); s = s[s.index('['):s.rindex(']') + 1]
     return {d['guide'].strip('/'): d for d in json.loads(s) if d.get('guide')}
+HOMEJS = ('<script>window.addEventListener("load",function(){try{var q=new URLSearchParams(location.search).get("from"),h="";try{h=localStorage.getItem("wingaway-home")||""}catch(e){}'
+          'h=(q||h).trim().toUpperCase();if(!h)return;var A=window.WINGAWAY_AIRPORTS||[],a=null;for(var i=0;i<A.length;i++){var x=A[i];if(x[0]===h||x[1]===h||x[0]==="K"+h){a=x;break}}'
+          'if(!a||!/^(AB|BC|MB|NB|NL|NS|NT|NU|ON|PE|QC|SK|YT)$/.test(a[4]))return;var b=document.getElementById("border");if(!b)return;'
+          'b.querySelectorAll(".wa-bx-ca").forEach(function(e){e.hidden=false});var u=b.querySelector(".wa-bx-us");if(u){var t=document.createElement("details");t.innerHTML="<summary style=\\"cursor:pointer;font-weight:700;margin-top:8px\\">Show the checklist for U.S. pilots</summary>";u.parentNode.insertBefore(t,u);t.appendChild(u)}}catch(e){}})</script>')
 def li(items): return ''.join(f'<li>{x}</li>' for x in items)
 def block(slug, d):
     ret = RETURN.get(slug, 'a U.S. airport with customs')
@@ -32,6 +36,7 @@ def block(slug, d):
             'Fuel in Canada is sold by the liter in Canadian dollars, plus taxes.']
     return (START + '<section id="border" style="padding-top:0"><div style="background:#fbf6ec;border:1px solid #eadcc0;border-radius:3px;padding:20px 22px">'
             '<span class="eyebrow">Crossing the border</span><h2 style="margin:6px 0 8px">Flying to Canada</h2>'
+            '<div class="wa-bx-ca" hidden><p style="margin:0">Flying from your home field in Canada? This is a domestic flight: no customs, eAPIS or CANPASS needed. The checklist below is for pilots coming from the U.S.</p></div><div class="wa-bx-us">'
             f'<p style="margin:0 0 10px">{d["airport"]} is a Canadian airport of entry. A trip to Canada takes a little paperwork each way; here is the checklist.</p>'
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Before you go</summary><ul style="line-height:1.6">' + li(before) + '</ul></details>'
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Flying into Canada</summary><ul style="line-height:1.6">' + li(going) + '</ul></details>'
@@ -39,7 +44,7 @@ def block(slug, d):
             '<p style="margin:12px 0 0;font-size:14px;color:#526471">Rules change; check the current requirements before every trip: '
             '<a href="https://www.aopa.org/go-fly/destinations/international-travel/canada" target="_blank" rel="noopener">AOPA’s Canada guide</a> · '
             '<a href="https://www.cbsa-asfc.gc.ca/prog/canpass/menu-eng.html" target="_blank" rel="noopener">CBSA CANPASS</a> · '
-            '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a></p></div></section>' + END)
+            '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a></p></div></div></section>' + HOMEJS + END)
 
 # ---- The Bahamas (verified Nov 30, 2026 against the Bahamas Ministry of Tourism & Aviation 2026 private pilot guide,
 # bahamas.com pilot FAQs, Bahamas Customs and CBP; see docs/flying-to-the-bahamas/) ----
@@ -74,7 +79,8 @@ def bahamas_block(d):
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Before you go</summary><ul style="line-height:1.6">' + li(BS_BEFORE) + '</ul></details>'
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Flying into the Bahamas</summary><ul style="line-height:1.6">' + li(BS_GOING) + '</ul></details>'
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Coming home to the U.S.</summary><ul style="line-height:1.6">' + li(BS_HOME) + '</ul></details>'
-            f'<p style="margin:12px 0 0;font-size:14px;color:#526471">Checked {BAHAMAS_CHECKED}. Rules and fees change, so confirm before every trip: ' + BS_LINKS + '</p></div></section>' + END)
+            '<p class="wa-bx-ca" hidden style="margin:10px 0 0;font-size:14px;color:#8a3b12;font-weight:600">Flying from Canada? This checklist is written for U.S.-based pilots. Canadian pilots and aircraft have different steps, including returning to Canada through CBSA (CANPASS) and any U.S. stops on the way; confirm with Transport Canada, CBSA and NAV CANADA before you go.</p>'
+            f'<p style="margin:12px 0 0;font-size:14px;color:#526471">Checked {BAHAMAS_CHECKED}. Rules and fees change, so confirm before every trip: ' + BS_LINKS + '</p></div></section>' + HOMEJS + END)
 if __name__ == '__main__':
   D = dests()
   for path in map(Path, sys.argv[1:]):
