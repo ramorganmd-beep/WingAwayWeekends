@@ -128,7 +128,7 @@ async function draw(){
   const rr=r?7.5:5.2;
   g.selectAll('circle').data(P).join('circle').attr('cx',x=>x.xy[0]).attr('cy',x=>x.xy[1]).attr('r',x=>x.ol?rr-1.5:rr)
     .attr('class',x=>(x.ol?'ol':'')+(x.d.airport===selKey?' sel':''))
-    .attr('fill',x=>x.cat?CC[x.cat]:x.ol?'#fff':'#999').attr('stroke',x=>x.ol?OC[x.ol]:null)
+    .attr('fill',x=>x.cat?CC[x.cat]:x.ol?'#fff':'#999').style('stroke',x=>x.ol&&x.d.airport!==selKey?OC[x.ol]:null)
     .attr('tabindex',0).attr('aria-label',x=>x.d.name+': '+(x.cat||(x.ol?x.ol+' outlook':'no forecast')))
     .on('click',(e,x)=>show(x)).on('keydown',(e,x)=>{if(e.key==='Enter')show(x)});
   if(r){const placed=P.map(({xy})=>[xy[0]-8,xy[1]-8,xy[0]+8,xy[1]+8]);const hit=b=>b[0]<2||b[2]>W-2||b[1]<2||b[3]>HT-2||placed.some(q=>!(b[2]<q[0]||b[0]>q[2]||b[3]<q[1]||b[1]>q[3]));
