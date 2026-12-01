@@ -1,6 +1,6 @@
-Subject: Issue #2: A lake weekend, the Bahamas and what's really open
+Subject: Issue #2: A lake weekend, the Bahamas, Canada and what's really open
 
-Preview text: Lake Oconee from a pontoon, eight Bahamas getaways with a customs checklist, and every restaurant checked.
+Preview text: Lake Oconee from a pontoon, the Bahamas and 21 Canadian getaways with border checklists, and every restaurant checked.
 
 ---
 
@@ -35,6 +35,26 @@ The paperwork scares a lot of pilots off, so we put it in one place. Our **Flyin
 
 [Read the Flying to the Bahamas checklist →](https://wingawayweekends.com/flying-to-the-bahamas/)
 [See the island-hopping trip →](https://wingawayweekends.com/trips/bahamas/)
+
+## New: fly to Canada (and from it)
+
+Canada now has **21 guides**, from Tofino's surf beaches to St. John's, Newfoundland. A few favorites:
+
+- **Muskoka (CYQA):** cottage country 80 nm north of Toronto, with steamship cruises and grand old lake resorts.
+- **Mont-Tremblant (CYFJ) and Charlevoix (CYML):** a Québec ski village, and a château hotel above the St. Lawrence with whales downriver.
+- **The Maritimes:** PEI lobster suppers, Cabot Links on Cape Breton, Lunenburg's painted harbour and the Bay of Fundy's tides.
+- **The Rockies:** Canmore and Banff from Calgary's Springbank airport, and dinosaurs at Drumheller.
+- **For the aviation buffs:** Gimli (CYGM), where the "Gimli Glider" 767 landed after running out of fuel in 1983, and Baddeck on Cape Breton, where the Silver Dart made Canada's first powered flight.
+
+Two things make it work for pilots on both sides of the border:
+
+- **Border checklists both ways.** Flying north, each guide shows a Flying to Canada checklist (eAPIS, CANPASS, and the reminder that Canada doesn't accept BasicMed). Canadian pilots flying south get a Flying to the U.S. from Canada checklist on every U.S. guide.
+- **Canadian home airports.** Our Canadian readers can enter CYTZ, YOW or any Canadian field, and every guide shows their route, time and fuel. Within Canada, it simply says: domestic flight, no customs.
+
+There are also two new Canadian trips: the **Maritimes** and **Western Canada**, from Victoria to Drumheller.
+
+[Explore Canada on the map →](https://wingawayweekends.com/map/#Canada)
+[See the Maritimes trip →](https://wingawayweekends.com/trips/maritimes/)
 
 ## From a reader: Block Island, the way pilots fly it
 
