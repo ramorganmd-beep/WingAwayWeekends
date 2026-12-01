@@ -47,7 +47,10 @@ function fromURL(){const q=new URLSearchParams(location.search);const s=q.get('s
 function toURL(){const q=new URLSearchParams();q.set('stops',stops.map(s=>s.slug+':'+s.nights).join(','));if(home)q.set('home',home.code);if($('start').value)q.set('start',$('start').value);q.set('ac',$('ac').value);q.set('pace',$('pace').value);if(!startHome())q.set('from','stop');if(PREVIEW)q.set('preview','1');history.replaceState(null,'','?'+q.toString());return location.href;}
 function defaults(){if(CUSTOM){stops=[];return;}stops=ROUTE.filter(([slug])=>BY[slug]).map(([slug,n,alts])=>({slug,nights:n,alts:alts.filter(a=>BY[a])}));}
 function legs(){if(!stops.length)return [];const S=stops.map(s=>BY[s.slug]);const pts=startHome()?[home,...S,home]:S;const p=profile(),pace=+$('pace').value;const out=[];
-  for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1];const d=nm(a,b);const e=A.estimate(d,p);out.push({d,e,long:e.hours>pace,a,b});}return out;}
+  for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1];const d=nm(a,b);const e=A.estimate(d,p);out.push({d,e,long:e.hours>pace,a,b});}
+  // No fuel at a stop: the next leg has to be flown on what you landed with, so check both legs together.
+  for(let i=1;i<out.length;i++){const l=out[i];if(l.a&&l.a.nofuel){let t=l.d,j=i;while(j>0&&out[j].a.nofuel){t+=out[j-1].d;j--;}l.nofuel={d:t,e:A.estimate(t,p),from:out[j].a};}}
+  return out;}
 function draw(){
   home=lookup($('home').value)||lookup('KMYR');
   const L=legs(),start=$('start').value?new Date($('start').value+'T12:00:00'):addDays(new Date(),7);
@@ -94,6 +97,7 @@ function appLinks(l,r){const route=[codeOf(l.a),...(r?[r.f[0]]:[]),codeOf(l.b)];
 function legHTML(l,dt){const p=profile();let w='';let fr=null;
   if(l.e.stop){const r=fr=fuelStop(l.a,l.b,p);w+=' <span class="tp-warn">'+(r?(r.one?'Fuel stop needed. Suggested: ':'Needs more than one fuel stop. First suggestion: ')+fuelText(r)+'. Confirm fuel and hours before you go.':'Likely fuel stop; no suitable fuel airport found along the route.')+'</span>';}
   else if(!p)w+=' <span>Set an aircraft to check fuel.</span>';
+  if(l.nofuel){const z=l.nofuel,c=esc(codeOf(l.a));w+=' <span class="tp-warn">No fuel at '+c+': you fly this leg on the fuel you landed with. From your last fuel at '+esc(codeOf(z.from))+', that’s '+Math.round(z.d)+' nm'+(z.e.gal?', about '+Math.round(z.e.gal)+' gal':'')+(!p?'. Set an aircraft to check your range.':z.e.stop?', more than your range with reserves: buy fuel on the way in or reorder the stops.':', within your range with reserves if you fill up at '+esc(codeOf(z.from))+'. Confirm with your own numbers.')+'</span>';}
   if(l.long)w+=' <span class="tp-warn">Longer than your daily limit; plan an overnight on the way'+((l.a===home||l.b===home)?', or set “Trip starts” to the first stop':'')+'.</span>';
   return '<li class="tp-leg"><span aria-hidden="true">✈</span><span><b>'+esc(l.a.code||l.a.airport)+' → '+esc(l.b.code||l.b.airport)+'</b> · '+Math.round(l.d)+' nm · about '+A.formatTime(l.e.hours)+(l.e.gal?' · '+Math.round(l.e.gal)+' gal':'')+w+(dt?' <a class="tp-wx" href="../../wx/?'+new URLSearchParams({from:l.a.code||l.a.airport,to:l.b.code||l.b.airport,dep:ymd(dt)+'T10:00',ret:''})+'">Weather for this leg →</a>':'')+(()=>{const v=advisories(l);return v.length?'<ul class="tp-adv">'+v.map(x=>'<li>'+x+'</li>').join('')+'</ul>':''})()+appLinks(l,fr&&fr.one?fr:null)+'</span></li>';}
 function s22(d,a,b){const q=new URLSearchParams({aid:'wingawayweekend',lat:d.lat,lng:d.lon,address:d.name.replace(/ & .*|,.*/,'')+', '+d.state,checkin:ymd(a),checkout:ymd(b),campaign:'trip-'+T.id});return 'https://www.stay22.com/allez/roam?'+q.toString();}

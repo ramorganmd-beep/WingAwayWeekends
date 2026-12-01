@@ -132,7 +132,7 @@ ROUTES = [
   wx='International trip: read our <a href="../../flying-to-the-bahamas/">Flying to the Bahamas</a> checklist first. Clear Bahamas Customs at your first stop; between islands you only need your cruising permit, and you clear out at your last stop. There is no fuel on Bimini, so leave Florida with enough for the next leg; the other stops list fuel, but call ahead. Fly in daylight, keep life jackets aboard, and watch for summer thunderstorms and hurricane season (June to November).',
   regions=['Bahamas'], defaultSeason=[11, 12, 1, 2, 3, 4, 5],
   route=[['bimini', 1, ['grand-bahama']],
-         ['exumas', 2, ['harbour-island']],
+         ['exumas', 2, ['staniel-cay', 'harbour-island']],
          ['harbour-island', 2, ['marsh-harbour']],
          ['marsh-harbour', 2, ['harbour-island']],
          ['grand-bahama', 1, ['bimini']]]),

@@ -1401,6 +1401,7 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "cedar-key/",
+ "nofuel": true,
  "stateCode": "FL",
  "region": "Florida",
  "family": true,
@@ -2187,6 +2188,7 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "block-island/",
+ "nofuel": true,
  "stateCode": "RI",
  "region": "Northeast",
  "family": true,
@@ -6427,6 +6429,7 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "halter-ranch/",
+ "nofuel": true,
  "stateCode": "CA",
  "region": "Central California",
  "photo": {"slug": "halter-ranch", "remote": "https://images.unsplash.com/photo-1596695346787-be03f89b1cdd?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk1NTIyODc3fA&ixlib=rb-4.1.0", "alt": "Rows of vineyards curving over the hills near Paso Robles, seen from the air", "pos": "50% 50%"}
@@ -6468,6 +6471,7 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "bimini/",
+ "nofuel": true,
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "bimini", "remote": "https://images.unsplash.com/photo-1580173668755-1274fa3ef3ba?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY0MTY5fA&ixlib=rb-4.1.0", "alt": "Boats and docks along the harbor in Bimini, The Bahamas, under a clear sky", "pos": "50% 60%"}
@@ -6547,5 +6551,26 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "grand-bahama", "remote": "https://images.unsplash.com/photo-1578280705875-9ed34f079e50?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDc5NDcyfA&ixlib=rb-4.1.0", "alt": "Illustrative photo: an aerial view of a long white beach and turquoise water in the Bahamas (Tropic of Cancer Beach, Exuma, not Grand Bahama)", "pos": "50% 50%"}
+},
+{
+ "name": "Staniel Cay & the Swimming Pigs",
+ "state": "Bahamas",
+ "airport": "MYES",
+ "rwy": 3030,
+ "lat": 24.169,
+ "lon": -76.44,
+ "desc": "A tiny Exuma cay with a short strip and a famous yacht club, minutes by boat from the swimming pigs and Thunderball Grotto. Clear customs and fuel up first.",
+ "tags": [
+  "Beach",
+  "Outdoors",
+  "Scenic views",
+  "No rental car"
+ ],
+ "guide": "staniel-cay/",
+ "nofuel": true,
+ "noaoe": true,
+ "stateCode": "BS",
+ "region": "Bahamas",
+ "photo": {"slug": "staniel-cay", "remote": "https://images.unsplash.com/photo-1569780655478-ecffea4c165c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDg1NTIzfA&ixlib=rb-4.1.0", "alt": "A brown and white pig walking on a white-sand beach in the Exumas", "pos": "50% 50%"}
 }
 ];

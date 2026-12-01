@@ -85,6 +85,15 @@ GROUND = {
         'norental': 'Possible for the museum and downtown McMinnville; you’ll want a car or a wine-tour driver for the Dundee Hills',
         'checked': 'Nov 2026',
     },
+    'staniel-cay': {
+        'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
+        'crew': 'None',
+        'rental': 'Golf carts, for example through Isles Inn (242-355-2007); boats for the cays',
+        'ride': 'Ask your hotel to meet you; most places are a short walk or cart ride',
+        'town': 'The village and yacht club are a few minutes from the strip',
+        'norental': 'Yes: walk or take a golf cart; boats for everything else',
+        'checked': 'Dec 2026',
+    },
     'grand-bahama': {
         'fbo': 'Freeport Flight Centre · 242-350-4233; Bahamas Customs and Immigration on the field',
         'crew': 'Not confirmed; ask the FBO',

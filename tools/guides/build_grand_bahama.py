@@ -27,7 +27,7 @@ GUIDE = {
         'title': 'By the beach and the marina in Lucaya.',
         'intro': 'Most visitors stay in Lucaya, near the beaches and Port Lucaya Marketplace.',
         'cards': [
-            ('Harbor hotel · Port Lucaya', 'Pelican Bay Hotel', 'A colorful, well-reviewed hotel on the water next to the Port Lucaya Marketplace, with the Flying Fish GastroBar next door. Phone 242-373-9550.', 'https://www.google.com/maps/search/?api=1&query=Pelican+Bay+Hotel+Freeport+Bahamas'),
+            ('Harbor hotel · Port Lucaya', 'Pelican Bay Hotel', 'A colorful, well-reviewed hotel on the water next to the Port Lucaya Marketplace, with the Flying Fish GastroBar next door. Phone 242-373-9550.', 'https://www.pelicanbayhotel.com/'),
             ('Beach resort · Taino Beach', 'Taino Beach Resort & Clubs', 'Suites on Taino Beach, east of Lucaya, with pools and a beach bar.', 'https://tainobeach.com/'),
             ('Small inn · Bell Channel', 'Bell Channel Inn', 'A small, dive-friendly inn on the Bell Channel, across from Port Lucaya, with Upstairs on the Bay restaurant.', 'https://www.bellchannelinn.com/en-gb'),
             ('Marina resort · Lucaya', 'Ocean Reef Yacht Club & Resort', 'Suites and villas on a quiet canal marina in Lucaya.', 'https://www.oceanreefresortmarina.com/'),
@@ -38,9 +38,9 @@ GUIDE = {
         'intro': 'Hours change with the season; call ahead, especially for dinner.',
         'cards': [
             ('Dinner · Port Lucaya', 'Flying Fish GastroBar', 'Creative Bahamian seafood by the water at Pelican Bay; one of the island’s best-reviewed restaurants. Reserve ahead.', 'https://www.flyingfishbahamas.com/'),
-            ('Conch · Port Lucaya', 'Daddy Brown’s Conch Stand', 'Conch salad made to order in the Port Lucaya Marketplace.', 'https://www.google.com/maps/search/?api=1&query=Daddy+Brown%27s+Conch+Stand+Port+Lucaya'),
-            ('Italian · Port Lucaya', 'Cappuccino’s Italian Ristorante', 'A highly rated Italian restaurant in the marketplace. Phone 242-373-1584.', 'https://www.google.com/maps/search/?api=1&query=Cappuccino%27s+Italian+Ristorante+Port+Lucaya'),
-            ('Greek · Port Lucaya', 'Zorbas', 'A popular, casual Greek and Bahamian spot in the marketplace. Phone 242-373-6137.', 'https://www.google.com/maps/search/?api=1&query=Zorbas+Port+Lucaya'),
+            ('Conch · Port Lucaya', 'Daddy Brown’s Conch Stand', 'Conch salad made to order at a stand in the Port Lucaya Marketplace. It has no website of its own; the link is the marketplace’s official Bahamas page.', 'https://www.bahamas.com/vendor/port-lucaya-marketplace'),
+            ('Harbor views · Bell Channel', 'Upstairs on the Bay', 'Breakfast and dinner above the Bell Channel at the Bell Channel Inn, looking across to Port Lucaya.', 'https://www.bellchannelinn.com/upstairs'),
+            ('Greek · Port Lucaya', 'Zorbas', 'A popular, casual Greek and Bahamian spot in the marketplace. Phone 242-373-6137.', 'https://www.bahamas.com/vendor/zorbas-greek-cuisine'),
         ],
     },
     'explore': {
@@ -50,7 +50,7 @@ GUIDE = {
             ('Lucayan National Park', 'About 25 miles east of Lucaya: an underwater cave system said to be among the longest in the world, mangrove boardwalks and Gold Rock Beach, a wide, quiet beach at low tide.', 'https://bnt.bs/explore/grand-bahama/lucayan-national-park/', 'Bahamas National Trust'),
             ('Port Lucaya Marketplace', 'Shops, restaurants, music and a marina on the water in Lucaya.', 'https://www.portlucaya.com/', 'Port Lucaya'),
             ('Taino Beach', 'A long, calm beach east of Lucaya, with beach bars and room to spread out.', 'https://www.google.com/maps/search/?api=1&query=Taino+Beach+Grand+Bahama', 'Beach'),
-            ('Garden of the Groves', 'Botanical gardens with waterfalls, a small chapel and a café, east of Freeport. Phone 242-374-7778.', 'https://www.google.com/maps/search/?api=1&query=Garden+of+the+Groves+Grand+Bahama', 'Gardens'),
+            ('Garden of the Groves', 'Botanical gardens with waterfalls, a small chapel and a café, east of Freeport. Phone 242-374-7778.', 'https://thegardenofthegroves.com/', 'Gardens'),
         ],
     },
     'events': {

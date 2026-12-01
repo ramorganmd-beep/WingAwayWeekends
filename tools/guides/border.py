@@ -69,7 +69,8 @@ BS_LINKS = ('<a href="https://www.bahamas.com/getting-here/private-aviation/pilo
 def bahamas_block(d):
     return (START + '<section id="border" style="padding-top:0"><div style="background:#eef6f8;border:1px solid #c9e0e6;border-radius:3px;padding:20px 22px">'
             '<span class="eyebrow">International flight</span><h2 style="margin:6px 0 8px">Flying to the Bahamas</h2>'
-            f'<p style="margin:0 0 10px">{d["airport"]} is a Bahamas airport of entry. Flying there takes some paperwork each way. Here is the checklist; our <a href="../flying-to-the-bahamas/">full Bahamas guide</a> has the details.</p>'
+            + (f'<p style="margin:0 0 10px">{d["airport"]} is a Bahamas airport of entry. Flying there takes some paperwork each way. Here is the checklist; our <a href="../flying-to-the-bahamas/">full Bahamas guide</a> has the details.</p>' if not d.get('noaoe') else
+               f'<p style="margin:0 0 10px"><b>{d["airport"]} is not an airport of entry:</b> clear Bahamas customs first at an airport of entry, such as Exuma International (MYEF) or Nassau (MYNN), then fly on. Here is the checklist; our <a href="../flying-to-the-bahamas/">full Bahamas guide</a> has the details.</p>') +
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Before you go</summary><ul style="line-height:1.6">' + li(BS_BEFORE) + '</ul></details>'
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Flying into the Bahamas</summary><ul style="line-height:1.6">' + li(BS_GOING) + '</ul></details>'
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Coming home to the U.S.</summary><ul style="line-height:1.6">' + li(BS_HOME) + '</ul></details>'

@@ -426,6 +426,13 @@ PLANS = {
         'extra': [('Morning', 'Polo in Wellington in season.'),
                   ('Afternoon', 'The Norton Museum of Art.'),
                   ('Evening', 'Dinner on Clematis Street in West Palm Beach.')]},
+    'staniel-cay': {
+        'day': [('Arrive', 'Clear customs and fuel at an airport of entry, then hop to MYES.'),
+                ('Midday', 'Boat to the swimming pigs and Thunderball Grotto.'),
+                ('Afternoon', 'Lunch at the yacht club, then fly out to clear customs and fuel.')],
+        'extra': [('Morning', 'A sandbar by boat.'),
+                  ('Afternoon', 'Snorkel the reefs around the cays.'),
+                  ('Evening', 'Sunset at the yacht club.')]},
     'grand-bahama': {
         'day': [('Arrive', 'Land at MYGF and clear customs.'),
                 ('Midday', 'Lunch and conch salad at Port Lucaya.'),
