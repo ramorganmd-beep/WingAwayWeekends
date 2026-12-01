@@ -38,10 +38,9 @@ GUIDE = {
         'intro': 'Hours on the islands change with the season; call ahead, especially for dinner.',
         'cards': [
             ('Beach bar · Stocking Island', 'Chat ’N’ Chill', 'The famous beach bar on Volleyball Beach, Stocking Island, with conch salad made to order. Take a water taxi across the harbor.', 'https://chatnchill.com/'),
-            ('Seafood · Fish Fry', 'Shirley’s Seafood Restaurant', 'A local favorite on Queen’s Highway, north of George Town. Phone 242-336-3737.', 'https://www.google.com/maps/search/?api=1&query=Shirley%27s+Seafood+Restaurant+Exuma'),
-            ('Bahamian · George Town', 'Eddie’s Edgewater', 'Bahamian home cooking by Lake Victoria in George Town. Phone 242-336-2050.', 'https://www.google.com/maps/search/?api=1&query=Eddie%27s+Edgewater+George+Town+Exuma'),
-            ('Café · George Town', 'Sandpiper Café', 'A highly rated café in George Town for breakfast and lunch.', 'https://www.google.com/maps/search/?api=1&query=Sandpiper+Cafe+George+Town+Exuma'),
-        ],
+            ('Waterfront · February Point', 'The Rusty Anchor', 'A casual waterfront bar and restaurant at February Point, just east of George Town. Phone 242-336-2400.', 'https://www.facebook.com/therustyanchoratfebruarypoint/'),
+            ('Beach bar · Palm Bay', 'Splash Bar & Grill', 'A busy beach bar and grill at Hideaways at Palm Bay, on the harbor north of George Town.', 'https://www.hideawayspalmbay.com/'),
+                    ],
     },
     'explore': {
         'title': 'Stocking Island, the cays and the pigs.',
@@ -49,7 +48,7 @@ GUIDE = {
         'items': [
             ('Stocking Island', 'A short water-taxi ride across Elizabeth Harbour: ocean beaches, Chat ’N’ Chill and the trail to the Stocking Island monument. Elvis’ Water Taxi runs from George Town.', 'https://www.elviswatertaxiservice.com/', 'Elvis’ Water Taxi'),
             ('Swimming pigs and the Exuma Cays', 'Full-day boat tours from Great Exuma run up the cays to the swimming pigs, iguanas, sandbars and Thunderball Grotto, depending on the operator and the weather.', 'https://exumawatersports.com/', 'Exuma Water Sports'),
-            ('Tropic of Cancer Beach', 'A long, quiet beach on Little Exuma, where the Tropic of Cancer crosses the Bahamas. A drive south of George Town, across the bridge to Little Exuma.', 'https://www.google.com/maps/search/?api=1&query=Tropic+of+Cancer+Beach+Exuma', 'Beach'),
+            ('Tropic of Cancer Beach', 'A long, quiet beach on Little Exuma, where the Tropic of Cancer crosses the Bahamas. A drive south of George Town, across the bridge to Little Exuma.', 'https://www.bahamas.com/vendor/tropic-of-cancer-beach', 'Bahamas.com'),
         ],
     },
     'events': {
@@ -67,7 +66,7 @@ GUIDE = {
                 ('Before', 'File your flight plan and eAPIS, and submit your Bahamas declaration.'),
                 ('Midday', 'Land at MYEF during customs hours, subject to weather and your actual flight plan; clear customs and immigration.'),
                 ('Afternoon', 'Pick up a rental car and check in on the harbor.'),
-                ('Evening', 'Dinner at Shirley’s or in George Town.')]),
+                ('Evening', 'Dinner at the Rusty Anchor or in George Town.')]),
             ('SATURDAY', 'The cays', [
                 ('All day', 'A boat tour through the Exuma Cays to the swimming pigs and sandbars, or a water taxi to Stocking Island and Chat ’N’ Chill.'),
                 ('Evening', 'Sunset over Elizabeth Harbour.')]),

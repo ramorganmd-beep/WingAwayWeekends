@@ -426,6 +426,20 @@ PLANS = {
         'extra': [('Morning', 'Polo in Wellington in season.'),
                   ('Afternoon', 'The Norton Museum of Art.'),
                   ('Evening', 'Dinner on Clematis Street in West Palm Beach.')]},
+    'treasure-cay': {
+        'day': [('Arrive', 'Land at MYAT during customs hours and clear customs.'),
+                ('Midday', 'Lunch and a swim on Treasure Cay Beach.'),
+                ('Afternoon', 'Clear out and fly home to a U.S. airport of entry.')],
+        'extra': [('Morning', 'Ferry to Green Turtle Cay and New Plymouth.'),
+                  ('Afternoon', 'Golf cart to the beaches; the Albert Lowe Museum.'),
+                  ('Evening', 'Sunset at Pineapples.')]},
+    'andros': {
+        'day': [('Arrive', 'Land at MYAF during customs hours; your lodge meets you.'),
+                ('Midday', 'Swim at Captain Bill’s Blue Hole.'),
+                ('Afternoon', 'Androsia batik, then clear out and fly home.')],
+        'extra': [('Morning', 'Two dives on the barrier reef, or the bonefish flats.'),
+                  ('Afternoon', 'Blue Holes National Park.'),
+                  ('Evening', 'Dinner at the lodge.')]},
     'staniel-cay': {
         'day': [('Arrive', 'Clear customs and fuel at an airport of entry, then hop to MYES.'),
                 ('Midday', 'Boat to the swimming pigs and Thunderball Grotto.'),

@@ -3919,5 +3919,31 @@
     "caption": "A swimming pig on an Exuma beach",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@ascant?utm_source=wingaway_weekends&utm_medium=referral\">Antonio Scant</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/brown-and-white-pig-on-shore-lN5OYxQN2KM?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "treasure-cay": {
+    "slug": "https://images.unsplash.com/photo-1697200270394-29caea0b9845?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY0ODczfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Calm, clear harbor water and dock pilings in the Abacos, The Bahamas",
+    "w": 960,
+    "h": 720,
+    "caption": "Calm water in the Abacos",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@anstoxx?utm_source=wingaway_weekends&utm_medium=referral\">Rinald Rolle</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-body-of-water-that-has-some-poles-in-it-ijvKtM5fxz0?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "andros": {
+    "slug": "https://images.unsplash.com/photo-1732248261622-47d8af61d712?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDg5NDgzfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A golden sunset over waves rolling onto the shore of Andros Island, The Bahamas",
+    "w": 960,
+    "h": 720,
+    "caption": "Sunset on Andros",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@jimmybiscuits?utm_source=wingaway_weekends&utm_medium=referral\">James McDonald</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-sunset-over-the-ocean-with-waves-coming-in-QBsTcf7kgZ0?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

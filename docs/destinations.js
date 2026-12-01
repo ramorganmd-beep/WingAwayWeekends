@@ -6572,5 +6572,44 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "staniel-cay", "remote": "https://images.unsplash.com/photo-1569780655478-ecffea4c165c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDg1NTIzfA&ixlib=rb-4.1.0", "alt": "A brown and white pig walking on a white-sand beach in the Exumas", "pos": "50% 50%"}
+},
+{
+ "name": "Treasure Cay & Green Turtle Cay, Abaco",
+ "state": "Bahamas",
+ "airport": "MYAT",
+ "rwy": 7001,
+ "lat": 26.7428,
+ "lon": -77.388,
+ "desc": "One of the Bahamas’ most beautiful beaches, then a short ferry to Green Turtle Cay’s loyalist village of New Plymouth, beach bars and golf carts.",
+ "tags": [
+  "Beach",
+  "History",
+  "Dining",
+  "No rental car"
+ ],
+ "guide": "treasure-cay/",
+ "stateCode": "BS",
+ "region": "Bahamas",
+ "photo": {"slug": "treasure-cay", "remote": "https://images.unsplash.com/photo-1697200270394-29caea0b9845?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY0ODczfA&ixlib=rb-4.1.0", "alt": "Calm, clear harbor water and dock pilings in the Abacos, The Bahamas", "pos": "50% 50%"}
+},
+{
+ "name": "Andros: Blue Holes, Bonefish & the Barrier Reef",
+ "state": "Bahamas",
+ "airport": "MYAF",
+ "rwy": 4050,
+ "lat": 24.6985,
+ "lon": -77.7909,
+ "desc": "The Bahamas’ biggest, wildest island: lodges that meet your plane, reef diving, blue holes, bonefishing and Androsia batik. No fuel at Andros Town.",
+ "tags": [
+  "Outdoors",
+  "Beach",
+  "Stays",
+  "No rental car"
+ ],
+ "guide": "andros/",
+ "nofuel": true,
+ "stateCode": "BS",
+ "region": "Bahamas",
+ "photo": {"slug": "andros", "remote": "https://images.unsplash.com/photo-1732248261622-47d8af61d712?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDg5NDgzfA&ixlib=rb-4.1.0", "alt": "A golden sunset over waves rolling onto the shore of Andros Island, The Bahamas", "pos": "50% 50%"}
 }
 ];

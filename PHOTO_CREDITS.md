@@ -2330,3 +2330,15 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Antonio Scant on Unsplash — https://unsplash.com/photos/brown-and-white-pig-on-shore-lN5OYxQN2KM
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Exuma, The Bahamas (Unsplash location tag)
+
+## Treasure Cay & Green Turtle Cay, Abaco
+
+- Photo by Rinald Rolle on Unsplash — https://unsplash.com/photos/a-body-of-water-that-has-some-poles-in-it-ijvKtM5fxz0
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Abaco, The Bahamas (Unsplash location tag); not specific to Treasure Cay
+
+## Andros: Blue Holes, Bonefish & the Barrier Reef
+
+- Photo by James McDonald on Unsplash — https://unsplash.com/photos/a-sunset-over-the-ocean-with-waves-coming-in-QBsTcf7kgZ0
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Andros Island, The Bahamas (Unsplash location tag)

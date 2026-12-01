@@ -37,10 +37,10 @@ GUIDE = {
         'title': 'Conch salad and fresh fish.',
         'intro': 'Hours on a small island change with the season; call ahead, especially for dinner.',
         'cards': [
-            ('Conch · Bailey Town', 'Stuart’s Conch Stand', 'Conch salad made to order by the water: the snack that defines Bimini. Phone 242-347-2474.', 'https://www.google.com/maps/search/?api=1&query=Stuart+Conch+Salad+Stand+Bimini'),
+            ('Bar & restaurant · Alice Town', 'Bimini Big John’s', 'A waterfront bar and restaurant in the middle of Alice Town, good for lunch and sunset.', 'https://biminisbigjohns.com/'),
             ('Seafood · Alice Town', 'Bimini Seafood Company & Conch Bar', 'Seafood and conch at the Big Game Club, overlooking the marina.', 'https://biggameclubbimini.com/dining'),
-            ('Local favorite · Alice Town', 'Brennen’s Grill', 'A small, highly rated spot on Kings Highway for Bahamian plates and fresh fish. Phone 242-478-3637.', 'https://www.google.com/maps/search/?api=1&query=Brennen%27s+Grill+Alice+Town+Bimini'),
-            ('Beach bar · Porgy Bay', 'Smitty’s Beach Bar & Restaurant', 'Toes-in-the-sand lunch and drinks on the beach. Phone 242-359-4075.', 'https://www.google.com/maps/search/?api=1&query=Smitty%27s+Beach+Bar+Bimini'),
+            ('Local favorite · Alice Town', 'Bimini Hideaway', 'A small, highly rated spot on Queen’s Highway for Bahamian plates and fresh fish. Phone 242-525-4093.', 'https://www.instagram.com/biminihideaway/'),
+            ('Resort dining · North Bimini', 'Resorts World Bimini', 'Several restaurants and bars at the resort at the north end of the island, open to visitors.', 'https://rwbimini.com/dining/'),
         ],
     },
     'explore': {
@@ -49,8 +49,8 @@ GUIDE = {
         'items': [
             ('Radio Beach', 'The beach in Alice Town: soft sand and very clear water, a short walk from the hotels.', 'https://www.google.com/maps/search/?api=1&query=Radio+Beach+Bimini', 'Beach'),
             ('Snorkel and dive trips', 'The SS Sapona wreck, the Bimini Road stones, reefs and, in season, wild dolphins. Neal Watson’s Bimini Scuba Center is at the Big Game Club.', 'https://www.biminiscubacenter.com/', 'Bimini Scuba Center'),
-            ('Dolphin House Museum', 'A house built by hand from recycled materials and found objects, and a museum of Bimini history. Admission is about $20 a person.', 'https://www.google.com/maps/search/?api=1&query=Dolphin+House+Museum+Bimini', 'Museum'),
-            ('Bimini Biological Field Station (Shark Lab)', 'A shark research station on South Bimini, known worldwide for lemon and great hammerhead shark research. Check ahead for any public visits or talks.', 'https://www.google.com/maps/search/?api=1&query=Bimini+Biological+Field+Station', 'Shark Lab'),
+            ('Dolphin House Museum', 'A house built by hand from recycled materials and found objects, and a museum of Bimini history. Admission is about $20 a person.', 'https://www.historyofbimini.com/', 'History of Bimini'),
+            ('Bimini Biological Field Station (Shark Lab)', 'A shark research station on South Bimini, known worldwide for lemon and great hammerhead shark research. Check ahead for any public visits or talks.', 'https://www.biminisharklab.com/', 'Shark Lab'),
             ('Island tour', 'Local guides show you the island’s history, from Hemingway’s fishing years to the Prohibition rumrunners.', 'https://tourbimini.com/', 'Bimini Island Tours'),
         ],
     },
@@ -72,7 +72,7 @@ GUIDE = {
                 ('Evening', 'Dinner overlooking the marina.')]),
             ('SATURDAY', 'On the water', [
                 ('Morning', 'A snorkel or dive trip, or a boat to the sandbars.'),
-                ('Lunch', 'Conch salad at Stuart’s.'),
+                ('Lunch', 'Lunch at Big John’s or Bimini Hideaway.'),
                 ('Afternoon', 'The Dolphin House Museum and a golf-cart loop of the island.'),
                 ('Evening', 'Sunset at a beach bar.')]),
             ('SUNDAY', 'Home through U.S. customs', [

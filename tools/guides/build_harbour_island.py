@@ -39,7 +39,7 @@ GUIDE = {
         'intro': 'Reserve dinner in season. Hours change with the season, so call ahead.',
         'cards': [
             ('Lunch · Colebrook Street', 'Sip Sip', 'A famous lunch spot with a view of the water, known for conch chili and fresh salads.', 'https://www.sipsiprestaurant.com/'),
-            ('Conch · Bay Street', 'Queen Conch', 'Conch salad made fresh at a stand on the harbor. Phone 242-333-3811.', 'https://www.google.com/maps/search/?api=1&query=Queen+Conch+Harbour+Island'),
+            ('Conch · Bay Street', 'Queen Conch', 'Conch salad made fresh at a stand on the harbor. Phone 242-333-3811.', 'https://www.bahamas.com/vendor/queen-conch'),
             ('Italian · Dunmore Town', 'Acquapazza', 'An Italian wine bar and restaurant in Dunmore Town.', 'https://www.acquapazzabahamas.net/menu'),
             ('Dinner · Bay Street', 'Rock House', 'Dinner at a stylish small hotel overlooking the harbor.', 'https://www.rockhousebahamas.com/'),
         ],

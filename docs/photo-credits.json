@@ -10654,5 +10654,39 @@
   "date_taken": null,
   "files": [],
   "location": "Exuma, The Bahamas (Unsplash location tag)"
+ },
+ {
+  "destination": "Treasure Cay & Green Turtle Cay, Abaco",
+  "title": "Calm water in the Abacos",
+  "photographer": "Rinald Rolle",
+  "source_page_url": "https://unsplash.com/photos/a-body-of-water-that-has-some-poles-in-it-ijvKtM5fxz0",
+  "original_image_url": "https://images.unsplash.com/photo-1697200270394-29caea0b9845?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY0ODczfA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-11-30",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "Calm, clear harbor water and dock pilings in the Abacos, The Bahamas",
+  "date_taken": null,
+  "files": [],
+  "location": "Abaco, The Bahamas (Unsplash location tag); not specific to Treasure Cay"
+ },
+ {
+  "destination": "Andros: Blue Holes, Bonefish & the Barrier Reef",
+  "title": "Sunset on Andros",
+  "photographer": "James McDonald",
+  "source_page_url": "https://unsplash.com/photos/a-sunset-over-the-ocean-with-waves-coming-in-QBsTcf7kgZ0",
+  "original_image_url": "https://images.unsplash.com/photo-1732248261622-47d8af61d712?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDg5NDgzfA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-11-30",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "A golden sunset over waves rolling onto the shore of Andros Island, The Bahamas",
+  "date_taken": null,
+  "files": [],
+  "location": "Andros Island, The Bahamas (Unsplash location tag)"
  }
 ]

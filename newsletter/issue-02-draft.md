@@ -1,6 +1,6 @@
 Subject: Issue #2: A lake weekend, the Bahamas and what's really open
 
-Preview text: Lake Oconee from a pontoon, five Bahamas islands with a customs checklist, and every restaurant checked.
+Preview text: Lake Oconee from a pontoon, eight Bahamas getaways with a customs checklist, and every restaurant checked.
 
 ---
 
@@ -26,9 +26,12 @@ Bimini is 50 miles from Florida, closer than many weekend trips you already fly.
 - **Grand Bahama (MYGF):** a long lighted runway with a tower, customs and fuel: an easy first crossing.
 - **Marsh Harbour & Hope Town, Abaco (MYAM):** take the ferry to Elbow Cay for the candy-striped lighthouse.
 - **Harbour Island (MYEH):** clear customs at North Eleuthera, then a water taxi to Pink Sands Beach.
-- **George Town & the Exumas (MYEF):** Stocking Island, beach bars and boat trips to the swimming pigs.
+- **George Town & the Exumas (MYEF):** Stocking Island, beach bars and boat trips through the cays.
+- **Staniel Cay (MYES):** the swimming pigs and Thunderball Grotto. Not an airport of entry and no fuel, so clear customs and fuel up first.
+- **Treasure Cay & Green Turtle Cay, Abaco (MYAT):** one of the Bahamas' best beaches, and a ferry to the old village of New Plymouth.
+- **Andros (MYAF):** lodges that meet your plane, reef diving, blue holes and bonefishing. No fuel at Andros Town.
 
-The paperwork scares a lot of pilots off, so we put it in one place. Our **Flying to the Bahamas** checklist walks through passports, FCC radio licenses, the CBP decal, eAPIS, flight plans and the ADIZ, Bahamas customs and fees, and clearing U.S. Customs on the way home, with links to the official sources. There's also an eight-night **island-hopping trip** that strings all five together.
+The paperwork scares a lot of pilots off, so we put it in one place. Our **Flying to the Bahamas** checklist walks through passports, FCC radio licenses, the CBP decal, eAPIS, flight plans and the ADIZ, Bahamas customs and fees, and clearing U.S. Customs on the way home, with links to the official sources. There's also an eight-night **island-hopping trip** that strings five of them together, and the trip planner now warns you when a stop has no fuel.
 
 [Read the Flying to the Bahamas checklist →](https://wingawayweekends.com/flying-to-the-bahamas/)
 [See the island-hopping trip →](https://wingawayweekends.com/trips/bahamas/)
