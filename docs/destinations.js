@@ -6847,5 +6847,141 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NL",
  "region": "Canada",
  "photo": {"slug": "gros-morne", "remote": "https://images.unsplash.com/photo-1595357577444-80db55f76b18?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDgwfA&ixlib=rb-4.1.0", "alt": "Steep cliffs rising on both sides of Western Brook Pond, seen from the wake of the tour boat", "pos": "50% 50%"}
+},
+{
+ "name": "Waskesiu & Prince Albert National Park",
+ "state": "Saskatchewan",
+ "airport": "CYPA",
+ "rwy": 5000,
+ "lat": 53.2142,
+ "lon": -105.6729,
+ "desc": "A boreal-forest lake town inside Prince Albert National Park: beaches, canoes, bison and Grey Owl’s cabin.",
+ "tags": [
+  "Lake",
+  "Outdoors",
+  "Beach",
+  "Hiking"
+ ],
+ "guide": "waskesiu/",
+ "noaoe": true,
+ "stateCode": "SK",
+ "region": "Canada",
+ "photo": {
+  "slug": "waskesiu",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Moose Jaw: Tunnels & Mineral Spa",
+ "state": "Saskatchewan",
+ "airport": "CJS4",
+ "rwy": 4000,
+ "lat": 50.4347,
+ "lon": -105.3877,
+ "desc": "Bootleggers’ tunnels under Main Street, a hot mineral pool downtown and the home of the Snowbirds.",
+ "tags": [
+  "History",
+  "Spa",
+  "Aviation museums"
+ ],
+ "guide": "moose-jaw/",
+ "noaoe": true,
+ "stateCode": "SK",
+ "region": "Canada",
+ "photo": {
+  "slug": "moose-jaw",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Churchill: Polar Bears & Belugas",
+ "state": "Manitoba",
+ "airport": "CYYQ",
+ "rwy": 9200,
+ "lat": 58.7392,
+ "lon": -94.065,
+ "desc": "The polar bear capital on Hudson Bay: bear tours in fall, belugas in summer, northern lights. An expedition with uncertain avgas.",
+ "tags": [
+  "Outdoors",
+  "Scenic views",
+  "No rental car"
+ ],
+ "guide": "churchill/",
+ "noaoe": true,
+ "stateCode": "MB",
+ "region": "Canada",
+ "photo": {
+  "slug": "churchill",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Gimli & Lake Winnipeg",
+ "state": "Manitoba",
+ "airport": "CYGM",
+ "rwy": 6800,
+ "lat": 50.6281,
+ "lon": -97.0433,
+ "desc": "An Icelandic beach town on Lake Winnipeg, and the airfield where the Gimli Glider landed in 1983.",
+ "tags": [
+  "Aviation museums",
+  "Lake",
+  "Beach",
+  "History",
+  "No rental car"
+ ],
+ "guide": "gimli/",
+ "noaoe": true,
+ "stateCode": "MB",
+ "region": "Canada",
+ "photo": {
+  "slug": "gimli",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Penticton & Okanagan Wine Country",
+ "state": "British Columbia",
+ "airport": "CYYF",
+ "rwy": 6000,
+ "lat": 49.4631,
+ "lon": -119.6019,
+ "desc": "Lakeside wineries on the Naramata Bench, two beaches and the Kettle Valley Rail Trail, five minutes from the airport.",
+ "tags": [
+  "Wine",
+  "Beach",
+  "Lake",
+  "Dining"
+ ],
+ "guide": "okanagan/",
+ "stateCode": "BC",
+ "region": "Canada",
+ "photo": {
+  "slug": "okanagan",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Prince Edward County",
+ "state": "Ontario",
+ "airport": "CPU6",
+ "rwy": 4270,
+ "lat": 44.1847,
+ "lon": -77.1078,
+ "desc": "Ontario’s wine-and-beach island: cool-climate wineries, Sandbanks dunes and great small-town restaurants.",
+ "tags": [
+  "Wine",
+  "Beach",
+  "Dining",
+  "Stays"
+ ],
+ "guide": "prince-edward-county/",
+ "noaoe": true,
+ "stateCode": "ON",
+ "region": "Canada",
+ "photo": {
+  "slug": "prince-edward-county",
+  "alt": "placeholder"
+ }
 }
 ];
