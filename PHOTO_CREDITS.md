@@ -2432,3 +2432,21 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Dan Bolton on Unsplash — https://unsplash.com/photos/white-polar-bear-FM-Ozpu_bro
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Churchill, Manitoba, Canada (Unsplash location tag)
+
+## Gimli & Lake Winnipeg
+
+- Photo by Cohen Berg on Unsplash — https://unsplash.com/photos/calm-blue-water-meets-a-grassy-shoreline-under-clear-sky-YyDP5e6_-oQ
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Lake Winnipeg, Manitoba, Canada (Unsplash location tag)
+
+## Penticton & Okanagan Wine Country
+
+- Photo by Jasper Garratt on Unsplash — https://unsplash.com/photos/a-city-in-front-of-a-mountain-YHz5vsHfDyY
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Pentâge Winery, Penticton, BC, Canada (Unsplash location tag)
+
+## Prince Edward County
+
+- Photo by Patricia Jekki on Unsplash — https://unsplash.com/photos/a-body-of-water-with-waves-qp0GfXjRmP8
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Prince Edward County, ON, Canada (Unsplash location tag)

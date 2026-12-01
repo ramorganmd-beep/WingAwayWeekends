@@ -4140,5 +4140,44 @@
     "caption": "A polar bear near Churchill",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@teajourney?utm_source=wingaway_weekends&utm_medium=referral\">Dan Bolton</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/white-polar-bear-FM-Ozpu_bro?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "gimli": {
+    "slug": "https://images.unsplash.com/photo-1756687137297-6d049d0ba57b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTg1fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The grassy shoreline and blue water of Lake Winnipeg on a clear day",
+    "w": 960,
+    "h": 720,
+    "caption": "The shore of Lake Winnipeg",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@cohenberg?utm_source=wingaway_weekends&utm_medium=referral\">Cohen Berg</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/calm-blue-water-meets-a-grassy-shoreline-under-clear-sky-YyDP5e6_-oQ?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "okanagan": {
+    "slug": "https://images.unsplash.com/photo-1662434598784-638453518843?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTk4fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Rows of vines at Pentâge Winery above Penticton, with the town and the mountains beyond",
+    "w": 960,
+    "h": 720,
+    "caption": "Vineyards above Penticton",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@jaspergarrattphotography?utm_source=wingaway_weekends&utm_medium=referral\">Jasper Garratt</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-city-in-front-of-a-mountain-YHz5vsHfDyY?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "prince-edward-county": {
+    "slug": "https://images.unsplash.com/photo-1666195598104-7d32f82e6767?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTcyfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A purple and grey dusk sky over the rippled water of Lake Ontario in Prince Edward County",
+    "w": 960,
+    "h": 720,
+    "caption": "Dusk over Lake Ontario",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@jekkiliciouss?utm_source=wingaway_weekends&utm_medium=referral\">Patricia Jekki</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-body-of-water-with-waves-qp0GfXjRmP8?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

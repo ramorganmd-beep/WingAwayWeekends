@@ -6925,10 +6925,7 @@ window.WINGAWAY_DESTINATIONS=[
  "noaoe": true,
  "stateCode": "MB",
  "region": "Canada",
- "photo": {
-  "slug": "gimli",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "gimli", "remote": "https://images.unsplash.com/photo-1756687137297-6d049d0ba57b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTg1fA&ixlib=rb-4.1.0", "alt": "The grassy shoreline and blue water of Lake Winnipeg on a clear day", "pos": "50% 50%"}
 },
 {
  "name": "Penticton & Okanagan Wine Country",
@@ -6947,10 +6944,7 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "okanagan/",
  "stateCode": "BC",
  "region": "Canada",
- "photo": {
-  "slug": "okanagan",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "okanagan", "remote": "https://images.unsplash.com/photo-1662434598784-638453518843?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTk4fA&ixlib=rb-4.1.0", "alt": "Rows of vines at Pentâge Winery above Penticton, with the town and the mountains beyond", "pos": "50% 60%"}
 },
 {
  "name": "Prince Edward County",
@@ -6970,9 +6964,6 @@ window.WINGAWAY_DESTINATIONS=[
  "noaoe": true,
  "stateCode": "ON",
  "region": "Canada",
- "photo": {
-  "slug": "prince-edward-county",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "prince-edward-county", "remote": "https://images.unsplash.com/photo-1666195598104-7d32f82e6767?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTcyfA&ixlib=rb-4.1.0", "alt": "A purple and grey dusk sky over the rippled water of Lake Ontario in Prince Edward County", "pos": "50% 50%"}
 }
 ];
