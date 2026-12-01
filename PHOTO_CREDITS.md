@@ -2378,3 +2378,39 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Stefan Szankowski on Unsplash — https://unsplash.com/photos/coastal-path-overlooking-the-ocean-at-sunset-viYp6zfHAeo
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Skyline Trail, Inverness County, NS, Canada (Unsplash location tag)
+
+## Lunenburg & the South Shore
+
+- Photo by Kat on Unsplash — https://unsplash.com/photos/coastal-town-with-red-buildings-and-a-ship-lPI8YOOx9JM
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Lunenburg, NS, Canada (Unsplash location tag)
+
+## Bay of Fundy & Hopewell Rocks
+
+- Photo by Peter Lloyd on Unsplash — https://unsplash.com/photos/selective-focus-photography-of-rock-formation-wH8WGw5xyO0
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Hopewell Cape, NB, Canada (Unsplash location tag)
+
+## Canmore & Banff
+
+- Photo by Silvy Trivedi on Unsplash — https://unsplash.com/photos/green-pine-trees-near-body-of-water-under-blue-sky-during-daytime--ItqKMSyRuI
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Canmore, Alberta, Canada (Unsplash location tag)
+
+## Drumheller & the Badlands
+
+- Photo by Anthony Maw on Unsplash — https://unsplash.com/photos/dramatic-badlands-landscape-with-eroded-rock-formations-at-sunset-gZ5uW3J51TM
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Drumheller, AB, Canada (Unsplash location tag)
+
+## St. John's, Newfoundland
+
+- Photo by Erik Mclean on Unsplash — https://unsplash.com/photos/buildings-near-body-of-water-cndyh8gQ4gk
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: St. John's, NL, Canada (Unsplash location tag)
+
+## Gros Morne National Park
+
+- Photo by Robyn Budgell on Unsplash — https://unsplash.com/photos/green-and-gray-mountains-beside-river-under-blue-sky-during-daytime-kGliZcxPd-c
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Western Brook Pond, NL, Canada (Unsplash location tag)

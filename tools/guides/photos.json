@@ -4023,5 +4023,83 @@
     "caption": "The Skyline Trail, Cape Breton Highlands",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@3scph?utm_source=wingaway_weekends&utm_medium=referral\">Stefan Szankowski</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/coastal-path-overlooking-the-ocean-at-sunset-viYp6zfHAeo?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "lunenburg": {
+    "slug": "https://images.unsplash.com/photo-1773442843784-df4196e6a895?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODk0fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Red waterfront buildings and a tall ship in Lunenburg harbour, with the town on the hill behind",
+    "w": 960,
+    "h": 720,
+    "caption": "Lunenburg's waterfront",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@kat_k07?utm_source=wingaway_weekends&utm_medium=referral\">Kat</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/coastal-town-with-red-buildings-and-a-ship-lPI8YOOx9JM?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "bay-of-fundy": {
+    "slug": "https://images.unsplash.com/photo-1548164927-47eb3eef711c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODk1fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The flowerpot rock formations at Hopewell Rocks, topped with trees, standing in the Bay of Fundy",
+    "w": 960,
+    "h": 720,
+    "caption": "The flowerpot rocks at Hopewell",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@plloyd?utm_source=wingaway_weekends&utm_medium=referral\">Peter Lloyd</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/selective-focus-photography-of-rock-formation-wH8WGw5xyO0?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "canmore-banff": {
+    "slug": "https://images.unsplash.com/photo-1617922828322-c2f1865fb482?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDc2fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The turquoise Bow River in Canmore, with a footbridge and the peaks of the Rockies behind",
+    "w": 960,
+    "h": 720,
+    "caption": "The Bow River in Canmore",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@silvytrivedi?utm_source=wingaway_weekends&utm_medium=referral\">Silvy Trivedi</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/green-pine-trees-near-body-of-water-under-blue-sky-during-daytime--ItqKMSyRuI?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "drumheller": {
+    "slug": "https://images.unsplash.com/photo-1783755858990-1291a36cace6?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDc4fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Layered, eroded hills and canyons of the Alberta Badlands near Drumheller",
+    "w": 960,
+    "h": 720,
+    "caption": "The Badlands near Drumheller",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@anthonymaw?utm_source=wingaway_weekends&utm_medium=referral\">Anthony Maw</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/dramatic-badlands-landscape-with-eroded-rock-formations-at-sunset-gZ5uW3J51TM?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "st-johns": {
+    "slug": "https://images.unsplash.com/photo-1571573399484-b354d2a9e3be?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDc5fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The city of St. John's rising from its harbour, with boats at the waterfront",
+    "w": 960,
+    "h": 720,
+    "caption": "St. John's and its harbour",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@introspectivedsgn?utm_source=wingaway_weekends&utm_medium=referral\">Erik Mclean</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/buildings-near-body-of-water-cndyh8gQ4gk?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "gros-morne": {
+    "slug": "https://images.unsplash.com/photo-1595357577444-80db55f76b18?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDgwfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Steep cliffs rising on both sides of Western Brook Pond, seen from the wake of the tour boat",
+    "w": 960,
+    "h": 720,
+    "caption": "Western Brook Pond, Gros Morne",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@robynbudgell?utm_source=wingaway_weekends&utm_medium=referral\">Robyn Budgell</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/green-and-gray-mountains-beside-river-under-blue-sky-during-daytime-kGliZcxPd-c?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

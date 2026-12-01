@@ -6751,10 +6751,7 @@ window.WINGAWAY_DESTINATIONS=[
  "noaoe": true,
  "stateCode": "NS",
  "region": "Canada",
- "photo": {
-  "slug": "lunenburg",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "lunenburg", "remote": "https://images.unsplash.com/photo-1773442843784-df4196e6a895?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODk0fA&ixlib=rb-4.1.0", "alt": "Red waterfront buildings and a tall ship in Lunenburg harbour, with the town on the hill behind", "pos": "50% 55%"}
 },
 {
  "name": "Bay of Fundy & Hopewell Rocks",
@@ -6772,10 +6769,7 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "bay-of-fundy/",
  "stateCode": "NB",
  "region": "Canada",
- "photo": {
-  "slug": "bay-of-fundy",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "bay-of-fundy", "remote": "https://images.unsplash.com/photo-1548164927-47eb3eef711c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODk1fA&ixlib=rb-4.1.0", "alt": "The flowerpot rock formations at Hopewell Rocks, topped with trees, standing in the Bay of Fundy", "pos": "50% 50%"}
 },
 {
  "name": "Canmore & Banff",
@@ -6795,10 +6789,7 @@ window.WINGAWAY_DESTINATIONS=[
  "noaoe": true,
  "stateCode": "AB",
  "region": "Canada",
- "photo": {
-  "slug": "canmore-banff",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "canmore-banff", "remote": "https://images.unsplash.com/photo-1617922828322-c2f1865fb482?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDc2fA&ixlib=rb-4.1.0", "alt": "The turquoise Bow River in Canmore, with a footbridge and the peaks of the Rockies behind", "pos": "50% 50%"}
 },
 {
  "name": "Drumheller & the Badlands",
@@ -6817,10 +6808,7 @@ window.WINGAWAY_DESTINATIONS=[
  "noaoe": true,
  "stateCode": "AB",
  "region": "Canada",
- "photo": {
-  "slug": "drumheller",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "drumheller", "remote": "https://images.unsplash.com/photo-1783755858990-1291a36cace6?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDc4fA&ixlib=rb-4.1.0", "alt": "Layered, eroded hills and canyons of the Alberta Badlands near Drumheller", "pos": "50% 50%"}
 },
 {
  "name": "St. John's, Newfoundland",
@@ -6834,15 +6822,13 @@ window.WINGAWAY_DESTINATIONS=[
   "History",
   "Dining",
   "Scenic views",
-  "Outdoors"
+  "Outdoors",
+  "No rental car"
  ],
  "guide": "st-johns/",
  "stateCode": "NL",
  "region": "Canada",
- "photo": {
-  "slug": "st-johns",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "st-johns", "remote": "https://images.unsplash.com/photo-1571573399484-b354d2a9e3be?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDc5fA&ixlib=rb-4.1.0", "alt": "The city of St. John's rising from its harbour, with boats at the waterfront", "pos": "50% 50%"}
 },
 {
  "name": "Gros Morne National Park",
@@ -6860,9 +6846,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "gros-morne/",
  "stateCode": "NL",
  "region": "Canada",
- "photo": {
-  "slug": "gros-morne",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "gros-morne", "remote": "https://images.unsplash.com/photo-1595357577444-80db55f76b18?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDgwfA&ixlib=rb-4.1.0", "alt": "Steep cliffs rising on both sides of Western Brook Pond, seen from the wake of the tour boat", "pos": "50% 50%"}
 }
 ];
