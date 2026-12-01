@@ -6866,10 +6866,7 @@ window.WINGAWAY_DESTINATIONS=[
  "noaoe": true,
  "stateCode": "SK",
  "region": "Canada",
- "photo": {
-  "slug": "waskesiu",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "waskesiu", "remote": "https://images.unsplash.com/photo-1504308168049-e30585a8c831?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTY2fA&ixlib=rb-4.1.0", "alt": "A woman relaxing in a hammock on the shore of Waskesiu Lake on a windy summer day", "pos": "50% 40%"}
 },
 {
  "name": "Moose Jaw: Tunnels & Mineral Spa",
@@ -6888,10 +6885,7 @@ window.WINGAWAY_DESTINATIONS=[
  "noaoe": true,
  "stateCode": "SK",
  "region": "Canada",
- "photo": {
-  "slug": "moose-jaw",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "moose-jaw", "remote": "https://images.unsplash.com/photo-1698042265077-3664e8fc992c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTg0fA&ixlib=rb-4.1.0", "alt": "Lightning strikes from a prairie thunderstorm over the lights of Moose Jaw at night", "pos": "50% 50%"}
 },
 {
  "name": "Churchill: Polar Bears & Belugas",
@@ -6910,10 +6904,7 @@ window.WINGAWAY_DESTINATIONS=[
  "noaoe": true,
  "stateCode": "MB",
  "region": "Canada",
- "photo": {
-  "slug": "churchill",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "churchill", "remote": "https://images.unsplash.com/photo-1577941533467-0b0b8166d638?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTY5fA&ixlib=rb-4.1.0", "alt": "A polar bear standing in the snow among low willows near Churchill, Manitoba", "pos": "50% 50%"}
 },
 {
  "name": "Gimli & Lake Winnipeg",
