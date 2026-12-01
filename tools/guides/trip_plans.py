@@ -454,6 +454,24 @@ PLANS = {
         'extra': [('Morning', 'The Western Brook Pond boat tour.'),
                   ('Afternoon', 'Norris Point and Bonne Bay.'),
                   ('Evening', 'Dinner at The Black Spruce.')]},
+    'waskesiu': {
+        'day': [('Arrive', 'Land at CYPA and drive north.'), ('Midday', 'Lunch in the Waskesiu townsite.'), ('Afternoon', 'The beach, then back to CYPA.')],
+        'extra': [('Morning', 'Canoe on Waskesiu Lake.'), ('Afternoon', 'Golf at Elk Ridge.'), ('Evening', 'Dinner at Pietro.')]},
+    'moose-jaw': {
+        'day': [('Arrive', 'Land at CJS4.'), ('Midday', 'A tunnel tour downtown.'), ('Afternoon', 'The mineral pool, then fly home.')],
+        'extra': [('Morning', 'The Western Development Museum.'), ('Afternoon', 'Main Street’s murals.'), ('Evening', 'Dinner downtown.')]},
+    'churchill': {
+        'day': [('Arrive', 'Land at CYYQ after a planned fuel stop.'), ('Midday', 'A bear or beluga tour.'), ('Afternoon', 'The Itsanitaq Museum.')],
+        'extra': [('Morning', 'A second tour.'), ('Afternoon', 'A guided walk in town.'), ('Night', 'Northern lights.')]},
+    'gimli': {
+        'day': [('Arrive', 'Land at CYGM, the Gimli Glider’s runway.'), ('Midday', 'The Gimli Glider Museum and lunch by the harbour.'), ('Afternoon', 'The beach, then fly home.')],
+        'extra': [('Morning', 'The New Iceland Heritage Museum.'), ('Afternoon', 'The pier and harbour.'), ('Evening', 'Ship & Plough.')]},
+    'okanagan': {
+        'day': [('Arrive', 'Land at CYYF.'), ('Midday', 'Lunch at a Naramata Bench winery (with a driver).'), ('Afternoon', 'Okanagan Beach, then fly home.')],
+        'extra': [('Morning', 'The Kettle Valley Rail Trail.'), ('Afternoon', 'Skaha Beach.'), ('Evening', 'Dinner downtown.')]},
+    'prince-edward-county': {
+        'day': [('Arrive', 'Land at CPU6 and drive to the County.'), ('Midday', 'Lunch in Wellington.'), ('Afternoon', 'Sandbanks dunes, then fly home.')],
+        'extra': [('Morning', 'Breakfast in Bloomfield.'), ('Afternoon', 'Winery visits with a driver.'), ('Evening', 'Dinner at the Drake Devonshire.')]},
     'pei': {
         'day': [('Arrive', 'Land at CYYG and drive downtown.'),
                 ('Midday', 'Lunch on the Charlottetown waterfront.'),

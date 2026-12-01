@@ -2414,3 +2414,39 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Robyn Budgell on Unsplash — https://unsplash.com/photos/green-and-gray-mountains-beside-river-under-blue-sky-during-daytime-kGliZcxPd-c
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Western Brook Pond, NL, Canada (Unsplash location tag)
+
+## Waskesiu & Prince Albert National Park
+
+- Photo by Joshua Reddekopp on Unsplash — https://unsplash.com/photos/woman-holding-her-hair-backwards-while-sitting-beside-portable-hammock-on-seashore-during-daytime-cK5wYNok07M
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Waskesiu Lake, Canada (Unsplash location tag)
+
+## Moose Jaw: Tunnels & Mineral Spa
+
+- Photo by Dre Erwin on Unsplash — https://unsplash.com/photos/a-lightning-storm-is-seen-over-a-city-at-night-plIg0QJp-UI
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Moose Jaw, SK, Canada (Unsplash location tag)
+
+## Churchill: Polar Bears & Belugas
+
+- Photo by Dan Bolton on Unsplash — https://unsplash.com/photos/white-polar-bear-FM-Ozpu_bro
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Churchill, Manitoba, Canada (Unsplash location tag)
+
+## Gimli & Lake Winnipeg
+
+- Photo by Cohen Berg on Unsplash — https://unsplash.com/photos/calm-blue-water-meets-a-grassy-shoreline-under-clear-sky-YyDP5e6_-oQ
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Lake Winnipeg, Manitoba, Canada (Unsplash location tag)
+
+## Penticton & Okanagan Wine Country
+
+- Photo by Jasper Garratt on Unsplash — https://unsplash.com/photos/a-city-in-front-of-a-mountain-YHz5vsHfDyY
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Pentâge Winery, Penticton, BC, Canada (Unsplash location tag)
+
+## Prince Edward County
+
+- Photo by Patricia Jekki on Unsplash — https://unsplash.com/photos/a-body-of-water-with-waves-qp0GfXjRmP8
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Prince Edward County, ON, Canada (Unsplash location tag)

@@ -6847,5 +6847,123 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NL",
  "region": "Canada",
  "photo": {"slug": "gros-morne", "remote": "https://images.unsplash.com/photo-1595357577444-80db55f76b18?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDgwfA&ixlib=rb-4.1.0", "alt": "Steep cliffs rising on both sides of Western Brook Pond, seen from the wake of the tour boat", "pos": "50% 50%"}
+},
+{
+ "name": "Waskesiu & Prince Albert National Park",
+ "state": "Saskatchewan",
+ "airport": "CYPA",
+ "rwy": 5000,
+ "lat": 53.2142,
+ "lon": -105.6729,
+ "desc": "A boreal-forest lake town inside Prince Albert National Park: beaches, canoes, bison and Grey Owl’s cabin.",
+ "tags": [
+  "Lake",
+  "Outdoors",
+  "Beach",
+  "Hiking"
+ ],
+ "guide": "waskesiu/",
+ "noaoe": true,
+ "stateCode": "SK",
+ "region": "Canada",
+ "photo": {"slug": "waskesiu", "remote": "https://images.unsplash.com/photo-1504308168049-e30585a8c831?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTY2fA&ixlib=rb-4.1.0", "alt": "A woman relaxing in a hammock on the shore of Waskesiu Lake on a windy summer day", "pos": "50% 40%"}
+},
+{
+ "name": "Moose Jaw: Tunnels & Mineral Spa",
+ "state": "Saskatchewan",
+ "airport": "CJS4",
+ "rwy": 4000,
+ "lat": 50.4347,
+ "lon": -105.3877,
+ "desc": "Bootleggers’ tunnels under Main Street, a hot mineral pool downtown and the home of the Snowbirds.",
+ "tags": [
+  "History",
+  "Spa",
+  "Aviation museums"
+ ],
+ "guide": "moose-jaw/",
+ "noaoe": true,
+ "stateCode": "SK",
+ "region": "Canada",
+ "photo": {"slug": "moose-jaw", "remote": "https://images.unsplash.com/photo-1698042265077-3664e8fc992c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTg0fA&ixlib=rb-4.1.0", "alt": "Lightning strikes from a prairie thunderstorm over the lights of Moose Jaw at night", "pos": "50% 50%"}
+},
+{
+ "name": "Churchill: Polar Bears & Belugas",
+ "state": "Manitoba",
+ "airport": "CYYQ",
+ "rwy": 9200,
+ "lat": 58.7392,
+ "lon": -94.065,
+ "desc": "The polar bear capital on Hudson Bay: bear tours in fall, belugas in summer, northern lights. An expedition with uncertain avgas.",
+ "tags": [
+  "Outdoors",
+  "Scenic views",
+  "No rental car"
+ ],
+ "guide": "churchill/",
+ "noaoe": true,
+ "stateCode": "MB",
+ "region": "Canada",
+ "photo": {"slug": "churchill", "remote": "https://images.unsplash.com/photo-1577941533467-0b0b8166d638?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTY5fA&ixlib=rb-4.1.0", "alt": "A polar bear standing in the snow among low willows near Churchill, Manitoba", "pos": "50% 50%"}
+},
+{
+ "name": "Gimli & Lake Winnipeg",
+ "state": "Manitoba",
+ "airport": "CYGM",
+ "rwy": 6800,
+ "lat": 50.6281,
+ "lon": -97.0433,
+ "desc": "An Icelandic beach town on Lake Winnipeg, and the airfield where the Gimli Glider landed in 1983.",
+ "tags": [
+  "Aviation museums",
+  "Lake",
+  "Beach",
+  "History",
+  "No rental car"
+ ],
+ "guide": "gimli/",
+ "noaoe": true,
+ "stateCode": "MB",
+ "region": "Canada",
+ "photo": {"slug": "gimli", "remote": "https://images.unsplash.com/photo-1756687137297-6d049d0ba57b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTg1fA&ixlib=rb-4.1.0", "alt": "The grassy shoreline and blue water of Lake Winnipeg on a clear day", "pos": "50% 50%"}
+},
+{
+ "name": "Penticton & Okanagan Wine Country",
+ "state": "British Columbia",
+ "airport": "CYYF",
+ "rwy": 6000,
+ "lat": 49.4631,
+ "lon": -119.6019,
+ "desc": "Lakeside wineries on the Naramata Bench, two beaches and the Kettle Valley Rail Trail, five minutes from the airport.",
+ "tags": [
+  "Wine",
+  "Beach",
+  "Lake",
+  "Dining"
+ ],
+ "guide": "okanagan/",
+ "stateCode": "BC",
+ "region": "Canada",
+ "photo": {"slug": "okanagan", "remote": "https://images.unsplash.com/photo-1662434598784-638453518843?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTk4fA&ixlib=rb-4.1.0", "alt": "Rows of vines at Pentâge Winery above Penticton, with the town and the mountains beyond", "pos": "50% 60%"}
+},
+{
+ "name": "Prince Edward County",
+ "state": "Ontario",
+ "airport": "CPU6",
+ "rwy": 4270,
+ "lat": 44.1847,
+ "lon": -77.1078,
+ "desc": "Ontario’s wine-and-beach island: cool-climate wineries, Sandbanks dunes and great small-town restaurants.",
+ "tags": [
+  "Wine",
+  "Beach",
+  "Dining",
+  "Stays"
+ ],
+ "guide": "prince-edward-county/",
+ "noaoe": true,
+ "stateCode": "ON",
+ "region": "Canada",
+ "photo": {"slug": "prince-edward-county", "remote": "https://images.unsplash.com/photo-1666195598104-7d32f82e6767?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTcyfA&ixlib=rb-4.1.0", "alt": "A purple and grey dusk sky over the rippled water of Lake Ontario in Prince Edward County", "pos": "50% 50%"}
 }
 ];
