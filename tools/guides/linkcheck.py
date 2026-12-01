@@ -8,6 +8,7 @@ Google Maps, Stay22 partner links and mailto links.
 
 Each link is sorted into:
   broken   - 404/410, server errors, or the site can't be reached (closed, expired domain)
+  hijacked - the domain now shows gambling or other spam (a lapsed site someone took over); remove right away
   parked   - the page now looks like a parked or for-sale domain
   moved    - it redirects to a different website (rebrand, new owner, or a closure page)
   blocked  - the site refuses automated checks (403/429); check by hand if it matters
@@ -31,6 +32,10 @@ PARKED = ('domain is for sale', 'buy this domain', 'this domain may be for sale'
           'godaddy.com/domainsearch', 'is parked free', 'this web page is parked')
 CLOSED = ('is permanently closed', 'are permanently closed', 'has permanently closed', 'have permanently closed',
           'closed permanently', 'closed for good', 'has closed its doors', 'have closed our doors', 'ceased operations')
+# Signs a lapsed domain was taken over by gambling or other spam (e.g. an old resort site now selling "Toto 4D").
+SPAM = ('togel', 'gacor', 'slot online', 'situs slot', 'situs toto', 'toto 4d', 'judi online', 'agen slot', 'bandar', 'sbobet',
+        'maxwin', 'rtp live', 'link alternatif', 'daftar sekarang', 'online casino', 'casino online', 'bocoran', 'slot88',
+        'viagra', 'cialis', 'replica watches', 'pinjaman', 'deposit pulsa')
 A_RE = re.compile(r'<a\b[^>]*href="(https?://[^"#]+)[^"]*"[^>]*>(.*?)</a>', re.S | re.I)
 
 def base(host):
@@ -70,6 +75,10 @@ def check(url):
                 last = ('broken', f'HTTP {code}', r.url)
                 continue
             text = re.sub(r'<(script|style)\b.*?</\1>', ' ', body, flags=re.S)
+            title = (re.search(r'<title[^>]*>(.*?)</title>', body, re.S) or [None, ''])[1]
+            spam = [w for w in SPAM if w in text]
+            if len(spam) >= 2 or any(w in title for w in SPAM):
+                return 'hijacked', 'now shows gambling or spam content: ' + ', '.join(spam[:4]), r.url
             if any(p in text for p in CLOSED):
                 return 'closed', 'page mentions a closure', r.url
             if any(p in body for p in PARKED):
@@ -104,18 +113,18 @@ def main():
     today = datetime.date.today().isoformat()
     out = Path(a.out) if a.out else ROOT / f'reports/linkcheck-{today}.md'
     out.parent.mkdir(parents=True, exist_ok=True)
-    label = {'closed': 'Closure notice', 'broken': 'Broken', 'parked': 'Parked or for sale', 'moved': 'Redirects to another site', 'blocked': 'Site blocks automated checks'}
+    label = {'hijacked': 'Taken over by spam (remove now)', 'closed': 'Closure notice', 'broken': 'Broken', 'parked': 'Parked or for sale', 'moved': 'Redirects to another site', 'blocked': 'Site blocks automated checks'}
     bypage = collections.defaultdict(list)
     for u, (kind, why, final) in results.items():
         if kind in ('ok', 'blocked', 'unreachable'): continue
         for page, text in links[u]:
             bypage[page].append((kind, text, u, why, final))
     lines = [f'# Link check, {today}', '',
-             f'{len(results)} unique outside links checked: {counts["ok"]} OK, {counts["closed"]} with a closure notice, {counts["broken"]} broken, {counts["parked"]} parked, {counts["unreachable"]} unreachable from the checker, '
+             f'{len(results)} unique outside links checked: {counts["ok"]} OK, {counts["hijacked"]} taken over by spam, {counts["closed"]} with a closure notice, {counts["broken"]} broken, {counts["parked"]} parked, {counts["unreachable"]} unreachable from the checker, '
              f'{counts["moved"]} redirect to another site, {counts["blocked"]} blocked automated checks.', '',
              'Fix broken and parked links first. "Redirects" are often fine (a hotel joining a brand) but can mean a closure. '
              '"Blocked" sites usually work in a normal browser.', '']
-    order = ['closed', 'broken', 'parked', 'moved']
+    order = ['hijacked', 'closed', 'broken', 'parked', 'moved']
     for page in sorted(bypage, key=lambda p: (min(order.index(k) for k, *_ in bypage[p]), p)):
         lines.append(f'## {page}')
         for kind, text, u, why, final in sorted(bypage[page], key=lambda x: order.index(x[0])):
