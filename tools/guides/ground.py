@@ -166,6 +166,15 @@ GROUND = {
         'norental': 'Possible with taxis and a wine tour',
         'checked': 'Dec 2026',
     },
+    'jekyll-island': {
+        'fbo': 'Jekyll Island Airport · 912-635-9330; self-serve 100LL listed, confirm',
+        'crew': 'Not confirmed',
+        'rental': 'Not needed; bikes on the island',
+        'ride': 'Ask your hotel about a pickup',
+        'town': 'About a mile to the Jekyll Island Club',
+        'norental': 'Yes: bikes and a hotel pickup',
+        'checked': 'Dec 2026',
+    },
     'prince-edward-county': {
         'fbo': 'Tyendinaga Mohawk (CPU6); fuel disputed',
         'crew': 'Not confirmed',

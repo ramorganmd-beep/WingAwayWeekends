@@ -1789,6 +1789,25 @@ window.WINGAWAY_DESTINATIONS=[
  "photo": {"slug": "golden-isles", "remote": "https://images.unsplash.com/photo-1521158422-e44de3484714?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzkzNzg5MzIyfA&ixlib=rb-4.1.0", "alt": "Weathered driftwood trees on the sand at Driftwood Beach", "pos": "50% 50%"}
 },
 {
+ "name": "Jekyll Island",
+ "state": "Georgia",
+ "airport": "09J", "rwy": 3715,
+ "lat": 31.0745,
+ "lon": -81.4278,
+ "desc": "Land on the island a mile from the Gilded Age Jekyll Island Club, then bike to Driftwood Beach and the Turtle Center. No car needed.",
+ "tags": [
+  "Beach",
+  "Stays",
+  "History",
+  "No rental car"
+ ],
+ "guide": "jekyll-island/",
+ "stateCode": "GA",
+ "region": "Southeast",
+ "family": true,
+ "photo": {"slug": "jekyll-island", "remote": "https://images.unsplash.com/flagged/photo-1551309279-140dfdde7adb?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTYyMTE1fA&ixlib=rb-4.1.0", "alt": "A bare driftwood tree silhouetted against a sunset sky at the water’s edge on Jekyll Island", "pos": "50% 50%"}
+},
+{
  "name": "Clarksdale",
  "state": "Mississippi",
  "airport": "KCKM", "rwy": 5404,

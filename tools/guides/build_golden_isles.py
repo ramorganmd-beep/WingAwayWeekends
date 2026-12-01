@@ -44,7 +44,7 @@ GUIDE = dict(
               ('DAY 3', 'History & home', [('Morning', 'Fort Frederica.'), ('Before leaving', 'Barbecue at Southern Soul.'), ('Fly home', 'A short flight; leave before afternoon storms.')])]),
     know=[('Book in this order', 'Lodging first, then dinners.'),
           ('Getting around', 'Rent bikes on St. Simons; a car for Jekyll.'),
-          ('Jekyll Island', 'A daily parking fee applies to cars entering the island.'),
+          ('Jekyll Island', 'A daily parking fee applies to cars entering the island. Flying in just for Jekyll? Land on the island at 09J instead; see our <a href="/jekyll-island/">Jekyll Island guide</a>.'),
           ('Hurricane season', 'June through November. Keep plans flexible.')])
 
 if __name__ == '__main__':

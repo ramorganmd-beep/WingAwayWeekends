@@ -2450,3 +2450,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Patricia Jekki on Unsplash — https://unsplash.com/photos/a-body-of-water-with-waves-qp0GfXjRmP8
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Prince Edward County, ON, Canada (Unsplash location tag)
+
+## Jekyll Island
+
+- Photo by Kelly Trim on Unsplash — https://unsplash.com/photos/leafless-tree-by-the-sea-RHF8GG-KdsE
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: N Loop Trail, Jekyll Island, GA (Unsplash location tag)

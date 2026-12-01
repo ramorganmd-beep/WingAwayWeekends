@@ -10994,5 +10994,22 @@
   "date_taken": null,
   "files": [],
   "location": "Prince Edward County, ON, Canada (Unsplash location tag)"
+ },
+ {
+  "destination": "Jekyll Island",
+  "title": "Driftwood at sunset, Jekyll Island",
+  "photographer": "Kelly Trim",
+  "source_page_url": "https://unsplash.com/photos/leafless-tree-by-the-sea-RHF8GG-KdsE",
+  "original_image_url": "https://images.unsplash.com/flagged/photo-1551309279-140dfdde7adb?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTYyMTE1fA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-01",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "A bare driftwood tree silhouetted against a sunset sky at the water’s edge on Jekyll Island",
+  "date_taken": null,
+  "files": [],
+  "location": "N Loop Trail, Jekyll Island, GA (Unsplash location tag)"
  }
 ]
