@@ -18,11 +18,11 @@ def dests():
 HOMEJS = ('<script>window.addEventListener("load",function(){try{var q=new URLSearchParams(location.search).get("from"),h="";try{h=localStorage.getItem("wingaway-home")||""}catch(e){}'
           'h=(q||h).trim().toUpperCase();if(!h)return;var A=window.WINGAWAY_AIRPORTS||[],a=null;for(var i=0;i<A.length;i++){var x=A[i];if(x[0]===h||x[1]===h||x[0]==="K"+h){a=x;break}}'
           'if(!a||!/^(AB|BC|MB|NB|NL|NS|NT|NU|ON|PE|QC|SK|YT)$/.test(a[4]))return;var b=document.getElementById("border");if(!b)return;'
-          'b.querySelectorAll(".wa-bx-ca").forEach(function(e){e.hidden=false});var u=b.querySelector(".wa-bx-us");if(u){var t=document.createElement("details");t.innerHTML="<summary style=\\"cursor:pointer;font-weight:700;margin-top:8px\\">Show the checklist for U.S. pilots</summary>";u.parentNode.insertBefore(t,u);t.appendChild(u)}}catch(e){}})</script>')
+          'if(b.classList.contains("wa-bx-sec"))b.hidden=false;b.querySelectorAll(".wa-bx-ca").forEach(function(e){e.hidden=false});var u=b.querySelector(".wa-bx-us");if(u){var t=document.createElement("details");t.innerHTML="<summary style=\\"cursor:pointer;font-weight:700;margin-top:8px\\">Show the checklist for U.S. pilots</summary>";u.parentNode.insertBefore(t,u);t.appendChild(u)}}catch(e){}})</script>')
 def li(items): return ''.join(f'<li>{x}</li>' for x in items)
 def block(slug, d):
     ret = RETURN.get(slug, 'a U.S. airport with customs')
-    before = ['<b>Passports</b> for everyone aboard, plus your pilot certificate and medical.',
+    before = ['<b>Passports</b> for everyone aboard, plus your pilot certificate and medical. <b>Canada does not accept BasicMed or a sport pilot certificate:</b> you need at least a private pilot certificate and a third-class medical.',
               '<b>Radio paperwork:</b> an FCC Restricted Radiotelephone Operator Permit for the pilot and an aircraft radio station license for international flight. '
               'To apply, get an FCC Registration Number (FRN) in <a href="https://apps.fcc.gov/cores/userLogin.do" target="_blank" rel="noopener">FCC CORES</a>, then file online. Allow time before the trip, and carry both on board.',
               '<b>Insurance:</b> proof of liability insurance that meets Canadian requirements, carried on board.',
@@ -81,12 +81,44 @@ def bahamas_block(d):
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Coming home to the U.S.</summary><ul style="line-height:1.6">' + li(BS_HOME) + '</ul></details>'
             '<p class="wa-bx-ca" hidden style="margin:10px 0 0;font-size:14px;color:#8a3b12;font-weight:600">Flying from Canada? This checklist is written for U.S.-based pilots. Canadian pilots and aircraft have different steps, including returning to Canada through CBSA (CANPASS) and any U.S. stops on the way; confirm with Transport Canada, CBSA and NAV CANADA before you go.</p>'
             f'<p style="margin:12px 0 0;font-size:14px;color:#526471">Checked {BAHAMAS_CHECKED}. Rules and fees change, so confirm before every trip: ' + BS_LINKS + '</p></div></section>' + HOMEJS + END)
+
+# ---- Canada -> U.S. (checked Dec 2, 2026 against Transport Canada ASL 3/2026, CBSA CANPASS "Report your entry", CBP GA FAQ and DTOPS) ----
+CA2US_CHECKED = 'December 2, 2026'
+CA2US_BEFORE = ['<b>Passports</b> (or NEXUS cards) for everyone aboard.',
+    '<b>Your licence:</b> at least a Canadian private pilot licence with a valid Category 3 medical. A recreational pilot permit can’t be used to fly a certified airplane in the U.S.',
+    '<b>Radio:</b> carry your Restricted Operator Certificate (ROC-A), and check with Innovation, Science and Economic Development Canada (ISED) whether your aircraft needs a radio station licence for flights outside Canada.',
+    '<b>CBP user-fee decal</b> for the aircraft, bought online through CBP’s <a href="https://dtops.cbp.dhs.gov/" target="_blank" rel="noopener">DTOPS</a> (listed at $38.04 per calendar year); you can also pay when you report to CBP.',
+    '<b>eAPIS account:</b> enroll in <a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> ahead of time.',
+    '<b>Insurance:</b> confirm in writing that your policy covers flights in the U.S.']
+CA2US_GOING = ['File a <b>flight plan</b> for the border crossing, squawk your assigned code and stay in contact with ATC.',
+    'File your <b>arrival eAPIS</b> manifest at least 60 minutes before departure, and <b>wait for CBP’s approval message</b> before you take off.',
+    '<b>Arrange your arrival with CBP</b> at an airport with customs service: confirm its hours and any advance notice or landing-rights request, and arrive on time.',
+    'Land first at that U.S. customs airport; stay with the aircraft until CBP clears you, then fly on to your destination.']
+CA2US_HOME = ['File your <b>departure eAPIS</b> at least 60 minutes before leaving the U.S.',
+    'Call the <b>CBSA Telephone Reporting Centre at 1-888-226-7277</b> (905-679-2073 from outside Canada and the U.S.) at least 2 and no more than 48 hours before you arrive. Give your ETA, tail number, airport of arrival and everyone’s details.',
+    'Land at a Canadian <b>airport of entry</b> (or a CANPASS-only airport if everyone aboard is a CANPASS Private Aircraft member), and follow CBSA’s instructions. Tell CBSA before you arrive if your ETA changes by more than 30 minutes.',
+    'File your flight plan with NAV CANADA as usual; the CBSA call doesn’t replace it.']
+CA2US_LINKS = ('<a href="https://tc.canada.ca/en/aviation/publications/aviation-safety-letter/issue-3-2026/canadian-united-states-us-pilots-flying-importing-aircraft-canada-united-states-america-usa" target="_blank" rel="noopener">Transport Canada</a> · '
+    '<a href="https://www.cbsa-asfc.gc.ca/prog/canpass/canpass-6-eng.html" target="_blank" rel="noopener">CBSA reporting</a> · '
+    '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> · '
+    '<a href="https://dtops.cbp.dhs.gov/" target="_blank" rel="noopener">CBP decal (DTOPS)</a>')
+def us_from_canada_block(d):
+    return (START + '<section id="border" class="wa-bx-sec" hidden style="padding-top:0"><div style="background:#fbf6ec;border:1px solid #eadcc0;border-radius:3px;padding:20px 22px">'
+            '<span class="eyebrow">Crossing the border</span><h2 style="margin:6px 0 8px">Flying to the U.S. from Canada</h2>'
+            '<p style="margin:0 0 10px">Your home airport is in Canada, so this trip crosses the border. Land first at a U.S. airport with customs service, then fly on to ' + d["airport"] + '. Here is the checklist; our <a href="../flying-to-the-us-from-canada/">full guide</a> has the details.</p>'
+            '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Before you go</summary><ul style="line-height:1.6">' + li(CA2US_BEFORE) + '</ul></details>'
+            '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Flying into the U.S.</summary><ul style="line-height:1.6">' + li(CA2US_GOING) + '</ul></details>'
+            '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Coming home to Canada</summary><ul style="line-height:1.6">' + li(CA2US_HOME) + '</ul></details>'
+            f'<p style="margin:12px 0 0;font-size:14px;color:#526471">Checked {CA2US_CHECKED}. Rules change; confirm before every trip: ' + CA2US_LINKS + '</p></div></section>' + HOMEJS + END)
+
 if __name__ == '__main__':
   D = dests()
   for path in map(Path, sys.argv[1:]):
     slug = path.parent.name; d = D.get(slug)
     s = BLOCK.sub('', path.read_text())
-    if d and d.get('region') in ('Canada', 'Bahamas'):
+    if d:
         i = s.find('<section id="flight"'); j = s.find('</section>', i) + len('</section>')
-        s = s[:j] + '\n' + (block(slug, d) if d['region'] == 'Canada' else bahamas_block(d)) + s[j:]
+        if i >= 0:
+            blk = block(slug, d) if d.get('region') == 'Canada' else bahamas_block(d) if d.get('region') == 'Bahamas' else us_from_canada_block(d)
+            s = s[:j] + '\n' + blk + s[j:]
     path.write_text(s)

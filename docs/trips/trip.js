@@ -26,19 +26,22 @@ const R=3440.065,rad=x=>x*Math.PI/180;
 function nm(a,b){const h=Math.sin(rad(b.lat-a.lat)/2)**2+Math.cos(rad(a.lat))*Math.cos(rad(b.lat))*Math.sin(rad(b.lon-a.lon)/2)**2;return 2*R*Math.asin(Math.sqrt(h));}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function season(slug){return SEASON[slug]||DEF;}
-function lookup(code){code=(code||'').trim().toUpperCase();const a=APX.get(code)||APX.get('K'+code);return a?{code:a[0],name:a[2],city:a[3]+', '+a[4],lat:+a[5],lon:+a[6]}:null;}
+function lookup(code){code=(code||'').trim().toUpperCase();const a=APX.get(code)||APX.get('K'+code);return a?{code:a[0],name:a[2],city:a[3]+', '+a[4],st:a[4],lat:+a[5],lon:+a[6]}:null;}
 function profile(){const v=$('ac').value;if(v==='saved')return A.load();if(v==='default')return null;return A.PRESETS.find(p=>p.id===v)||null;}
 function fmtDate(d){return d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});}
 function addDays(d,n){const x=new Date(d);x.setDate(x.getDate()+n);return x;}
 function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}
 // Pick a fuel stop from FAA data: an airport with the right fuel, both sub-legs within range, as balanced and direct as possible.
-function fuelStop(a,b,p){const jet=p&&/jet a|tbm|turbine/i.test(p.label),need=jet?2:1,d=nm(a,b);let best=null,bs=1e9,far=null,fs=-1;
-  for(const f of FUEL){if(!(f[6]&need))continue;const c={lat:f[4],lon:f[5]};const d1=nm(a,c),d2=nm(c,b);if(d1<20||d2<20||d1+d2>d*1.15)continue;
+// Country of a point: fuel stops stay in the departure country, so a leg never crosses a border just for fuel.
+const CAPROV=/^(AB|BC|MB|NB|NL|NS|NT|NU|ON|PE|QC|SK|YT)$/;
+function country(x){const c=codeOf(x)||'';if(x.region==='Canada'||CAPROV.test(x.st||'')||/^C[A-Z0-9]{3}$/.test(c))return 'CA';if(x.region==='Bahamas'||/^MY/.test(c))return 'BS';return 'US';}
+function fuelStop(a,b,p){const jet=p&&/jet a|tbm|turbine/i.test(p.label),need=jet?2:1,d=nm(a,b),home=country(a);let best=null,bs=1e9,far=null,fs=-1;
+  for(const f of FUEL){const unv=f[8]===1;if(!unv&&!(f[6]&need))continue;if((CAPROV.test(f[3])?'CA':'US')!==(home==='BS'?'US':home))continue;const c={lat:f[4],lon:f[5]};const d1=nm(a,c),d2=nm(c,b);if(d1<20||d2<20||d1+d2>d*1.15)continue;
     const ok1=!A.estimate(d1,p).stop;if(!ok1)continue;
-    if(!A.estimate(d2,p).stop){const s=Math.max(d1,d2)+(d1+d2-d)*2-(f[7]>=4000?15:0);if(s<bs){bs=s;best=f;}}
+    if(!A.estimate(d2,p).stop){const s=Math.max(d1,d2)+(d1+d2-d)*2-(f[7]>=4000?15:0)+(unv?40:0);if(s<bs){bs=s;best=f;}}
     else{const prog=d-d2;if(prog>fs){fs=prog;far=f;}}}
   return best?{f:best,one:true}:(far?{f:far,one:false}:null);}
-function fuelText(r){const f=r.f;return esc(f[0])+' ('+esc(f[1])+', '+esc(f[2])+', '+esc(f[3])+') · '+(f[6]===3?'100LL and Jet A':f[6]===1?'100LL':'Jet A')+' · '+f[7].toLocaleString()+'-ft runway';}
+function fuelText(r){const f=r.f;return esc(f[0])+' ('+esc(f[1])+', '+esc(f[2])+', '+esc(f[3])+') · '+(f[8]===1?'fuel not in our data: confirm 100LL or Jet A in the Canada Flight Supplement':f[6]===3?'100LL and Jet A':f[6]===1?'100LL':'Jet A')+' · '+f[7].toLocaleString()+'-ft runway';}
 function startHome(){return $('mode').value!=='stop';}
 // State in the URL so a trip can be shared.
 function fromURL(){const q=new URLSearchParams(location.search);const s=q.get('stops');
@@ -82,6 +85,8 @@ const HIGH=window.WINGAWAY_HIGH||[],ELEV=window.WINGAWAY_ELEV||{};
 function codeOf(x){return x.code||x.airport;}
 function along(a,b,step){const d=nm(a,b),n=Math.max(1,Math.ceil(d/step)),out=[];for(let i=0;i<=n;i++){const t=i/n;out.push({lat:a.lat+(b.lat-a.lat)*t,lon:a.lon+(b.lon-a.lon)*t,k:d*t,d});}return out;}
 function advisories(l){const out=[],a=l.a,b=l.b,seen=new Set();
+  {const ca=country(a),cb=country(b);if(ca!==cb){const t=cb==='BS'?['../../flying-to-the-bahamas/','Flying to the Bahamas']:cb==='CA'?['../../quebec-city/#border','the Flying to Canada checklist on our Canadian guides']:ca==='CA'?['../../flying-to-the-us-from-canada/','Flying to the U.S. from Canada']:['../../flying-to-the-bahamas/','Flying to the Bahamas'];
+    out.push('<b>Crosses a border:</b> file eAPIS and a flight plan, and land first at an airport of entry with customs service. See <a href="'+t[0]+'">'+t[1]+'</a>.');}}
   for(const [pt,role] of [[a,'departure'],[b,'arrival']]){let best=null,bd=1e9;for(const c of CLASSB){const d=nm(pt,c);if(d<bd){bd=d;best=c;}}
     if(best&&bd<=30&&!seen.has(best.n)){seen.add(best.n);out.push(esc(codeOf(pt))+' is '+(bd<2?'inside':'about '+Math.round(bd)+' nm from '+best.c+', under or near')+' the '+best.n+' Class B: brief the '+role+' and the shelf altitudes.');}}
   const P=along(a,b,10).filter(p=>p.k>15&&p.d-p.k>15);
