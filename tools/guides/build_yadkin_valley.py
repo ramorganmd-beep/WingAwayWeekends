@@ -47,9 +47,9 @@ P.append('<section id="eat">' + head('03', 'Where to eat', 'Dinner at the vineya
     card('Saturday dinner · Fine dining', 'JOLO Winery & Vineyards',
          'An intimate dining room with vineyard views and Pilot Mountain beyond. Dinner Thursday–Sunday; reservations required.',
          'https://www.jolovineyards.com/dine/dining-spaces/') +
-    card('Friday dinner · Wine bar & kitchen', 'Wisdom Table',
-         'An intimate downtown Elkin restaurant with a wine tasting menu that changes weekly, a good introduction to the valley’s wines. Dinner Wednesday–Saturday; reserve ahead.',
-         'https://www.wisdomtable.com/') +
+    card('Friday dinner · Southern', 'Southern On Main',
+         'A popular downtown Elkin restaurant serving Southern dishes for lunch and dinner, a relaxed start to a vineyard weekend.',
+         'https://southernonmain.com/') +
     card('Lunch · Casual', 'Elkin Creek Vineyard',
          'Wood-fired pizza and a glass by the creek. For a beer instead, Angry Troll Brewing in downtown Elkin has good food too.',
          'https://www.elkincreekvineyard.com/') +
@@ -110,7 +110,7 @@ P.append('<section id="itinerary">' + head('07', 'Suggested itinerary', 'Friday 
     day('FRI', 'Arrive & unwind', [
         ('Late-morning arrival', 'Land at KZEF, subject to weather and your actual flight plan, and pick up the car.'),
         ('Afternoon', 'Lunch at Elkin Creek Vineyard and check in. The non-pilot can enjoy a glass.'),
-        ('Evening', 'Dinner at Wisdom Table in downtown Elkin.')]) +
+        ('Evening', 'Dinner at Southern On Main in downtown Elkin.')]) +
     day('SAT', 'Wine country day', [
         ('Late morning', 'Ride the Vine Line or a private driver to Raffaldini for a tasting on the terrace.'),
         ('Afternoon', 'Jones von Drehle, then one more stop. Water and lunch between tastings.'),

@@ -50,9 +50,9 @@ P.append('<section id="eat">' + head('03', 'Where to eat', 'Two dinners. One ver
     card('Saturday dinner · Fine dining', 'American Audubon Dining Room',
          'The Homestead’s grand dining room, with refined multi-course dinners. Dress for the occasion.',
          'https://www.omnihotels.com/hotels/homestead-virginia/dining') +
-    card('Lunch · At the golf course', 'Sam Snead’s Tavern',
-         'A casual tavern named for the golf legend, who grew up nearby. Walk-in only.',
-         'https://www.omnihotels.com/hotels/homestead-virginia/dining/sam-sneads-tavern') +
+    card('Lunch or dinner · Warm Springs', 'The Tavern at The Inn at Warm Springs',
+         'A historic inn’s tavern about 10 minutes north in Warm Springs. Call ahead for hours.',
+         'https://theinnatwarmsprings.com/the-tavern/') +
     '</div></section>')
 
 P.append('<section id="explore">' + head('04', 'Things to do', 'Warm water and cool mountains.',

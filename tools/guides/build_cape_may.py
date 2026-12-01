@@ -51,7 +51,7 @@ P.append('<section id="eat">' + head('03', 'Where to eat', 'Two dinners. One doc
          'A candlelit dining room in a 1907 Georgian Revival mansion across from the beach. Go for sunset.',
          'https://www.petershieldsinn.com/') +
     card('Lunch · Fishing docks', 'The Lobster House',
-         'A long-running restaurant on the working docks of Cape May harbor, with a raw bar and a schooner bar. Casual and fun.',
+         'A long-running restaurant on the working docks of Cape May harbor, with a raw bar and a schooner bar. The main restaurant has been temporarily closed since Thanksgiving 2026 while the fish market and take-out stay open; check before you go.',
          'https://thelobsterhouse.com/') +
     '</div></section>')
 

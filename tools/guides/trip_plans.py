@@ -856,7 +856,7 @@ PLANS = {
         'extra': [('Morning', 'Matthiessen State Park.'), ('Afternoon', 'Wine in Utica.'), ('Evening', 'Dinner at Starved Rock Lodge.')]},
     'shawnee-hills': {
         'day': [('Arrive', 'Land at KMWA early.'), ('Midday', 'Lunch at Blue Sky Vineyard.'), ('Afternoon', 'A second winery, then back to the airport.')],
-        'extra': [('Morning', 'Giant City’s sandstone trails.'), ('Afternoon', 'StarView and Rustle Hill.'), ('Evening', 'Dinner at Giant City Lodge.')]},
+        'extra': [('Morning', 'Giant City’s sandstone trails.'), ('Afternoon', 'StarView and Alto Vineyards.'), ('Evening', 'Dinner at Giant City Lodge.')]},
     'bedford-springs': {
         'day': [('Arrive', 'Land at KHMZ early.'), ('Midday', 'Lunch at Jean Bonnet Tavern.'), ('Afternoon', 'A soak in the resort’s indoor pool, then back to the airport.')],
         'extra': [('Morning', 'Flight 93 National Memorial.'), ('Afternoon', 'Old Bedford Village.'), ('Evening', 'Dinner in the 1796 Room.')]},
@@ -1105,7 +1105,7 @@ PLANS = {
         'extra': [('Morning', 'Hike toward Bridal Veil Falls.'), ('Afternoon', 'A Jeep tour.'), ('Evening', 'Dinner on Colorado Avenue.')]},
     'durango': {
         'day': [('Arrive', 'Land at KDRO mid-morning.'), ('Midday', 'Lunch on Main Avenue.'), ('Afternoon', 'The Animas River Trail, then back to the airport.')],
-        'extra': [('Morning', 'The steam train to Silverton.'), ('Afternoon', 'Mesa Verde National Park.'), ('Evening', 'Dinner at the Ore House.')]},
+        'extra': [('Morning', 'The steam train to Silverton.'), ('Afternoon', 'Mesa Verde National Park.'), ('Evening', 'Dinner at Eolus on Main Avenue.')]},
     'steamboat-springs': {
         'day': [('Arrive', 'Land at KSBS mid-morning.'), ('Midday', 'Lunch on Lincoln Avenue.'), ('Afternoon', 'Fish Creek Falls, then back to the airport.')],
         'extra': [('Morning', 'Strawberry Park Hot Springs.'), ('Afternoon', 'The gondola up Mount Werner.'), ('Evening', 'Dinner at Café Diva.')]},

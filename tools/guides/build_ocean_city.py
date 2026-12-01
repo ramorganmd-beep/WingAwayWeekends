@@ -25,7 +25,7 @@ GUIDE = dict(
                ('Berlin · Since 1895', 'The Atlantic Hotel', 'A restored Victorian hotel on Main Street in Berlin.', 'https://www.atlantichotel.com/')]),
     eat=dict(title='Bayside sunsets and boardwalk fries.', intro='Reserve summer weekend dinners.',
         cards=[('Friday dinner · Bayside', 'Fager’s Island', 'A bayfront restaurant famous for sunsets set to the “1812 Overture.”', 'https://www.fagers.com/'),
-               ('Saturday dinner · Bayside', 'The Hobbit', 'A long-time bayside restaurant with sunset views.', 'https://www.thehobbitrestaurant.com/'),
+               ('Saturday dinner · Bayside', 'The Hobbit', 'A long-time bayside restaurant with sunset views. Closed for the season; reopens in mid-March.', 'https://www.thehobbitrestaurant.com/'),
                ('Evening · Bayside', 'Seacrets', 'A Jamaican-themed waterfront bar and restaurant with live music.', 'https://www.seacrets.com/')]),
     explore=dict(title='Boardwalk, horses and Berlin.', intro='Beach mornings, bay evenings.',
         items=[('The boardwalk', 'Three miles of fries, saltwater taffy and ocean views.', 'https://www.ococean.com/', 'Ocean City'),

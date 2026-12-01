@@ -21,7 +21,7 @@ GUIDE = dict(
         around='The Stockyards are walkable. The museums and downtown are a short ride away.'),
     stay=dict(title='In the Stockyards or downtown.', intro='Rates and availability need travel dates.',
         cards=[('Stockyards · Luxury', 'Hotel Drover', 'A ranch-style luxury hotel in the Stockyards, with a pool and 97 West Kitchen & Bar.', 'https://hoteldrover.com/'),
-               ('Stockyards · Since 1907', 'Stockyards Hotel', 'A historic hotel on Exchange Avenue, in the middle of the action.', 'https://stockyardshotel.com/'),
+               ('Stockyards · Exchange Avenue', 'Hyatt Place Fort Worth Historic Stockyards', 'A practical hotel on Exchange Avenue, steps from the cattle drive. (The historic Stockyards Hotel is closed until 2027.)', 'https://www.hyatt.com/hyatt-place/en-US/dfwzf-hyatt-place-fort-worth-historic-stockyards'),
                ('Explore more', 'Visit Fort Worth', 'More hotels downtown and in the Cultural District.', 'https://www.fortworth.com/')]),
     eat=dict(title='Steaks, Tex-Mex and a ranch kitchen.', intro='Reserve weekend dinners.',
         cards=[('Friday dinner · Since 1947', 'Cattlemen’s Steak House', 'A classic Stockyards steakhouse, a Fort Worth institution.', 'https://www.cattlemenssteakhouse.com/'),

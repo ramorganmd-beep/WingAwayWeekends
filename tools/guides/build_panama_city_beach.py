@@ -35,7 +35,7 @@ GUIDE = {
         'intro': 'Reserve weekend dinners in season.',
         'cards': [
             ('Friday dinner · Seafood', 'Capt. Anderson’s', 'A long-time seafood restaurant on the waterfront at the Grand Lagoon.', 'https://www.captanderson.com/'),
-            ('Sunset · Beach club', 'Schooners', 'Calling itself “the last local beach club,” right on the sand, known for its sunset.', 'https://www.schooners.com/'),
+            ('Sunset · Beach club', 'Schooners', 'Calling itself “the last local beach club,” right on the sand, known for its sunset. Closes for parts of the winter; check hours.', 'https://www.schooners.com/'),
             ('Lunch · Beachfront', 'Pineapple Willy’s', 'Beachfront seafood and drinks next to the City Pier.', 'https://www.pwillys.com/'),
             ('Family · Casual', 'The Wicked Wheel', 'A family-friendly favorite for wings and burgers.', 'https://thewickedwheel.com/'),
         ],
