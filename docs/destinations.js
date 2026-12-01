@@ -6693,5 +6693,88 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "ON",
  "region": "Canada",
  "photo": {"slug": "muskoka", "remote": "https://images.unsplash.com/photo-1562806379-1168baa6fcbe?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0MDgwfA&ixlib=rb-4.1.0", "alt": "Five black Muskoka chairs on a lakeshore in Gravenhurst, facing a sunset over the water", "pos": "50% 60%"}
+},
+{
+ "name": "Charlottetown & Prince Edward Island",
+ "state": "Prince Edward Island",
+ "airport": "CYYG",
+ "rwy": 7002,
+ "lat": 46.2889,
+ "lon": -63.1252,
+ "desc": "Red-sand beaches, lobster suppers, Green Gables and seaside golf, from an airport five minutes from a lively little capital.",
+ "tags": [
+  "Beach",
+  "Dining",
+  "Golf",
+  "History"
+ ],
+ "guide": "pei/",
+ "stateCode": "PE",
+ "region": "Canada",
+ "photo": {"slug": "pei", "remote": "https://images.unsplash.com/photo-1692233339289-52c49ed093e0?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODkxfA&ixlib=rb-4.1.0", "alt": "Red sandstone cliffs and green grass along the shore of Prince Edward Island", "pos": "50% 50%"}
+},
+{
+ "name": "Cape Breton & the Cabot Trail",
+ "state": "Nova Scotia",
+ "airport": "CYPD",
+ "rwy": 5000,
+ "lat": 45.6567,
+ "lon": -61.3681,
+ "desc": "Cabot Links and Cliffs, the Cabot Trail, Celtic music and whisky, and Baddeck, where Canada’s first powered flight took off.",
+ "tags": [
+  "Golf",
+  "Scenic views",
+  "Aviation museums",
+  "Dining",
+  "Outdoors"
+ ],
+ "guide": "cape-breton/",
+ "stateCode": "NS",
+ "region": "Canada",
+ "photo": {"slug": "cape-breton", "remote": "https://images.unsplash.com/photo-1768683990778-71f8290d36d6?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODkyfA&ixlib=rb-4.1.0", "alt": "The Skyline Trail boardwalk on a headland above the Gulf of St. Lawrence at sunset, Cape Breton", "pos": "50% 50%"}
+},
+{
+ "name": "Lunenburg & the South Shore",
+ "state": "Nova Scotia",
+ "airport": "CYAU",
+ "rwy": 3937,
+ "lat": 44.2303,
+ "lon": -64.8561,
+ "desc": "A painted UNESCO harbour town and home of Bluenose II, with Mahone Bay and Peggy’s Cove nearby.",
+ "tags": [
+  "History",
+  "Dining",
+  "Scenic views",
+  "Stays"
+ ],
+ "guide": "lunenburg/",
+ "noaoe": true,
+ "stateCode": "NS",
+ "region": "Canada",
+ "photo": {
+  "slug": "lunenburg",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Bay of Fundy & Hopewell Rocks",
+ "state": "New Brunswick",
+ "airport": "CYQM",
+ "rwy": 10001,
+ "lat": 46.1132,
+ "lon": -64.6772,
+ "desc": "The world’s highest tides: walk the ocean floor at Hopewell Rocks, hike Fundy National Park and eat well in Moncton.",
+ "tags": [
+  "Outdoors",
+  "Scenic views",
+  "Dining"
+ ],
+ "guide": "bay-of-fundy/",
+ "stateCode": "NB",
+ "region": "Canada",
+ "photo": {
+  "slug": "bay-of-fundy",
+  "alt": "placeholder"
+ }
 }
 ];

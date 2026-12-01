@@ -3997,5 +3997,31 @@
     "caption": "Muskoka chairs at sunset, Gravenhurst",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@hellobasilst?utm_source=wingaway_weekends&utm_medium=referral\">Basil Thomas</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/five-black-adirondack-chairs-beside-beach-UC29kE3B-mU?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "pei": {
+    "slug": "https://images.unsplash.com/photo-1692233339289-52c49ed093e0?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODkxfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Red sandstone cliffs and green grass along the shore of Prince Edward Island",
+    "w": 960,
+    "h": 720,
+    "caption": "PEI's red cliffs",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@kiriane?utm_source=wingaway_weekends&utm_medium=referral\">Michael Kogan</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-grassy-field-next-to-a-body-of-water-DMpkxV7GcW8?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "cape-breton": {
+    "slug": "https://images.unsplash.com/photo-1768683990778-71f8290d36d6?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODkyfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Skyline Trail boardwalk on a headland above the Gulf of St. Lawrence at sunset, Cape Breton",
+    "w": 960,
+    "h": 720,
+    "caption": "The Skyline Trail, Cape Breton Highlands",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@3scph?utm_source=wingaway_weekends&utm_medium=referral\">Stefan Szankowski</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/coastal-path-overlooking-the-ocean-at-sunset-viYp6zfHAeo?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

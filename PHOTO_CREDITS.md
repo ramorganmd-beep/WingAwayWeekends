@@ -2366,3 +2366,15 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Basil Thomas on Unsplash — https://unsplash.com/photos/five-black-adirondack-chairs-beside-beach-UC29kE3B-mU
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Muskoka Beach Rd, Gravenhurst, ON, Canada (Unsplash location tag)
+
+## Charlottetown & Prince Edward Island
+
+- Photo by Michael Kogan on Unsplash — https://unsplash.com/photos/a-grassy-field-next-to-a-body-of-water-DMpkxV7GcW8
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Prince Edward Island, Canada (Unsplash location tag)
+
+## Cape Breton & the Cabot Trail
+
+- Photo by Stefan Szankowski on Unsplash — https://unsplash.com/photos/coastal-path-overlooking-the-ocean-at-sunset-viYp6zfHAeo
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Skyline Trail, Inverness County, NS, Canada (Unsplash location tag)

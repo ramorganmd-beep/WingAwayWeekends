@@ -9,8 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 START, END = '<!--wa-border-->', '<!--/wa-border-->'
 BLOCK = re.compile(re.escape(START) + '.*?' + re.escape(END), re.S)
-FIRST_AOE = {'tofino': 'Victoria (CYYJ)', 'charlevoix': 'Québec City (CYQB)'}
-RETURN = {'tofino': 'Bellingham (KBLI) or Friday Harbor (KFHR)', 'mont-tremblant': 'Plattsburgh (KPBG) or Burlington (KBTV)',
+FIRST_AOE = {'tofino': 'Victoria (CYYJ)', 'charlevoix': 'Québec City (CYQB)', 'lunenburg': 'Halifax (CYHZ)'}
+RETURN = {'pei': 'Bangor (KBGR)', 'cape-breton': 'Bangor (KBGR)', 'lunenburg': 'Bangor (KBGR)', 'bay-of-fundy': 'Bangor (KBGR) or Houlton (KHUL)', 'tofino': 'Bellingham (KBLI) or Friday Harbor (KFHR)', 'mont-tremblant': 'Plattsburgh (KPBG) or Burlington (KBTV)',
           'charlevoix': 'Burlington (KBTV) or Bangor (KBGR)', 'muskoka': 'Buffalo (KBUF) or Niagara Falls International (KIAG)',
           'niagara-on-the-lake': 'Niagara Falls International (KIAG) or Buffalo (KBUF)',
           'quebec-city': 'Plattsburgh (KPBG) or Burlington (KBTV)',
