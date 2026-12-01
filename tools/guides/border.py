@@ -9,8 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 START, END = '<!--wa-border-->', '<!--/wa-border-->'
 BLOCK = re.compile(re.escape(START) + '.*?' + re.escape(END), re.S)
-FIRST_AOE = {'tofino': 'Victoria (CYYJ)', 'charlevoix': 'Québec City (CYQB)', 'lunenburg': 'Halifax (CYHZ)'}
-RETURN = {'pei': 'Bangor (KBGR)', 'cape-breton': 'Bangor (KBGR)', 'lunenburg': 'Bangor (KBGR)', 'bay-of-fundy': 'Bangor (KBGR) or Houlton (KHUL)', 'tofino': 'Bellingham (KBLI) or Friday Harbor (KFHR)', 'mont-tremblant': 'Plattsburgh (KPBG) or Burlington (KBTV)',
+FIRST_AOE = {'canmore-banff': 'Calgary International (CYYC)', 'drumheller': 'Calgary International (CYYC)', 'tofino': 'Victoria (CYYJ)', 'charlevoix': 'Québec City (CYQB)', 'lunenburg': 'Halifax (CYHZ)'}
+RETURN = {'canmore-banff': 'Great Falls (KGTF)', 'drumheller': 'Great Falls (KGTF)', 'st-johns': 'Bangor (KBGR)', 'gros-morne': 'Bangor (KBGR)', 'pei': 'Bangor (KBGR)', 'cape-breton': 'Bangor (KBGR)', 'lunenburg': 'Bangor (KBGR)', 'bay-of-fundy': 'Bangor (KBGR) or Houlton (KHUL)', 'tofino': 'Bellingham (KBLI) or Friday Harbor (KFHR)', 'mont-tremblant': 'Plattsburgh (KPBG) or Burlington (KBTV)',
           'charlevoix': 'Burlington (KBTV) or Bangor (KBGR)', 'muskoka': 'Buffalo (KBUF) or Niagara Falls International (KIAG)',
           'niagara-on-the-lake': 'Niagara Falls International (KIAG) or Buffalo (KBUF)',
           'quebec-city': 'Plattsburgh (KPBG) or Burlington (KBTV)',
@@ -33,7 +33,7 @@ def block(slug, d):
               '<b>Flight plan:</b> file one for the border crossing and keep your transponder on with an assigned code.']
     going = ['File <b>eAPIS</b> at least 60 minutes before leaving the U.S.',
              (f'Call <b>CANPASS at 1-888-226-7277</b> 2 to 48 hours before you arrive, and land at {d["airport"]} within your stated arrival window.' if not d.get('noaoe') else
-              f'{d["airport"]} is <b>not an airport of entry</b>: call <b>CANPASS at 1-888-226-7277</b> 2 to 48 hours ahead and land first at a Canadian airport of entry, such as {FIRST_AOE.get(slug, "one listed in the Canada Flight Supplement")}, then fly on.'),
+              f'{d["airport"]} <b>isn’t listed as an airport of entry</b>: call <b>CANPASS at 1-888-226-7277</b> 2 to 48 hours ahead and land first at a Canadian airport of entry, such as {FIRST_AOE.get(slug, "one listed in the Canada Flight Supplement")}, then fly on.'),
              'After landing, follow the CBSA instructions you were given; stay with the aircraft until you are cleared.']
     home = ['File <b>eAPIS</b> again at least 60 minutes before leaving Canada.',
             f'Land first at a U.S. airport with customs, such as {ret}. Confirm CBP hours and any advance-notice call before you go.',
@@ -42,7 +42,7 @@ def block(slug, d):
             '<span class="eyebrow">Crossing the border</span><h2 style="margin:6px 0 8px">Flying to Canada</h2>'
             '<div class="wa-bx-ca" hidden><p style="margin:0">Flying from your home field in Canada? This is a domestic flight: no customs, eAPIS or CANPASS needed. The checklist below is for pilots coming from the U.S.</p></div><div class="wa-bx-us">'
             + (f'<p style="margin:0 0 10px">{d["airport"]} is a Canadian airport of entry. A trip to Canada takes a little paperwork each way; here is the checklist.</p>' if not d.get('noaoe') else
-               f'<p style="margin:0 0 10px">{d["airport"]} is not a Canadian airport of entry, so from the U.S. you clear customs first at one, such as {FIRST_AOE.get(slug, "one listed in the Canada Flight Supplement")}. Here is the checklist.</p>') +
+               f'<p style="margin:0 0 10px">{d["airport"]} isn’t listed as a Canadian airport of entry in our sources, so from the U.S. plan to clear customs first at one, such as {FIRST_AOE.get(slug, "one listed in the Canada Flight Supplement")}, unless the Canada Flight Supplement says otherwise. Here is the checklist.</p>') +
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Before you go</summary><ul style="line-height:1.6">' + li(before) + '</ul></details>'
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Flying into Canada</summary><ul style="line-height:1.6">' + li(going) + '</ul></details>'
             '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Coming home to the U.S.</summary><ul style="line-height:1.6">' + li(home) + '</ul></details>'

@@ -85,7 +85,7 @@ const HIGH=window.WINGAWAY_HIGH||[],ELEV=window.WINGAWAY_ELEV||{};
 function codeOf(x){return x.code||x.airport;}
 function along(a,b,step){const d=nm(a,b),n=Math.max(1,Math.ceil(d/step)),out=[];for(let i=0;i<=n;i++){const t=i/n;out.push({lat:a.lat+(b.lat-a.lat)*t,lon:a.lon+(b.lon-a.lon)*t,k:d*t,d});}return out;}
 function advisories(l){const out=[],a=l.a,b=l.b,seen=new Set();
-  {const ca=country(a),cb=country(b);if(ca!==cb){const t=cb==='BS'?['../../flying-to-the-bahamas/','Flying to the Bahamas']:cb==='CA'?['../../quebec-city/#border','the Flying to Canada checklist on our Canadian guides']:ca==='CA'?['../../flying-to-the-us-from-canada/','Flying to the U.S. from Canada']:['../../flying-to-the-bahamas/','Flying to the Bahamas'];
+  {const ca=country(a),cb=country(b);if(ca!==cb){const hc=home?country(home):'US',t=(ca==='BS'||cb==='BS')?['../../flying-to-the-bahamas/','Flying to the Bahamas']:hc==='CA'?['../../flying-to-the-us-from-canada/','Flying to the U.S. from Canada']:['../../quebec-city/#border','the Flying to Canada checklist on our Canadian guides'];
     out.push('<b>Crosses a border:</b> file eAPIS and a flight plan, and land first at an airport of entry with customs service. See <a href="'+t[0]+'">'+t[1]+'</a>.');}}
   for(const [pt,role] of [[a,'departure'],[b,'arrival']]){let best=null,bd=1e9;for(const c of CLASSB){const d=nm(pt,c);if(d<bd){bd=d;best=c;}}
     if(best&&bd<=30&&!seen.has(best.n)){seen.add(best.n);out.push(esc(codeOf(pt))+' is '+(bd<2?'inside':'about '+Math.round(bd)+' nm from '+best.c+', under or near')+' the '+best.n+' Class B: brief the '+role+' and the shelf altitudes.');}}

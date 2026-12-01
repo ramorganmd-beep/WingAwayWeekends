@@ -6776,5 +6776,93 @@ window.WINGAWAY_DESTINATIONS=[
   "slug": "bay-of-fundy",
   "alt": "placeholder"
  }
+},
+{
+ "name": "Canmore & Banff",
+ "state": "Alberta",
+ "airport": "CYBW",
+ "rwy": 5000,
+ "lat": 51.104,
+ "lon": -114.3693,
+ "desc": "The Canadian Rockies: Banff’s lakes, gondola and hot springs, Lake Louise, and the friendly mountain town of Canmore, from Calgary’s Springbank airport.",
+ "tags": [
+  "Outdoors",
+  "Scenic views",
+  "Spa",
+  "Hiking"
+ ],
+ "guide": "canmore-banff/",
+ "noaoe": true,
+ "stateCode": "AB",
+ "region": "Canada",
+ "photo": {
+  "slug": "canmore-banff",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Drumheller & the Badlands",
+ "state": "Alberta",
+ "airport": "CEG4",
+ "rwy": 3505,
+ "lat": 51.4964,
+ "lon": -112.749,
+ "desc": "Dinosaurs at the Royal Tyrrell Museum, hoodoos and canyons of the Badlands, and self-serve avgas any time.",
+ "tags": [
+  "Outdoors",
+  "History",
+  "Scenic views"
+ ],
+ "guide": "drumheller/",
+ "noaoe": true,
+ "stateCode": "AB",
+ "region": "Canada",
+ "photo": {
+  "slug": "drumheller",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "St. John's, Newfoundland",
+ "state": "Newfoundland and Labrador",
+ "airport": "CYYT",
+ "rwy": 8502,
+ "lat": 47.6186,
+ "lon": -52.7519,
+ "desc": "North America’s oldest city: jellybean row houses, Signal Hill, icebergs and puffins in season, George Street music and great food.",
+ "tags": [
+  "History",
+  "Dining",
+  "Scenic views",
+  "Outdoors"
+ ],
+ "guide": "st-johns/",
+ "stateCode": "NL",
+ "region": "Canada",
+ "photo": {
+  "slug": "st-johns",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Gros Morne National Park",
+ "state": "Newfoundland and Labrador",
+ "airport": "CYDF",
+ "rwy": 8005,
+ "lat": 49.2082,
+ "lon": -57.3961,
+ "desc": "A UNESCO park of fjords and mountains: the Western Brook Pond boat tour, the Tablelands and small inns in fishing villages.",
+ "tags": [
+  "Outdoors",
+  "Hiking",
+  "Scenic views"
+ ],
+ "guide": "gros-morne/",
+ "stateCode": "NL",
+ "region": "Canada",
+ "photo": {
+  "slug": "gros-morne",
+  "alt": "placeholder"
+ }
 }
 ];
