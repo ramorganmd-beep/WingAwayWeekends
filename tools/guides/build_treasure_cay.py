@@ -48,7 +48,7 @@ GUIDE = {
         'items': [
             ('Treasure Cay Beach', 'A long crescent of soft white sand and shallow, clear water, often named among the best beaches in the world.', 'https://www.bahamas.com/vendor/treasure-cay-beach', 'Bahamas.com'),
             ('New Plymouth', 'Walk the lanes of a village founded by loyalists after the American Revolution: pastel houses, churches and the harbor.', 'https://www.greenturtleferry.com/', 'Green Turtle Cay Ferry'),
-            ('Albert Lowe Museum', 'A small museum of island history in a restored 19th-century house in New Plymouth.', 'https://albertlowemuseum.com/', 'Albert Lowe Museum'),
+            ('Albert Lowe Museum', 'A small museum of island history in a restored 19th-century house in New Plymouth.', 'https://www.albertlowemuseum.org/', 'Albert Lowe Museum'),
         ],
     },
     'events': {

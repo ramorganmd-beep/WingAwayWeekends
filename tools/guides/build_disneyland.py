@@ -45,7 +45,7 @@ GUIDE = {
         'intro': 'Pick one Disney park per day; the two parks face each other across a plaza.',
         'items': [
             ('Disneyland Resort', 'Disneyland Park, the original Disney park, and Disney California Adventure, with Pixar Pier and Avengers Campus. Buy tickets and any reservations ahead.', 'https://disneyland.disney.go.com/', 'Disneyland Resort'),
-            ('Knott’s Berry Farm', 'A theme park in Buena Park, a few minutes from the airport, with rides for small children and big coasters for teens.', 'https://www.knotts.com/', 'Knott’s Berry Farm'),
+            ('Knott’s Berry Farm', 'A theme park in Buena Park, a few minutes from the airport, with rides for small children and big coasters for teens.', 'https://www.sixflags.com/knotts', 'Knott’s Berry Farm'),
             ('Discovery Cube Orange County', 'A hands-on science museum in Santa Ana, good for a slower morning or a hot afternoon.', 'https://www.discoverycube.org/orange-county/visit/', 'Discovery Cube'),
         ],
     },

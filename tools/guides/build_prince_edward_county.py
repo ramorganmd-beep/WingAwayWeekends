@@ -26,7 +26,7 @@ GUIDE = {
         'title': 'Inns on the water and in town.',
         'intro': 'Summer and fall weekends book up early.',
         'cards': [
-            ('Lakeside inn · Wellington', 'Drake Devonshire', 'A stylish inn and restaurant on the water in Wellington.', 'https://drakedevonshire.ca/'),
+            ('Lakeside inn · Wellington', 'Drake Devonshire', 'A stylish inn and restaurant on the water in Wellington.', 'https://thedrake.ca/drakedevonshire/'),
             ('Inn · Picton', 'Picton Harbour Inn', 'A well-reviewed inn by the harbour in Picton.', 'https://pictonharbourinn.com/'),
         ],
     },
@@ -43,7 +43,7 @@ GUIDE = {
         'title': 'Wineries and dunes.',
         'intro': 'Book a driver for winery days.',
         'items': [
-            ('Sandbanks Provincial Park', 'Huge freshwater dunes and long sandy beaches on Lake Ontario. Busy in summer; reserve day-use in peak season.', 'https://www.ontarioparks.com/park/sandbanks', 'Ontario Parks'),
+            ('Sandbanks Provincial Park', 'Huge freshwater dunes and long sandy beaches on Lake Ontario. Busy in summer; reserve day-use in peak season.', 'https://www.ontarioparks.ca/park/sandbanks', 'Ontario Parks'),
             ('County wineries', 'Dozens of cool-climate wineries, from Norman Hardie to Sandbanks Estate.', 'https://www.normanhardie.com/', 'Norman Hardie'),
             ('Small towns', 'Picton, Bloomfield and Wellington’s shops, galleries and cafés.', 'https://www.visitthecounty.ca/', 'Visit The County'),
         ],

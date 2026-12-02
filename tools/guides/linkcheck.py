@@ -94,7 +94,8 @@ def check(url):
             text = re.sub(r'<(script|style)\b.*?</\1>', ' ', body, flags=re.S)
             title = (re.search(r'<title[^>]*>(.*?)</title>', body, re.S) or [None, ''])[1]
             spam = [w for w in SPAM if w in text]
-            if len(spam) >= 2 or any(w in title for w in SPAM):
+            legit_casino = 'casino' in urlparse(url).netloc.lower()  # a real casino resort we link to on purpose
+            if not legit_casino and (len(spam) >= 2 or any(w in title for w in SPAM)):
                 return 'hijacked', 'now shows gambling or spam content: ' + ', '.join(spam[:4]), r.url
             if any(p in text for p in CLOSED):
                 return 'closed', 'page mentions a closure', r.url

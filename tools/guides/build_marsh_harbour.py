@@ -15,7 +15,7 @@ GUIDE = {
     'flight': {
         'title': 'An airport of entry with fuel and an FBO.',
         'intro': 'MYAM has one paved runway, 9/27, about 6,100 ft long, close to sea level. Customs and immigration are on the field, and the Bahamas lists 100LL avgas here. Customs hours are listed as 1400 to 2200Z, with other hours on request; night operations need prior permission.',
-        'fbo': ['Cherokee Aviation', 'Leonard M. Thompson International Airport, Marsh Harbour', '242-367-1900', 'https://cherokeeair.com/'],
+        'fbo': ['Cherokee Aviation', 'Leonard M. Thompson International Airport, Marsh Harbour', '242-367-1900', 'https://cherokeeaviationfsp.com/'],
         'notes': ['Call Cherokee Aviation ahead for fuel, parking and help with customs; confirm fuel availability and price before you count on it.',
                   'You need a flight plan both ways, eAPIS both ways, a life jacket for everyone aboard, passports and radio licenses. See our <a href="../flying-to-the-bahamas/">Flying to the Bahamas</a> checklist.',
                   'The route from Palm Beach crosses about 175 nm, mostly over water: plan the Gulf Stream crossing for good weather, and consider a life raft.',

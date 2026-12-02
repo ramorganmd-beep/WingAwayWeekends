@@ -44,7 +44,7 @@ GUIDE = {
         'title': 'Tides, rocks and waterfalls.',
         'intro': 'Check the tide table before you plan the day.',
         'items': [
-            ('Hopewell Rocks', 'Walk among the flowerpot rocks at low tide, then see them surrounded by water at high tide. Seasonal: open roughly late spring to early fall.', 'https://www.thehopewellrocks.ca/', 'Hopewell Rocks'),
+            ('Hopewell Rocks', 'Walk among the flowerpot rocks at low tide, then see them surrounded by water at high tide. Seasonal: open roughly late spring to early fall.', 'https://www.nbparks.ca/en/parks/33/hopewell-rocks-provincial-park', 'Hopewell Rocks'),
             ('Fundy National Park', 'Forest trails, waterfalls, coastal lookouts and the village of Alma.', 'https://parks.canada.ca/pn-np/nb/fundy', 'Parks Canada'),
         ],
     },

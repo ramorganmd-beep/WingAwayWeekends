@@ -31,7 +31,7 @@ GUIDE = {
             ('Beach resort · Pink Sands', 'Pink Sands Resort', 'Cottages in tropical gardens on Pink Sands Beach.', 'https://www.pinksandsresort.com/'),
             ('Beach hotel · Dunmore Town', 'The Dunmore', 'A small hotel on the beach with a well-known restaurant.', 'https://www.dunmorebeach.com/'),
             ('Marina resort · Harbor side', 'Valentines Resort & Marina', 'On the harbor side of Dunmore Town, with a marina, pool and Rooster Tail Bar & Grill.', 'https://www.valentinesresort.com/'),
-            ('Harbor hotel · Bay Street', 'The Landing', 'A historic harbor-front inn and restaurant on Bay Street, steps from the government dock.', 'https://harbourislandlanding.com/'),
+            ('Harbor hotel · Bay Street', 'The Landing', 'A historic harbor-front inn and restaurant on Bay Street, steps from the government dock.', 'https://thelandinghi.com/'),
         ],
     },
     'eat': {
