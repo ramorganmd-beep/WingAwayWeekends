@@ -29,7 +29,7 @@ GUIDE = {
         'cards': [
             ('Marina resort · Alice Town', 'Bimini Big Game Club Resort & Marina', 'A classic sportfishing resort and marina in Alice Town, with the Bimini Seafood Company & Conch Bar on site.', 'https://biggameclubbimini.com/'),
             ('Resort · North Bimini', 'Resorts World Bimini', 'A large resort with a beach, pools, a marina and a casino, at the north end of the island.', 'https://rwbimini.com/'),
-            ('Small hotel · Alice Town', 'Bimini Big John’s', 'A small waterfront hotel with a bar and restaurant, in the middle of Alice Town.', 'https://biminisbigjohns.com/'),
+            ('Small hotel · Alice Town', 'Bimini Big John’s', 'A small waterfront hotel with a bar and restaurant, in the middle of Alice Town. Book by phone: 242-347-3117.', 'https://www.bahamas.com/islands/bimini'),
             ('Beach resort · South Bimini', 'Bimini Cove Resort & Marina', 'On South Bimini, near the airport and the beach, if you would rather skip the water taxi.', 'https://www.biminicoveresort.com/'),
         ],
     },
@@ -37,7 +37,7 @@ GUIDE = {
         'title': 'Conch salad and fresh fish.',
         'intro': 'Hours on a small island change with the season; call ahead, especially for dinner.',
         'cards': [
-            ('Bar & restaurant · Alice Town', 'Bimini Big John’s', 'A waterfront bar and restaurant in the middle of Alice Town, good for lunch and sunset.', 'https://biminisbigjohns.com/'),
+            ('Bar & restaurant · Alice Town', 'Bimini Big John’s', 'A waterfront bar and restaurant in the middle of Alice Town, good for lunch and sunset.', 'https://www.bahamas.com/islands/bimini'),
             ('Seafood · Alice Town', 'Bimini Seafood Company & Conch Bar', 'Seafood and conch at the Big Game Club, overlooking the marina.', 'https://biggameclubbimini.com/dining'),
             ('Local favorite · Alice Town', 'Bimini Hideaway', 'A small, highly rated spot on Queen’s Highway for Bahamian plates and fresh fish. Phone 242-525-4093.', 'https://www.instagram.com/biminihideaway/'),
             ('Resort dining · North Bimini', 'Resorts World Bimini', 'Several restaurants and bars at the resort at the north end of the island, open to visitors.', 'https://rwbimini.com/dining/'),

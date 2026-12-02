@@ -35,7 +35,7 @@ GUIDE = {
         'intro': 'Reserve weekend dinners on the waterfront.',
         'cards': [
             ('Friday dinner · Waterfront', 'East Bay Grille', 'Seafood, steaks and a raw bar on the Plymouth waterfront.', 'https://www.eastbaygrille.com/'),
-            ('Saturday dinner · On the wharf', 'Tavern on the Wharf', 'A harbor-side restaurant and bar with views of the water.', 'https://www.tavernonthewharf.com/'),
+            ('Saturday dinner · On the wharf', 'Tavern on the Wharf', 'A harbor-side restaurant and bar with views of the water. Call 508-927-4961 to reserve.', 'https://seeplymouth.com/'),
             ('Breakfast or lunch · On the field', 'Plane Jane’s Place', 'A diner at the airport since 1996, open early for breakfast and lunch. Reported cash only.'),
         ],
     },

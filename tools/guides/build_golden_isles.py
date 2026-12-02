@@ -37,7 +37,7 @@ GUIDE = dict(
     events=dict(url='https://www.goldenisles.com/', button='Browse Golden Isles events',
         cards=[('Spring & fall', 'Best seasons', 'Warm days, cool evenings and fewer crowds.'),
                ('May–October', 'Sea turtle season', 'Turtles nest on the beaches; follow lighting rules.', 'https://gstc.jekyllisland.com/', 'Turtle Center'),
-               ('November', 'RSM Classic', 'A PGA Tour event at Sea Island.', 'https://www.thersmclassic.com/', 'RSM Classic')]),
+               ('November', 'RSM Classic', 'A PGA Tour event at Sea Island.', 'https://rsmclassic.com/', 'RSM Classic')]),
     itinerary=dict(intro='A sample weekend: bikes, beaches and a Gilded Age club. No bookings or availability confirmed.',
         days=[('DAY 1', 'Arrive & the village', [('Arrival', 'Land at KSSI, subject to weather and your actual flight plan.'), ('Afternoon', 'Bike to the pier and lighthouse.'), ('Evening', 'Dinner at Georgia Sea Grill.')]),
               ('DAY 2', 'Jekyll Island', [('Morning', 'Driftwood Beach at sunrise.'), ('Afternoon', 'The historic district and the Turtle Center.'), ('Evening', 'Dinner at Halyards.')]),

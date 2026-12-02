@@ -38,7 +38,7 @@ P.append('<section id="stay">' + head('02', 'Where to stay', 'Choose your stretc
          'https://www.omnihotels.com/hotels/hilton-head') +
     card('Oceanfront · Relaxed', 'Sonesta Resort Hilton Head Island',
          'A beachfront resort near Shipyard, with on-site dining and an easy, relaxed feel.',
-         'https://www.sonesta.com/sonesta-hotels-resorts/sc/hilton-head-island/sonesta-resort-hilton-head-island') +
+         'https://hiltonheadresort.sonesta.com/') +
     '</div></section>')
 
 P.append('<section id="eat">' + head('03', 'Where to eat', 'Two dinners. One by the water.',

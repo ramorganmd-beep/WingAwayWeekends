@@ -82,7 +82,7 @@ P.append('<section id="events">' + head('05', 'What’s happening', 'Sometimes t
     card('December', 'Old Tyme Christmas',
          'Harpers Ferry’s lower town celebrates the holidays with candlelit streets and seasonal events. Check dates.') +
     '</div><div class="calendar"><div><h3>Concerts, festivals & local happenings</h3><p>Check the county visitor site when choosing a weekend, and confirm dates and tickets with the organizer.</p></div>'
-    '<a class="button" href="https://www.discoverthepanhandle.com/" target="_blank" rel="noopener">Browse Jefferson County events</a></div></section>')
+    '<a class="button" href="https://www.wherealmostheavenbegins.com/" target="_blank" rel="noopener">Browse Jefferson County events</a></div></section>')
 
 P.append('<section id="itinerary">' + head('06', 'Suggested itinerary', 'Friday in. Sunday home.',
     'A sample Friday–Sunday weekend: the lower town, a mountain overlook and a countryside dinner. No bookings or availability confirmed.') +

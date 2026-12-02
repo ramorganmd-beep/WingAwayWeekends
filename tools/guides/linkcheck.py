@@ -35,7 +35,8 @@ CLOSED = ('is permanently closed', 'are permanently closed', 'has permanently cl
 # Signs a lapsed domain was taken over by gambling or other spam (e.g. an old resort site now selling "Toto 4D").
 SPAM = ('togel', 'gacor', 'slot online', 'situs slot', 'situs toto', 'toto 4d', 'judi online', 'agen slot', 'bandar', 'sbobet',
         'maxwin', 'rtp live', 'link alternatif', 'daftar sekarang', 'online casino', 'casino online', 'bocoran', 'slot88',
-        'viagra', 'cialis', 'replica watches', 'pinjaman', 'deposit pulsa')
+        'baccarat', 'sportsbook', 'casino bonus', 'free spins', 'slot gacor', 'judi', 'viagra', 'cialis', 'replica watches', 'pinjaman', 'deposit pulsa')
+GAMBLING_HOSTS = ('baccarat', 'togel', 'judi', 'slot', 'poker', 'sportsbook', 'gacor')
 A_RE = re.compile(r'<a\b[^>]*href="(https?://[^"#]+)[^"]*"[^>]*>(.*?)</a>', re.S | re.I)
 
 def base(host):
@@ -56,6 +57,22 @@ def collect():
             text = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', inner))).strip()[:80]
             links[u].append((page, text))
     return links
+
+def gambling_redirect(url):
+    """Follow redirects one hop at a time (without loading the last page) and return a gambling host if the chain ends at one."""
+    try:
+        u = url
+        for _ in range(6):
+            r = requests.get(u, timeout=10, allow_redirects=False, headers={'User-Agent': UA}, verify=CA, stream=True)
+            r.close()
+            loc = r.headers.get('location')
+            if not loc or r.status_code not in (301, 302, 303, 307, 308): return None
+            u = requests.compat.urljoin(u, loc)
+            host = urlparse(u).netloc.lower()
+            if base(host) != base(urlparse(url).netloc) and any(w in host for w in GAMBLING_HOSTS): return host
+    except Exception:
+        return None
+    return None
 
 def check(url):
     s = requests.Session(); s.headers.update({'User-Agent': UA, 'Accept': 'text/html,*/*'})
@@ -83,6 +100,9 @@ def check(url):
                 return 'closed', 'page mentions a closure', r.url
             if any(p in body for p in PARKED):
                 return 'parked', 'looks like a parked or for-sale domain', r.url
+            host = urlparse(r.url).netloc.lower()
+            if base(host) != base(urlparse(url).netloc) and any(w in host for w in GAMBLING_HOSTS):
+                return 'hijacked', 'redirects to a gambling site: ' + host, r.url
             if base(urlparse(r.url).netloc) != base(urlparse(url).netloc):
                 return 'moved', 'redirects to another website', r.url
             return 'ok', f'HTTP {code}', r.url
@@ -95,6 +115,9 @@ def check(url):
             last = ('unreachable', 'timed out', url)
         except Exception as e:
             last = ('broken', type(e).__name__, url)
+    if last and last[0] in ('unreachable', 'broken'):
+        g = gambling_redirect(url)
+        if g: return 'hijacked', 'redirects to a gambling site: ' + g, url
     return last
 
 def main():
