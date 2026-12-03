@@ -6569,7 +6569,7 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "grand-bahama/",
  "stateCode": "BS",
  "region": "Bahamas",
- "photo": {"slug": "grand-bahama", "remote": "https://images.unsplash.com/photo-1578280705875-9ed34f079e50?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDc5NDcyfA&ixlib=rb-4.1.0", "alt": "Illustrative photo: an aerial view of a long white beach and turquoise water in the Bahamas (Tropic of Cancer Beach, Exuma, not Grand Bahama)", "pos": "50% 50%"}
+ "photo": {"slug": "grand-bahama-approach", "alt": "The white and red nose and spinning propeller of a Cirrus over turquoise water and sandy cays on the approach to Grand Bahama", "pos": "60% 50%"}
 },
 {
  "name": "Staniel Cay & the Swimming Pigs",

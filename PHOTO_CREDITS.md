@@ -2321,9 +2321,8 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 
 ## Freeport & Lucaya, Grand Bahama
 
-- Photo by Pritam Pebam on Unsplash — https://unsplash.com/photos/aerial-photography-of-seashore-A6bX1G3zuMA
-- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
-- Location: Tropic of Cancer Beach, Exuma, The Bahamas (Unsplash location tag); used as an illustrative Bahamas photo, not Grand Bahama
+- Photo: WingAway Weekends (the site owner’s own photo), used with permission
+- Location: approach to Grand Bahama (per the owner); cropped, resized, metadata removed
 
 ## Staniel Cay & the Swimming Pigs
 
