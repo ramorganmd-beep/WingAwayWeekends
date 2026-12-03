@@ -169,10 +169,10 @@ GROUND = {
     'jekyll-island': {
         'fbo': 'Jekyll Island Airport · 912-635-9330; self-serve 100LL listed, confirm',
         'crew': 'Not confirmed',
-        'rental': 'Not needed; bikes on the island',
+        'rental': 'Not needed; golf carts for rent at the airport',
         'ride': 'Ask your hotel about a pickup',
         'town': 'About a mile to the Jekyll Island Club',
-        'norental': 'Yes: bikes and a hotel pickup',
+        'norental': 'Yes: golf cart from the airport, or bikes',
         'checked': 'Dec 2026',
     },
     'prince-edward-county': {
