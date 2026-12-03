@@ -32,7 +32,7 @@
 
   // Temporary: show only Cirrus models in the aircraft menus (Cirrus presentation).
   // Set to false to bring back the full list.
-  var CIRRUS_ONLY = true;
+  var CIRRUS_ONLY = false;
   if (CIRRUS_ONLY) PRESETS = PRESETS.filter(function (p) { return /^Cirrus/.test(p.label); });
 
   var GEARS = { land: 'Landplane', float: 'Floatplane', amphib: 'Amphibian' };
