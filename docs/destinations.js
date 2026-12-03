@@ -1794,7 +1794,7 @@ window.WINGAWAY_DESTINATIONS=[
  "airport": "09J", "rwy": 3715,
  "lat": 31.0745,
  "lon": -81.4278,
- "desc": "Land on the island a mile from the Gilded Age Jekyll Island Club, then bike to Driftwood Beach and the Turtle Center. No car needed.",
+ "desc": "Land on the island, rent a golf cart at the airport and drive to the beach, the Gilded Age Jekyll Island Club and the Turtle Center. No car needed.",
  "tags": [
   "Beach",
   "Stays",

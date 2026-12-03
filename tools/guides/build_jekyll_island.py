@@ -6,11 +6,11 @@ from simple_guide import build  # noqa: E402
 GUIDE = {
     'slug': 'jekyll-island', 'name': 'Jekyll Island', 'state': 'Georgia', 'number': 344, 'reviewed': 'December 2, 2026',
     'researched': 'December 2, 2026',
-    'airport': '09J', 'nm': 201, 'flight_time': '~1 hr 35 <small>min</small>', 'style': 'Bike or pickup, no car needed',
+    'airport': '09J', 'nm': 201, 'flight_time': '~1 hr 35 <small>min</small>', 'style': 'Golf cart from the airport, no car needed',
     'place': 'Jekyll Island, Georgia',
     'description': 'Land on the island itself: Jekyll Island’s own airstrip is about a mile from the Gilded Age Jekyll Island Club, with bike paths to Driftwood Beach, the Georgia Sea Turtle Center and the historic district. A weekend with no rental car.',
     'lede': 'Land on the island. Leave the car behind.',
-    'intro': 'Jekyll Island was the winter retreat of the Rockefellers, Morgans and Pulitzers, and the state of Georgia has kept most of it wild: maritime forest, salt marsh, quiet beaches and more than 20 miles of bike paths. What makes it special for pilots is its own small airport, 09J, about a mile down Riverview Drive from the Jekyll Island Club and its historic district. Land, get a ride or hop on a bike, and spend the weekend without a car. (Our Golden Isles guide covers St. Simons and Sea Island, a short flight north.)',
+    'intro': 'Jekyll Island was the winter retreat of the Rockefellers, Morgans and Pulitzers, and the state of Georgia has kept most of it wild: maritime forest, salt marsh, quiet beaches and more than 20 miles of bike paths. What makes it special for pilots is its own small airport, 09J, about a mile down Riverview Drive from the Jekyll Island Club and its historic district. Rent a golf cart right at the airport, drive it to the beach, and spend the weekend without a car. (Our Golden Isles guide covers St. Simons and Sea Island, a short flight north.)',
     'pills': ['History', 'Beach', 'Bike-friendly'],
     'flight': {
         'title': 'A small island strip a mile from the Club.',
@@ -19,8 +19,8 @@ GUIDE = {
         'notes': ['Confirm fuel and overnight parking or tie-downs before you go.',
                   'Coastal Georgia brings summer afternoon thunderstorms and occasional sea fog; fly in the morning.',
                   'Mind your takeoff performance on a warm day; the runway is about 3,700 ft.'],
-        'around_title': 'A mile to the Club.',
-        'around': 'The Jekyll Island Club is about a mile south on Riverview Drive. Ask your hotel about a pickup, or rent bikes: Jekyll Wheels at the Club and Beachside Bike Rentals in the Beach Village. More than 20 miles of paved paths reach Driftwood Beach, the Turtle Center and the beaches, so you won’t need a car.',
+        'around_title': 'A golf cart from the airport.',
+        'around': 'The airport building doubles as a golf-cart rental desk, so you can drive a cart from the ramp to the beach, the historic district and the Club, about a mile south on Riverview Drive. Pilots report short rentals (about $20 for two hours) and longer ones; call 912-635-9330 for current rates and hours, since the desk is staffed roughly 9 to 4. Bikes are another option: Jekyll Wheels at the Club and Beachside Bike Rentals in the Beach Village, on more than 20 miles of paved paths.',
     },
     'stay': {
         'title': 'Gilded Age rooms or the beach.',
@@ -61,10 +61,10 @@ GUIDE = {
         'intro': 'A sample two-night weekend with no car. No bookings or availability confirmed.',
         'days': [
             ('FRIDAY', 'Land on the island', [
-                ('Afternoon', 'Land at 09J, subject to weather and your actual flight plan, and ride or bike a mile to the Club.'),
+                ('Afternoon', 'Land at 09J, subject to weather and your actual flight plan, pick up a golf cart at the airport and drive a mile to the Club.'),
                 ('Evening', 'Sunset dinner at The Wharf.')]),
             ('SATURDAY', 'Bikes and beaches', [
-                ('Morning', 'Bike to Driftwood Beach for sunrise.'),
+                ('Morning', 'Golf cart or bike to Driftwood Beach for sunrise.'),
                 ('Midday', 'The Georgia Sea Turtle Center.'),
                 ('Afternoon', 'A tram tour of the historic district.'),
                 ('Evening', 'Dinner at Tribuzio’s Grille.')]),
@@ -75,9 +75,9 @@ GUIDE = {
     },
     'know': [
         ('Fuel', 'Self-serve 100LL is listed but not certain; call 912-635-9330. KSSI is 10 nm north.'),
-        ('No car needed', 'Bikes and a hotel pickup cover the weekend. Cars pay a daily island fee.'),
+        ('No car needed', 'Rent a golf cart at the airport (call ahead for rates and hours), or use bikes. Cars pay a daily island fee.'),
         ('Sea turtles', 'May to October, keep beach lights off at night.'),
-        ('Thanks', 'This guide was suggested by Ken, a COPA member.'),
+        ('Thanks', 'This guide, and the golf-cart tip, came from Ken, a COPA member.'),
     ],
 }
 

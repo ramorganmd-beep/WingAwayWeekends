@@ -657,7 +657,7 @@ PLANS = {
         'day': [('Arrive', 'Land at KMEM early.'), ('Midday', 'Sun Studio and lunch at Central BBQ.'), ('Afternoon', 'The National Civil Rights Museum, then back to the FBO.')],
         'extra': [('Morning', 'Graceland.'), ('Afternoon', 'Stax Museum.'), ('Evening', 'Beale Street.')]},
     'jekyll-island': {
-        'day': [('Arrive', 'Land at 09J and ride or bike a mile to the historic district.'),
+        'day': [('Arrive', 'Land at 09J and take a golf cart from the airport to the historic district.'),
                 ('Midday', 'Lunch at The Wharf on the river.'),
                 ('Afternoon', 'Driftwood Beach by bike, then fly home.')],
         'extra': [('Morning', 'Driftwood Beach at sunrise.'), ('Afternoon', 'The Georgia Sea Turtle Center and a tram tour.'), ('Evening', 'Dinner at Tribuzio’s Grille.')]},
