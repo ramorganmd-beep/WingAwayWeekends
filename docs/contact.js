@@ -16,12 +16,14 @@
 
   function parse(href) {
     var m = /^mailto:([^?]*)\??(.*)$/i.exec(href) || [];
-    var to = decodeURIComponent(m[1] || ''), subject = '';
+    var to = decodeURIComponent(m[1] || ''), subject = '', body = '';
     (m[2] || '').split('&').forEach(function (kv) {
       var p = kv.split('=');
-      if ((p[0] || '').toLowerCase() === 'subject') subject = decodeURIComponent((p[1] || '').replace(/\+/g, ' '));
+      var k = (p[0] || '').toLowerCase(), v = decodeURIComponent((p.slice(1).join('=') || '').replace(/\+/g, ' '));
+      if (k === 'subject') subject = v;
+      if (k === 'body') body = v;
     });
-    return { to: to, subject: subject };
+    return { to: to, subject: subject, body: body };
   }
 
   function close() { if (back) { back.remove(); back = null; } }
@@ -43,8 +45,8 @@
     if (!styled) { var s = document.createElement('style'); s.textContent = css; document.head.appendChild(s); styled = true; }
     close();
     var d = parse(href), enc = encodeURIComponent;
-    var gmail = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + enc(d.to) + '&su=' + enc(d.subject);
-    var outlook = 'https://outlook.live.com/mail/0/deeplink/compose?to=' + enc(d.to) + '&subject=' + enc(d.subject);
+    var gmail = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + enc(d.to) + '&su=' + enc(d.subject) + (d.body ? '&body=' + enc(d.body) : '');
+    var outlook = 'https://outlook.live.com/mail/0/deeplink/compose?to=' + enc(d.to) + '&subject=' + enc(d.subject) + (d.body ? '&body=' + enc(d.body) : '');
     back = document.createElement('div'); back.className = 'wa-mail-back';
     back.innerHTML = '<div class="wa-mail" role="dialog" aria-modal="true" aria-labelledby="wa-mail-h">' +
       '<h2 id="wa-mail-h">Email WingAway Weekends</h2><p>' + d.to + (d.subject ? '<br>Subject: ' + d.subject.replace(/</g, '&lt;') : '') + '</p>' +

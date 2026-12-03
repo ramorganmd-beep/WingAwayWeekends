@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102d40">
+<meta name="description" content="Search WingAway Weekends by airport code, town or state, see the closest guides to any airport, and suggest a destination we should add.">
+<title>Find a Guide | WingAway Weekends</title><link rel="canonical" href="https://wingawayweekends.com/search/"><link rel="icon" type="image/png" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="../style.css">
+<style>
+.sx{max-width:760px;margin:0 auto;padding:34px 20px 60px}
+.sx h1{font:400 clamp(2rem,5vw,2.8rem)/1.1 Georgia,serif;color:#102d40;margin:0 0 10px}
+.sx .lede{color:#4d5f6b;margin:0 0 22px;font-size:1.05rem}
+.sx-card{background:#fff;border:1px solid #dde3e8;border-radius:10px;padding:20px 22px;margin:0 0 26px}
+.sx label{display:block;font-weight:700;color:#102d40;margin:0 0 7px}
+.sx input,.sx textarea{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:11px 14px;border:1px solid #b9c4cc;border-radius:8px;background:#fff;color:#102d40}
+.sx textarea{min-height:96px;resize:vertical}
+.sx-note{margin:12px 0 0;color:#4d5f6b;font-size:.95rem}
+.sx-list{list-style:none;margin:8px 0 0;padding:0}
+.sx-list li{border-top:1px solid #eef1f3}
+.sx-list a{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:10px 4px;color:#102d40;text-decoration:none}
+.sx-list a:hover,.sx-list a:focus{background:#f6f4ef}
+.sx-list small{color:#5b6b76;white-space:nowrap}
+.sx-list .sx-sub{padding:14px 4px 4px;color:#856326;font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;border-top:0}
+.sx h2{font:400 1.6rem/1.2 Georgia,serif;color:#102d40;margin:0 0 6px}
+.sx-row{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.sx-field{margin:0 0 14px}
+.sx-hint{font-weight:400;color:#5b6b76;font-size:.88rem}
+.sx-send{display:inline-block;background:#102d40;color:#fff;border-radius:6px;padding:12px 20px;font-weight:700;text-decoration:none}
+.sx-send[aria-disabled=true]{opacity:.45;pointer-events:none}
+@media(max-width:560px){.sx-row{grid-template-columns:1fr;gap:0}}
+</style></head><body>
+<header><a href="../" class="brand"><span class="mark">W</span><span>WingAway<span class="brand-small">WEEKENDS</span></span></a><span class="header-right" style="display:flex;gap:14px"><a class="header-link" href="../map/">Map</a><a class="header-link" href="../wx/">Weather</a><a class="header-link" href="../trips/">Trips</a></span></header>
+<main class="sx">
+<h1>Find a guide</h1>
+<p class="lede">Type an airport code, a town or a state. If there’s no guide there yet, we’ll show the closest ones, and you can suggest it.</p>
+<section class="sx-card" aria-label="Search guides">
+<label for="q">Airport code, town or state</label>
+<input id="q" type="search" autocomplete="off" placeholder="For example 09J, Savannah or Maine" autofocus>
+<p class="sx-note" id="note" aria-live="polite"></p>
+<ul class="sx-list" id="list"></ul>
+</section>
+<section class="sx-card" id="suggest" aria-labelledby="suggest-h">
+<h2 id="suggest-h">Suggest a destination</h2>
+<p class="sx-note" style="margin:0 0 16px">Know a great fly-in weekend we don’t cover? Tell us about it. Several of our guides started as pilots’ suggestions.</p>
+<div class="sx-row"><div class="sx-field"><label for="s-place">Destination</label><input id="s-place" placeholder="Town or place"></div>
+<div class="sx-field"><label for="s-apt">Airport <span class="sx-hint">(if you know it)</span></label><input id="s-apt" placeholder="e.g. 09J"></div></div>
+<div class="sx-field"><label for="s-why">What makes it a great weekend? <span class="sx-hint">(ground transport, where to stay and eat, tips)</span></label><textarea id="s-why"></textarea></div>
+<div class="sx-field"><label for="s-name">How should we thank you? <span class="sx-hint">(optional, e.g. “Ken, a COPA member”; leave blank to stay anonymous)</span></label><input id="s-name"></div>
+<a class="sx-send" id="s-send" href="mailto:hello@wingawayweekends.com" aria-disabled="true">Send suggestion by email</a>
+<p class="sx-note">This opens an email to hello@wingawayweekends.com with your suggestion filled in. Nothing is sent until you send the email.</p>
+</section>
+</main>
+<footer><a class="brand" href="../">WingAway Weekends</a><p class="feedback"><strong>Help us improve and grow.</strong> <a href="mailto:hello@wingawayweekends.com?subject=WingAway%20feedback%3A%20Find%20a%20guide">Tell us what you think of the search</a></p></footer>
+<script src="../destinations.js?v=202612031300"></script><script src="../airports-us.js?v=202612021200"></script>
+<script>
+(function(){
+const PREVIEW=new URLSearchParams(location.search).get('preview')==='1';
+const live=(window.WINGAWAY_DESTINATIONS||window.destinations||[]).filter(d=>!d.draft||PREVIEW);
+const airports=window.WINGAWAY_AIRPORTS||[],idx=new Map();
+for(const a of airports){idx.set(a[0],a);if(a[1])idx.set(a[1],a);if(/^K[A-Z0-9]{3}$/.test(a[0])&&!idx.has(a[0].slice(1)))idx.set(a[0].slice(1),a);if(/^[A-Z0-9]{3}$/.test(a[0])&&!idx.has('K'+a[0]))idx.set('K'+a[0],a)}
+const find=c=>c?idx.get(c)||null:null;
+const rad=x=>x*Math.PI/180;
+const nm=(a,b,c,d)=>{const h=Math.sin(rad(c-a)/2)**2+Math.cos(rad(a))*Math.cos(rad(c))*Math.sin(rad(d-b)/2)**2;return 3440.065*2*Math.asin(Math.sqrt(h))};
+const norm=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const codes=d=>{const c=(d.airport||'').toUpperCase(),a=find(c),s=new Set([c]);if(a){s.add(a[0]);if(a[1])s.add(a[1])}if(/^K[A-Z0-9]{3}$/.test(c))s.add(c.slice(1));if(/^[A-Z0-9]{3}$/.test(c))s.add('K'+c);return s};
+const abbr=d=>(d.stateCode||'').toUpperCase();
+const words=s=>' '+norm(s)+' ';
+const box=document.getElementById('q'),list=document.getElementById('list'),note=document.getElementById('note');
+const href=d=>'../'+d.guide;
+function row(d,extra){const li=document.createElement('li'),a=document.createElement('a');a.href=href(d);const n=document.createElement('span');n.textContent=d.name+(d.name.includes(d.state)?'':', '+d.state);const s=document.createElement('small');s.textContent=(d.airport||'')+(extra?' · '+extra:'');a.append(n,s);li.append(a);return li}
+function sub(t){const li=document.createElement('li');li.className='sx-sub';li.textContent=t;return li}
+function near(lat,lon,skip){return live.filter(d=>!skip.includes(d)).map(d=>({d,n:nm(lat,lon,d.lat,d.lon)})).filter(x=>x.n<=75).sort((x,y)=>x.n-y.n).slice(0,6)}
+function offer(text){const p=document.getElementById('s-place');if(!p.value)p.value=text;update()}
+function run(){
+  list.replaceChildren();note.textContent='';
+  const raw=box.value.trim();
+  try{const u=new URL(location.href);raw?u.searchParams.set('q',raw):u.searchParams.delete('q');history.replaceState(null,'',u)}catch(e){}
+  if(raw.length<2)return;
+  const q=norm(raw),Q=raw.toUpperCase().replace(/\s/g,'');
+  const byCode=live.filter(d=>codes(d).has(Q));
+  const isAbbr=/^[A-Z]{2}$/.test(Q)&&live.some(d=>abbr(d)===Q);
+  const byText=live.filter(d=>!byCode.includes(d)&&(isAbbr?(abbr(d)===Q||words(d.name).includes(' '+q+' ')):(words(d.name).includes(' '+q)||norm(d.state).startsWith(q))));
+  const exact=hits0=>hits0.some(d=>words(d.name).includes(' '+q+' ')||norm(d.state)===q);
+  const hits=byCode.concat(byText);
+  hits.slice(0,12).forEach(d=>list.append(row(d)));
+  const ap=byCode.length?null:(find(Q)||(q.length>=3&&!exact(hits)?airports.find(a=>norm(a[3])===q):null));
+  if(ap){
+    const label=find(Q)?ap[0]+' ('+ap[2]+', '+ap[3]+', '+ap[4]+')':ap[3]+', '+ap[4];
+    const r=near(ap[5],ap[6],hits);
+    if(r.length){list.append(sub('Closest guides to '+label));r.forEach(x=>list.append(row(x.d,Math.round(x.n)+' nm away')))}
+    note.textContent=(hits.length?hits.length+' guide'+(hits.length===1?'':'s')+' found. ':'No guide at '+label+' yet. ')+(r.length?'':'None within 75 nm. ')+'Think it’s worth a weekend? Suggest it below.';
+    if(!hits.length)offer(find(Q)?ap[3]+', '+ap[4]:raw), document.getElementById('s-apt').value||(document.getElementById('s-apt').value=find(Q)?ap[0]:'');
+    update();return;
+  }
+  if(hits.length){note.textContent=hits.length>12?'Showing 12 of '+hits.length+'. Type more to narrow it down.':hits.length+' guide'+(hits.length===1?'':'s')+' found.';return}
+  note.textContent='No guide found for “'+raw+'”. Try an airport code, a town or a state, or suggest it below.';
+  offer(raw);
+}
+const f=id=>document.getElementById(id),send=f('s-send');
+function update(){
+  const place=f('s-place').value.trim(),apt=f('s-apt').value.trim().toUpperCase(),why=f('s-why').value.trim(),name=f('s-name').value.trim();
+  const body='Destination: '+(place||'')+'\nAirport: '+(apt||'not sure')+'\n\nWhat makes it a great weekend:\n'+(why||'')+'\n\nHow to thank me: '+(name||'anonymous, please')+'\n';
+  send.href='mailto:hello@wingawayweekends.com?subject='+encodeURIComponent('Destination suggestion: '+(place||apt||'new destination'))+'&body='+encodeURIComponent(body);
+  send.setAttribute('aria-disabled',String(!(place||apt)));
+}
+['s-place','s-apt','s-why','s-name'].forEach(id=>f(id).addEventListener('input',update));
+box.addEventListener('input',run);
+const q0=new URLSearchParams(location.search).get('q');if(q0){box.value=q0;run()}
+update();
+})();
+</script><script src="/contact.js?v=202612031500"></script></body></html>
