@@ -2321,7 +2321,7 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 
 ## Freeport & Lucaya, Grand Bahama
 
-- Photo: WingAway Weekends (the site owner’s own photo), used with permission
+- Photo by Sheyla Brill, CFI, used with permission
 - Location: approach to Grand Bahama (per the owner); cropped, resized, metadata removed
 
 ## Staniel Cay & the Swimming Pigs
