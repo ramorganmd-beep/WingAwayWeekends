@@ -435,6 +435,31 @@ GROUND['mackinac'] = {
     'checked': 'Nov 2026', 'nocars': True,
 }
 
+GROUND['ocracoke'] = {
+    'crew': 'None: there is no FBO',
+    'rental': 'No rental cars on the island; rent a golf cart or bikes in the village',
+    'town': 'About a mile to the village; arrange a golf-cart or bike pickup at the airstrip with your rental company',
+    'norental': 'Yes: golf carts, bikes and walking',
+    'checked': 'Dec 2026', 'nofbo': True,
+}
+GROUND['put-in-bay'] = {
+    'crew': 'None: there is no FBO',
+    'rental': 'No rental cars; golf carts rent at the airport (Erie Island Carts)',
+    'town': 'Drive a golf cart or take a taxi into downtown',
+    'norental': 'Yes: golf carts and bikes cover the island',
+    'checked': 'Dec 2026', 'nofbo': True,
+}
+GROUND['stowe'] = {
+    'crew': 'None listed: there is no full-service FBO',
+    'rental': 'None at the airport; ask your hotel or a rental company about delivery, or fly into Burlington (KBTV) for rental counters',
+    'ride': 'Uber lists service in Stowe, but drivers can be few; book a taxi or hotel pickup ahead',
+    'town': 'About 8 miles to Stowe village',
+    'norental': 'No: plan on a car for the village and the mountain',
+    'checked': 'Dec 2026', 'nofbo': True,
+}
+for _k in ('harris-ranch', 'block-island', 'cedar-key', 'staniel-cay', 'mackinac'):
+    GROUND[_k]['nofbo'] = True
+
 ROWS = [('crew', 'Crew car'), ('rental', 'Rental car'), ('ride', 'Rideshare'), ('town', 'Into town'),
         ('norental', 'No rental car needed?'), ('perks', 'Pilot perks')]
 MARK = re.compile(r'<!--wa-ground-->.*?<!--/wa-ground-->', re.S)
@@ -456,6 +481,8 @@ def block(g, slug=''):
             f'<dl>{rows}</dl>'
             + (f'<p>Checked {esc(g["checked"])}. No cars on the island: plan on the taxi, bikes and your own two feet. '
                if g.get('nocars') else
+               f'<p>Checked {esc(g["checked"])}. There is no FBO here: call the airport contact above before you go. '
+               if g.get('nofbo') else
                f'<p>Checked {esc(g["checked"])}. Crew cars and pilot perks change often: call the FBO before you go. '
                '<a href="../rental-cars/">How to have a rental car waiting at the FBO</a> · ')
             + report(slug) + '</p>'
