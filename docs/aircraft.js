@@ -19,6 +19,7 @@
     ['m20j', 'Mooney M20J 201', 150, 9.5, 15, 2, 64, 45, 'land'],
     ['tbm960', 'Daher TBM 960 (Jet A)', 300, 55, 20, 15, 291, 45, 'land'],
     ['pa18f', 'Piper PA-18 Super Cub on floats', 85, 9, 15, 2, 36, 45, 'float'],
+    ['c170f', 'Cessna 170B on floats', 90, 8, 15, 2, 37, 45, 'float'],
     ['c172f', 'Cessna 172 on floats', 100, 8.5, 15, 2, 53, 45, 'float'],
     ['a1cf', 'Aviat Husky A-1C on floats', 100, 9, 15, 2, 50, 45, 'float'],
     ['c185f', 'Cessna 185 on floats', 125, 14, 15, 2, 84, 45, 'float'],
