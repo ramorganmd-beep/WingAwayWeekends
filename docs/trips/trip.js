@@ -148,7 +148,8 @@ function drawMap(L){lastL=L;if(!states)return;const svg=d3.select('#m');svg.sele
 function addCand(slug){if(candFirst||!stops.length)stops=[{slug,nights:2,alts:nearAlts(slug)}];else stops.splice(target(stops.length-1)+1,0,{slug,nights:1,alts:nearAlts(slug)});candFirst=false;candRegion=false;draw();}
 // Controls
 const acSel=$('ac');const saved=A.load();
-acSel.innerHTML=(saved?'<option value="saved">My aircraft: '+esc(saved.label)+'</option>':'')+'<option value="default">Default (150 kt, no fuel check)</option>'+A.PRESETS.filter(p=>p.gear==='land').map(p=>'<option value="'+p.id+'">'+esc(p.label)+'</option>').join('');
+acSel.innerHTML=(saved?'<option value="saved">My aircraft: '+esc(saved.label)+'</option>':'')+'<option value="default">Default (150 kt, no fuel check)</option>'+A.PRESETS.filter(p=>p.gear!=='float').map(p=>'<option value="'+p.id+'">'+esc(p.label)+'</option>').join('');
+{const n=document.createElement('p');n.className='tp-acnote';n.style.cssText='margin:6px 0 0;font-size:.85rem;color:#5b6b76';n.textContent=(saved&&saved.gear==='float'?'Your saved aircraft is on floats, but this planner plans runway landings. ':'')+'Floatplanes not yet: fuel stops are at land airports.';acSel.insertAdjacentElement('afterend',n);}
 const pref=['pa28','sr22'].find(id=>A.PRESETS.some(p=>p.id===id));acSel.value=saved?'saved':(pref||'default');
 let hc='';try{hc=localStorage.getItem('wingaway-home')||''}catch(e){}$('home').value=hc||'KMYR';
 if(window.WingAwaySuggest)WingAwaySuggest($('home'),$('home-list'),AP);
