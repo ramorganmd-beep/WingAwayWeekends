@@ -7,7 +7,8 @@ standard "call the FBO" lines. Add a slug to NO_FBO when a new guide's airport h
 import sys
 from pathlib import Path
 
-NO_FBO = ['block-island', 'cedar-key', 'harris-ranch', 'mackinac', 'ocracoke', 'put-in-bay', 'staniel-cay', 'stowe']
+NO_FBO = ['block-island', 'cedar-key', 'harris-ranch', 'mackinac', 'ocracoke', 'put-in-bay', 'staniel-cay', 'stowe',
+          'hermann', 'hana', 'catalina-island', 'molokai', 'mountain-view-ar']
 
 SWAPS = [
     ('<h3>The FBO</h3>', '<h3>Airport contact</h3>'),

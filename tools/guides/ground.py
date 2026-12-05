@@ -457,6 +457,44 @@ GROUND['stowe'] = {
     'norental': 'No: plan on a car for the village and the mountain',
     'checked': 'Dec 2026', 'nofbo': True,
 }
+GROUND['hermann'] = {
+    'crew': 'None: the airport is unattended, with no FBO',
+    'rental': 'None at the airport; arrange a ride with your inn or a local service before you go',
+    'ride': 'Uber lists service in Hermann, but drivers can be few; book a ride ahead',
+    'town': 'A few minutes to downtown',
+    'norental': 'Possible: downtown is walkable; arrange rides to the outlying wineries',
+    'checked': 'Dec 2026', 'nofbo': True,
+}
+GROUND['hana'] = {
+    'crew': 'None: there is no FBO',
+    'rental': 'Not at the airport, and cars in Hana are limited; ask your hotel before you go',
+    'town': 'A few miles to Hana town; the resort can arrange a pickup',
+    'norental': 'Possible with a resort pickup; a car helps for Kipahulu and Waianapanapa',
+    'checked': 'Dec 2026', 'nofbo': True,
+}
+GROUND['catalina-island'] = {
+    'crew': 'None: there is no FBO',
+    'rental': 'No rental cars; golf carts rent in Avalon',
+    'town': 'A shuttle or tour runs about 10 miles of mountain road to Avalon; book ahead',
+    'norental': 'Yes: take the shuttle, then walk or rent a golf cart in Avalon',
+    'checked': 'Dec 2026', 'nofbo': True,
+    'nofbo_note': 'There is no FBO here: call the airport office above (open 8 a.m. to 5 p.m.) before you go.',
+}
+GROUND['molokai'] = {
+    'crew': 'None: there is no FBO',
+    'rental': 'Rental cars at the airport terminal; cars on Molokai are limited, so reserve ahead',
+    'town': 'About 15 minutes to Kaunakakai',
+    'norental': 'No: plan on a rental car',
+    'checked': 'Dec 2026', 'nofbo': True,
+}
+GROUND['mountain-view-ar'] = {
+    'crew': 'None listed: the airport is unattended',
+    'rental': 'None at the airport; ask your lodging about a ride',
+    'town': 'Close to town and the Ozark Folk Center',
+    'norental': 'Possible in town; a car helps for the caverns and the river',
+    'checked': 'Dec 2026', 'nofbo': True,
+    'nofbo_note': 'No staffed FBO is listed: call the city airport contact above before you go.',
+}
 for _k in ('harris-ranch', 'block-island', 'cedar-key', 'staniel-cay', 'mackinac'):
     GROUND[_k]['nofbo'] = True
 
@@ -481,7 +519,7 @@ def block(g, slug=''):
             f'<dl>{rows}</dl>'
             + (f'<p>Checked {esc(g["checked"])}. No cars on the island: plan on the taxi, bikes and your own two feet. '
                if g.get('nocars') else
-               f'<p>Checked {esc(g["checked"])}. There is no FBO here: call the airport contact above before you go. '
+               f'<p>Checked {esc(g["checked"])}. {esc(g.get("nofbo_note", "There is no FBO here: call the airport contact above before you go."))} '
                if g.get('nofbo') else
                f'<p>Checked {esc(g["checked"])}. Crew cars and pilot perks change often: call the FBO before you go. '
                '<a href="../rental-cars/">How to have a rental car waiting at the FBO</a> · ')
