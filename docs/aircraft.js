@@ -84,6 +84,8 @@
   // Landing gear is kept separately so it also works with the default estimate.
   function loadGear() {
     if (CIRRUS_ONLY) return 'land';
+    // A link such as /?gear=float opens the site set to that landing gear (and remembers it).
+    try { var q = new URLSearchParams(location.search).get('gear'); if (q === 'amphibian') q = 'amphib'; if (GEARS[q]) return saveGear(q); } catch (e) {}
     try { var g = localStorage.getItem(GEAR_KEY); return GEARS[g] ? g : 'land'; } catch (e) { return 'land'; }
   }
 
