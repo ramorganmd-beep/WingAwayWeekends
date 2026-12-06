@@ -509,6 +509,77 @@ STYLE = ('<style>.wa-ground{margin:16px 0 12px;padding:14px 18px;background:#fff
          '.wa-ground dd{margin-bottom:6px}}</style>')
 
 
+# Seaplane batch (Dec 6, 2026): hand-checked from FAA data, the airports and the listings named in each guide.
+GROUND.update({
+    'winter-haven': {
+        'fbo': 'City of Winter Haven FBO · 863-845-0748; 7 a.m.–7 p.m., self-serve fuel 24 hours',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Ask the FBO about delivery from a local rental office',
+        'ride': 'Rideshare works for a LEGOLAND weekend',
+        'town': 'About 15 minutes to LEGOLAND',
+        'norental': 'Likely: stay at the park and use rideshare',
+        'checked': 'Dec 2026',
+    },
+    'daytona-beach': {
+        'fbo': 'Sheltair Daytona Beach · 386-255-0471',
+        'crew': 'Listed by directories; ask the FBO',
+        'rental': 'Airline-airport rental counters; ask the FBO about delivery',
+        'ride': 'Rideshare is widely available',
+        'town': 'About 5 miles to the beach hotels',
+        'norental': 'Possible with rideshare; a car helps for Ponce Inlet and the beach',
+        'checked': 'Dec 2026',
+    },
+    'west-yellowstone': {
+        'fbo': 'Yellowstone Airport FBO · 406-646-7359; open about May to October',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Avis and Budget have seasonal counters at the airport; reserve early',
+        'town': 'A few minutes to West Yellowstone; Old Faithful is about 30 miles',
+        'norental': 'No: plan on a car for the park',
+        'checked': 'Dec 2026',
+    },
+    'voyageurs': {
+        'fbo': 'Einarson Flying Service · 218-283-4461; customs on the field',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Arrange ahead; ask the FBO',
+        'town': 'Minutes to International Falls; about 12 miles to the Rainy Lake Visitor Center',
+        'norental': 'No: plan on a car to reach the lake, then boats',
+        'checked': 'Dec 2026',
+    },
+    'katahdin': {
+        'fbo': 'Millinocket Municipal (town) · 207-723-6649; fuel 24 hours by credit card',
+        'crew': 'Not confirmed; ask the airport',
+        'rental': 'None listed at the airport; arrange a car or a lodge pickup ahead',
+        'town': 'About a mile to downtown Millinocket; Baxter’s south gate is about 18 miles',
+        'norental': 'No: plan on a car or a lodge pickup',
+        'checked': 'Dec 2026',
+    },
+    'sault-ste-marie': {
+        'fbo': 'Sanderson Field FBO · 906-635-0252; self-serve fuel 24 hours',
+        'crew': 'Listed by directories; ask the FBO',
+        'rental': 'Ask the FBO to arrange one',
+        'town': 'A few minutes to downtown and the locks',
+        'norental': 'Possible with a crew car; the locks and downtown are close together',
+        'checked': 'Dec 2026',
+    },
+    'port-angeles': {
+        'fbo': 'Citizen Air (formerly Rite Bros. Aviation) · 360-452-6226',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Ask the FBO about a rental in town',
+        'town': 'About 3 miles to downtown and the harbor',
+        'norental': 'No: plan on a car for the national park',
+        'checked': 'Dec 2026',
+    },
+    'florence-oregon': {
+        'fbo': 'Florence Municipal (city) · 541-997-3437; self-serve fuel',
+        'crew': 'A volunteer-run courtesy car is reported; call ahead',
+        'rental': 'None listed at the airport',
+        'town': 'About a mile to Old Town: an easy walk',
+        'norental': 'Possible: walk to Old Town; a car helps for the dunes and Sea Lion Caves',
+        'checked': 'Dec 2026',
+    },
+})
+
+
 def esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 
@@ -616,3 +687,4 @@ def main(paths):
 
 if __name__ == '__main__':
     main(sys.argv[1:])
+

@@ -6984,5 +6984,190 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "ON",
  "region": "Canada",
  "photo": {"slug": "prince-edward-county", "remote": "https://images.unsplash.com/photo-1666195598104-7d32f82e6767?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTcyfA&ixlib=rb-4.1.0", "alt": "A purple and grey dusk sky over the rippled water of Lake Ontario in Prince Edward County", "pos": "50% 50%"}
+},
+{
+ "name": "Winter Haven & LEGOLAND",
+ "state": "Florida",
+ "airport": "KGIF",
+ "rwy": 5005,
+ "lat": 28.0629,
+ "lon": -81.7533,
+ "desc": "LEGOLAND Florida and Peppa Pig Theme Park, a chain of lakes, and Jack Brown’s Seaplane Base right beside the runway: take a seaplane ride while the kids ride the coasters.",
+ "tags": [
+  "Lake",
+  "Stays",
+  "Outdoors",
+  "No rental car"
+ ],
+ "guide": "winter-haven/",
+ "stateCode": "FL",
+ "region": "Florida",
+ "family": true,
+ "kids": true,
+ "kidsWhy": "LEGOLAND Florida and Peppa Pig Theme Park, with themed hotels a short walk from the gates.",
+ "kidsAges": "2 to 12",
+ "photo": {
+  "slug": "winter-haven",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Daytona Beach",
+ "state": "Florida",
+ "airport": "KDAB",
+ "rwy": 10500,
+ "lat": 29.1799,
+ "lon": -81.058,
+ "desc": "The World’s Most Famous Beach: drive on the sand, tour the Speedway next to the airport, climb Florida’s tallest lighthouse and eat seafood on the river.",
+ "tags": [
+  "Beach",
+  "Dining",
+  "History",
+  "Stays"
+ ],
+ "guide": "daytona-beach/",
+ "stateCode": "FL",
+ "region": "Florida",
+ "family": true,
+ "photo": {
+  "slug": "daytona-beach",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "West Yellowstone",
+ "state": "Montana",
+ "airport": "KWYS",
+ "rwy": 8400,
+ "lat": 44.6884,
+ "lon": -111.1176,
+ "desc": "Land at Yellowstone’s west entrance (summer only): Old Faithful, Grand Prismatic Spring, bison and elk, and Hebgen Lake’s seaplane base.",
+ "tags": [
+  "Outdoors",
+  "Hiking",
+  "Scenic views",
+  "Lake"
+ ],
+ "guide": "west-yellowstone/",
+ "stateCode": "MT",
+ "region": "Mountain West",
+ "family": true,
+ "photo": {
+  "slug": "west-yellowstone",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Voyageurs National Park",
+ "state": "Minnesota",
+ "airport": "KINL",
+ "rwy": 7400,
+ "lat": 48.5656,
+ "lon": -93.4022,
+ "desc": "A national park of lakes and islands on the Canadian border: lake lodges, houseboats, the boat-only Kettle Falls Hotel and a Rainy River seaplane base with customs.",
+ "tags": [
+  "Lake",
+  "Outdoors",
+  "Scenic views",
+  "History"
+ ],
+ "guide": "voyageurs/",
+ "stateCode": "MN",
+ "region": "Heartland",
+ "family": true,
+ "photo": {
+  "slug": "voyageurs",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Millinocket & Katahdin",
+ "state": "Maine",
+ "airport": "KMLT",
+ "rwy": 4713,
+ "lat": 45.6478,
+ "lon": -68.6856,
+ "desc": "Maine’s North Woods: Mount Katahdin and Baxter State Park, whitewater rafting, moose, lakeside cabins and Katahdin Air’s floatplane base.",
+ "tags": [
+  "Outdoors",
+  "Hiking",
+  "Lake",
+  "Scenic views"
+ ],
+ "guide": "katahdin/",
+ "stateCode": "ME",
+ "region": "Northeast",
+ "family": true,
+ "photo": {
+  "slug": "katahdin",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Sault Ste. Marie & the Soo Locks",
+ "state": "Michigan",
+ "airport": "KANJ",
+ "rwy": 5234,
+ "lat": 46.4792,
+ "lon": -84.3684,
+ "desc": "Watch 1,000-foot freighters rise through the Soo Locks, ride a boat through them, tour a museum freighter and take the Agawa Canyon train in Canada.",
+ "tags": [
+  "History",
+  "Scenic views",
+  "Outdoors"
+ ],
+ "guide": "sault-ste-marie/",
+ "stateCode": "MI",
+ "region": "Midwest",
+ "family": true,
+ "photo": {
+  "slug": "sault-ste-marie",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Port Angeles & Olympic National Park",
+ "state": "Washington",
+ "airport": "KCLM",
+ "rwy": 6347,
+ "lat": 48.1202,
+ "lon": -123.4997,
+ "desc": "A harbor town at the foot of the Olympics: Hurricane Ridge, Lake Crescent, the ferry to Victoria, and a harbor seaplane base downtown.",
+ "tags": [
+  "Outdoors",
+  "Hiking",
+  "Scenic views",
+  "Lake"
+ ],
+ "guide": "port-angeles/",
+ "stateCode": "WA",
+ "region": "Pacific Northwest",
+ "family": true,
+ "photo": {
+  "slug": "port-angeles",
+  "alt": "placeholder"
+ }
+},
+{
+ "name": "Florence & the Oregon Dunes",
+ "state": "Oregon",
+ "airport": "6S2",
+ "rwy": 3000,
+ "lat": 43.9828,
+ "lon": -124.1114,
+ "desc": "Walk from the airport to Old Town on the Siuslaw River, ride the Oregon Dunes, visit Sea Lion Caves and Heceta Head, and land on two public seaplane lakes.",
+ "tags": [
+  "Beach",
+  "Outdoors",
+  "Scenic views"
+ ],
+ "guide": "florence-oregon/",
+ "stateCode": "OR",
+ "region": "Pacific Northwest",
+ "family": true,
+ "photo": {
+  "slug": "florence-oregon",
+  "alt": "placeholder"
+ }
 }
 ];

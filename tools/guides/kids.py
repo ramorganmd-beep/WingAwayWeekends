@@ -107,6 +107,13 @@ KIDS = {
              'The SEA LIFE Aquarium at the park.',
              'Carlsbad State Beach, and the Flower Fields in spring.'],
         airport='KCRQ is towered with a 4,897 ft runway and a landing fee. A morning marine layer is common in late spring and early summer.'),
+    'winter-haven': dict(
+        ages='2 to 12',
+        why='LEGOLAND Florida and Peppa Pig Theme Park, with themed hotels a short walk from the gates.',
+        top=['LEGOLAND Florida: rides, Miniland USA and a water park in summer.',
+             'Peppa Pig Theme Park next door for toddlers and preschoolers.',
+             'Watching the seaplanes take off and land on Lake Jessie at Jack Brown’s.'],
+        airport='KGIF is non-towered with 5,005 and 4,001 ft runways; the city FBO lists 7 a.m. to 7 p.m. hours and 24-hour self-serve fuel. Plan around summer afternoon storms.'),
     'orlando': dict(
         ages='4 to 12',
         why='Walt Disney World is the classic family trip, and Kissimmee Gateway puts you closer to the parks than the airline airports.',

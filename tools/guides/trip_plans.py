@@ -656,6 +656,30 @@ PLANS = {
     'memphis': {
         'day': [('Arrive', 'Land at KMEM early.'), ('Midday', 'Sun Studio and lunch at Central BBQ.'), ('Afternoon', 'The National Civil Rights Museum, then back to the FBO.')],
         'extra': [('Morning', 'Graceland.'), ('Afternoon', 'Stax Museum.'), ('Evening', 'Beale Street.')]},
+    'winter-haven': {
+        'day': [('Arrive', 'Land at KGIF early.'), ('Midday', 'A seaplane ride at Jack Brown’s, beside the runway.'), ('Afternoon', 'Lunch on Central Avenue, then fly home before the storms.')],
+        'extra': [('Morning', 'Bok Tower Gardens in Lake Wales.'), ('Afternoon', 'Peppa Pig Theme Park with little ones, or the pool.'), ('Evening', 'Dinner on Lake Shipp at Harborside.')]},
+    'daytona-beach': {
+        'day': [('Arrive', 'Land at KDAB mid-morning.'), ('Midday', 'Lunch at Racing’s North Turn on the beach.'), ('Afternoon', 'Climb the Ponce Inlet Lighthouse, then back to the FBO.')],
+        'extra': [('Morning', 'A Speedway tour next to the airport.'), ('Afternoon', 'The Museum of Arts & Sciences or the beach.'), ('Evening', 'Dinner at Down the Hatch.')]},
+    'west-yellowstone': {
+        'day': [('Arrive', 'Land at KWYS early, in season.'), ('Midday', 'The Grizzly & Wolf Discovery Center and lunch in town.'), ('Afternoon', 'Leave before the afternoon heat and storms.')],
+        'extra': [('Morning', 'Norris Geyser Basin or the Lower Falls of the Yellowstone.'), ('Afternoon', 'Fishing or a float on the Madison River.'), ('Evening', 'Dinner at Café Madriz.')]},
+    'voyageurs': {
+        'day': [('Arrive', 'Land at KINL or 09I.'), ('Midday', 'Lunch at a Rainy Lake lodge.'), ('Afternoon', 'The Rainy Lake Visitor Center, then fly home.')],
+        'extra': [('Morning', 'A guided fishing trip on Rainy Lake.'), ('Afternoon', 'Rent a boat and explore the islands.'), ('Evening', 'Dinner over the water at Island View Lodge.')]},
+    'katahdin': {
+        'day': [('Arrive', 'Land at KMLT or 70B.'), ('Midday', 'A flightseeing trip over Katahdin with Katahdin Air.'), ('Afternoon', 'Lunch in town, then fly home.')],
+        'extra': [('Morning', 'Katahdin Woods and Waters’ scenic loop road.'), ('Afternoon', 'Paddle Millinocket Lake.'), ('Evening', 'Dinner at River Drivers.')]},
+    'sault-ste-marie': {
+        'day': [('Arrive', 'Land at KANJ mid-morning.'), ('Midday', 'Soo Locks Boat Tours and lunch at Lockview.'), ('Afternoon', 'The Valley Camp, then fly home.')],
+        'extra': [('Morning', 'A drive to Tahquamenon Falls.'), ('Afternoon', 'Whitefish Point and the Great Lakes Shipwreck Museum.'), ('Evening', 'Dinner at Karl’s Cuisine.')]},
+    'port-angeles': {
+        'day': [('Arrive', 'Land at KCLM in the morning.'), ('Midday', 'Hurricane Ridge.'), ('Afternoon', 'Lunch downtown, then fly home.')],
+        'extra': [('Morning', 'The Hoh Rain Forest, a long drive west.'), ('Afternoon', 'Rialto Beach near La Push.'), ('Evening', 'Dinner at Next Door Gastropub.')]},
+    'florence-oregon': {
+        'day': [('Arrive', 'Land at 6S2 and walk to Old Town.'), ('Midday', 'Chowder at Mo’s on the river.'), ('Afternoon', 'A dune buggy ride, then fly home.')],
+        'extra': [('Morning', 'Cape Perpetua and Thor’s Well, north of Yachats.'), ('Afternoon', 'Hike into the dunes at the Oregon Dunes Overlook.'), ('Evening', 'Dinner at the Waterfront Depot.')]},
     'jekyll-island': {
         'day': [('Arrive', 'Land at 09J and take a golf cart from the airport to the historic district.'),
                 ('Midday', 'Lunch at The Wharf on the river.'),
