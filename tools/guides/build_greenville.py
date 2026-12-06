@@ -85,6 +85,21 @@ P.append('<section id="wine">' + head('05', 'Drinks', 'A glass, and no hurry.',
          'A drink by the fire or overlooking Falls Park, if you are staying there or passing through.') +
     card('Craft beer', 'Downtown breweries',
          'Greenville has a lively brewery scene in and around downtown. Ask locally which taprooms are closest to your hotel.') +
+    '</div><h3 style="margin:34px 0 6px">Wine country, a short drive away</h3>'
+    '<p class="note" style="margin:0 0 16px">Four wineries within about an hour of downtown. You’ll need a car, and a driver who isn’t flying. Check hours before you go; most open around noon.</p>'
+    '<div class="grid four">' +
+    card('Tryon, NC · About 50 minutes', 'Mountain Brook Vineyards',
+         'A family-owned 75-acre estate in the Tryon foothills, just over the North Carolina line, with tastings, live music and food trucks. 731 Phillips Dairy Road, 828-722-1037.',
+         'https://www.mountainbrookvineyards.com/') +
+    card('Scenic Highway 11 · About 35 minutes', 'Eagle Mountain Vineyards & Winery',
+         'Blue Ridge views, a bistro and a sculpture park near Travelers Rest. Open daily from noon; no reservation needed for tastings.',
+         'https://eaglemountainwinery.com/') +
+    card('Near Table Rock · About 45 minutes', 'Victoria Valley Vineyards',
+         'A French-style château making European-style wines, with lunch until 3 p.m. Closed Monday and Tuesday. Dog-friendly.',
+         'https://victoriavalleyvineyards.com/') +
+    card('Pelzer · About 30 minutes', 'City Scape Winery',
+         'The closest of the four, south of the city, with vineyard views, tours and weekly events.',
+         'https://cityscapewinery.com/') +
     '</div></section>')
 
 P.append('<section id="events">' + head('06', 'Sports & what’s happening', 'Sometimes the event is the reason to fly.',

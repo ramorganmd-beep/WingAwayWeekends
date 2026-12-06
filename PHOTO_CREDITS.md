@@ -2455,3 +2455,51 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Kelly Trim on Unsplash — https://unsplash.com/photos/leafless-tree-by-the-sea-RHF8GG-KdsE
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: N Loop Trail, Jekyll Island, GA (Unsplash location tag)
+
+## Daytona Beach
+
+- Photo by Will Forrester on Unsplash — https://unsplash.com/photos/a-beach-with-chairs-and-umbrellas-E0xOB6q4U_I
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Silver Beach Avenue, Daytona Beach, FL (Unsplash location tag)
+
+## West Yellowstone
+
+- Photo by Nicolasintravel on Unsplash — https://unsplash.com/photos/geyser-within-mountain-range-during-daytime-oN3U95O4cag
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Yellowstone National Park (Unsplash location tag)
+
+## Voyageurs National Park
+
+- Photo by Tim Umphreys on Unsplash — https://unsplash.com/photos/man-in-blue-jacket-and-black-backpack-riding-on-white-kayak-on-river-during-daytime-_lKrmUIFqbg
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Voyageurs National Park, Kabetogama, MN (Unsplash location tag)
+
+## Millinocket & Katahdin
+
+- Photo by Clay Banks on Unsplash — https://unsplash.com/photos/a-lake-in-the-middle-of-a-mountain-range-39WiDS8u0g4
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Mount Katahdin, ME (Unsplash location tag)
+
+## Port Angeles & Olympic National Park
+
+- Photo by Ryan Stone on Unsplash — https://unsplash.com/photos/trees-beside-body-of-water-distant-from-mountain-jV2cNlH4e6A
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Lake Crescent, WA (Unsplash location tag)
+
+## Florence & the Oregon Dunes
+
+- Photo by Brooks Rice on Unsplash — https://unsplash.com/photos/green-trees-on-mountain-near-sea-during-daytime-5ZpZaWimZ44
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Florence, OR (Unsplash location tag)
+
+## Sault Ste. Marie & the Soo Locks
+
+- Photo by Chuck G on Unsplash — https://unsplash.com/photos/a-large-ship-in-the-water-rJ8ltvdLCos
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Sault Ste. Marie, MI (Unsplash location tag)
+
+## Winter Haven & LEGOLAND
+
+- Photo by Kevin Cartagena on Unsplash — https://unsplash.com/photos/brown-and-gray-concrete-building-TpvGGDVDNpE
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Bok Tower Gardens, Lake Wales, FL (Unsplash location tag)

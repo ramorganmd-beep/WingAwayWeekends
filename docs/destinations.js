@@ -7006,10 +7006,7 @@ window.WINGAWAY_DESTINATIONS=[
  "kids": true,
  "kidsWhy": "LEGOLAND Florida and Peppa Pig Theme Park, with themed hotels a short walk from the gates.",
  "kidsAges": "2 to 12",
- "photo": {
-  "slug": "winter-haven",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "winter-haven", "remote": "https://images.unsplash.com/photo-1602658384457-062e1c93512f?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NTY2NzIyfA&ixlib=rb-4.1.0", "alt": "The ornate brass door of Bok Tower, set in pink and gray marble, at Bok Tower Gardens", "pos": "50% 50%"}
 },
 {
  "name": "Daytona Beach",
@@ -7029,10 +7026,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "FL",
  "region": "Florida",
  "family": true,
- "photo": {
-  "slug": "daytona-beach",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "daytona-beach", "remote": "https://images.unsplash.com/photo-1658157799932-eef5dee4118c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NTY2NzEyfA&ixlib=rb-4.1.0", "alt": "Wide, hard-packed sand and beach chairs along the shore at Daytona Beach", "pos": "50% 50%"}
 },
 {
  "name": "West Yellowstone",
@@ -7052,10 +7046,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MT",
  "region": "Mountain West",
  "family": true,
- "photo": {
-  "slug": "west-yellowstone",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "west-yellowstone", "remote": "https://images.unsplash.com/photo-1529439322271-42931c09bce1?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NTYyMDAzfA&ixlib=rb-4.1.0", "alt": "Orange and turquoise bands of a steaming hot spring in Yellowstone National Park beneath a forested ridge", "pos": "50% 50%"}
 },
 {
  "name": "Voyageurs National Park",
@@ -7075,10 +7066,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MN",
  "region": "Heartland",
  "family": true,
- "photo": {
-  "slug": "voyageurs",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "voyageurs", "remote": "https://images.unsplash.com/photo-1600899530940-5ebd4b1f86e3?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NTY2NzEzfA&ixlib=rb-4.1.0", "alt": "A paddler in a canoe on still, forest-lined water in Voyageurs National Park", "pos": "50% 50%"}
 },
 {
  "name": "Millinocket & Katahdin",
@@ -7098,10 +7086,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "ME",
  "region": "Northeast",
  "family": true,
- "photo": {
-  "slug": "katahdin",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "katahdin", "remote": "https://images.unsplash.com/photo-1634320717087-b6899a0ec1c2?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NTYxNDkzfA&ixlib=rb-4.1.0", "alt": "A small lake among ridges seen from high on Mount Katahdin", "pos": "50% 50%"}
 },
 {
  "name": "Sault Ste. Marie & the Soo Locks",
@@ -7120,10 +7105,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MI",
  "region": "Midwest",
  "family": true,
- "photo": {
-  "slug": "sault-ste-marie",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "sault-ste-marie", "remote": "https://images.unsplash.com/photo-1657733566938-6043c1abcc8e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NTY2NzIzfA&ixlib=rb-4.1.0", "alt": "A long black Great Lakes freighter moving along the St. Marys River at Sault Ste. Marie", "pos": "50% 50%"}
 },
 {
  "name": "Port Angeles & Olympic National Park",
@@ -7143,10 +7125,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "WA",
  "region": "Pacific Northwest",
  "family": true,
- "photo": {
-  "slug": "port-angeles",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "port-angeles", "remote": "https://images.unsplash.com/photo-1533168461629-51f6f8061c68?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NTYyMDA2fA&ixlib=rb-4.1.0", "alt": "Lake Crescent beneath layered blue mountains in Olympic National Park", "pos": "50% 50%"}
 },
 {
  "name": "Florence & the Oregon Dunes",
@@ -7165,9 +7144,6 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "OR",
  "region": "Pacific Northwest",
  "family": true,
- "photo": {
-  "slug": "florence-oregon",
-  "alt": "placeholder"
- }
+ "photo": {"slug": "florence-oregon", "remote": "https://images.unsplash.com/photo-1630298856456-86a99c243cca?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NTYyMDA3fA&ixlib=rb-4.1.0", "alt": "Forested headlands and surf along the Oregon coast near Florence", "pos": "50% 50%"}
 }
 ];

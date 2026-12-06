@@ -83,7 +83,7 @@ page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <p class="estimate" style="margin-top:22px">Flight times are illustrative: straight-line distance at 150 KTAS plus 15 minutes. Airport notes are for planning; check the chart supplement, NOTAMs and your own minimums.</p>
 </main>
 <footer><a class="brand" href="../">WingAway Weekends</a><p class="feedback"><strong>Help us improve and grow.</strong> <a href="mailto:hello@wingawayweekends.com?subject=WingAway%20feedback%3A%20Family%20fly-ins">Suggest a family destination</a></p></footer>
-<script src="../airports-us.js?v=202611121500"></script>
+<script src="../airports-us.js?v=202612061500"></script>
 <script>(function(){{var A=window.WINGAWAY_AIRPORTS||[],I={{}};A.forEach(function(a){{I[a[0]]=a;if(a[1])I[a[1]]=a;if(/^K[A-Z0-9]{{3}}$/.test(a[0])&&!I[a[0].slice(1)])I[a[0].slice(1)]=a}});
 var inp=document.getElementById('fm-home'),note=document.getElementById('fm-note');
 function nm(a,b,c,d){{var r=Math.PI/180,x=Math.sin((c-a)*r/2),y=Math.sin((d-b)*r/2);return 3440.065*2*Math.asin(Math.sqrt(x*x+Math.cos(a*r)*Math.cos(c*r)*y*y))}}
