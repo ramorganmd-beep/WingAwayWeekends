@@ -680,6 +680,12 @@ PLANS = {
     'florence-oregon': {
         'day': [('Arrive', 'Land at 6S2 and walk to Old Town.'), ('Midday', 'Chowder at Mo’s on the river.'), ('Afternoon', 'A dune buggy ride, then fly home.')],
         'extra': [('Morning', 'Cape Perpetua and Thor’s Well, north of Yachats.'), ('Afternoon', 'Hike into the dunes at the Oregon Dunes Overlook.'), ('Evening', 'Dinner at the Waterfront Depot.')]},
+    'vancouver': {
+        'day': [('Arrive', 'Land at CZBB, or at Coal Harbour on floats, and clear customs.'), ('Midday', 'Lunch at the Granville Island Public Market.'), ('Afternoon', 'The Stanley Park seawall, then fly home.')],
+        'extra': [('Morning', 'The Capilano Suspension Bridge.'), ('Afternoon', 'The gondola up Grouse Mountain.'), ('Evening', 'Dinner at Miku on the waterfront.')]},
+    'kenora': {
+        'day': [('Arrive', 'Land at CYQK or the harbour, in customs season.'), ('Midday', 'Lunch on the harbourfront.'), ('Afternoon', 'A daytime MS Kenora cruise, then fly home.')],
+        'extra': [('Morning', 'A guided fishing trip on Lake of the Woods.'), ('Afternoon', 'Rushing River Provincial Park.'), ('Evening', 'The MS Kenora sunset dinner cruise.')]},
     'jekyll-island': {
         'day': [('Arrive', 'Land at 09J and take a golf cart from the airport to the historic district.'),
                 ('Midday', 'Lunch at The Wharf on the river.'),

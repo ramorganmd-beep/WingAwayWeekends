@@ -2503,3 +2503,15 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Kevin Cartagena on Unsplash — https://unsplash.com/photos/brown-and-gray-concrete-building-TpvGGDVDNpE
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Bok Tower Gardens, Lake Wales, FL (Unsplash location tag)
+
+## Vancouver
+
+- Photo by Soubhik Chakrabarti on Unsplash — https://unsplash.com/photos/red-and-white-boat-on-sea-during-daytime-ogwpMcv8-0Y
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Vancouver, BC, Canada (Unsplash location tag)
+
+## Kenora & Lake of the Woods
+
+- Photo by Ivan Shimko on Unsplash — https://unsplash.com/photos/calm-lake-bordered-by-dense-forest-vGQvjhvYiEU
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Kenora, ON, Canada (Unsplash location tag)

@@ -220,6 +220,23 @@ GROUND = {
         'norental': 'No: plan on a car for the coast and the park',
         'checked': 'Dec 2026',
     },
+    'vancouver': {
+        'fbo': 'Boundary Bay Air Services · 866-946-2922; airport operator Alpha Aviation 604-946-5361 (PPR)',
+        'crew': 'Not confirmed',
+        'rental': 'Car rental listed at the terminal',
+        'ride': 'Taxis at the terminal',
+        'town': 'About 40 minutes north to downtown; floats can land in Coal Harbour downtown',
+        'norental': 'Yes downtown: walk, SkyTrain and SeaBus; a car helps for the North Shore',
+        'checked': 'Dec 2026',
+    },
+    'kenora': {
+        'fbo': 'Kenora Airport Shell · 807-548-9907; airport 807-548-5377',
+        'crew': 'Not confirmed',
+        'rental': 'Enterprise, off-airport with pickup',
+        'town': 'About 10 minutes to town and the harbourfront',
+        'norental': 'Possible with taxis if you stay downtown; the harbour is walkable',
+        'checked': 'Dec 2026',
+    },
     'tofino': {
         'fbo': 'Tofino–Long Beach Airport · 250-725-3751; fuel listed (confirm)',
         'crew': 'Not confirmed',

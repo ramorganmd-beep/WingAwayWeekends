@@ -11152,5 +11152,39 @@
   "date_taken": null,
   "files": [],
   "location": "Bok Tower Gardens, Lake Wales, FL (Unsplash location tag)"
+ },
+ {
+  "destination": "Vancouver",
+  "title": "Floatplanes in Coal Harbour, Vancouver",
+  "photographer": "Soubhik Chakrabarti",
+  "source_page_url": "https://unsplash.com/photos/red-and-white-boat-on-sea-during-daytime-ogwpMcv8-0Y",
+  "original_image_url": "https://images.unsplash.com/photo-1592143174674-f090149a9597?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NzU2NDQ2fA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-08",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "Floatplanes tied up at the Coal Harbour docks in Vancouver, with the North Shore mountains behind",
+  "date_taken": null,
+  "files": [],
+  "location": "Vancouver, BC, Canada (Unsplash location tag)"
+ },
+ {
+  "destination": "Kenora & Lake of the Woods",
+  "title": "A quiet bay near Kenora",
+  "photographer": "Ivan Shimko",
+  "source_page_url": "https://unsplash.com/photos/calm-lake-bordered-by-dense-forest-vGQvjhvYiEU",
+  "original_image_url": "https://images.unsplash.com/photo-1788298401943-31c9baa34d5b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NzU2NDY0fA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-08",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "A calm bay ringed by pine forest near Kenora, Ontario",
+  "date_taken": null,
+  "files": [],
+  "location": "Kenora, ON, Canada (Unsplash location tag)"
  }
 ]

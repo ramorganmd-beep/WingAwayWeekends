@@ -14,7 +14,7 @@ RETURN = {'waskesiu': 'Minot (KMOT)', 'moose-jaw': 'Minot (KMOT)', 'churchill': 
           'charlevoix': 'Burlington (KBTV) or Bangor (KBGR)', 'muskoka': 'Buffalo (KBUF) or Niagara Falls International (KIAG)',
           'niagara-on-the-lake': 'Niagara Falls International (KIAG) or Buffalo (KBUF)',
           'quebec-city': 'Plattsburgh (KPBG) or Burlington (KBTV)',
-          'victoria-bc': 'Friday Harbor (KFHR) or Bellingham (KBLI)'}
+          'victoria-bc': 'Friday Harbor (KFHR) or Bellingham (KBLI)', 'vancouver': 'Bellingham (KBLI)', 'kenora': 'International Falls (KINL)'}
 def dests():
     s = (ROOT / 'docs/destinations.js').read_text(); s = s[s.index('['):s.rindex(']') + 1]
     return {d['guide'].strip('/'): d for d in json.loads(s) if d.get('guide')}

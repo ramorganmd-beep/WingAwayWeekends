@@ -7145,5 +7145,45 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Pacific Northwest",
  "family": true,
  "photo": {"slug": "florence-oregon", "remote": "https://images.unsplash.com/photo-1630298856456-86a99c243cca?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NTYyMDA3fA&ixlib=rb-4.1.0", "alt": "Forested headlands and surf along the Oregon coast near Florence", "pos": "50% 50%"}
+},
+{
+ "name": "Vancouver",
+ "state": "British Columbia",
+ "airport": "CZBB",
+ "rwy": 6015,
+ "lat": 49.2827,
+ "lon": -123.1207,
+ "desc": "Mountains, ocean and a great food city: land at Boundary Bay, or fly floats into Coal Harbour downtown. Stanley Park, Granville Island and Grouse Mountain.",
+ "tags": [
+  "Dining",
+  "Scenic views",
+  "Outdoors",
+  "Stays",
+  "No rental car"
+ ],
+ "guide": "vancouver/",
+ "stateCode": "BC",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "vancouver", "remote": "https://images.unsplash.com/photo-1592143174674-f090149a9597?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NzU2NDQ2fA&ixlib=rb-4.1.0", "alt": "Floatplanes tied up at the Coal Harbour docks in Vancouver, with the North Shore mountains behind", "pos": "50% 55%"}
+},
+{
+ "name": "Kenora & Lake of the Woods",
+ "state": "Ontario",
+ "airport": "CYQK",
+ "rwy": 5800,
+ "lat": 49.767,
+ "lon": -94.4894,
+ "desc": "Floatplane country on a lake of 14,000 islands: a harbourfront seaplane base with seasonal customs, sunset cruises, a lakeside brewery and great fishing.",
+ "tags": [
+  "Lake",
+  "Outdoors",
+  "Scenic views"
+ ],
+ "guide": "kenora/",
+ "stateCode": "ON",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "kenora", "remote": "https://images.unsplash.com/photo-1788298401943-31c9baa34d5b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NzU2NDY0fA&ixlib=rb-4.1.0", "alt": "A calm bay ringed by pine forest near Kenora, Ontario", "pos": "50% 55%"}
 }
 ];

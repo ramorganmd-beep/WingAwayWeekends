@@ -4295,5 +4295,31 @@
     "caption": "The coast near Florence",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@brooksrice?utm_source=wingaway_weekends&utm_medium=referral\">Brooks Rice</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/green-trees-on-mountain-near-sea-during-daytime-5ZpZaWimZ44?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "vancouver": {
+    "slug": "https://images.unsplash.com/photo-1592143174674-f090149a9597?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NzU2NDQ2fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Floatplanes tied up at the Coal Harbour docks in Vancouver, with the North Shore mountains behind",
+    "w": 960,
+    "h": 720,
+    "caption": "Floatplanes in Coal Harbour, Vancouver",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@rahulvancouver?utm_source=wingaway_weekends&utm_medium=referral\">Soubhik Chakrabarti</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/red-and-white-boat-on-sea-during-daytime-ogwpMcv8-0Y?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "kenora": {
+    "slug": "https://images.unsplash.com/photo-1788298401943-31c9baa34d5b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NzU2NDY0fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A calm bay ringed by pine forest near Kenora, Ontario",
+    "w": 960,
+    "h": 720,
+    "caption": "A quiet bay near Kenora",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@iwn?utm_source=wingaway_weekends&utm_medium=referral\">Ivan Shimko</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/calm-lake-bordered-by-dense-forest-vGQvjhvYiEU?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }
