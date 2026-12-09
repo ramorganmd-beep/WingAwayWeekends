@@ -26,17 +26,14 @@ P.append('<section id="flight">' + head('01', 'Aviation & getting around', 'Land
     '<aside><span class="eyebrow">Getting around</span><h3>Rideshare in. Walk everywhere.</h3><p>Main Street is about 10 minutes from the airport by rideshare. Downtown, Falls Park and most restaurants are walkable, and the Swamp Rabbit Trail starts in town.</p><p>A car is only needed for side trips into the mountains.</p></aside></div></section>')
 
 P.append('<section id="stay">' + head('02', 'Where to stay', 'Choose your kind of weekend.',
-    'Four different stays. Rates and availability need travel dates.') +
-    '<div class="grid four">' +
+    'Three different stays. Rates and availability need travel dates.') +
+    '<div class="grid three">' +
     card('On Falls Park · Lodge style', 'Grand Bohemian Lodge',
          'A lodge-style hotel right beside Falls Park and the Reedy River, ranked among South Carolina’s best hotels for 2026. Wake up to the sound of the falls.',
          'https://www.grandbohemiangreenville.com/') +
     card('Historic Main Street', 'The Westin Poinsett',
          'A grand 1925 hotel on Main Street with soaring ceilings and marble details, restored with Old World glamour. The classic downtown choice.',
          'https://www.marriott.com/en-us/hotels/gspwi-the-westin-poinsett-greenville/overview/') +
-    card('Main Street · Full service', 'Hyatt Regency Greenville',
-         'A large, modern hotel on Main Street with an atrium lobby, steps from downtown restaurants and shops. A reliable choice when the boutique hotels are full.',
-         'https://www.hyatt.com/hyatt-regency/en-US/gsprg-hyatt-regency-greenville') +
     card('Estate hotel · Splurge', 'Hotel Hartness',
          'A newer luxury hotel set on a large green estate a short drive from downtown, also ranked among the state’s best for 2026. Choose it for quiet and space.',
          'https://hotelhartness.com/') +
