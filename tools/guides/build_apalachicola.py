@@ -62,7 +62,7 @@ GUIDE = {
         'cards': [
             ('March to May', 'Spring', 'Mild weather and the best time for the beach and the bay.'),
             ('October', 'Fall', 'Warm water, fewer crowds and usually calmer weather after summer storms.'),
-            ('Early November', 'Florida Seafood Festival', 'A long-running seafood festival in Apalachicola; check dates.'),
+            ('Early November', 'Florida Seafood Festival', 'Usually the first weekend of November, and often called Florida’s oldest maritime festival: two days in Battery Park with seafood, oyster shucking and eating contests, a blessing of the fleet, a Saturday parade down US 98 and live music. About 25,000 people come, so book rooms and the rental car early, and expect a busy airport.'),
         ],
     },
     'itinerary': {
@@ -85,6 +85,7 @@ GUIDE = {
         ('Oysters', 'The bay’s wild oyster harvest has been closed in recent years; ask where yours come from.'),
         ('Rental car', 'Reserve Quest at the FBO ahead of time.'),
         ('Military airspace', 'Tyndall and Eglin are nearby; check NOTAMs and active areas.'),
+        ('Seafood Festival', 'The festival weekend in early November fills the town; book early or pick another weekend.'),
         ('Best season', 'March to May and October to November.'),
     ],
 }
