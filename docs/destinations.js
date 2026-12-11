@@ -7202,7 +7202,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NC",
  "region": "Southeast",
  "family": true,
- "photo": {}
+ "photo": {"slug": "new-bern-tryon-palace", "alt": "The brick Tryon Palace at the end of a tree-lined garden walk in New Bern, North Carolina"}
 },
 {
  "name": "Edenton",
@@ -7214,13 +7214,14 @@ window.WINGAWAY_DESTINATIONS=[
  "tags": [
   "History",
   "Stays",
-  "Scenic views"
+  "Scenic views",
+  "No rental car"
  ],
  "guide": "edenton/",
  "stateCode": "NC",
  "region": "Southeast",
  "family": true,
- "photo": {}
+ "photo": {"slug": "edenton", "remote": "https://images.unsplash.com/photo-1672403389102-c15fd81820b0?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MDA5NzM4fA&ixlib=rb-4.1.0", "alt": "The Roanoke River Lighthouse on its pier, reflected in calm water at Edenton, North Carolina", "pos": "50% 60%"}
 },
 {
  "name": "Blowing Rock & Boone",
@@ -7239,7 +7240,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NC",
  "region": "Southeast",
  "family": true,
- "photo": {}
+ "photo": {"slug": "blowing-rock", "remote": "https://images.unsplash.com/photo-1605292554499-808f8a4e457e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MDA5NzM5fA&ixlib=rb-4.1.0", "alt": "A rocky overlook with forested Blue Ridge mountains beyond, near Blowing Rock, North Carolina", "pos": "50% 55%"}
 },
 {
  "name": "Apalachicola",
@@ -7257,7 +7258,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "FL",
  "region": "Southeast",
  "family": true,
- "photo": {}
+ "photo": {"slug": "apalachicola-gibson-inn", "alt": "The Gibson Inn, a 1907 hotel with wide white porches and a cupola, under a blue sky in Apalachicola, Florida"}
 },
 {
  "name": "Sebring",
@@ -7275,6 +7276,6 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "FL",
  "region": "Southeast",
  "family": true,
- "photo": {}
+ "photo": {"slug": "sebring-highlands-hammock", "alt": "A wooden boardwalk winding through palms and tall trees at Highlands Hammock State Park near Sebring, Florida"}
 }
 ];

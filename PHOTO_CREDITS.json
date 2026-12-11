@@ -11186,5 +11186,96 @@
   "date_taken": null,
   "files": [],
   "location": "Kenora, ON, Canada (Unsplash location tag)"
+ },
+ {
+  "destination": "Edenton",
+  "title": "Roanoke River Lighthouse · Edenton waterfront",
+  "photographer": "K Adams",
+  "source_page_url": "https://unsplash.com/photos/a-boat-is-docked-at-a-pier-on-a-clear-day-R3r3rGrO-x0",
+  "original_image_url": "https://images.unsplash.com/photo-1672403389102-c15fd81820b0?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MDA5NzM4fA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-11",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "The Roanoke River Lighthouse on its pier, reflected in calm water at Edenton, North Carolina",
+  "date_taken": null,
+  "files": [],
+  "location": "Edenton, NC, USA (Unsplash location tag)"
+ },
+ {
+  "destination": "Blowing Rock & Boone",
+  "title": "Blue Ridge views · Blowing Rock",
+  "photographer": "Kirby S",
+  "source_page_url": "https://unsplash.com/photos/green-trees-on-mountain-during-daytime-6qcnu-CxIaM",
+  "original_image_url": "https://images.unsplash.com/photo-1605292554499-808f8a4e457e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MDA5NzM5fA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-11",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "A rocky overlook with forested Blue Ridge mountains beyond, near Blowing Rock, North Carolina",
+  "date_taken": null,
+  "files": [],
+  "location": "Blowing Rock, NC, USA (Unsplash location tag)"
+ },
+ {
+  "destination": "New Bern",
+  "title": "Tryon Palace, North Carolina's First Colonial Capital, New Bern LCCN2011631094.jpg",
+  "photographer": "Carol M. Highsmith",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Tryon_Palace,_North_Carolina's_First_Colonial_Capital,_New_Bern_LCCN2011631094.jpg",
+  "license": "Public domain",
+  "license_url": null,
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-11",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "The brick Tryon Palace at the end of a tree-lined garden walk in New Bern, North Carolina",
+  "files": [
+   "docs/assets/destinations/new-bern-tryon-palace-480.jpg",
+   "docs/assets/destinations/new-bern-tryon-palace-480.webp",
+   "docs/assets/destinations/new-bern-tryon-palace-960.jpg",
+   "docs/assets/destinations/new-bern-tryon-palace-960.webp"
+  ]
+ },
+ {
+  "destination": "Apalachicola",
+  "title": "Gibson Inn, Apalachicola, Florida LCCN2011631645.tif",
+  "photographer": "Carol M. Highsmith",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Gibson_Inn,_Apalachicola,_Florida_LCCN2011631645.tif",
+  "license": "Public domain",
+  "license_url": null,
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-11",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "The Gibson Inn, a 1907 hotel with wide white porches and a cupola, under a blue sky in Apalachicola, Florida",
+  "files": [
+   "docs/assets/destinations/apalachicola-gibson-inn-480.jpg",
+   "docs/assets/destinations/apalachicola-gibson-inn-480.webp",
+   "docs/assets/destinations/apalachicola-gibson-inn-960.jpg",
+   "docs/assets/destinations/apalachicola-gibson-inn-960.webp"
+  ]
+ },
+ {
+  "destination": "Sebring",
+  "title": "Highlands Hammock State Park May 2025 (1).jpg",
+  "photographer": "Brandon Moore (Raskuly)",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Highlands_Hammock_State_Park_May_2025_(1).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-11",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "A wooden boardwalk winding through palms and tall trees at Highlands Hammock State Park near Sebring, Florida",
+  "files": [
+   "docs/assets/destinations/sebring-highlands-hammock-480.jpg",
+   "docs/assets/destinations/sebring-highlands-hammock-480.webp",
+   "docs/assets/destinations/sebring-highlands-hammock-960.jpg",
+   "docs/assets/destinations/sebring-highlands-hammock-960.webp"
+  ]
  }
 ]

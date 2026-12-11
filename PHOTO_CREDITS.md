@@ -2515,3 +2515,33 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Ivan Shimko on Unsplash — https://unsplash.com/photos/calm-lake-bordered-by-dense-forest-vGQvjhvYiEU
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Kenora, ON, Canada (Unsplash location tag)
+
+## Edenton
+
+- Photo by K Adams on Unsplash — https://unsplash.com/photos/a-boat-is-docked-at-a-pier-on-a-clear-day-R3r3rGrO-x0
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Edenton, NC, USA (Unsplash location tag)
+
+## Blowing Rock & Boone
+
+- Photo by Kirby S on Unsplash — https://unsplash.com/photos/green-trees-on-mountain-during-daytime-6qcnu-CxIaM
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Blowing Rock, NC, USA (Unsplash location tag)
+
+## New Bern
+
+- Tryon Palace, North Carolina's First Colonial Capital, New Bern LCCN2011631094.jpg by Carol M. Highsmith — https://commons.wikimedia.org/wiki/File:Tryon_Palace,_North_Carolina's_First_Colonial_Capital,_New_Bern_LCCN2011631094.jpg
+- License: Public domain
+- Cropped to 4:3 and resized.
+
+## Apalachicola
+
+- Gibson Inn, Apalachicola, Florida LCCN2011631645.tif by Carol M. Highsmith — https://commons.wikimedia.org/wiki/File:Gibson_Inn,_Apalachicola,_Florida_LCCN2011631645.tif
+- License: Public domain
+- Cropped to 4:3 and resized.
+
+## Sebring
+
+- Highlands Hammock State Park May 2025 (1).jpg by Brandon Moore (Raskuly) — https://commons.wikimedia.org/wiki/File:Highlands_Hammock_State_Park_May_2025_(1).jpg
+- License: CC BY 4.0
+- Cropped to 4:3 and resized.
