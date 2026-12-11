@@ -597,6 +597,53 @@ GROUND.update({
 })
 
 
+
+# Carolinas & Florida batch (Dec 11, 2026): hand-checked from FAA data, AirNav and the listings named in each guide.
+GROUND.update({
+    'new-bern': {
+        'fbo': 'Tidewater Air Services · 252-633-1400; 100LL and Jet A',
+        'crew': 'Not confirmed',
+        'rental': 'Hertz at the terminal (252-200-0471)',
+        'ride': 'Taxis and ride services',
+        'town': 'About 10 minutes to downtown',
+        'norental': 'Possible: take a taxi and stay downtown; everything is walkable',
+        'checked': 'Dec 2026',
+    },
+    'edenton': {
+        'fbo': 'Northeastern Regional Airport · 252-333-6665; 100LL and Jet A',
+        'crew': 'Not confirmed; ask the airport',
+        'rental': 'Enterprise in Elizabeth City (252-334-1601), about 40 minutes away',
+        'ride': 'Ask your inn about a pickup',
+        'town': 'About 3 miles to downtown',
+        'norental': 'Yes once you are in town; arrange the ride from the airport first',
+        'checked': 'Dec 2026',
+    },
+    'blowing-rock': {
+        'fbo': 'Wilkes County Airport · 336-696-2000; 100LL and Jet A',
+        'crew': 'Not confirmed',
+        'rental': 'Enterprise in Wilkesboro (336-838-2285); call about pickup',
+        'town': 'About 50 minutes up the mountain to Blowing Rock',
+        'norental': 'No: you need a car for the drive and the Parkway',
+        'checked': 'Dec 2026',
+    },
+    'apalachicola': {
+        'fbo': 'Centric Aviation · 850-290-8282; 100LL and Jet A',
+        'crew': 'Not confirmed',
+        'rental': 'Quest Car Rental at the FBO (850-290-8282)',
+        'town': 'About 5 minutes to downtown; 25 minutes to St. George Island',
+        'norental': 'Possible downtown, but a car is needed for the island',
+        'checked': 'Dec 2026',
+    },
+    'sebring': {
+        'fbo': 'Sebring Flight Center · 863-314-1305; 100LL, Jet A and UL94',
+        'crew': 'Not confirmed',
+        'rental': 'Enterprise in Sebring (863-385-6969); ask the FBO',
+        'town': 'Runway Cafe on the field; the raceway next door; about 15 minutes to downtown',
+        'norental': 'Possible for a raceway weekend; a car is needed for town and the park',
+        'checked': 'Dec 2026',
+    },
+})
+
 def esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 

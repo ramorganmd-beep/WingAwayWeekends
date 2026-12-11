@@ -7185,5 +7185,96 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Canada",
  "family": true,
  "photo": {"slug": "kenora", "remote": "https://images.unsplash.com/photo-1788298401943-31c9baa34d5b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2NzU2NDY0fA&ixlib=rb-4.1.0", "alt": "A calm bay ringed by pine forest near Kenora, Ontario", "pos": "50% 55%"}
+},
+{
+ "name": "New Bern",
+ "state": "North Carolina",
+ "airport": "KEWN", "rwy": 6452,
+ "lat": 35.073,
+ "lon": -77.0429,
+ "desc": "North Carolina’s colonial capital on two rivers: Tryon Palace and its gardens, the Birthplace of Pepsi, riverfront hotels and a walkable downtown.",
+ "tags": [
+  "History",
+  "Dining",
+  "Stays"
+ ],
+ "guide": "new-bern/",
+ "stateCode": "NC",
+ "region": "Southeast",
+ "family": true,
+ "photo": {}
+},
+{
+ "name": "Edenton",
+ "state": "North Carolina",
+ "airport": "KEDE", "rwy": 6001,
+ "lat": 36.0277,
+ "lon": -76.5671,
+ "desc": "A quiet colonial town on Albemarle Sound: a 1767 courthouse, a screw-pile lighthouse, historic inns and sunsets over the water.",
+ "tags": [
+  "History",
+  "Stays",
+  "Scenic views"
+ ],
+ "guide": "edenton/",
+ "stateCode": "NC",
+ "region": "Southeast",
+ "family": true,
+ "photo": {}
+},
+{
+ "name": "Blowing Rock & Boone",
+ "state": "North Carolina",
+ "airport": "KUKF", "rwy": 6201,
+ "lat": 36.2228,
+ "lon": -81.0983,
+ "desc": "A mountain village on the Blue Ridge Parkway: cool summers, fall color, Grandfather Mountain, the Moses Cone estate and walkable Main Street inns.",
+ "tags": [
+  "Scenic views",
+  "Hiking",
+  "Stays",
+  "Dining"
+ ],
+ "guide": "blowing-rock/",
+ "stateCode": "NC",
+ "region": "Southeast",
+ "family": true,
+ "photo": {}
+},
+{
+ "name": "Apalachicola",
+ "state": "Florida",
+ "airport": "KAAF", "rwy": 5425,
+ "lat": 29.7275,
+ "lon": -85.0275,
+ "desc": "Old Florida on the Forgotten Coast: the 1907 Gibson Inn, raw bars on the river and St. George Island’s empty beaches and lighthouse.",
+ "tags": [
+  "Beach",
+  "Dining",
+  "History"
+ ],
+ "guide": "apalachicola/",
+ "stateCode": "FL",
+ "region": "Southeast",
+ "family": true,
+ "photo": {}
+},
+{
+ "name": "Sebring",
+ "state": "Florida",
+ "airport": "KSEF", "rwy": 5190,
+ "lat": 27.4564,
+ "lon": -81.3424,
+ "desc": "An old bomber base shared with the famous raceway: a café on the ramp, a hotel at the track, a lakeside downtown and Highlands Hammock State Park.",
+ "tags": [
+  "Outdoors",
+  "History",
+  "Dining"
+ ],
+ "guide": "sebring/",
+ "stateCode": "FL",
+ "region": "Southeast",
+ "family": true,
+ "photo": {}
 }
 ];

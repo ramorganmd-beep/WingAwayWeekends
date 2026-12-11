@@ -686,6 +686,21 @@ PLANS = {
     'kenora': {
         'day': [('Arrive', 'Land at CYQK or the harbour, in customs season.'), ('Midday', 'Lunch on the harbourfront.'), ('Afternoon', 'A daytime MS Kenora cruise, then fly home.')],
         'extra': [('Morning', 'A guided fishing trip on Lake of the Woods.'), ('Afternoon', 'Rushing River Provincial Park.'), ('Evening', 'The MS Kenora sunset dinner cruise.')]},
+    'new-bern': {
+        'day': [('Arrive', 'Land at KEWN mid-morning and drive 10 minutes to downtown.'), ('Midday', 'Tryon Palace and lunch at Lawson’s on the Creek.'), ('Afternoon', 'The Birthplace of Pepsi, then fly home.')],
+        'extra': [('Morning', 'Breakfast at Baker’s Kitchen and the History Center.'), ('Afternoon', 'New Bern Battlefield Park.'), ('Evening', 'Sunset at Union Point Park, then dinner at Cypress Hall.')]},
+    'edenton': {
+        'day': [('Arrive', 'Land at KEDE with a ride arranged to town.'), ('Midday', 'Barbecue at Old Colony Smokehouse.'), ('Afternoon', 'The Roanoke River Lighthouse, then fly home.')],
+        'extra': [('Morning', 'A trolley tour from the Penelope Barker House.'), ('Afternoon', 'The 1767 courthouse.'), ('Evening', 'Dinner at The Herringbone.')]},
+    'blowing-rock': {
+        'day': [('Arrive', 'Land at KUKF early and drive up the mountain.'), ('Midday', 'Lunch on Main Street in Blowing Rock.'), ('Afternoon', 'Moses Cone Park, then drive down and fly home.')],
+        'extra': [('Morning', 'Grandfather Mountain and the swinging bridge.'), ('Afternoon', 'The Blowing Rock overlook.'), ('Evening', 'Dinner at The Speckled Trout.')]},
+    'apalachicola': {
+        'day': [('Arrive', 'Land at KAAF and pick up the rental car at the FBO.'), ('Midday', 'Lunch at Up the Creek Raw Bar.'), ('Afternoon', 'A walk downtown, then fly home.')],
+        'extra': [('Morning', 'Climb the St. George Island Lighthouse.'), ('Afternoon', 'The beach at the state park.'), ('Evening', 'Dinner at Lynn’s Quality Oysters.')]},
+    'sebring': {
+        'day': [('Arrive', 'Land at KSEF mid-morning.'), ('Midday', 'Lunch at the Runway Cafe on the field.'), ('Afternoon', 'A look at the raceway next door, then fly home.')],
+        'extra': [('Morning', 'Highlands Hammock State Park.'), ('Afternoon', 'The downtown circle and Lake Jackson.'), ('Evening', 'Dinner at Faded Bistro.')]},
     'jekyll-island': {
         'day': [('Arrive', 'Land at 09J and take a golf cart from the airport to the historic district.'),
                 ('Midday', 'Lunch at The Wharf on the river.'),
