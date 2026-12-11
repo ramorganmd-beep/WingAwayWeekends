@@ -7256,7 +7256,7 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "guide": "apalachicola/",
  "stateCode": "FL",
- "region": "Southeast",
+ "region": "Florida",
  "family": true,
  "photo": {"slug": "apalachicola-gibson-inn", "alt": "The Gibson Inn, a 1907 hotel with wide white porches and a cupola, under a blue sky in Apalachicola, Florida"}
 },
@@ -7274,7 +7274,7 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "guide": "sebring/",
  "stateCode": "FL",
- "region": "Southeast",
+ "region": "Florida",
  "family": true,
  "photo": {"slug": "sebring-highlands-hammock", "alt": "A wooden boardwalk winding through palms and tall trees at Highlands Hammock State Park near Sebring, Florida"}
 }
