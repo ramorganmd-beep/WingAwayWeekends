@@ -572,3 +572,9 @@ On the build page, the first-stop and add-stop pickers are text inputs with a da
 
 ## Social links (Dec 8, 2026)
 - Facebook Page: https://www.facebook.com/profile.php?id=61597303112837 (no username yet). tools/guides/social.py adds "Follow us on Facebook" to page footers (idempotent <!--wa-social--> markers; skips docs/cirrus/ and review pages). Add `social` to the end of the per-guide build loop, and re-run on trips after rebuilding them. Instagram: @wingawayweekends (added Dec 8). Update the Facebook URL if a username is set.
+
+## New guides (Dec 11, 2026)
+- #355 New Bern (KEWN), #356 Edenton (KEDE), #357 Blowing Rock & Boone (KUKF), #358 Apalachicola (KAAF), #359 Sebring (KSEF). Owner approved ("lg") Dec 11.
+- Photos: Edenton and Blowing Rock from Unsplash; New Bern (Tryon Palace) and Apalachicola (Gibson Inn) are Carol M. Highsmith, public domain, via Commons; Sebring is Highlands Hammock by Brandon Moore, CC BY 4.0, via Commons. Local files in docs/assets/destinations/.
+- Apalachicola: the owner has been to the Florida Seafood Festival and loved the parade (noted on the page). Its stay heading is title case at the owner's request ("A Grand Old Inn or the Waterfront.").
+- Edenton: no confirmed crew car or rental at KEDE; nearest Enterprise is Elizabeth City.
