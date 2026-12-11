@@ -26,9 +26,9 @@ P.append('<section id="flight">' + head('01', 'Aviation & getting around', 'Land
     '<aside><span class="eyebrow">Getting around</span><h3>Rideshare in. Walk everywhere.</h3><p>Main Street is about 10 minutes from the airport by rideshare. Downtown, Falls Park and most restaurants are walkable, and the Swamp Rabbit Trail starts in town.</p><p>A car is only needed for side trips into the mountains.</p></aside></div></section>')
 
 P.append('<section id="stay">' + head('02', 'Where to stay', 'Choose your kind of weekend.',
-    'Three different stays. Rates and availability need travel dates.') +
+    'Our top pick is the Grand Bohemian Lodge, right on Falls Park. Rates and availability need travel dates.') +
     '<div class="grid three">' +
-    card('On Falls Park · Lodge style', 'Grand Bohemian Lodge',
+    card('Our top pick · On Falls Park', 'Grand Bohemian Lodge',
          'A lodge-style hotel right beside Falls Park and the Reedy River, ranked among South Carolina’s best hotels for 2026. Wake up to the sound of the falls.',
          'https://www.grandbohemiangreenville.com/') +
     card('Historic Main Street', 'The Westin Poinsett',
@@ -117,7 +117,7 @@ P.append('<section id="itinerary">' + head('07', 'Suggested itinerary', 'Friday 
     '<div class="days">' +
     day('FRI', 'Arrive & unwind', [
         ('Late-morning arrival', 'Land at KGMU, subject to the actual flight plan, and ride downtown.'),
-        ('Afternoon', 'Lunch on Main Street, then Falls Park and Liberty Bridge. Check in when your room is ready.'),
+        ('Afternoon', 'Lunch on Main Street, then Falls Park and Liberty Bridge. Check in at the Grand Bohemian when your room is ready.'),
         ('Evening', 'Dinner at Jianna.')]) +
     day('SAT', 'Trail & table', [
         ('Morning', 'Rent bikes and ride the Swamp Rabbit Trail, stopping at Unity Park.'),
