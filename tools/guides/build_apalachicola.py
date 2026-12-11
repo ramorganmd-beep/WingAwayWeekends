@@ -25,7 +25,7 @@ GUIDE = {
         'around': 'Quest Car Rental works from the FBO (850-290-8282); reserve ahead. Downtown Apalachicola is about 5 minutes away and walkable once you’re there. St. George Island is about 25 minutes across the bridge.',
     },
     'stay': {
-        'title': 'A grand old inn or the waterfront.',
+        'title': 'A Grand Old Inn or the Waterfront.',
         'intro': 'Rates and availability need travel dates. Island rental houses are another option for longer stays.',
         'cards': [
             ('Our pick · Since 1907', 'The Gibson Inn', 'Apalachicola’s landmark hotel, with wide porches, a bar and a restaurant, a block from the river.', 'https://www.gibsoninn.com/'),
