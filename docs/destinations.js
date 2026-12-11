@@ -7277,5 +7277,84 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Florida",
  "family": true,
  "photo": {"slug": "sebring-highlands-hammock", "alt": "A wooden boardwalk winding through palms and tall trees at Highlands Hammock State Park near Sebring, Florida"}
+},
+{
+ "name": "Montreal",
+ "state": "Quebec",
+ "airport": "CYHU", "rwy": 7801,
+ "lat": 45.5175,
+ "lon": -73.4169,
+ "desc": "Old Montreal’s cobblestones and the Notre-Dame Basilica, bagels and smoked meat, Mount Royal and some of North America’s best restaurants. Land at St-Hubert, across the river.",
+ "tags": [
+  "History",
+  "Dining",
+  "Stays",
+  "Romance",
+  "No rental car"
+ ],
+ "guide": "montreal/",
+ "stateCode": "QC",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "montreal", "remote": "https://images.unsplash.com/photo-1767290444122-5230a7fefef7?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MDMyMDQyfA&ixlib=rb-4.1.0", "alt": "Flags and café terraces along a cobblestone street in Old Montreal", "pos": "50% 55%"}
+},
+{
+ "name": "Ottawa",
+ "state": "Ontario",
+ "airport": "CYOW", "rwy": 10005,
+ "lat": 45.3225,
+ "lon": -75.6692,
+ "desc": "Canada’s capital: Parliament Hill, the Rideau Canal, the ByWard Market, national museums and the Canada Aviation and Space Museum.",
+ "tags": [
+  "History",
+  "Aviation museums",
+  "Dining",
+  "Stays",
+  "No rental car"
+ ],
+ "guide": "ottawa/",
+ "stateCode": "ON",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "ottawa", "remote": "https://images.unsplash.com/photo-1691072459141-a838c9205d4c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MDMyMDQzfA&ixlib=rb-4.1.0", "alt": "The Parliament buildings rising above the trees on Parliament Hill under an evening sky", "pos": "50% 50%"}
+},
+{
+ "name": "Toronto",
+ "state": "Ontario",
+ "airport": "CYTZ", "rwy": 3988,
+ "lat": 43.6279,
+ "lon": -79.3955,
+ "desc": "Land on the island at Billy Bishop and walk the tunnel to downtown: the CN Tower, St. Lawrence Market, the ROM and great restaurants. No car needed.",
+ "tags": [
+  "Dining",
+  "Stays",
+  "Scenic views",
+  "No rental car"
+ ],
+ "guide": "toronto/",
+ "stateCode": "ON",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "toronto", "remote": "https://images.unsplash.com/photo-1674699244848-8180d8d12360?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MDMyMDQ0fA&ixlib=rb-4.1.0", "alt": "The Toronto skyline and CN Tower across the water from the Toronto Islands", "pos": "50% 55%"}
+},
+{
+ "name": "Stratford",
+ "state": "Ontario",
+ "airport": "CYSA", "rwy": 5003,
+ "lat": 43.4156,
+ "lon": -80.9344,
+ "desc": "One of North America’s great theatre festivals, on the Avon River: four stages, swans, gardens and chef-driven restaurants, two miles from the airport.",
+ "tags": [
+  "Romance",
+  "Dining",
+  "Stays",
+  "History",
+  "No rental car"
+ ],
+ "guide": "stratford/",
+ "stateCode": "ON",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "stratford", "remote": "https://images.unsplash.com/photo-1656942319405-a1f771f1f3c8?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MDMyMDQ1fA&ixlib=rb-4.1.0", "alt": "Autumn trees along the Avon River in Stratford, Ontario", "pos": "50% 50%"}
 }
 ];

@@ -686,6 +686,18 @@ PLANS = {
     'kenora': {
         'day': [('Arrive', 'Land at CYQK or the harbour, in customs season.'), ('Midday', 'Lunch on the harbourfront.'), ('Afternoon', 'A daytime MS Kenora cruise, then fly home.')],
         'extra': [('Morning', 'A guided fishing trip on Lake of the Woods.'), ('Afternoon', 'Rushing River Provincial Park.'), ('Evening', 'The MS Kenora sunset dinner cruise.')]},
+    'montreal': {
+        'day': [('Arrive', 'Land at CYHU on a weekday and clear customs.'), ('Midday', 'Lunch in Old Montreal.'), ('Afternoon', 'The Notre-Dame Basilica and the Old Port, then fly home.')],
+        'extra': [('Morning', 'Jean-Talon Market and a Mile End bagel.'), ('Afternoon', 'Mount Royal’s lookout.'), ('Evening', 'Dinner at Toqué!.')]},
+    'ottawa': {
+        'day': [('Arrive', 'Land at CYOW and clear customs.'), ('Midday', 'Lunch in the ByWard Market.'), ('Afternoon', 'Parliament Hill and the canal locks, then fly home.')],
+        'extra': [('Morning', 'The Canada Aviation and Space Museum.'), ('Afternoon', 'The National Gallery.'), ('Evening', 'Dinner at Riviera.')]},
+    'toronto': {
+        'day': [('Arrive', 'Land at CYTZ, clear customs and walk the tunnel.'), ('Midday', 'Lunch at St. Lawrence Market.'), ('Afternoon', 'The CN Tower, then fly home.')],
+        'extra': [('Morning', 'A ferry to the Toronto Islands.'), ('Afternoon', 'The ROM.'), ('Evening', 'Dinner at Canoe.')]},
+    'stratford': {
+        'day': [('Arrive', 'Land at CYSA on a weekday and clear customs.'), ('Midday', 'Lunch downtown.'), ('Afternoon', 'A matinee at the Festival Theatre, then fly home.')],
+        'extra': [('Morning', 'The Avon River and the Shakespearean Gardens.'), ('Afternoon', 'Chocolate shops downtown.'), ('Evening', 'Dinner and an evening show.')]},
     'new-bern': {
         'day': [('Arrive', 'Land at KEWN mid-morning and drive 10 minutes to downtown.'), ('Midday', 'Tryon Palace and lunch at Lawson’s on the Creek.'), ('Afternoon', 'The Birthplace of Pepsi, then fly home.')],
         'extra': [('Morning', 'Breakfast at Baker’s Kitchen and the History Center.'), ('Afternoon', 'New Bern Battlefield Park.'), ('Evening', 'Sunset at Union Point Park, then dinner at Cypress Hall.')]},

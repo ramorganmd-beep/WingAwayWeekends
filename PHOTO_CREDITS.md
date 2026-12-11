@@ -2545,3 +2545,27 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Highlands Hammock State Park May 2025 (1).jpg by Brandon Moore (Raskuly) — https://commons.wikimedia.org/wiki/File:Highlands_Hammock_State_Park_May_2025_(1).jpg
 - License: CC BY 4.0
 - Cropped to 4:3 and resized.
+
+## Montreal
+
+- Photo by Sadia Afreen on Unsplash — https://unsplash.com/photos/cobblestone-street-lined-with-buildings-and-outdoor-cafes-w4MCZNGhsPA
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Walking Tour of Old Montreal, Place d'Armes, Montreal, QC (Unsplash location tag)
+
+## Ottawa
+
+- Photo by Philip Yu on Unsplash — https://unsplash.com/photos/a-large-building-with-a-clock-tower-on-top-of-it-rNIB2hWr6kU
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Ottawa, ON, Canada (Unsplash location tag)
+
+## Toronto
+
+- Photo by Andre Frueh on Unsplash — https://unsplash.com/photos/a-view-of-a-city-skyline-from-a-body-of-water-62UWrTdRq78
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Toronto, ON, Canada (Unsplash location tag)
+
+## Stratford
+
+- Photo by Julian Nortoft on Unsplash — https://unsplash.com/photos/a-bridge-over-a-river-with-trees-on-either-side-of-it-1q-QBnsGdXg
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Stratford, ON, Canada (Unsplash location tag)

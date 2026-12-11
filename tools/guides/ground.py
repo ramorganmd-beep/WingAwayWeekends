@@ -644,6 +644,47 @@ GROUND.update({
     },
 })
 
+
+# Canada batch (Dec 11, 2026): from the Canada Flight Supplement, SkyVector and the listings named in each guide.
+GROUND.update({
+    'montreal': {
+        'fbo': 'H-18 FBO · 450-468-4400; LUX FBO 514-312-1885',
+        'crew': 'Not confirmed',
+        'rental': 'Car rental listed at the airport; Enterprise in St-Hubert (579-274-1004)',
+        'ride': 'Taxis at the airport',
+        'town': 'About 20–30 minutes to Old Montreal',
+        'norental': 'Yes downtown: walk, Métro and taxis',
+        'checked': 'Dec 2026',
+    },
+    'ottawa': {
+        'fbo': 'Ottawa Flying Club · 613-523-2142; Skyservice 613-739-3776',
+        'crew': 'Not confirmed',
+        'rental': 'Car rental at the terminal',
+        'ride': 'Taxis at the terminal',
+        'town': 'About 20 minutes to downtown (10 from Rockcliffe)',
+        'norental': 'Yes: downtown and the museums are walkable',
+        'checked': 'Dec 2026',
+    },
+    'toronto': {
+        'fbo': 'Stolport FBO · 416-203-1144; Porter FBO 416-203-2424',
+        'crew': 'Not needed',
+        'rental': 'Car rental listed in the terminal',
+        'ride': 'Pedestrian tunnel or ferry, then streetcar or taxi',
+        'town': 'About 10 minutes to downtown hotels',
+        'norental': 'Yes: walk, subway and streetcars',
+        'checked': 'Dec 2026',
+    },
+    'stratford': {
+        'fbo': 'Stratford Air Services · 519-271-4881',
+        'crew': 'Not confirmed',
+        'rental': 'Enterprise in Stratford (519-275-3800)',
+        'ride': 'Stratford City Cabs (519-272-2222)',
+        'town': 'About 2 miles to downtown and the theatres',
+        'norental': 'Yes: take a cab to town and walk',
+        'checked': 'Dec 2026',
+    },
+})
+
 def esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 
