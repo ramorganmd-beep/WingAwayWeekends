@@ -578,3 +578,4 @@ On the build page, the first-stop and add-stop pickers are text inputs with a da
 - Photos: Edenton and Blowing Rock from Unsplash; New Bern (Tryon Palace) and Apalachicola (Gibson Inn) are Carol M. Highsmith, public domain, via Commons; Sebring is Highlands Hammock by Brandon Moore, CC BY 4.0, via Commons. Local files in docs/assets/destinations/.
 - Apalachicola: the owner has been to the Florida Seafood Festival and loved the parade (noted on the page). Its stay heading is title case at the owner's request ("A Grand Old Inn or the Waterfront.").
 - Edenton: no confirmed crew car or rental at KEDE; nearest Enterprise is Elizabeth City.
+- Canada cities (Dec 12, 2026): #360 Montreal (CYHU, customs weekdays only), #361 Ottawa (CYOW; Rockcliffe CYRO for CANPASS holders), #362 Toronto (CYTZ, walk the tunnel), #363 Stratford (CYSA, customs weekdays; Waterloo CYKF daily). Owner approved ("lg"). Photos from Unsplash. Return customs airports added to border.py RETURN.
