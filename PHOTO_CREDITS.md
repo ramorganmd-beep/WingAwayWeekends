@@ -2599,3 +2599,15 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Big Horn Sheep Grazing in Town Centre, Radium Hot Springs - panoramio.jpg by Shane Smith — https://commons.wikimedia.org/wiki/File:Big_Horn_Sheep_Grazing_in_Town_Centre,_Radium_Hot_Springs_-_panoramio.jpg
 - License: CC BY-SA 3.0
 - Cropped to 4:3 and resized.
+
+## Calgary & Kananaskis
+
+- Upper Lakes Kananaskis.jpg by Lakes003 — https://commons.wikimedia.org/wiki/File:Upper_Lakes_Kananaskis.jpg
+- License: CC BY-SA 4.0
+- Cropped to 4:3 and resized.
+
+## Jasper
+
+- Pyramid Lake JNP.JPG by Wheateater — https://commons.wikimedia.org/wiki/File:Pyramid_Lake_JNP.JPG
+- License: Public domain
+- Cropped to 4:3 and resized.

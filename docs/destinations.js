@@ -7414,7 +7414,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "AB",
  "region": "Canada",
  "family": true,
- "photo": {}
+ "photo": {"slug": "kananaskis-upper-lake", "alt": "Upper Kananaskis Lake in summer, blue water below a range of rocky peaks, framed by spruce trees", "pos": "50% 55%"}
 },
 {
  "name": "Jasper",
@@ -7434,7 +7434,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "AB",
  "region": "Canada",
  "family": true,
- "photo": {}
+ "photo": {"slug": "jasper-pyramid-lake", "alt": "Pyramid Mountain above Pyramid Lake near Jasper, with the footbridge to Pyramid Island and spruce trees reflected in calm water", "pos": "50% 60%"}
 },
 {
  "name": "Revelstoke",

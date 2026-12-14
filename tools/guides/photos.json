@@ -4496,5 +4496,29 @@
     "h": 720,
     "caption": "Bighorn sheep in Radium Hot Springs",
     "credit_html": "Big Horn Sheep Grazing in Town Centre, Radium Hot Springs - panoramio.jpg by Shane Smith, <a href=\"https://commons.wikimedia.org/wiki/File:Big_Horn_Sheep_Grazing_in_Town_Centre,_Radium_Hot_Springs_-_panoramio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>. Cropped to 4:3 and resized."
+  },
+  "calgary-kananaskis": {
+    "slug": "kananaskis-upper-lake",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Upper Kananaskis Lake in summer, blue water below a range of rocky peaks, framed by spruce trees",
+    "w": 960,
+    "h": 720,
+    "caption": "Upper Kananaskis Lake · Kananaskis Country",
+    "credit_html": "Upper Lakes Kananaskis.jpg by Lakes003, <a href=\"https://commons.wikimedia.org/wiki/File:Upper_Lakes_Kananaskis.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Cropped to 4:3 and resized."
+  },
+  "jasper": {
+    "slug": "jasper-pyramid-lake",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Pyramid Mountain above Pyramid Lake near Jasper, with the footbridge to Pyramid Island and spruce trees reflected in calm water",
+    "w": 960,
+    "h": 720,
+    "caption": "Pyramid Lake and Pyramid Mountain · Jasper",
+    "credit_html": "Pyramid Lake JNP.JPG by Wheateater, <a href=\"https://commons.wikimedia.org/wiki/File:Pyramid_Lake_JNP.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Cropped to 4:3 and resized."
   }
 }

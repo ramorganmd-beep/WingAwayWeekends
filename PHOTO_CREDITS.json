@@ -11438,5 +11438,43 @@
    "docs/assets/destinations/radium-bighorn-sheep-960.jpg",
    "docs/assets/destinations/radium-bighorn-sheep-960.webp"
   ]
+ },
+ {
+  "destination": "Calgary & Kananaskis",
+  "title": "Upper Lakes Kananaskis.jpg",
+  "photographer": "Lakes003",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Upper_Lakes_Kananaskis.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-14",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "Upper Kananaskis Lake in summer, blue water below a range of rocky peaks, framed by spruce trees",
+  "files": [
+   "docs/assets/destinations/kananaskis-upper-lake-480.jpg",
+   "docs/assets/destinations/kananaskis-upper-lake-480.webp",
+   "docs/assets/destinations/kananaskis-upper-lake-960.jpg",
+   "docs/assets/destinations/kananaskis-upper-lake-960.webp"
+  ]
+ },
+ {
+  "destination": "Jasper",
+  "title": "Pyramid Lake JNP.JPG",
+  "photographer": "Wheateater",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Pyramid_Lake_JNP.JPG",
+  "license": "Public domain",
+  "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-14",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "Pyramid Mountain above Pyramid Lake near Jasper, with the footbridge to Pyramid Island and spruce trees reflected in calm water",
+  "files": [
+   "docs/assets/destinations/jasper-pyramid-lake-480.jpg",
+   "docs/assets/destinations/jasper-pyramid-lake-480.webp",
+   "docs/assets/destinations/jasper-pyramid-lake-960.jpg",
+   "docs/assets/destinations/jasper-pyramid-lake-960.webp"
+  ]
  }
 ]
