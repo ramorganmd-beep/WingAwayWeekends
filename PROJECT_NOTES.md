@@ -582,5 +582,8 @@ On the build page, the first-stop and add-stop pickers are text inputs with a da
 
 
 ## New guide (Dec 14, 2026)
-- #364 Ottawa + Maniwaki (CYMW): two-stop guide. CYMW is not an AOE (noaoe in destinations.js; FIRST_AOE = Ottawa CYOW). No rental car or taxi confirmed in Maniwaki: guide tells pilots to arrange a hotel pickup. Operator attended 13–22Z May–Sep only. Photo: Riviere Desert.jpg by P199, CC BY-SA 4.0.
+- #364 Maniwaki (CYMW): written as a two-stop weekend via Ottawa; also part of the Ottawa Valley loop trip. CYMW is not an AOE (noaoe in destinations.js; FIRST_AOE = Ottawa CYOW). No rental car or taxi confirmed in Maniwaki: guide tells pilots to arrange a hotel pickup. Operator attended 13–22Z May–Sep only. Photo: Riviere Desert.jpg by P199, CC BY-SA 4.0.
 - stay22.py: names like 'Ottawa + Maniwaki' now use the part after '+' for the hotel search.
+- #365 Pembroke & the Ottawa River (CYTA): whitewater rafting (Wilderness Tours, OWL). CYTA customs is military only (noaoe, FIRST_AOE = Ottawa). Photo: Unsplash, Pembroke Marina.
+- New trip: trips/ottawa-valley (Ottawa 1 → Maniwaki 2 → Pembroke 2 → Thousand Islands 2), defined in tools/trips/build_trips.py.
+- WARNING: tools/trips/build_trips.py writes pages from an old template that lacks later post-processing (newsletter box, footer, nav). Don't overwrite existing trip pages with it. For a new trip, copy a current trip page and swap the trip-specific strings (TRIP json, title, desc, h1, lede, wx, canonical), and add the card line to docs/trips/index.html by hand.

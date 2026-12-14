@@ -701,6 +701,9 @@ PLANS = {
     'maniwaki': {
         'day': [('Arrive', 'Clear customs at CYOW, then fly 59 nm north to CYMW with a ride arranged.'), ('Midday', 'Lunch in Maniwaki.'), ('Afternoon', 'A walk by the river, then fly home via U.S. customs.')],
         'extra': [('Morning', 'Hike Mont Morissette.'), ('Afternoon', 'Lac Blue Sea or a round at Algonquin.'), ('Evening', 'Dinner on the terrace at Le Bistro 1887.')]},
+    'pembroke': {
+        'day': [('Arrive', 'Land at CYTA early, after customs at Ottawa, and pick up the rental car.'), ('Midday', 'A half-day family rafting trip on the Ottawa River.'), ('Afternoon', 'Back to the airport and fly home via U.S. customs.')],
+        'extra': [('Morning', 'Crêpes at The Nook.'), ('Afternoon', 'The Bonnechere Caves.'), ('Evening', 'Whitewater Brewing on Muskrat Lake.')]},
     'new-bern': {
         'day': [('Arrive', 'Land at KEWN mid-morning and drive 10 minutes to downtown.'), ('Midday', 'Tryon Palace and lunch at Lawson’s on the Creek.'), ('Afternoon', 'The Birthplace of Pepsi, then fly home.')],
         'extra': [('Morning', 'Breakfast at Baker’s Kitchen and the History Center.'), ('Afternoon', 'New Bern Battlefield Park.'), ('Evening', 'Sunset at Union Point Park, then dinner at Cypress Hall.')]},

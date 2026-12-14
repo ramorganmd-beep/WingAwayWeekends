@@ -7358,7 +7358,7 @@ window.WINGAWAY_DESTINATIONS=[
  "photo": {"slug": "stratford", "remote": "https://images.unsplash.com/photo-1656942319405-a1f771f1f3c8?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MDMyMDQ1fA&ixlib=rb-4.1.0", "alt": "Autumn trees along the Avon River in Stratford, Ontario", "pos": "50% 50%"}
 },
 {
- "name": "Ottawa + Maniwaki",
+ "name": "Maniwaki",
  "state": "Québec",
  "airport": "CYMW", "rwy": 4921,
  "lat": 46.2728,
@@ -7376,5 +7376,25 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "QC",
  "region": "Canada",
  "photo": {"slug": "maniwaki-desert-river", "alt": "The Désert River in Maniwaki under a cloudy sky, with brick buildings and a bridge on the far bank"}
+},
+{
+ "name": "Pembroke & the Ottawa River",
+ "state": "Ontario",
+ "airport": "CYTA", "rwy": 5000,
+ "lat": 45.8645,
+ "lon": -77.2513,
+ "desc": "Whitewater rafting on the Ottawa River’s Class III to V rapids, riverside cabins at the rafting resorts, a lakeside brewpub, fly fishing and the Bonnechere Caves.",
+ "tags": [
+  "Outdoors",
+  "Scenic views",
+  "Stays",
+  "Dining"
+ ],
+ "guide": "pembroke/",
+ "noaoe": true,
+ "stateCode": "ON",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "pembroke", "remote": "https://images.unsplash.com/photo-1702595585743-7e86bf1cb65a?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MjY3OTY1fA&ixlib=rb-4.1.0", "alt": "A small lighthouse at the end of the rock breakwater at the Pembroke Marina on the Ottawa River, at dusk", "pos": "50% 60%"}
 }
 ];

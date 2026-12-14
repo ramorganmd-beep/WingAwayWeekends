@@ -4447,5 +4447,18 @@
     "h": 720,
     "caption": "The Désert River · Maniwaki",
     "credit_html": "Riviere Desert.jpg by P199, <a href=\"https://commons.wikimedia.org/wiki/File:Riviere_Desert.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Cropped to 4:3 and resized."
+  },
+  "pembroke": {
+    "slug": "https://images.unsplash.com/photo-1702595585743-7e86bf1cb65a?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MjY3OTY1fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A small lighthouse at the end of the rock breakwater at the Pembroke Marina on the Ottawa River, at dusk",
+    "w": 960,
+    "h": 720,
+    "caption": "Pembroke Marina on the Ottawa River",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@carter_obasohan?utm_source=wingaway_weekends&utm_medium=referral\">Carter Obasohan</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-large-body-of-water-with-a-light-house-in-the-background-UYJDUV_tvMo?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

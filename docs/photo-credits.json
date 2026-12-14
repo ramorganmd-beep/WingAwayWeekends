@@ -11347,7 +11347,7 @@
   "location": "Stratford, ON, Canada (Unsplash location tag)"
  },
  {
-  "destination": "Ottawa + Maniwaki",
+  "destination": "Maniwaki",
   "title": "Riviere Desert.jpg",
   "photographer": "P199",
   "source_page_url": "https://commons.wikimedia.org/wiki/File:Riviere_Desert.jpg",
@@ -11364,5 +11364,22 @@
    "docs/assets/destinations/maniwaki-desert-river-960.jpg",
    "docs/assets/destinations/maniwaki-desert-river-960.webp"
   ]
+ },
+ {
+  "destination": "Pembroke & the Ottawa River",
+  "title": "Pembroke Marina on the Ottawa River",
+  "photographer": "Carter Obasohan",
+  "source_page_url": "https://unsplash.com/photos/a-large-body-of-water-with-a-light-house-in-the-background-UYJDUV_tvMo",
+  "original_image_url": "https://images.unsplash.com/photo-1702595585743-7e86bf1cb65a?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MjY3OTY1fA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-14",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "A small lighthouse at the end of the rock breakwater at the Pembroke Marina on the Ottawa River, at dusk",
+  "date_taken": null,
+  "files": [],
+  "location": "Pembroke Marina, Pembroke, ON (Unsplash location tag)"
  }
 ]

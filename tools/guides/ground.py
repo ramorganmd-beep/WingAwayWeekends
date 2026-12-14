@@ -686,6 +686,15 @@ GROUND.update({
 })
 
 GROUND.update({
+    'pembroke': {
+        'fbo': 'Pembroke & Area Airport · 855-539-3019; 100LL and Jet A-1, limited hours',
+        'crew': 'Not confirmed',
+        'rental': 'Enterprise in Pembroke (613-635-7368); ask about airport delivery',
+        'ride': 'Local taxi in Pembroke; book ahead',
+        'town': 'About 10 minutes to Pembroke; 40 minutes to the rafting resorts',
+        'norental': 'Not really: you’ll want a car for the river',
+        'checked': 'Dec 2026',
+    },
     'maniwaki': {
         'fbo': 'Maniwaki Airport (Régie intermunicipale) · 819-441-4567; 100LL and Jet A-1 listed',
         'crew': 'Not confirmed',

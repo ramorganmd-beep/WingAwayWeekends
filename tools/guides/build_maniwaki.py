@@ -5,7 +5,7 @@ from simple_guide import build  # noqa: E402
 from seaplane_common import gmap  # noqa: E402
 
 GUIDE = {
-    'slug': 'maniwaki', 'name': 'Ottawa + Maniwaki', 'state': 'Québec', 'number': 364,
+    'slug': 'maniwaki', 'name': 'Maniwaki', 'state': 'Québec', 'number': 364,
     'reviewed': 'December 14, 2026', 'researched': 'December 14, 2026',
     'airport': 'CYMW', 'nm': 768, 'flight_time': '~5 hr 22 <small>min</small>', 'style': 'Customs at Ottawa, then a 25-minute hop north',
     'place': 'Maniwaki, Québec',

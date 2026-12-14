@@ -2570,8 +2570,14 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Stratford, ON, Canada (Unsplash location tag)
 
-## Ottawa + Maniwaki
+## Maniwaki
 
 - Riviere Desert.jpg by P199 — https://commons.wikimedia.org/wiki/File:Riviere_Desert.jpg
 - License: CC BY-SA 4.0
 - Cropped to 4:3 and resized.
+
+## Pembroke & the Ottawa River
+
+- Photo by Carter Obasohan on Unsplash — https://unsplash.com/photos/a-large-body-of-water-with-a-light-house-in-the-background-UYJDUV_tvMo
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Pembroke Marina, Pembroke, ON (Unsplash location tag)
