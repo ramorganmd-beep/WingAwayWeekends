@@ -698,6 +698,9 @@ PLANS = {
     'stratford': {
         'day': [('Arrive', 'Land at CYSA on a weekday and clear customs.'), ('Midday', 'Lunch downtown.'), ('Afternoon', 'A matinee at the Festival Theatre, then fly home.')],
         'extra': [('Morning', 'The Avon River and the Shakespearean Gardens.'), ('Afternoon', 'Chocolate shops downtown.'), ('Evening', 'Dinner and an evening show.')]},
+    'maniwaki': {
+        'day': [('Arrive', 'Clear customs at CYOW, then fly 59 nm north to CYMW with a ride arranged.'), ('Midday', 'Lunch in Maniwaki.'), ('Afternoon', 'A walk by the river, then fly home via U.S. customs.')],
+        'extra': [('Morning', 'Hike Mont Morissette.'), ('Afternoon', 'Lac Blue Sea or a round at Algonquin.'), ('Evening', 'Dinner on the terrace at Le Bistro 1887.')]},
     'new-bern': {
         'day': [('Arrive', 'Land at KEWN mid-morning and drive 10 minutes to downtown.'), ('Midday', 'Tryon Palace and lunch at Lawson’s on the Creek.'), ('Afternoon', 'The Birthplace of Pepsi, then fly home.')],
         'extra': [('Morning', 'Breakfast at Baker’s Kitchen and the History Center.'), ('Afternoon', 'New Bern Battlefield Park.'), ('Evening', 'Sunset at Union Point Park, then dinner at Cypress Hall.')]},

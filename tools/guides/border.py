@@ -9,14 +9,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 START, END = '<!--wa-border-->', '<!--/wa-border-->'
 BLOCK = re.compile(re.escape(START) + '.*?' + re.escape(END), re.S)
-FIRST_AOE = {'waskesiu': 'Saskatoon (CYXE)', 'moose-jaw': 'Regina (CYQR)', 'churchill': 'Winnipeg (CYWG)', 'gimli': 'Winnipeg (CYWG)', 'prince-edward-county': 'Kingston (CYGK)', 'canmore-banff': 'Calgary International (CYYC)', 'drumheller': 'Calgary International (CYYC)', 'tofino': 'Victoria (CYYJ)', 'charlevoix': 'Québec City (CYQB)', 'lunenburg': 'Halifax (CYHZ)'}
+FIRST_AOE = {'waskesiu': 'Saskatoon (CYXE)', 'moose-jaw': 'Regina (CYQR)', 'churchill': 'Winnipeg (CYWG)', 'gimli': 'Winnipeg (CYWG)', 'prince-edward-county': 'Kingston (CYGK)', 'canmore-banff': 'Calgary International (CYYC)', 'drumheller': 'Calgary International (CYYC)', 'tofino': 'Victoria (CYYJ)', 'charlevoix': 'Québec City (CYQB)', 'lunenburg': 'Halifax (CYHZ)', 'maniwaki': 'Ottawa (CYOW)'}
 RETURN = {'waskesiu': 'Minot (KMOT)', 'moose-jaw': 'Minot (KMOT)', 'churchill': 'Grand Forks (KGFK)', 'gimli': 'Grand Forks (KGFK)', 'okanagan': 'Wenatchee (KEAT) or Oroville (KOMK)', 'prince-edward-county': 'Watertown (KART)', 'canmore-banff': 'Great Falls (KGTF)', 'drumheller': 'Great Falls (KGTF)', 'st-johns': 'Bangor (KBGR)', 'gros-morne': 'Bangor (KBGR)', 'pei': 'Bangor (KBGR)', 'cape-breton': 'Bangor (KBGR)', 'lunenburg': 'Bangor (KBGR)', 'bay-of-fundy': 'Bangor (KBGR) or Houlton (KHUL)', 'tofino': 'Bellingham (KBLI) or Friday Harbor (KFHR)', 'mont-tremblant': 'Plattsburgh (KPBG) or Burlington (KBTV)',
           'charlevoix': 'Burlington (KBTV) or Bangor (KBGR)', 'muskoka': 'Buffalo (KBUF) or Niagara Falls International (KIAG)',
           'niagara-on-the-lake': 'Niagara Falls International (KIAG) or Buffalo (KBUF)',
           'quebec-city': 'Plattsburgh (KPBG) or Burlington (KBTV)',
           'victoria-bc': 'Friday Harbor (KFHR) or Bellingham (KBLI)', 'vancouver': 'Bellingham (KBLI)', 'kenora': 'International Falls (KINL)',
           'montreal': 'Plattsburgh (KPBG) or Burlington (KBTV)', 'ottawa': 'Ogdensburg (KOGS) or Watertown (KART)',
-          'toronto': 'Niagara Falls International (KIAG) or Buffalo (KBUF)', 'stratford': 'Port Huron (KPHN) or Buffalo (KBUF)'}
+          'toronto': 'Niagara Falls International (KIAG) or Buffalo (KBUF)', 'stratford': 'Port Huron (KPHN) or Buffalo (KBUF)', 'maniwaki': 'Ogdensburg (KOGS) or Watertown (KART)'}
 def dests():
     s = (ROOT / 'docs/destinations.js').read_text(); s = s[s.index('['):s.rindex(']') + 1]
     return {d['guide'].strip('/'): d for d in json.loads(s) if d.get('guide')}

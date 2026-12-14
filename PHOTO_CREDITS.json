@@ -11345,5 +11345,24 @@
   "date_taken": null,
   "files": [],
   "location": "Stratford, ON, Canada (Unsplash location tag)"
+ },
+ {
+  "destination": "Ottawa + Maniwaki",
+  "title": "Riviere Desert.jpg",
+  "photographer": "P199",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Riviere_Desert.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-14",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "The Désert River in Maniwaki under a cloudy sky, with brick buildings and a bridge on the far bank",
+  "files": [
+   "docs/assets/destinations/maniwaki-desert-river-480.jpg",
+   "docs/assets/destinations/maniwaki-desert-river-480.webp",
+   "docs/assets/destinations/maniwaki-desert-river-960.jpg",
+   "docs/assets/destinations/maniwaki-desert-river-960.webp"
+  ]
  }
 ]

@@ -2569,3 +2569,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Julian Nortoft on Unsplash — https://unsplash.com/photos/a-bridge-over-a-river-with-trees-on-either-side-of-it-1q-QBnsGdXg
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Stratford, ON, Canada (Unsplash location tag)
+
+## Ottawa + Maniwaki
+
+- Riviere Desert.jpg by P199 — https://commons.wikimedia.org/wiki/File:Riviere_Desert.jpg
+- License: CC BY-SA 4.0
+- Cropped to 4:3 and resized.

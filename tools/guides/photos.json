@@ -4435,5 +4435,17 @@
     "caption": "The Avon River in autumn · Stratford",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@perspektive?utm_source=wingaway_weekends&utm_medium=referral\">Julian Nortoft</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-bridge-over-a-river-with-trees-on-either-side-of-it-1q-QBnsGdXg?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "maniwaki": {
+    "slug": "maniwaki-desert-river",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Désert River in Maniwaki under a cloudy sky, with brick buildings and a bridge on the far bank",
+    "w": 960,
+    "h": 720,
+    "caption": "The Désert River · Maniwaki",
+    "credit_html": "Riviere Desert.jpg by P199, <a href=\"https://commons.wikimedia.org/wiki/File:Riviere_Desert.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Cropped to 4:3 and resized."
   }
 }

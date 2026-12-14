@@ -42,13 +42,13 @@ ISLAND = {
 
 
 def link(d, slug):
-    addr = ISLAND[slug][0] if slug in ISLAND else re.sub(r' & .*|,.*| National Park.*', '', d['name']) + ', ' + d.get('state', '')
+    addr = ISLAND[slug][0] if slug in ISLAND else re.sub(r' & .*|,.*| National Park.*|^.* \+ ', '', d['name']) + ', ' + d.get('state', '')
     q = {'aid': AID, 'lat': d['lat'], 'lng': d['lon'], 'address': addr, 'campaign': 'guide-' + slug}
     return 'https://www.stay22.com/allez/roam?' + urllib.parse.urlencode(q)
 
 
 def block(d, slug):
-    short = re.sub(r' & .*|,.*| National Park.*', '', d['name'])
+    short = re.sub(r' & .*|,.*| National Park.*|^.* \+ ', '', d['name'])
     return (START + '<div class="wa-s22" style="margin:18px 0 0;padding:14px 16px;border:1px solid #dbe3e9;border-radius:3px;background:#f7f9fa">'
             f'<a href="{link(d, slug)}" target="_blank" rel="sponsored noopener" style="font-weight:700">Compare hotel prices near {short} →</a>'
             '<p style="margin:6px 0 0;font-size:13px;color:#526471">Prices and availability for your dates, through our partner Stay22. '

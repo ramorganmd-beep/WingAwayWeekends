@@ -579,3 +579,8 @@ On the build page, the first-stop and add-stop pickers are text inputs with a da
 - Apalachicola: the owner has been to the Florida Seafood Festival and loved the parade (noted on the page). Its stay heading is title case at the owner's request ("A Grand Old Inn or the Waterfront.").
 - Edenton: no confirmed crew car or rental at KEDE; nearest Enterprise is Elizabeth City.
 - Canada cities (Dec 12, 2026): #360 Montreal (CYHU, customs weekdays only), #361 Ottawa (CYOW; Rockcliffe CYRO for CANPASS holders), #362 Toronto (CYTZ, walk the tunnel), #363 Stratford (CYSA, customs weekdays; Waterloo CYKF daily). Owner approved ("lg"). Photos from Unsplash. Return customs airports added to border.py RETURN.
+
+
+## New guide (Dec 14, 2026)
+- #364 Ottawa + Maniwaki (CYMW): two-stop guide. CYMW is not an AOE (noaoe in destinations.js; FIRST_AOE = Ottawa CYOW). No rental car or taxi confirmed in Maniwaki: guide tells pilots to arrange a hotel pickup. Operator attended 13–22Z May–Sep only. Photo: Riviere Desert.jpg by P199, CC BY-SA 4.0.
+- stay22.py: names like 'Ottawa + Maniwaki' now use the part after '+' for the hotel search.

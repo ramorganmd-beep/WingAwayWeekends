@@ -685,6 +685,18 @@ GROUND.update({
     },
 })
 
+GROUND.update({
+    'maniwaki': {
+        'fbo': 'Maniwaki Airport (Régie intermunicipale) · 819-441-4567; 100LL and Jet A-1 listed',
+        'crew': 'Not confirmed',
+        'rental': 'None confirmed in town; ask your hotel or the airport',
+        'ride': 'No local taxi found; arrange a hotel pickup',
+        'town': 'About 15 minutes north to Maniwaki',
+        'norental': 'Only with a pickup arranged; a car helps for the lakes',
+        'checked': 'Dec 2026',
+    },
+})
+
 def esc(t):
     return t.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
 

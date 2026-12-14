@@ -7356,5 +7356,25 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Canada",
  "family": true,
  "photo": {"slug": "stratford", "remote": "https://images.unsplash.com/photo-1656942319405-a1f771f1f3c8?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MDMyMDQ1fA&ixlib=rb-4.1.0", "alt": "Autumn trees along the Avon River in Stratford, Ontario", "pos": "50% 50%"}
+},
+{
+ "name": "Ottawa + Maniwaki",
+ "state": "Québec",
+ "airport": "CYMW", "rwy": 4921,
+ "lat": 46.2728,
+ "lon": -75.9906,
+ "desc": "A two-stop summer weekend: customs and a night in Ottawa, then a 25-minute hop north to a river town in the Gatineau lake country for hiking, lakes, golf and fishing.",
+ "tags": [
+  "Outdoors",
+  "Lake",
+  "Hiking",
+  "Golf",
+  "Spa"
+ ],
+ "guide": "maniwaki/",
+ "noaoe": true,
+ "stateCode": "QC",
+ "region": "Canada",
+ "photo": {"slug": "maniwaki-desert-river", "alt": "The Désert River in Maniwaki under a cloudy sky, with brick buildings and a bridge on the far bank"}
 }
 ];
