@@ -2581,3 +2581,21 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Carter Obasohan on Unsplash — https://unsplash.com/photos/a-large-body-of-water-with-a-light-house-in-the-background-UYJDUV_tvMo
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Pembroke Marina, Pembroke, ON (Unsplash location tag)
+
+## Revelstoke
+
+- Revelstoke and the Columbia River from Meadows in the Sky Parkway.jpg by Ymblanter — https://commons.wikimedia.org/wiki/File:Revelstoke_and_the_Columbia_River_from_Meadows_in_the_Sky_Parkway.jpg
+- License: CC BY-SA 4.0
+- Cropped to 4:3 and resized.
+
+## Kelowna
+
+- Delta Grand Hotel looking over Marina and Okanagan Lake - panoramio.jpg by Larry LaRose — https://commons.wikimedia.org/wiki/File:Delta_Grand_Hotel_looking_over_Marina_and_Okanagan_Lake_-_panoramio.jpg
+- License: CC BY-SA 3.0
+- Cropped to 4:3 and resized.
+
+## Radium & Fairmont Hot Springs
+
+- Big Horn Sheep Grazing in Town Centre, Radium Hot Springs - panoramio.jpg by Shane Smith — https://commons.wikimedia.org/wiki/File:Big_Horn_Sheep_Grazing_in_Town_Centre,_Radium_Hot_Springs_-_panoramio.jpg
+- License: CC BY-SA 3.0
+- Cropped to 4:3 and resized.

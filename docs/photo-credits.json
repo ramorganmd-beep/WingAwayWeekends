@@ -11381,5 +11381,62 @@
   "date_taken": null,
   "files": [],
   "location": "Pembroke Marina, Pembroke, ON (Unsplash location tag)"
+ },
+ {
+  "destination": "Revelstoke",
+  "title": "Revelstoke and the Columbia River from Meadows in the Sky Parkway.jpg",
+  "photographer": "Ymblanter",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Revelstoke_and_the_Columbia_River_from_Meadows_in_the_Sky_Parkway.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-14",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "Revelstoke and the Columbia River valley seen from a lookout on the Meadows in the Sky Parkway, with forested mountains and clouds",
+  "files": [
+   "docs/assets/destinations/revelstoke-columbia-river-480.jpg",
+   "docs/assets/destinations/revelstoke-columbia-river-480.webp",
+   "docs/assets/destinations/revelstoke-columbia-river-960.jpg",
+   "docs/assets/destinations/revelstoke-columbia-river-960.webp"
+  ]
+ },
+ {
+  "destination": "Kelowna",
+  "title": "Delta Grand Hotel looking over Marina and Okanagan Lake - panoramio.jpg",
+  "photographer": "Larry LaRose",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Delta_Grand_Hotel_looking_over_Marina_and_Okanagan_Lake_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-14",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "The marina on Okanagan Lake at downtown Kelowna, seen from the Delta Grand hotel, with hills across the lake",
+  "files": [
+   "docs/assets/destinations/kelowna-marina-480.jpg",
+   "docs/assets/destinations/kelowna-marina-480.webp",
+   "docs/assets/destinations/kelowna-marina-960.jpg",
+   "docs/assets/destinations/kelowna-marina-960.webp"
+  ]
+ },
+ {
+  "destination": "Radium & Fairmont Hot Springs",
+  "title": "Big Horn Sheep Grazing in Town Centre, Radium Hot Springs - panoramio.jpg",
+  "photographer": "Shane Smith",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Big_Horn_Sheep_Grazing_in_Town_Centre,_Radium_Hot_Springs_-_panoramio.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-14",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "Bighorn sheep grazing on a grassy slope in the village of Radium Hot Springs, with the Rocky Mountains behind",
+  "files": [
+   "docs/assets/destinations/radium-bighorn-sheep-480.jpg",
+   "docs/assets/destinations/radium-bighorn-sheep-480.webp",
+   "docs/assets/destinations/radium-bighorn-sheep-960.jpg",
+   "docs/assets/destinations/radium-bighorn-sheep-960.webp"
+  ]
  }
 ]

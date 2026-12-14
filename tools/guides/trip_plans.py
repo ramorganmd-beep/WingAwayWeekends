@@ -704,6 +704,21 @@ PLANS = {
     'pembroke': {
         'day': [('Arrive', 'Land at CYTA early, after customs at Ottawa, and pick up the rental car.'), ('Midday', 'A half-day family rafting trip on the Ottawa River.'), ('Afternoon', 'Back to the airport and fly home via U.S. customs.')],
         'extra': [('Morning', 'Crêpes at The Nook.'), ('Afternoon', 'The Bonnechere Caves.'), ('Evening', 'Whitewater Brewing on Muskrat Lake.')]},
+    'calgary-kananaskis': {
+        'day': [('Arrive', 'Land at CYBW early and drive west into Kananaskis.'), ('Midday', 'A lakeside walk in Peter Lougheed Provincial Park.'), ('Afternoon', 'Back to Springbank before the afternoon winds.')],
+        'extra': [('Morning', 'The Bow River paths downtown.'), ('Afternoon', 'Studio Bell or Heritage Park.'), ('Evening', 'Dinner at River Café.')]},
+    'jasper': {
+        'day': [('Arrive', 'Land at CEC4 early, with a taxi booked.'), ('Midday', 'Miette Hot Springs.'), ('Afternoon', 'Back to the airport; plan your avgas.')],
+        'extra': [('Morning', 'The Maligne Lake cruise.'), ('Afternoon', 'The SkyTram.'), ('Evening', 'Stars over the Park Lodge.')]},
+    'revelstoke': {
+        'day': [('Arrive', 'Land at CYRV and take a taxi to the resort.'), ('Midday', 'The gondola and the Pipe Mountain Coaster.'), ('Afternoon', 'Lunch downtown and fly on.')],
+        'extra': [('Morning', 'The Meadows in the Sky Parkway.'), ('Afternoon', 'The Giant Cedars Boardwalk.'), ('Evening', 'Mt. Begbie Brewing.')]},
+    'kelowna': {
+        'day': [('Arrive', 'Land at CYLW and pick up a car.'), ('Midday', 'Lunch at Old Vines, Quails’ Gate.'), ('Afternoon', 'A walk on the waterfront and fly home.')],
+        'extra': [('Morning', 'The Myra Canyon trestles.'), ('Afternoon', 'A boat on Okanagan Lake.'), ('Evening', 'Dinner downtown.')]},
+    'radium-hot-springs': {
+        'day': [('Arrive', 'Land at CYCZ.'), ('Midday', 'Lunch and a soak at Fairmont Hot Springs Resort.'), ('Afternoon', 'Self-serve fuel and fly home.')],
+        'extra': [('Morning', 'The Radium pools and Sinclair Canyon.'), ('Afternoon', 'Lake Windermere.'), ('Evening', 'Horsethief Creek Pub.')]},
     'new-bern': {
         'day': [('Arrive', 'Land at KEWN mid-morning and drive 10 minutes to downtown.'), ('Midday', 'Tryon Palace and lunch at Lawson’s on the Creek.'), ('Afternoon', 'The Birthplace of Pepsi, then fly home.')],
         'extra': [('Morning', 'Breakfast at Baker’s Kitchen and the History Center.'), ('Afternoon', 'New Bern Battlefield Park.'), ('Evening', 'Sunset at Union Point Park, then dinner at Cypress Hall.')]},

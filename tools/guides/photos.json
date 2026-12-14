@@ -4460,5 +4460,41 @@
     "caption": "Pembroke Marina on the Ottawa River",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@carter_obasohan?utm_source=wingaway_weekends&utm_medium=referral\">Carter Obasohan</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-large-body-of-water-with-a-light-house-in-the-background-UYJDUV_tvMo?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "revelstoke": {
+    "slug": "revelstoke-columbia-river",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Revelstoke and the Columbia River valley seen from a lookout on the Meadows in the Sky Parkway, with forested mountains and clouds",
+    "w": 960,
+    "h": 720,
+    "caption": "Revelstoke and the Columbia River from Mount Revelstoke",
+    "credit_html": "Revelstoke and the Columbia River from Meadows in the Sky Parkway.jpg by Ymblanter, <a href=\"https://commons.wikimedia.org/wiki/File:Revelstoke_and_the_Columbia_River_from_Meadows_in_the_Sky_Parkway.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Cropped to 4:3 and resized."
+  },
+  "kelowna": {
+    "slug": "kelowna-marina",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The marina on Okanagan Lake at downtown Kelowna, seen from the Delta Grand hotel, with hills across the lake",
+    "w": 960,
+    "h": 720,
+    "caption": "The marina and Okanagan Lake · Kelowna",
+    "credit_html": "Delta Grand Hotel looking over Marina and Okanagan Lake - panoramio.jpg by Larry LaRose, <a href=\"https://commons.wikimedia.org/wiki/File:Delta_Grand_Hotel_looking_over_Marina_and_Okanagan_Lake_-_panoramio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>. Cropped to 4:3 and resized."
+  },
+  "radium-hot-springs": {
+    "slug": "radium-bighorn-sheep",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Bighorn sheep grazing on a grassy slope in the village of Radium Hot Springs, with the Rocky Mountains behind",
+    "w": 960,
+    "h": 720,
+    "caption": "Bighorn sheep in Radium Hot Springs",
+    "credit_html": "Big Horn Sheep Grazing in Town Centre, Radium Hot Springs - panoramio.jpg by Shane Smith, <a href=\"https://commons.wikimedia.org/wiki/File:Big_Horn_Sheep_Grazing_in_Town_Centre,_Radium_Hot_Springs_-_panoramio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a>. Cropped to 4:3 and resized."
   }
 }

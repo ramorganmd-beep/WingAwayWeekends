@@ -587,3 +587,9 @@ On the build page, the first-stop and add-stop pickers are text inputs with a da
 - #365 Pembroke & the Ottawa River (CYTA): whitewater rafting (Wilderness Tours, OWL). CYTA customs is military only (noaoe, FIRST_AOE = Ottawa). Photo: Unsplash, Pembroke Marina.
 - New trip: trips/ottawa-valley (Ottawa 1 → Maniwaki 2 → Pembroke 2 → Thousand Islands 2), defined in tools/trips/build_trips.py.
 - WARNING: tools/trips/build_trips.py writes pages from an old template that lacks later post-processing (newsletter box, footer, nav). Don't overwrite existing trip pages with it. For a new trip, copy a current trip page and swap the trip-specific strings (TRIP json, title, desc, h1, lede, wx, canonical), and add the card line to docs/trips/index.html by hand.
+
+## Dec 14 (later): Canadian Rockies loop
+- New guides: #366 Calgary & Kananaskis (CYBW), #367 Jasper (CEC4, Jasper-Hinton; Jet A-1 only listed, no 100LL), #368 Revelstoke (CYRV), #369 Kelowna (CYLW, AOE), #370 Radium & Fairmont Hot Springs (CYCZ, slug radium-hot-springs).
+- CYBW Springbank is listed in the CFS as AOE/15 (CANPASS). Canmore & Banff guide corrected (no longer says clear at CYYC; noaoe removed).
+- Photos: Revelstoke, Kelowna, Radium from Wikimedia Commons (local files, CC BY-SA); Calgary & Kananaskis and Jasper from Unsplash.
+- New trip: trips/canadian-rockies (Calgary & Kananaskis 2 → Jasper 2 → Revelstoke 2 → Kelowna 2 → Radium 2). Page made by copying trips/ottawa-valley and swapping strings; ROUTES entry added to build_trips.py for the record only.

@@ -14,7 +14,7 @@ GUIDE = {
     'pills': ['Outdoors', 'Scenic views', 'Spa'],
     'flight': {
         'title': 'Calgary’s GA airport, an hour from the mountains.',
-        'intro': 'CYBW has two paved, lighted runways: 17/35, about 5,000 ft, and 8/26, about 3,400 ft, at 3,940 ft elevation. Springbank Aero Services offers 100LL and Jet A-1. Sources disagree on customs at Springbank; from the U.S., plan to clear at Calgary International (CYYC) unless the Canada Flight Supplement says otherwise.',
+        'intro': 'CYBW has two paved, lighted runways: 17/35, about 5,000 ft, and 8/26, about 3,400 ft, at 3,940 ft elevation. Springbank Aero Services offers 100LL and Jet A-1. Springbank is listed as an airport of entry for up to 15 people: call CANPASS at 1-888-226-7277 ahead of time, within the listed customs hours.',
         'fbo': ['Springbank Aero Services', '208A Avro Ln, Calgary, AB', '403-247-8833', 'https://www.ybw.ca/'],
         'notes': ['High elevation: compute density altitude, especially on summer afternoons.',
                   'Strong westerly winds and mountain wave are common near the Rockies; chinook winds can bring severe turbulence.',
@@ -77,7 +77,7 @@ GUIDE = {
         ('Density altitude', 'CYBW sits at 3,940 ft; compute your performance.'),
         ('Mountain winds', 'Chinooks and mountain wave can be severe; check the forecast carefully.'),
         ('Park pass', 'You need a Parks Canada pass to stop in Banff National Park.'),
-        ('Customs', 'From the U.S., plan to clear at Calgary International (CYYC).'),
+        ('Customs', 'Listed at Springbank; call 1-888-226-7277 ahead.'),
     ],
 }
 

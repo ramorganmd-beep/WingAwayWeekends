@@ -6805,7 +6805,6 @@ window.WINGAWAY_DESTINATIONS=[
   "Hiking"
  ],
  "guide": "canmore-banff/",
- "noaoe": true,
  "stateCode": "AB",
  "region": "Canada",
  "photo": {"slug": "canmore-banff", "remote": "https://images.unsplash.com/photo-1617922828322-c2f1865fb482?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDc2fA&ixlib=rb-4.1.0", "alt": "The turquoise Bow River in Canmore, with a footbridge and the peaks of the Rockies behind", "pos": "50% 50%"}
@@ -7396,5 +7395,106 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Canada",
  "family": true,
  "photo": {"slug": "pembroke", "remote": "https://images.unsplash.com/photo-1702595585743-7e86bf1cb65a?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3MjY3OTY1fA&ixlib=rb-4.1.0", "alt": "A small lighthouse at the end of the rock breakwater at the Pembroke Marina on the Ottawa River, at dusk", "pos": "50% 60%"}
+},
+{
+ "name": "Calgary & Kananaskis",
+ "state": "Alberta",
+ "airport": "CYBW",
+ "rwy": 5000,
+ "lat": 51.1031,
+ "lon": -114.3742,
+ "desc": "Downtown Calgary and the Stampede, then an hour west to Kananaskis Country for alpine lakes, trails and a Nordic spa, from Springbank, with customs on the field.",
+ "tags": [
+  "Outdoors",
+  "Scenic views",
+  "Stays",
+  "Dining"
+ ],
+ "guide": "calgary-kananaskis/",
+ "stateCode": "AB",
+ "region": "Canada",
+ "family": true,
+ "photo": {}
+},
+{
+ "name": "Jasper",
+ "state": "Alberta",
+ "airport": "CEC4",
+ "rwy": 4510,
+ "lat": 53.3192,
+ "lon": -117.7531,
+ "desc": "The north end of the Canadian Rockies: Maligne Lake and Spirit Island, the SkyTram, the Icefields Parkway, Miette Hot Springs and dark skies, from the Jasper-Hinton airport.",
+ "tags": [
+  "Outdoors",
+  "Scenic views",
+  "Stays"
+ ],
+ "guide": "jasper/",
+ "noaoe": true,
+ "stateCode": "AB",
+ "region": "Canada",
+ "family": true,
+ "photo": {}
+},
+{
+ "name": "Revelstoke",
+ "state": "British Columbia",
+ "airport": "CYRV",
+ "rwy": 5155,
+ "lat": 50.9622,
+ "lon": -118.1847,
+ "desc": "A mountain town on the Columbia River: the gondola and Pipe Mountain Coaster, the Meadows in the Sky summit road, giant cedars, rafting and a railway museum, five minutes from the runway.",
+ "tags": [
+  "Outdoors",
+  "Scenic views",
+  "Dining"
+ ],
+ "guide": "revelstoke/",
+ "noaoe": true,
+ "stateCode": "BC",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "revelstoke-columbia-river", "alt": "Revelstoke and the Columbia River valley seen from a lookout on the Meadows in the Sky Parkway, with forested mountains and clouds", "pos": "50% 60%"}
+},
+{
+ "name": "Kelowna",
+ "state": "British Columbia",
+ "airport": "CYLW",
+ "rwy": 8900,
+ "lat": 49.9561,
+ "lon": -119.3778,
+ "desc": "Okanagan Lake and wine country: lakefront hotels, winery lunches in West Kelowna, boat rentals and the Myra Canyon railway trestles, from an airport with customs.",
+ "tags": [
+  "Wine",
+  "Scenic views",
+  "Stays",
+  "Dining"
+ ],
+ "guide": "kelowna/",
+ "stateCode": "BC",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "kelowna-marina", "alt": "The marina on Okanagan Lake at downtown Kelowna, seen from the Delta Grand hotel, with hills across the lake", "pos": "50% 50%"}
+},
+{
+ "name": "Radium & Fairmont Hot Springs",
+ "state": "British Columbia",
+ "airport": "CYCZ",
+ "rwy": 6005,
+ "lat": 50.3303,
+ "lon": -115.8733,
+ "desc": "Hot pools in the Columbia Valley: a resort beside the runway at Fairmont Hot Springs, the Radium pools and Sinclair Canyon in Kootenay National Park, bighorn sheep, golf and Lake Windermere.",
+ "tags": [
+  "Outdoors",
+  "Scenic views",
+  "Stays",
+  "No rental car"
+ ],
+ "guide": "radium-hot-springs/",
+ "noaoe": true,
+ "stateCode": "BC",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "radium-bighorn-sheep", "alt": "Bighorn sheep grazing on a grassy slope in the village of Radium Hot Springs, with the Rocky Mountains behind", "pos": "50% 60%"}
 }
 ];
