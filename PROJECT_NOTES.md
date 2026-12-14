@@ -593,3 +593,4 @@ On the build page, the first-stop and add-stop pickers are text inputs with a da
 - CYBW Springbank is listed in the CFS as AOE/15 (CANPASS). Canmore & Banff guide corrected (no longer says clear at CYYC; noaoe removed).
 - Photos: Revelstoke, Kelowna, Radium from Wikimedia Commons (local files, CC BY-SA); Calgary & Kananaskis and Jasper from Unsplash.
 - New trip: trips/canadian-rockies (Calgary & Kananaskis 2 → Jasper 2 → Revelstoke 2 → Kelowna 2 → Radium 2). Page made by copying trips/ottawa-valley and swapping strings; ROUTES entry added to build_trips.py for the record only.
+- Rockies loop reversed to start at Kelowna for a Seattle start (Kelowna → Revelstoke → Jasper → Calgary & Kananaskis → Radium; home via U.S. customs at Spokane). trip.js now honors an optional TRIP.home (default home airport when the visitor hasn't saved one); canadian-rockies sets home 'KBFI'. build_trips.py does not emit `home` — add it by hand if a page is ever regenerated.

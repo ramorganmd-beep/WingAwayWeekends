@@ -16,7 +16,7 @@ RETURN = {'waskesiu': 'Minot (KMOT)', 'moose-jaw': 'Minot (KMOT)', 'churchill': 
           'quebec-city': 'Plattsburgh (KPBG) or Burlington (KBTV)',
           'victoria-bc': 'Friday Harbor (KFHR) or Bellingham (KBLI)', 'vancouver': 'Bellingham (KBLI)', 'kenora': 'International Falls (KINL)',
           'montreal': 'Plattsburgh (KPBG) or Burlington (KBTV)', 'ottawa': 'Ogdensburg (KOGS) or Watertown (KART)',
-          'toronto': 'Niagara Falls International (KIAG) or Buffalo (KBUF)', 'stratford': 'Port Huron (KPHN) or Buffalo (KBUF)', 'maniwaki': 'Ogdensburg (KOGS) or Watertown (KART)', 'pembroke': 'Ogdensburg (KOGS) or Watertown (KART)', 'calgary-kananaskis': 'Great Falls (KGTF)', 'jasper': 'Great Falls (KGTF)', 'revelstoke': 'Oroville (KOMK) or Wenatchee (KEAT)', 'kelowna': 'Oroville (KOMK) or Wenatchee (KEAT)', 'radium-hot-springs': 'Great Falls (KGTF)'}
+          'toronto': 'Niagara Falls International (KIAG) or Buffalo (KBUF)', 'stratford': 'Port Huron (KPHN) or Buffalo (KBUF)', 'maniwaki': 'Ogdensburg (KOGS) or Watertown (KART)', 'pembroke': 'Ogdensburg (KOGS) or Watertown (KART)', 'calgary-kananaskis': 'Great Falls (KGTF)', 'jasper': 'Great Falls (KGTF)', 'revelstoke': 'Oroville (KOMK) or Wenatchee (KEAT)', 'kelowna': 'Oroville (KOMK) or Wenatchee (KEAT)', 'radium-hot-springs': 'Spokane (KGEG) or Great Falls (KGTF)'}
 def dests():
     s = (ROOT / 'docs/destinations.js').read_text(); s = s[s.index('['):s.rindex(']') + 1]
     return {d['guide'].strip('/'): d for d in json.loads(s) if d.get('guide')}

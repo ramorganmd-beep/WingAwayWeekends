@@ -55,7 +55,7 @@ function legs(){if(!stops.length)return [];const S=stops.map(s=>BY[s.slug]);cons
   for(let i=1;i<out.length;i++){const l=out[i];if(l.a&&l.a.nofuel){let t=l.d,j=i;while(j>0&&out[j].a.nofuel){t+=out[j-1].d;j--;}l.nofuel={d:t,e:A.estimate(t,p),from:out[j].a};}}
   return out;}
 function draw(){
-  home=lookup($('home').value)||lookup('KMYR');
+  home=lookup($('home').value)||lookup(T.home||'KMYR');
   const L=legs(),start=$('start').value?new Date($('start').value+'T12:00:00'):addDays(new Date(),7);
   const nights=stops.reduce((s,x)=>s+x.nights,0),totNm=L.reduce((s,l)=>s+l.d,0),totH=L.reduce((s,l)=>s+l.e.hours,0),fuel=L.filter(l=>l.e.stop).length;
   $('sum').innerHTML='<span><b>'+nights+'</b> nights · <b>'+stops.length+'</b> stop'+(stops.length===1?'':'s')+'</span><span><b>'+Math.round(totNm).toLocaleString()+'</b> nm total</span><span>About <b>'+A.formatTime(totH)+'</b> flying</span><span><b>'+fuel+'</b> leg'+(fuel===1?'':'s')+' likely need'+(fuel===1?'s':'')+' a fuel stop</span><span>'+esc(A.summary(profile()))+'</span>';
@@ -112,7 +112,7 @@ const short=d=>d.name.replace(/ & .*|,.*/,'');
 function sugBtn(d,attrs,from){return '<button type="button" class="tp-q" '+attrs+' data-addslug="'+SLUG(d)+'">+ '+esc(short(d))+' <small>'+Math.round(nm(from,d))+' nm</small></button>';}
 function regionHTML(from,ctx){const used=new Set(stops.map(x=>x.slug));const regs=[...new Set(NE.map(d=>d.region))].map(r=>[r,Math.min(...NE.filter(d=>d.region===r&&!used.has(SLUG(d))).map(d=>nm(from,d)))]).filter(x=>isFinite(x[1])).sort((a,b)=>a[1]-b[1]);
   return '<div class="tp-reg"><b>'+(ctx==='first'?'Not sure where to start? Pick a region:':'Or head to another region:')+'</b><div>'+regs.map(([r])=>'<button type="button" class="tp-q" data-reg="'+esc(r)+'" data-ctx="'+ctx+'">'+esc(r)+'</button>').join('')+'</div><div id="tp-sugg-'+ctx+'"></div></div>';}
-function showRegion(r,ctx){const first=ctx==='first',from=first?(lookup($('home').value)||lookup('KMYR')):BY[stops[insertAt!=null&&insertAt<stops.length?insertAt:+ctx].slug],used=new Set(stops.map(x=>x.slug));
+function showRegion(r,ctx){const first=ctx==='first',from=first?(lookup($('home').value)||lookup(T.home||'KMYR')):BY[stops[insertAt!=null&&insertAt<stops.length?insertAt:+ctx].slug],used=new Set(stops.map(x=>x.slug));
   const all=NE.filter(d=>d.region===r&&!used.has(SLUG(d))&&nm(home,d)>=40).map(d=>[d,nm(from,d)]).sort((a,b)=>a[1]-b[1]),list=all.slice(0,10);
   $('tp-sugg-'+ctx).innerHTML='<p>'+esc(r)+', closest first from '+esc(first?from.code:short(from))+'. Tap one to '+(first?'make it your first stop':'add it next')+' (or tap a gold circle on the map):</p><div>'+list.map(([d])=>sugBtn(d,first?'data-first="1"':'data-after="'+ctx+'"',from)).join('')+'</div>'+(all.length>list.length?'<p>All '+all.length+' '+esc(r)+' destinations are on the map below.</p>':'');
   document.querySelectorAll('[data-reg][data-ctx="'+ctx+'"]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.reg===r));
@@ -151,7 +151,7 @@ const acSel=$('ac');const saved=A.load();
 acSel.innerHTML=(saved?'<option value="saved">My aircraft: '+esc(saved.label)+'</option>':'')+'<option value="default">Default (150 kt, no fuel check)</option>'+A.PRESETS.filter(p=>p.gear!=='float').map(p=>'<option value="'+p.id+'">'+esc(p.label)+'</option>').join('');
 {const n=document.createElement('p');n.className='tp-acnote';n.style.cssText='margin:6px 0 0;font-size:.85rem;color:#5b6b76';n.textContent=(saved&&saved.gear==='float'?'Your saved aircraft is on floats, but this planner plans runway landings. ':'')+'Floatplanes not yet: fuel stops are at land airports.';acSel.insertAdjacentElement('afterend',n);}
 const pref=['pa28','sr22'].find(id=>A.PRESETS.some(p=>p.id===id));acSel.value=saved?'saved':(pref||'default');
-let hc='';try{hc=localStorage.getItem('wingaway-home')||''}catch(e){}$('home').value=hc||'KMYR';
+let hc='';try{hc=localStorage.getItem('wingaway-home')||''}catch(e){}$('home').value=hc||T.home||'KMYR';
 if(window.WingAwaySuggest)WingAwaySuggest($('home'),$('home-list'),AP);
 (function(){let d=addDays(new Date(),7);for(let k=0;k<400&&!DEF.includes(d.getMonth()+1);k++)d=addDays(d,1);while(d.getDay()!==5)d=addDays(d,1);$('start').value=ymd(d);})();
 if(CUSTOM){const mp=document.querySelector('.tp-map'),dl=$('days');if(mp&&dl)dl.after(mp);}
