@@ -20,9 +20,10 @@ def main():
             old[loc] = mod
     s = (ROOT / 'docs/destinations.js').read_text(); s = s[s.index('['):s.rindex(']') + 1]
     guides = [d['guide'] for d in json.loads(s) if d.get('guide') and not d.get('draft')]
+    states = sorted('destinations/' + x.name + '/' for x in (ROOT / 'docs/destinations').iterdir() if (x / 'index.html').exists())
     trips = sorted(x.name + '/' for x in (ROOT / 'docs/trips').iterdir() if (x / 'index.html').exists())
     urls, seen = [], set()
-    for u in PAGES + guides + ['trips/' + t for t in trips] + [k for k in old if k not in EXCLUDE]:
+    for u in PAGES + states + guides + ['trips/' + t for t in trips] + [k for k in old if k not in EXCLUDE]:
         if u in seen or u in EXCLUDE or not (ROOT / 'docs' / u / 'index.html').exists() and u != '':
             continue
         seen.add(u); urls.append(u)

@@ -79,12 +79,27 @@ def head_block(d, slug, title, desc):
         {'@type': 'ListItem', 'position': 1, 'name': 'WingAway Weekends', 'item': SITE + '/'},
         {'@type': 'ListItem', 'position': 2, 'name': 'Destinations', 'item': SITE + '/destinations/'},
         {'@type': 'ListItem', 'position': 3, 'name': d['name'], 'item': url}]}
+    sp = state_page(d)
+    if sp:
+        crumbs['itemListElement'].insert(2, {'@type': 'ListItem', 'position': 3, 'name': sp[0], 'item': f'{SITE}/destinations/{sp[1]}/'})
+        crumbs['itemListElement'][3]['position'] = 4
     ld = json.dumps({'@context': 'https://schema.org', '@graph': [page, place, airport, crumbs]}, ensure_ascii=False).replace('</', '<\\/')
     return mark('seo-head', tags + HEAD_CSS + f'<script type="application/ld+json">{ld}</script>')
 
 
+def state_page(d):
+    """(label, slug) of the guide's state page from tools/seo/build_destinations.py, if one exists."""
+    import unicodedata
+    st = d.get('state', '')
+    slug = re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', st).encode('ascii', 'ignore').decode().lower()).strip('-')
+    if slug and (ROOT / 'docs/destinations' / slug / 'index.html').exists():
+        return ('the Bahamas' if st == 'Bahamas' else st), slug
+    return None
+
+
 def nearby_block(d, slug):
     near = sorted((x for x in DESTS if x is not d), key=lambda x: nm(d, x))[:6]
+    sp = state_page(d)
     e = html.escape
     items = ''
     for x in near:
@@ -97,7 +112,8 @@ def nearby_block(d, slug):
             f'<h2>Fly-in getaways near {e(d["name"])}</h2></div>'
             f'<p>The closest WingAway guides to {e(d["airport"])}, by straight-line distance between airports. Add one for a longer trip, or save it for next time.</p></div>'
             f'<ul style="list-style:none;margin:0;padding:0;columns:2 320px;column-gap:36px">{items}</ul>'
-            '<p style="margin:14px 0 0"><a href="../destinations/">Browse all destinations by region →</a> · <a href="../map/">See them on the map →</a></p></section>')
+            '<p style="margin:14px 0 0">' + (f'<a href="../destinations/{sp[1]}/">More fly-in getaways in {e(sp[0])} →</a> · ' if sp else '')
+            + '<a href="../destinations/">Browse all destinations by region →</a> · <a href="../map/">See them on the map →</a></p></section>')
     return mark('nearby', body)
 
 

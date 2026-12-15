@@ -7279,7 +7279,7 @@ window.WINGAWAY_DESTINATIONS=[
 },
 {
  "name": "Montreal",
- "state": "Quebec",
+ "state": "Québec",
  "airport": "CYHU", "rwy": 7801,
  "lat": 45.5175,
  "lon": -73.4169,
