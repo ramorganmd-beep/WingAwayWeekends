@@ -40,6 +40,39 @@ def prep(name):
     return 'on' if re.fullmatch(r"[\w .’']+ Island", name) else 'in'
 
 
+def customs(d, page):
+    """Canada and Bahamas guides: one answer from the border checklist (border.py / the Bahamas builder)."""
+    m = re.search(r'<section id="border".*?</section>', page, re.S)
+    if not m:
+        return None
+    b = m.group(0)
+    us = re.search(r'<div class="wa-bx-us">(.*)', b, re.S)
+    body = us.group(1) if us else b
+    intro = re.search(r'<p[^>]*>(.*?)</p>', body, re.S)
+    intro = txt(intro.group(1)) if intro else ''
+    intro = re.split(r'\s*(?:A trip to Canada takes|Flying there takes|Here is the checklist)', intro)[0].strip()
+    lists = {txt(sm): [txt(x) for x in re.findall(r'<li>(.*?)</li>', ul, re.S)]
+             for sm, ul in re.findall(r'<summary[^>]*>(.*?)</summary>\s*<ul[^>]*>(.*?)</ul>', b, re.S)}
+    going = next((v for k, v in lists.items() if k.startswith('Flying into')), [])
+    home = next((v for k, v in lists.items() if k.startswith('Coming home')), [])
+    before = lists.get('Before you go', [])
+    pick = [x for x in going if re.search(r'eAPIS|CANPASS|first landing|Clear Bahamas Customs', x)]
+    if any('isn’t listed as an airport of entry' in x for x in pick):
+        intro = ''
+    med = [m2.group(0) for x in before[:1] for m2 in [re.search(r'(Canada does not accept BasicMed[^.]*\.|the Bahamas accepts FAA BasicMed)', x)] if m2]
+    if med and med[0].startswith('the Bahamas'):
+        med = ['The Bahamas accepts FAA BasicMed.']
+    back = [x for x in home if x.startswith('Land first')]
+    parts = [sentence(intro)] if intro else []
+    parts += [sentence(x) for x in pick] + med
+    if back:
+        parts.append('Coming home: ' + back[0][0].lower() + back[0][1:])
+    if d.get('region') == 'Canada':
+        parts.append('Flying from within Canada is a domestic flight, with no customs.')
+    country = 'Canada' if d.get('region') == 'Canada' else 'the Bahamas'
+    return (f'How do I clear customs flying to {d["name"]} from the U.S.?', ' '.join(parts)) if pick else None
+
+
 def qa(d, page):
     f = re.search(r'<section id="flight">(.*?)</section>', page, re.S)
     if not f:
@@ -50,6 +83,10 @@ def qa(d, page):
     lead = re.search(r'(?:<!--/wa-h-->|</h2>)</div><p>(.*?)</p>', f, re.S)
     if lead:
         out.append((f'Which airport do I fly into for {name}?', txt(lead.group(1))))
+    if d.get('region') in ('Canada', 'Bahamas'):
+        c = customs(d, page)
+        if c:
+            out.append(c)
     fbos = []
     for blk in re.findall(r'<div class="fbo">(.*?)</div>(?=<!--wa-ground|<div class="fbo"|</div>|<p|<h3)', f, re.S):
         nm = re.search(r'<strong>(.*?)</strong>', blk, re.S)
@@ -85,10 +122,10 @@ def qa(d, page):
         h = txt(aside.group(1))
         out.append((f'Do I need a car {prep(name)} {name}?', ' '.join(([sentence(h)] if len(h.split()) > 3 else []) + ps[:2])))
     notes = [txt(n) for n in re.findall(r'<p class="note">(.*?)</p>', f, re.S)]
-    keep = lambda n: not re.search(r'No live (fuel )?price|Myrtle Beach|KMYR|from home', n)
+    keep = lambda n: not re.search(r'No live (fuel )?price|Myrtle Beach|KMYR|from home|^A long nonstop leg', n)
     sents = [x for n in notes[:2] for x in re.split(r'(?<=[.!?])\s+(?=[A-Z])', n) if keep(x)]
     if sents:
-        a = re.sub(r'[;,]\s*no live (fuel )?price (or parking quote )?is shown', '', ' '.join(sents), flags=re.I)
+        a = re.sub(r'\s+and no live (fuel )?price', '', re.sub(r'[;,]\s*no live (fuel )?price (or parking quote )?is shown', '', ' '.join(sents), flags=re.I))
         out.append((f'What should pilots know before flying into {ap}?', a))
     return out
 
