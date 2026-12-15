@@ -195,7 +195,10 @@ def process(path):
     s = headings(s, d)
     # nearby section: after "Good to know" when present, else before </main>
     k = s.find('<section id="know"')
-    if k >= 0:
+    if '<!--/wa-faq-->' in s:
+        j = s.index('<!--/wa-faq-->') + len('<!--/wa-faq-->')
+        s = s[:j] + nearby_block(d, slug) + s[j:]
+    elif k >= 0:
         j = s.index('</section>', k) + len('</section>')
         s = s[:j] + nearby_block(d, slug) + s[j:]
     elif '</main>' in s:
