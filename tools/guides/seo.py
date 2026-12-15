@@ -7,6 +7,9 @@ Idempotent. For each guide listed in docs/destinations.js it:
   (guides whose title already says "Fly-In" or "Overnight" keep theirs);
 - adds Open Graph and Twitter card tags (link previews on Facebook and elsewhere);
 - adds JSON-LD structured data: TouristDestination, the Airport (ICAO code), and a BreadcrumbList;
+- replaces the meta description with a ~160-character "<Name> fly-in weekend (<ICAO>): ..." built from destinations.js desc;
+- turns each section's small eyebrow into a keyword <h2> ("02 / Where to stay in Key West") and keeps the tagline,
+  styled the same, as <p class="wa-tagline">. Reversible: the next run restores the builder markup first;
 - adds a "Nearby fly-in getaways" section linking the six closest guides by airport distance.
 Run it last in the guide loop (after social).
 """
@@ -77,7 +80,7 @@ def head_block(d, slug, title, desc):
         {'@type': 'ListItem', 'position': 2, 'name': 'Destinations', 'item': SITE + '/destinations/'},
         {'@type': 'ListItem', 'position': 3, 'name': d['name'], 'item': url}]}
     ld = json.dumps({'@context': 'https://schema.org', '@graph': [page, place, airport, crumbs]}, ensure_ascii=False).replace('</', '<\\/')
-    return mark('seo-head', tags + f'<script type="application/ld+json">{ld}</script>')
+    return mark('seo-head', tags + HEAD_CSS + f'<script type="application/ld+json">{ld}</script>')
 
 
 def nearby_block(d, slug):
@@ -98,6 +101,73 @@ def nearby_block(d, slug):
     return mark('nearby', body)
 
 
+LABELS = {  # eyebrow label -> keyword heading ({n} = destination name, {a} = airport, {i} = "in"/"at")
+    'Aviation & getting around': 'Flying into {n} ({a})',
+    'Where to stay': 'Where to stay {i} {n}', 'Where to eat': 'Where to eat {i} {n}',
+    'Things to do': 'Things to do {i} {n}', 'Golf & things to do': 'Golf & things to do {i} {n}',
+    'Shopping & take home': 'Shopping {i} {n}', 'Shopping & boutiques': 'Shopping {i} {n}',
+    'What’s happening': 'Events {i} {n}', 'Sports & what’s happening': 'Sports & events {i} {n}',
+    'Wineries': 'Wineries near {n}', 'Wine': 'Wineries near {n}', 'Wine & wine experiences': 'Wineries near {n}',
+    'Wine & drinks': 'Wine & drinks {i} {n}', 'Wine, spirits & cocktails': 'Wine, spirits & cocktails {i} {n}',
+    'Breweries & craft drinks': 'Breweries {i} {n}', 'Drinks': 'Drinks {i} {n}', 'Music & sights': 'Music & sights {i} {n}',
+    'Suggested itinerary': '{n} weekend itinerary', 'Good to know': 'Good to know before you fly to {n}',
+}
+HEAD_CSS = ('<style>h2.eyebrow{font-family:inherit;line-height:inherit;font-size:12px;letter-spacing:1.8px;text-transform:uppercase}'
+            '.section-head p.wa-tagline,p.wa-tagline{color:inherit;font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.15;margin:0;font-size:36px;letter-spacing:-.6px}'
+            '@media(max-width:760px){.section-head p.wa-tagline,p.wa-tagline{font-size:31px}}</style>')
+SEC_RE = re.compile(r'<h2 class="eyebrow" data-wa-eb="([^"]*)">([^<]*)</h2><p class="wa-tagline"([^>]*)>(.*?)</p><!--/wa-h-->', re.S)
+EB_RE = re.compile(r'(<div class="section-head"><div>)<span class="eyebrow">(\d{2}) / ([^<]*)</span><h2([^>]*)>(.*?)</h2>', re.S)
+
+
+def unheadings(s):
+    """Restore the builder markup (eyebrow span + tagline h2) so other post-processors can rerun."""
+    def back(m):
+        num = m.group(2).split(' / ')[0]
+        return f'<span class="eyebrow">{num} / {m.group(1)}</span><h2{m.group(3)}>{m.group(4)}</h2>'
+    return SEC_RE.sub(back, s)
+
+
+def headings(s, d):
+    """Make each section's eyebrow a keyword h2 ("Where to stay in X") and keep the tagline, styled the same, as a <p>."""
+    n = html.escape(d['name'], quote=False)
+    i = ('at' if d['name'] in ('The Homestead', 'The Greenbrier', 'Harris Ranch', 'Halter Ranch Fly-In Winery')
+         else 'on' if re.fullmatch(r"[\w .’']+ Island", d['name']) else 'in')
+
+    def rep(m):
+        label = m.group(3)
+        tpl = LABELS.get(html.unescape(label))
+        if not tpl:
+            return m.group(0)
+        kw = tpl.format(n=n, a=d['airport'], i=i).replace(' & ', ' &amp; ').replace('&amp;amp;', '&amp;')
+        return (f'{m.group(1)}<h2 class="eyebrow" data-wa-eb="{label}">{m.group(2)} / {kw}</h2>'
+                f'<p class="wa-tagline"{m.group(4)}>{m.group(5)}</p><!--/wa-h-->')
+    return EB_RE.sub(rep, s)
+
+
+TAILS = [' Airport, FBO, hotels, dining and a sample weekend for pilots.', ' Airport, hotels, dining and a sample weekend.', ' A weekend guide for pilots.']
+
+
+def description(d, lim=160):
+    """About 160 characters, which is what Google shows: "<Name> fly-in weekend (<ICAO>): <short desc>." plus a tail if it fits."""
+    pre = f'{d["name"]} fly-in weekend ({d["airport"]}): '
+    t = pre + d.get('desc', '').strip()
+    if not t.endswith('.'):
+        t += '.'
+    if len(t) > lim:
+        cut = t[:lim - 1]
+        for sep in ['; ', ': ', ', ', ' and ', ' ']:
+            k = cut.rfind(sep)
+            if k > len(pre) + 30:
+                cut = cut[:k]
+                break
+        t = cut.rstrip(' ,;:') + '.'
+    for tl in TAILS:
+        if len(t) + len(tl) <= lim:
+            t += tl
+            break
+    return t
+
+
 def process(path):
     p = Path(path)
     slug = p.parent.name
@@ -106,7 +176,7 @@ def process(path):
         print('skip (not a guide):', path)
         return
     s = p.read_text()
-    s = strip(strip(s, 'seo-head'), 'nearby')
+    s = unheadings(strip(strip(s, 'seo-head'), 'nearby'))
     m = re.search(r'<title>(.*?)</title>', s, re.S)
     old = html.unescape(m.group(1)) if m else ''
     ours = f'{d["name"]} Fly-In Weekend ({d["airport"]})'
@@ -117,9 +187,12 @@ def process(path):
         title = ours + ' | WingAway Weekends' if len(ours) <= 46 else ours
     if m:
         s = s[:m.start()] + f'<title>{html.escape(title, quote=False)}</title>' + s[m.end():]
-    dm = re.search(r'<meta name="description" content="([^"]*)"', s)
-    desc = html.unescape(dm.group(1)) if dm else d.get('desc', '')
+    desc = description(d)
+    dm = re.search(r'<meta name="description" content="[^"]*">', s)
+    if dm:
+        s = s[:dm.start()] + f'<meta name="description" content="{html.escape(desc, quote=True)}">' + s[dm.end():]
     s = s.replace('</head>', head_block(d, slug, title, desc) + '</head>', 1)
+    s = headings(s, d)
     # nearby section: after "Good to know" when present, else before </main>
     k = s.find('<section id="know"')
     if k >= 0:

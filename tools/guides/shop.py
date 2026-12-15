@@ -398,7 +398,7 @@ def renumber(s):
     def rep(m):
         n[0] += 1
         return f'{m.group(1)}{n[0]:02d} / '
-    return re.sub(r'(<span class="eyebrow">)\d{2} / ', rep, s)
+    return re.sub(r'(<(?:span|h2) class="eyebrow"[^>]*>)\d{2} / ', rep, s)
 
 
 def food_block(d):
