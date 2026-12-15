@@ -34,6 +34,12 @@ def strip(s):
     return re.sub(r'<!--wa-faq-->.*?<!--/wa-faq-->', '', s, flags=re.S)
 
 
+def prep(name):
+    if name in ('The Homestead', 'The Greenbrier', 'Harris Ranch', 'Halter Ranch Fly-In Winery'):
+        return 'at'
+    return 'on' if re.fullmatch(r"[\w .’']+ Island", name) else 'in'
+
+
 def qa(d, page):
     f = re.search(r'<section id="flight">(.*?)</section>', page, re.S)
     if not f:
@@ -66,7 +72,8 @@ def qa(d, page):
     crew = rows.get('Crew car', '')
     if crew and not re.match(r'(Ask|Not confirmed)', crew):
         out.append((f'Is there a courtesy car (crew car) at {ap}?',
-                    sentence(crew) + ('' if re.match(r'(None|No)\b', crew) else when)))
+                    ('No crew car is listed.' if crew.strip(' .') == 'None' else sentence(crew))
+                    + ('' if re.match(r'(None|No)\b', crew) else when)))
     parts = [f'{k}: {sentence(rows[k])}' for k in ('Rental car', 'Rideshare', 'Into town') if rows.get(k)]
     if parts:
         out.append((f'How do I get from {ap} into town?', ' '.join(parts)))
@@ -75,12 +82,13 @@ def qa(d, page):
         out.append((f'Can I visit {name} without a rental car?', sentence(rows['No rental car needed?'])))
     elif aside:
         ps = [txt(p) for p in re.findall(r'<p>(.*?)</p>', aside.group(2), re.S)]
-        out.append((f'Do I need a car in {name}?', ' '.join([sentence(txt(aside.group(1)))] + ps[:2])))
+        h = txt(aside.group(1))
+        out.append((f'Do I need a car {prep(name)} {name}?', ' '.join(([sentence(h)] if len(h.split()) > 3 else []) + ps[:2])))
     notes = [txt(n) for n in re.findall(r'<p class="note">(.*?)</p>', f, re.S)]
     keep = lambda n: not re.search(r'No live (fuel )?price|Myrtle Beach|KMYR|from home', n)
     sents = [x for n in notes[:2] for x in re.split(r'(?<=[.!?])\s+(?=[A-Z])', n) if keep(x)]
     if sents:
-        a = ' '.join(sents)
+        a = re.sub(r'[;,]\s*no live (fuel )?price (or parking quote )?is shown', '', ' '.join(sents), flags=re.I)
         out.append((f'What should pilots know before flying into {ap}?', a))
     return out
 
