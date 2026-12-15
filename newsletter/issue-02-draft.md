@@ -81,6 +81,7 @@ Grandkids visiting? Our [Family fly-ins](https://wingawayweekends.com/family/) n
 
 - **Per-leg heads-ups on multi-stop trips:** Class B airspace, high terrain, high-elevation fields and short runways, plus one-tap **Open in ForeFlight** and **Copy route**. [Try a trip →](https://wingawayweekends.com/trips/)
 - **New guides:** San Luis Obispo and Pismo Beach, Harris Ranch (an overnight stop with its own airstrip and a steakhouse), and Halter Ranch, a fly-in winery in Paso Robles (prior permission required).
+- **Every guide on one page:** all 370 getaways, grouped by region, with each guide now listing the six closest fly-in getaways by airport. Handy for planning a longer trip. [Browse all destinations →](https://wingawayweekends.com/destinations/)
 - **The $100 Hamburger** moved from the top menu into the trip-length list on the homepage. Pick it and you're on Fly to Lunch.
 
 ## Your turn
