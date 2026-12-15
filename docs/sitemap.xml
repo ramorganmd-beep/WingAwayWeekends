@@ -5,6 +5,7 @@
   <url><loc>https://wingawayweekends.com/weekend-map/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://wingawayweekends.com/wx/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://wingawayweekends.com/search/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://wingawayweekends.com/destinations/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://wingawayweekends.com/fly-to-lunch/</loc><lastmod>2026-11-02</lastmod></url>
   <url><loc>https://wingawayweekends.com/family/</loc><lastmod>2026-12-01</lastmod></url>
@@ -89,34 +90,7 @@
   <url><loc>https://wingawayweekends.com/birmingham/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://wingawayweekends.com/memphis/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://wingawayweekends.com/golden-isles/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://wingawayweekends.com/vancouver/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wingawayweekends.com/kenora/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://wingawayweekends.com/new-bern/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wingawayweekends.com/edenton/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wingawayweekends.com/blowing-rock/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wingawayweekends.com/apalachicola/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wingawayweekends.com/sebring/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wingawayweekends.com/montreal/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wingawayweekends.com/ottawa/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wingawayweekends.com/toronto/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wingawayweekends.com/stratford/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://wingawayweekends.com/maniwaki/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wingawayweekends.com/pembroke/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wingawayweekends.com/calgary-kananaskis/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wingawayweekends.com/jasper/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wingawayweekends.com/revelstoke/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wingawayweekends.com/kelowna/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wingawayweekends.com/radium-hot-springs/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://wingawayweekends.com/trips/canadian-rockies/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://wingawayweekends.com/jekyll-island/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wingawayweekends.com/winter-haven/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://wingawayweekends.com/daytona-beach/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://wingawayweekends.com/west-yellowstone/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://wingawayweekends.com/voyageurs/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://wingawayweekends.com/katahdin/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://wingawayweekends.com/sault-ste-marie/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://wingawayweekends.com/port-angeles/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://wingawayweekends.com/florence-oregon/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://wingawayweekends.com/clarksdale/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://wingawayweekends.com/natchitoches/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://wingawayweekends.com/little-rock/</loc><lastmod>2026-11-04</lastmod></url>
@@ -381,15 +355,43 @@
   <url><loc>https://wingawayweekends.com/gimli/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://wingawayweekends.com/okanagan/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://wingawayweekends.com/prince-edward-county/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://wingawayweekends.com/winter-haven/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wingawayweekends.com/daytona-beach/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wingawayweekends.com/west-yellowstone/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wingawayweekends.com/voyageurs/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wingawayweekends.com/katahdin/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wingawayweekends.com/sault-ste-marie/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wingawayweekends.com/port-angeles/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wingawayweekends.com/florence-oregon/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://wingawayweekends.com/vancouver/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://wingawayweekends.com/kenora/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://wingawayweekends.com/new-bern/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wingawayweekends.com/edenton/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wingawayweekends.com/blowing-rock/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wingawayweekends.com/apalachicola/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wingawayweekends.com/sebring/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wingawayweekends.com/montreal/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wingawayweekends.com/ottawa/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wingawayweekends.com/toronto/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wingawayweekends.com/stratford/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://wingawayweekends.com/maniwaki/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://wingawayweekends.com/pembroke/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://wingawayweekends.com/calgary-kananaskis/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://wingawayweekends.com/jasper/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://wingawayweekends.com/revelstoke/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://wingawayweekends.com/kelowna/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://wingawayweekends.com/radium-hot-springs/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/bahamas/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/build/</loc><lastmod>2026-11-08</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/california/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://wingawayweekends.com/trips/canadian-rockies/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/florida-extended/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/florida/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/great-lakes/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/lowcountry/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/maritimes/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/northeast/</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://wingawayweekends.com/trips/ottawa-valley/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/pacific-northwest/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/rockies/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/southwest/</loc><lastmod>2026-11-07</lastmod></url>
@@ -397,7 +399,6 @@
   <url><loc>https://wingawayweekends.com/trips/upstate-new-york/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/virginia/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://wingawayweekends.com/trips/western-canada/</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://wingawayweekends.com/trips/ottawa-valley/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://wingawayweekends.com/rental-cars/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://wingawayweekends.com/partner/</loc><lastmod>2026-11-06</lastmod></url>
 </urlset>
