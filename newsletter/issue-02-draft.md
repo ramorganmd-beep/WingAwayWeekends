@@ -1,4 +1,4 @@
-Subject: Issue #2: A lake weekend, the Bahamas, Canada and what's really open
+Subject: Issue #2: A lake weekend, the Bahamas and Canada
 
 Preview text: Lake Oconee from a pontoon, the Bahamas and 34 Canadian getaways with border checklists, and every restaurant checked.
 
