@@ -43,7 +43,7 @@ const fs=require('fs');const h=fs.readFileSync('docs/fly-to-lunch/index.html','u
 const j=h.indexOf('\n];',i);const SPOTS=eval(h.slice(i+14,j+3));global.window={};
 eval(fs.readFileSync('docs/airports-us.js','utf8'));const m={};(window.WINGAWAY_AIRPORTS||[]).forEach(a=>{m[a[0]]=a;if(a[1])m[a[1]]=a});
 console.log(JSON.stringify(SPOTS.map(s=>{const a=m[s.code]||m['K'+s.code];return {code:s.code,name:s.name,food:s.food||'',where:s.where||'',
-desc:s.desc||'',water:!!s.water,st:a?a[4]:null,airport:a?a[2]:''}})))'''
+desc:s.desc||'',water:!!s.water,st:a?a[4]:null,airport:a?a[2]:'',lat:a?a[5]:null,lon:a?a[6]:null}})))'''
     out = subprocess.run(['node', '-e', js], cwd=ROOT, capture_output=True, text=True, check=True).stdout
     return [s for s in json.loads(out) if s and s.get('st')]
 
@@ -78,6 +78,7 @@ CSS = '''<style>
 .ds-meta{color:#647784;font-size:14px}.ds-desc{display:block;font-size:15px;color:#41535f;margin-top:2px}.ds-states{font-size:15px;margin:-6px 0 14px;color:#51666f}
 .ds-crumb{font-size:14px;color:#647784}.ds-crumb a{color:inherit}
 .ds-int{display:grid;grid-template-columns:200px 1fr;gap:8px 20px;margin:12px 0 0}.ds-int dt{font-weight:700}.ds-int dd{margin:0}@media(max-width:600px){.ds-int{grid-template-columns:1fr;gap:2px}.ds-int dd{margin:0 0 10px}}
+.ds-fig{margin:26px 0 0;height:auto;min-height:0;overflow:visible;background:none;border:0;padding:0}.ds-map{width:100%;height:auto;display:block;border:1px solid #dbe3e9;border-radius:3px}.ds-lbl{font:600 11.5px system-ui,-apple-system,sans-serif;fill:#18303f;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}.ds-legend{font-size:14px;color:#51666f;margin:8px 0 0}.ds-dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#c8861e;vertical-align:-1px;margin-left:4px}.ds-dot-l{background:#fff;border:2px solid #1f5f8b;width:8px;height:8px;margin-left:10px}
 .ds-q{font-size:20px;margin:22px 0 6px}.ds-a{margin:0;max-width:780px;color:#41535f}.ds-a+.ds-sub{margin-top:20px}
 </style>'''
 
@@ -187,6 +188,131 @@ def state_qa(where, L, sp, code):
     return out
 
 
+# ---------- static SVG maps (no JS, no tiles): shapes from docs/map/*.json (us-atlas, Natural Earth) ----------
+import math
+_SHAPES = None
+
+
+def _topo(path):
+    t = json.loads((ROOT / path).read_text())
+    sx, sy = t['transform']['scale']; tx, ty = t['transform']['translate']
+    arcs = []
+    for arc in t['arcs']:
+        x = y = 0; pts = []
+        for dx, dy in arc:
+            x += dx; y += dy
+            pts.append((x * sx + tx, y * sy + ty))
+        arcs.append(pts)
+
+    def ring(idx):
+        out = []
+        for i in idx:
+            a = arcs[i] if i >= 0 else arcs[~i][::-1]
+            out.extend(a if not out else a[1:])
+        return out
+
+    feats = []
+    for o in t['objects'].values():
+        for g in o.get('geometries', []):
+            polys = g['arcs'] if g['type'] == 'MultiPolygon' else [g['arcs']] if g['type'] == 'Polygon' else []
+            rings = [ring(r) for poly in polys for r in poly]
+            feats.append(((g.get('properties') or {}).get('name', ''), rings))
+    return feats
+
+
+def shapes():
+    global _SHAPES
+    if _SHAPES is None:
+        us = [f for f in _topo('docs/map/states-10m.json') if f[0]]
+        ca = [f for f in _topo('docs/map/canada-50m.json')]
+        _SHAPES = us + ca
+    return _SHAPES
+
+
+def _bbox(pts):
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def state_map(name, L, sp, up):
+    W, H = 640, 420
+    pts = [(d['lon'], d['lat']) for d in L]
+    feats = shapes()
+    target = [r for n, rings in feats if n == name for r in rings]
+    if target and name not in ('Alaska',):
+        b = _bbox([p for r in target for p in r])
+        b = (min(b[0], *[p[0] for p in pts]), min(b[1], *[p[1] for p in pts]), max(b[2], *[p[0] for p in pts]), max(b[3], *[p[1] for p in pts]))
+        m = 0.06
+    else:
+        b = _bbox(pts)
+        m = 0.25
+    w, h = b[2] - b[0], b[3] - b[1]
+    pad = max(w, h * 1.4, 1.2) * m
+    lon0, lat0 = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+    c = math.cos(math.radians(lat0))
+    vw, vh = (w + 2 * pad) * c, (h + 2 * pad)
+    k = min((W - 30) / vw, (H - 30) / vh)
+    proj = lambda lon, lat: (W / 2 + (lon - lon0) * c * k, H / 2 - (lat - lat0) * k)
+    vb = (b[0] - pad - 2, b[1] - pad - 2, b[2] + pad + 2, b[3] + pad + 2)
+    paths = {'t': [], 'o': []}
+    for n, rings in feats:
+        for r in rings:
+            rb = _bbox(r)
+            if rb[2] < vb[0] - 3 or rb[0] > vb[2] + 3 or rb[3] < vb[1] - 3 or rb[1] > vb[3] + 3:
+                continue
+            out = []; last = None
+            for lon, lat in r:
+                x, y = proj(lon, lat)
+                if last is None or abs(x - last[0]) + abs(y - last[1]) > 1.2:
+                    out.append((x, y)); last = (x, y)
+            if len(out) < 3:
+                continue
+            d = 'M' + 'L'.join(f'{x:.1f},{y:.1f}' for x, y in out) + 'Z'
+            paths['t' if n == name else 'o'].append(d)
+    svg = [f'<svg class="ds-map" viewBox="0 0 {W} {H}" role="img" aria-label="Map of WingAway fly-in airports in {e(place(name))}" xmlns="http://www.w3.org/2000/svg">',
+           f'<rect width="{W}" height="{H}" fill="#e9f1f6"/>',
+           f'<path d="{"".join(paths["o"])}" fill="#f6f7f4" stroke="#c9d3d9" stroke-width=".8"/>' if paths['o'] else '',
+           f'<path d="{"".join(paths["t"])}" fill="#fffdf7" stroke="#8a9ba6" stroke-width="1.3"/>' if paths['t'] else '']
+    placed = []
+
+    def free(x0, y0, x1, y1):
+        if x0 < 2 or x1 > W - 2 or y0 < 2 or y1 > H - 2:
+            return False
+        return all(x1 < a or x0 > c2 or y1 < b2 or y0 > d2 for a, b2, c2, d2 in placed)
+
+    for s2 in sp:
+        if s2.get('lat') is None:
+            continue
+        x, y = proj(s2['lon'], s2['lat'])
+        if 0 <= x <= W and 0 <= y <= H:
+            svg.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.6" fill="#fff" stroke="#1f5f8b" stroke-width="1.8"><title>{e(s2["name"])} ({e(s2["code"])}): fly to lunch</title></circle>')
+    byap = {}
+    for d in L:
+        byap.setdefault(d['airport'], []).append(d)
+    marks = []
+    for ap, G in byap.items():
+        x, y = proj(G[0]['lon'], G[0]['lat'])
+        placed.append((x - 6, y - 6, x + 6, y + 6))
+        marks.append((x, y, ap, G))
+    for x, y, ap, G in marks:
+        nm = ' / '.join(re.split(r'\s*(?:&|:|,)\s*', d['name'])[0] for d in G)
+        svg.append(f'<a href="{up}{e(G[0]["guide"])}"><circle cx="{x:.1f}" cy="{y:.1f}" r="6" fill="#c8861e" stroke="#fff" stroke-width="2"/>'
+                   f'<title>{e(" · ".join(d["name"] for d in G))} ({ap})</title></a>')
+        tw = 6.4 * len(nm) + 4
+        for dx, dy, anchor in ((9, 4, 'start'), (-9, 4, 'end'), (0, -11, 'middle'), (0, 19, 'middle')):
+            x0 = x + dx if anchor == 'start' else x + dx - tw if anchor == 'end' else x - tw / 2
+            box = (x0, y + dy - 11, x0 + tw, y + dy + 3)
+            if free(*box):
+                placed.append(box)
+                svg.append(f'<text x="{x + dx:.1f}" y="{y + dy:.1f}" text-anchor="{anchor}" class="ds-lbl">{e(nm)}</text>')
+                break
+    svg.append('</svg>')
+    legend = ('<p class="ds-legend"><span class="ds-dot"></span> Weekend guide (tap for the guide)'
+              + (' <span class="ds-dot ds-dot-l"></span> Fly to lunch' if any(s2.get('lat') is not None for s2 in sp) else '')
+              + f' · <a href="{up}map/">Full map with flight times →</a></p>')
+    return '<figure class="ds-fig">' + ''.join(svg) + legend + '</figure>'
+
+
 def main():
     dests = load()
     spots = load_spots()
@@ -231,6 +357,7 @@ def main():
                 f'<span class="eyebrow">{e(region)}</span><h1>Fly-in weekend getaways in {e(where)}</h1>'
                 f'<p class="lede">{e(intro)}</p><p>{e(facts)} Enter your home airport on the <a href="../../">homepage</a> or the '
                 f'<a href="../../map/">map</a> for flight times.</p>'
+                + state_map(name, L, sp, '../../') +
                 f'<section class="ds-group"><h2>{e(where[0].upper() + where[1:])} fly-in weekend guides</h2><ul class="ds-list">'
                 + ''.join(li(d, '../../') for d in L) + '</ul></section>')
         groups_i = [(lab, [d for d in L if t in d.get('tags', [])]) for t, lab in INTERESTS]
