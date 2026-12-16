@@ -77,6 +77,8 @@ CSS = '''<style>
 .ds-list{list-style:none;margin:0;padding:0;columns:2 340px;column-gap:40px}.ds-list li{break-inside:avoid;margin:0 0 14px}.ds-list a{font-weight:600}
 .ds-meta{color:#647784;font-size:14px}.ds-desc{display:block;font-size:15px;color:#41535f;margin-top:2px}.ds-states{font-size:15px;margin:-6px 0 14px;color:#51666f}
 .ds-crumb{font-size:14px;color:#647784}.ds-crumb a{color:inherit}
+.ds-int{display:grid;grid-template-columns:200px 1fr;gap:8px 20px;margin:12px 0 0}.ds-int dt{font-weight:700}.ds-int dd{margin:0}@media(max-width:600px){.ds-int{grid-template-columns:1fr;gap:2px}.ds-int dd{margin:0 0 10px}}
+.ds-q{font-size:20px;margin:22px 0 6px}.ds-a{margin:0;max-width:780px;color:#41535f}.ds-a+.ds-sub{margin-top:20px}
 </style>'''
 
 
@@ -114,6 +116,75 @@ def fit(t, lim=160):
         return t
     t = t[:lim - 1]
     return t[:t.rfind(' ')].rstrip(' ,;:') + '.'
+
+
+INTERESTS = [('Beach', 'Beach weekends'), ('Lake', 'Lake weekends'), ('Wine', 'Wine country'), ('Golf', 'Golf trips'),
+             ('Hiking', 'Hiking and the outdoors'), ('Spa', 'Spa weekends'), ('Romance', 'Romantic getaways'),
+             ('History', 'History and historic towns'), ('Aviation museums', 'Aviation museums'), ('No rental car', 'No rental car needed')]
+
+
+def ground_rows(d):
+    """The guide's own "Getting into town" rows (crew car, rental, ...), as written by ground.py."""
+    try:
+        t = (ROOT / 'docs' / d['guide'] / 'index.html').read_text()
+    except OSError:
+        return {}
+    g = re.search(r'<div class="wa-ground".*?<dl>(.*?)</dl>', t, re.S)
+    clean = lambda x: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', x))).strip()
+    return dict((clean(a), clean(b)) for a, b in re.findall(r'<dt>(.*?)</dt><dd>(.*?)</dd>', g.group(1))) if g else {}
+
+
+def names(L, extra=None):
+    items = [f'{d["name"]} ({d["airport"]}' + (f', {extra(d)}' if extra else '') + ')' for d in L]
+    sep = '; ' if any(',' in d['name'] for d in L) else ', '
+    return items[0] if len(items) == 1 else sep.join(items[:-1]) + (';' if sep == '; ' else '') + ' and ' + items[-1]
+
+
+def state_qa(where, L, sp, code):
+    W = where[4:] if where.startswith('the ') else where
+    cs = 'the Canada Flight Supplement' if L[0]['region'] == 'Canada' else 'the Chart Supplement'
+    out = [(f'How many fly-in weekend getaways are there in {where}?',
+            f'WingAway Weekends has {len(L)} fly-in weekend guides in {where}: ' + ('; ' if any(',' in d['name'] for d in L) else ', ').join(d['name'] for d in L) + '.')]
+    nr = [d for d in L if 'No rental car' in d.get('tags', [])]
+    if nr:
+        out.append((f'Which {W} fly-in getaways work without a rental car?',
+                    f'{names(nr)}. Each guide explains how to get from the airport into town.'))
+    crew = []
+    for d in L:
+        c = ground_rows(d).get('Crew car', '')
+        if c and not re.match(r'(Ask|None|No\b|Not)', c):
+            crew.append((d, c))
+    if crew:
+        out.append((f'Which {W} fly-in airports list a crew car?',
+                    ' '.join(f'{d["name"]} ({d["airport"]}): {c.rstrip(".")}.' for d, c in crew)
+                    + ' Crew cars change often, so call the FBO before you go.'))
+    rw = sorted((d for d in L if d.get('rwy')), key=lambda d: d['rwy'])
+    if len(rw) >= 2:
+        a = (f'The longest listed runway is {rw[-1]["rwy"]:,} ft at {rw[-1]["airport"]} ({rw[-1]["name"]}); '
+             f'the shortest is {rw[0]["rwy"]:,} ft at {rw[0]["airport"]} ({rw[0]["name"]}).')
+        short = [d for d in rw if d['rwy'] < 3500]
+        if short:
+            ft = lambda d: f'{d["rwy"]:,} ft'
+            a += f' Runways under 3,500 ft: {names(short, ft)}; run your takeoff and landing numbers.'
+        out.append((f'How long are the runways at {W} fly-in airports?', a + f' Always check {cs} for your aircraft.'))
+    nf = [d for d in L if d.get('nofuel')]
+    if nf:
+        out.append((f'Which {W} fly-in airports have no fuel?', f'{names(nf)}. Arrive with fuel for the next leg.'))
+    if sp:
+        out.append((f'Where can I fly for lunch in {where}?',
+                    'Fly to Lunch lists ' + ', '.join(f'{s["name"]} ({s["code"]})' for s in sp) + '. Call ahead for hours.'))
+    if L[0]['region'] in ('Canada', 'Bahamas'):
+        country = 'Canada' if L[0]['region'] == 'Canada' else 'the Bahamas'
+        no = [d for d in L if d.get('noaoe')]
+        a = f'Yes, flying from the U.S. you clear {"Canadian" if country == "Canada" else "Bahamas"} customs on arrival and U.S. customs on the way home. '
+        if no:
+            a += (f'{names(no)} is not an airport of entry, so land first at one that is. ' if len(no) == 1 else
+                  f'These are not airports of entry, so land first at one that is: {names(no)}. ')
+        a += 'Each guide has a border checklist with the details.'
+        if country == 'Canada':
+            a += ' Flights within Canada are domestic, with no customs.'
+        out.append((f'Do I need to clear customs to fly to {where}?', a))
+    return out
 
 
 def main():
@@ -155,13 +226,26 @@ def main():
                  'getting into town, where to stay and eat, what to do and a sample weekend.')
         facts = f'Arrival airports: {", ".join(aps)}.'
         if len(rw) >= 2:
-            facts += f' Listed runways run from {min(rw):,} to {max(rw):,} ft; always check the Chart Supplement for your aircraft.'
+            facts += f' Listed runways run from {min(rw):,} to {max(rw):,} ft; always check {"the Canada Flight Supplement" if region == "Canada" else "the Chart Supplement"} for your aircraft.'
         body = (f'<main class="ds"><p class="ds-crumb"><a href="../../">Home</a> › <a href="../">Destinations</a> › {e(where[0].upper() + where[1:])}</p>'
                 f'<span class="eyebrow">{e(region)}</span><h1>Fly-in weekend getaways in {e(where)}</h1>'
                 f'<p class="lede">{e(intro)}</p><p>{e(facts)} Enter your home airport on the <a href="../../">homepage</a> or the '
                 f'<a href="../../map/">map</a> for flight times.</p>'
                 f'<section class="ds-group"><h2>{e(where[0].upper() + where[1:])} fly-in weekend guides</h2><ul class="ds-list">'
                 + ''.join(li(d, '../../') for d in L) + '</ul></section>')
+        groups_i = [(lab, [d for d in L if t in d.get('tags', [])]) for t, lab in INTERESTS]
+        fam = [d for d in L if d.get('family')]
+        pets = [d for d in L if d.get('pets')]
+        groups_i += [('Family-friendly', fam if len(fam) < len(L) else []), ('Pet-friendly', pets)]
+        groups_i = [(lab, G) for lab, G in groups_i if G]
+        if groups_i:
+            body += (f'<section class="ds-group"><h2>{e(where[0].upper() + where[1:])} fly-ins by interest</h2><dl class="ds-int">'
+                     + ''.join(f'<dt>{e(lab)}</dt><dd>' + ' · '.join(f'<a href="../../{e(d["guide"])}">{e(d["name"])}</a>' for d in G) + '</dd>'
+                               for lab, G in groups_i) + '</dl></section>')
+        qa = state_qa(where, L, sp, code)
+        body += (f'<section class="ds-group"><h2>Flying in {e(where)}: pilot questions</h2>'
+                 + ''.join(f'<h3 class="ds-q">{e(q)}</h3><p class="ds-a">{e(a)}</p>' for q, a in qa)
+                 + f'<p class="ds-sub">From the guides above. Airport details change: check {"the Canada Flight Supplement" if region == "Canada" else "the Chart Supplement"} and NOTAMs, and call the FBO before you go.</p></section>')
         if sp:
             items = ''.join(
                 f'<li><strong>{e(s["name"])}</strong> <span class="ds-meta">{e(s["code"])} · {e(s["where"])}{" · seaplane base" if s["water"] else ""}</span>'
@@ -184,7 +268,8 @@ def main():
              'about': {'@type': 'Place', 'name': where},
              'mainEntity': {'@type': 'ItemList', 'numberOfItems': n, 'itemListElement': [
                  {'@type': 'ListItem', 'position': i + 1, 'url': f'{SITE}/{d["guide"]}', 'name': d['name']} for i, d in enumerate(L)]}},
-            crumbs(('WingAway Weekends', SITE + '/'), ('Destinations', SITE + '/destinations/'), (where, url))]}
+            crumbs(('WingAway Weekends', SITE + '/'), ('Destinations', SITE + '/destinations/'), (where, url)),
+            {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in qa]}]}
         page(f'docs/destinations/{slug}/index.html', title, desc, url, ld, body, header, tail, 2)
 
     # the all-destinations page
