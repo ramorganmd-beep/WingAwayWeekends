@@ -76,7 +76,7 @@ CSS = '''<style>
 .ds-group{margin:40px 0 0}.ds-group h2{margin:0 0 2px}.ds-sub{margin:0 0 14px;color:#51666f;font-size:15px}
 .ds-list{list-style:none;margin:0;padding:0;columns:2 340px;column-gap:40px}.ds-list li{break-inside:avoid;margin:0 0 14px}.ds-list a{font-weight:600}
 .ds-meta{color:#647784;font-size:14px}.ds-desc{display:block;font-size:15px;color:#41535f;margin-top:2px}.ds-states{font-size:15px;margin:-6px 0 14px;color:#51666f}
-.ds-crumb{font-size:14px;color:#647784}.ds-crumb a{color:inherit}
+@media(max-width:480px){header{flex-wrap:wrap;row-gap:8px}header .header-right{flex-wrap:wrap;row-gap:4px;justify-content:flex-end}}.ds-crumb{font-size:14px;color:#647784}.ds-crumb a{color:inherit}
 .ds-int{display:grid;grid-template-columns:200px 1fr;gap:8px 20px;margin:12px 0 0}.ds-int dt{font-weight:700}.ds-int dd{margin:0}@media(max-width:600px){.ds-int{grid-template-columns:1fr;gap:2px}.ds-int dd{margin:0 0 10px}}
 .ds-fig{margin:26px 0 0;height:auto;min-height:0;overflow:visible;background:none;border:0;padding:0}.ds-map{width:100%;height:auto;display:block;border:1px solid #dbe3e9;border-radius:3px}.ds-lbl{font:600 11.5px system-ui,-apple-system,sans-serif;fill:#18303f;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}.ds-legend{font-size:14px;color:#51666f;margin:8px 0 0}.ds-dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#c8861e;vertical-align:-1px;margin-left:4px}.ds-dot-l{background:#fff;border:2px solid #1f5f8b;width:8px;height:8px;margin-left:10px}
 .ds-q{font-size:20px;margin:22px 0 6px}.ds-a{margin:0;max-width:780px;color:#41535f}.ds-a+.ds-sub{margin-top:20px}
@@ -430,6 +430,21 @@ def main():
             'For a longer trip, see the <a href="../trips/">multi-stop trips</a>; for a day trip, <a href="../fly-to-lunch/">Fly to Lunch</a>.</p>\n'
             f'<p class="ds-nav">{nav}</p>\n{body}\n</main>')
     page('docs/destinations/index.html', title, desc, SITE + '/destinations/', ld, body, header, tail, 1)
+    # homepage: a crawlable "Browse by state" row above the newsletter box (between <!--wa-states--> markers)
+    hp = ROOT / 'docs/index.html'
+    t = re.sub(r'<!--wa-states-->.*?<!--/wa-states-->', '', hp.read_text(), flags=re.S)
+    reg_of = {c: max({d['region'] for d in states[c]}, key=lambda r: sum(d['region'] == r for d in states[c])) for c in pages}
+    cols = [('United States', [c for c in pages if reg_of[c] not in ('Canada', 'Bahamas')]),
+            ('Canada', [c for c in pages if reg_of[c] == 'Canada']), ('Bahamas', [c for c in pages if reg_of[c] == 'Bahamas'])]
+    rows = ''.join(f'<p style="margin:8px 0 0;line-height:1.9"><strong style="margin-right:6px">{lab}:</strong> '
+                   + ' · '.join(f'<a href="destinations/{pages[c][1]}/" style="white-space:nowrap">{e(place(pages[c][0]))}</a> <span style="color:#7a8a96;font-size:.8em">{len(states[c])}</span>'
+                                for c in sorted(C, key=lambda c: pages[c][0])) + '</p>' for lab, C in cols if C)
+    block = ('<!--wa-states--><section class="wa-states" aria-label="Browse by state" style="border-top:1px solid #dbe3e9;padding:34px 16px">'
+             '<div style="max-width:1080px;margin:0 auto;font-size:15px"><h2 style="margin:0 0 4px;font-size:26px">Browse fly-in getaways by state</h2>'
+             f'<p style="margin:0;color:#51666f">Every guide, plus fly-to-lunch spots and a map for each state. Or see <a href="destinations/">all {n} destinations by region</a>.</p>'
+             + rows + '</div></section><!--/wa-states-->')
+    t = t.replace('<!--wa-newsletter-->', block + '<!--wa-newsletter-->', 1)
+    hp.write_text(t)
     print(f'destinations page: {n} guides in {len(groups)} regions; {len(pages)} state pages')
 
 

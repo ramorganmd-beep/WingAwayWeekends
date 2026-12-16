@@ -16,7 +16,7 @@ STYLE = ('<style>.wa-nl{background:#eef2f4;border-top:1px solid #dbe3e9;padding:
          '.wa-nl h2{font:400 1.5rem/1.2 Georgia,serif;color:#102d40;margin:0 0 4px}'
          '.wa-nl p{margin:0;color:#526471;font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}'
          '.wa-nl form{display:flex;gap:8px;flex:1 1 300px;max-width:400px}'
-         '.wa-nl input[type=email]{flex:1;min-width:0;font-size:16px;padding:11px 12px;border:1px solid #bac9d4;border-radius:4px;background:#fff;color:#102d40}'
+         '.wa-nl input[type=email]{flex:1;min-width:0;width:0;font-size:16px;padding:11px 12px;border:1px solid #bac9d4;border-radius:4px;background:#fff;color:#102d40}'
          '.wa-nl button{font:600 15px system-ui,sans-serif;padding:11px 16px;border:0;border-radius:4px;background:#102d40;color:#fff;cursor:pointer}'
          '.wa-nl button:hover{background:#ba7d2f}'
          '.wa-nl .wa-nl-note{font-size:12px;color:#7a8a96;margin-top:6px}</style>')

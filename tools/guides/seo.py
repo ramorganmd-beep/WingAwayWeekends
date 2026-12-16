@@ -130,7 +130,7 @@ LABELS = {  # eyebrow label -> keyword heading ({n} = destination name, {a} = ai
 }
 HEAD_CSS = ('<style>h2.eyebrow{font-family:inherit;line-height:inherit;font-size:12px;letter-spacing:1.8px;text-transform:uppercase}'
             '.section-head p.wa-tagline,p.wa-tagline{color:inherit;font-family:Georgia,"Times New Roman",serif;font-weight:normal;line-height:1.15;margin:0;font-size:36px;letter-spacing:-.6px}'
-            '@media(max-width:760px){.section-head p.wa-tagline,p.wa-tagline{font-size:31px}}</style>')
+            '@media(max-width:760px){.section-head p.wa-tagline,p.wa-tagline{font-size:31px}}@media(max-width:480px){header{flex-wrap:wrap;row-gap:8px}header .header-right{flex-wrap:wrap;row-gap:4px;justify-content:flex-end}}</style>')
 SEC_RE = re.compile(r'<h2 class="eyebrow" data-wa-eb="([^"]*)">([^<]*)</h2><p class="wa-tagline"([^>]*)>(.*?)</p><!--/wa-h-->', re.S)
 EB_RE = re.compile(r'(<div class="section-head"><div>)<span class="eyebrow">(\d{2}) / ([^<]*)</span><h2([^>]*)>(.*?)</h2>', re.S)
 
@@ -208,6 +208,10 @@ def process(path):
     if dm:
         s = s[:dm.start()] + f'<meta name="description" content="{html.escape(desc, quote=True)}">' + s[dm.end():]
     s = s.replace('</head>', head_block(d, slug, title, desc) + '</head>', 1)
+    # header: a Destinations link after Search (the directory and state pages)
+    if '>Destinations</a>' not in s[:s.find('</header>')]:
+        s = s.replace('<a class="header-link" href="../search/">Search</a>',
+                      '<a class="header-link" href="../search/">Search</a><a class="header-link" href="../destinations/">Destinations</a>', 1)
     s = headings(s, d)
     # nearby section: after "Good to know" when present, else before </main>
     k = s.find('<section id="know"')
