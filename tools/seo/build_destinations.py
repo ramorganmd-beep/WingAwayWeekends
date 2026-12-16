@@ -445,6 +445,27 @@ def main():
              + rows + '</div></section><!--/wa-states-->')
     t = t.replace('<!--wa-newsletter-->', block + '<!--wa-newsletter-->', 1)
     hp.write_text(t)
+    # search page: a "Browse by state" dropdown under the search box (between <!--wa-state-select--> markers).
+    # States with a page open it; the few without one (under MIN_GUIDES) fill the search box instead.
+    sp_ = ROOT / 'docs/search/index.html'
+    t = re.sub(r'<!--wa-state-select-->.*?<!--/wa-state-select-->', '', sp_.read_text(), flags=re.S)
+    reg_all = {c: max({d['region'] for d in L}, key=lambda r: sum(d['region'] == r for d in L)) for c, L in states.items()}
+    opt = lambda c: (f'<option value="{pages[c][1]}">' if c in pages else f'<option value="" data-q="{e(states[c][0]["state"])}">') \
+        + f'{e(states[c][0]["state"])} ({len(states[c])})</option>'
+    grp = [('United States', [c for c in states if reg_all[c] not in ('Canada', 'Bahamas')]),
+           ('Canada', [c for c in states if reg_all[c] == 'Canada']), ('Bahamas', [c for c in states if reg_all[c] == 'Bahamas'])]
+    sel = ''.join(f'<optgroup label="{lab}">' + ''.join(opt(c) for c in sorted(C, key=lambda c: slugify(states[c][0]['state']))) + '</optgroup>'
+                  for lab, C in grp if C)
+    block = ('<!--wa-state-select--><section class="sx-card" aria-label="Browse by state"><label for="wa-st">Or browse by state</label>'
+             '<select id="wa-st" style="width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:11px 14px;border:1px solid #b9c4cc;border-radius:8px;background:#fff;color:#102d40">'
+             f'<option value="">Choose a state or province</option>{sel}</select>'
+             '<p class="sx-note" style="margin:8px 0 0">Each state page lists every guide there, with a map and fly-to-lunch spots. '
+             f'Or see <a href="../destinations/">all {n} destinations by region</a>.</p>'
+             '<script>(function(){var s=document.getElementById("wa-st");s.addEventListener("change",function(){var o=s.options[s.selectedIndex];'
+             'if(s.value){location.href="../destinations/"+s.value+"/";return}var q=o.getAttribute("data-q");if(q){var b=document.getElementById("q");'
+             'b.value=q;b.dispatchEvent(new Event("input"));b.scrollIntoView({block:"center"})}})})()</script></section><!--/wa-state-select-->')
+    t = t.replace('<section class="sx-card" id="suggest"', block + '<section class="sx-card" id="suggest"', 1)
+    sp_.write_text(t)
     print(f'destinations page: {n} guides in {len(groups)} regions; {len(pages)} state pages')
 
 
