@@ -8,10 +8,12 @@ The homepage cards are drawn by JavaScript; these pages give search engines (and
 Everything on a state page comes from destinations.js, the Fly to Lunch SPOTS list and the trip pages:
 no new claims are written here. The header, newsletter box and footer are copied from docs/family/index.html.
 """
-import html, json, re, unicodedata
+import html, json, re, sys, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from state_overviews import OVERVIEWS, CHECKED  # noqa: E402
 SITE = 'https://wingawayweekends.com'
 MIN_GUIDES = 4
 ORDER = ['Northeast', 'Mid-Atlantic', 'Southeast', 'Florida', 'Midwest', 'Heartland', 'Texas', 'Great Plains',
@@ -79,6 +81,7 @@ CSS = '''<style>
 @media(max-width:480px){header{flex-wrap:wrap;row-gap:8px}header .header-right{flex-wrap:wrap;row-gap:4px;justify-content:flex-end}}.ds-crumb{font-size:14px;color:#647784}.ds-crumb a{color:inherit}
 .ds-int{display:grid;grid-template-columns:200px 1fr;gap:8px 20px;margin:12px 0 0}.ds-int dt{font-weight:700}.ds-int dd{margin:0}@media(max-width:600px){.ds-int{grid-template-columns:1fr;gap:2px}.ds-int dd{margin:0 0 10px}}
 .ds-fig{margin:26px 0 0;height:auto;min-height:0;overflow:visible;background:none;border:0;padding:0}.ds-map{width:100%;height:auto;display:block;border:1px solid #dbe3e9;border-radius:3px}.ds-lbl{font:600 11.5px system-ui,-apple-system,sans-serif;fill:#18303f;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}.ds-legend{font-size:14px;color:#51666f;margin:8px 0 0}.ds-dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:#c8861e;vertical-align:-1px;margin-left:4px}.ds-dot-l{background:#fff;border:2px solid #1f5f8b;width:8px;height:8px;margin-left:10px}
+.ds-ov{margin:12px 0 0}.ds-ov dt{font-weight:700;margin:14px 0 2px}.ds-ov dd{margin:0;max-width:780px;color:#41535f}.ds-ov+.ds-sub{margin-top:18px}
 .ds-q{font-size:20px;margin:22px 0 6px}.ds-a{margin:0;max-width:780px;color:#41535f}.ds-a+.ds-sub{margin-top:20px}
 </style>'''
 
@@ -313,6 +316,17 @@ def state_map(name, L, sp, up):
     return '<figure class="ds-fig">' + ''.join(svg) + legend + '</figure>'
 
 
+def overview(code, where, region):
+    pts = OVERVIEWS.get(code)
+    if not pts:
+        return ''
+    cs = 'the Canada Flight Supplement' if region == 'Canada' else 'the Chart Supplement'
+    return (f'<section class="ds-group" id="flying"><h2>Flying in {e(where)}: what to know</h2><dl class="ds-ov">'
+            + ''.join(f'<dt>{e(k)}</dt><dd>{e(v)}</dd>' for k, v in pts)
+            + f'</dl><p class="ds-sub">Written for planning, checked {CHECKED}. It doesn’t replace a full preflight briefing: check {cs}, '
+            'NOTAMs, TFRs and the current sectional before every flight.</p></section>')
+
+
 def main():
     dests = load()
     spots = load_spots()
@@ -358,6 +372,7 @@ def main():
                 f'<p class="lede">{e(intro)}</p><p>{e(facts)} Enter your home airport on the <a href="../../">homepage</a> or the '
                 f'<a href="../../map/">map</a> for flight times.</p>'
                 + state_map(name, L, sp, '../../') +
+                overview(code, where, region) +
                 f'<section class="ds-group"><h2>{e(where[0].upper() + where[1:])} fly-in weekend guides</h2><ul class="ds-list">'
                 + ''.join(li(d, '../../') for d in L) + '</ul></section>')
         groups_i = [(lab, [d for d in L if t in d.get('tags', [])]) for t, lab in INTERESTS]
