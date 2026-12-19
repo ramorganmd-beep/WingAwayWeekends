@@ -63,7 +63,7 @@ GUIDE = {
         'intro': 'A sample two-night weekend. No bookings or availability confirmed; customs hours, fuel and weather come first.',
         'days': [
             ('FRIDAY', 'Cross & clear customs', [
-                ('Before', 'File your flight plan and eAPIS, and submit your Bahamas declaration.'),
+                ('Before', 'File your flight plan and eAPIS (then wait for CBP departure clearance), and submit your Bahamas declaration.'),
                 ('Midday', 'Land at MYAT during customs hours, subject to weather and your actual flight plan; clear customs and immigration.'),
                 ('Afternoon', 'Taxi to the ferry dock and cross to Green Turtle Cay; pick up a golf cart.'),
                 ('Evening', 'Sunset at Pineapples, then dinner.')]),
@@ -72,7 +72,7 @@ GUIDE = {
                 ('Afternoon', 'Ferry back for a few hours on Treasure Cay Beach, or a boat to the cays.'),
                 ('Evening', 'Dinner on White Sound.')]),
             ('SUNDAY', 'Home through U.S. customs', [
-                ('Morning', 'File eAPIS and your flight plan; call U.S. Customs at your arrival airport.'),
+                ('Morning', 'File your flight plan. File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Midday', 'Clear out with Bahamas Customs and pay the departure tax; fuel at Marsh Harbour if you need avgas; fly to a U.S. airport of entry.')]),
         ],
     },

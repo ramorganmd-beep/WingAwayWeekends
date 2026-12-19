@@ -25,7 +25,7 @@ GUIDE = {
         'water': {
             'base': ('International Falls Seaplane Base (09I)', 'Rainy River, International Falls, MN · manager 218-283-4461', '218-283-4461'),
             'lanes': '05W/23W and 08W/26W, each 5,000 × 1,000 ft on the Rainy River. 100LL is listed.',
-            'notes': ['Customs: contact Princeton FSS on 123.6 fifteen minutes before arrival and call U.S. Customs at 218-283-2541 before takeoff. Advisory information is on 122.8 from Falls International, 2 miles southwest. (FAA chart supplement remarks.)',
+            'notes': ['Customs: contact Princeton FSS on 123.6 fifteen minutes before arrival and call U.S. Customs at 218-283-2541 before takeoff. Advisory information is on 122.8 from Falls International, 2 miles southwest. (FAA chart supplement remarks.) Flying in from Canada? File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.',
                       'Watch for a 105-ft lookout tower north of the base on the Canadian side. FAA remarks give a pattern altitude of 600 ft AGL and ask pilots to keep 500 ft of separation from Falls International traffic.',
                       'Crane Lake (CDD), Scott’s Seaplane Base at the park’s southeastern edge, is open May to September with 100LL and mogas and automated customs (218-993-2341).',
                       'Floatplanes may land on many of the park’s lakes under park rules; check the current Voyageurs aircraft regulations before you go.']},

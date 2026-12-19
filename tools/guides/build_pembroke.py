@@ -19,7 +19,7 @@ GUIDE = {
         'fbo': ['Pembroke & Area Airport', 'Pembroke & Area Airport Commission · UNICOM 122.8', '855-539-3019', ''],
         'notes': ['Garrison Petawawa is just north of the field. Petawawa advisory is on 126.4, 13–2130Z on weekdays; brief the military airspace before you go.',
                   'Customs here is listed for military flights only. From the U.S., clear Canadian customs first at an airport of entry such as Ottawa (CYOW). From Ottawa or Maniwaki, it’s a domestic flight of about 60 nm.',
-                  'Going home, file eAPIS and fly to a U.S. customs airport such as Ogdensburg (KOGS), about 105 nm, or Watertown (KART), about 125 nm. Call ahead to confirm hours.',
+                  'Going home, clear U.S. customs at a U.S. airport of entry such as Ogdensburg (KOGS), about 105 nm, or Watertown (KART), about 125 nm. File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.',
                   'The terminal lists a phone and food at limited hours. Plan to bring your own lunch for the ramp.',
                   'Summer thunderstorms; fog on the river on cool mornings; long, cold winters.'],
         'around_title': 'Rent a car for the river.',
@@ -78,7 +78,7 @@ GUIDE = {
                 ('Evening', 'Beer and dinner at Whitewater Brewing on Muskrat Lake.')]),
             ('DAY 3', 'Home', [
                 ('Morning', 'Crêpes at The Nook, then the Bonnechere Caves if there’s time.'),
-                ('Fly', 'File eAPIS and clear U.S. customs at Ogdensburg or Watertown on the way home.')]),
+                ('Fly', 'Clear U.S. customs at Ogdensburg or Watertown on the way home. File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.')]),
         ],
     },
     'know': [

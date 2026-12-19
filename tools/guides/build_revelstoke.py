@@ -20,7 +20,7 @@ GUIDE = {
         'notes': ['This is not an airport of entry. From the U.S., clear Canadian customs first, for example at Kelowna (CYLW), about 75 nm south.',
                   'The valley is narrow, with high terrain on all sides. Brief the departure routes, and leave room for cloud.',
                   'Rogers Pass to the east and the Monashees to the west need good weather in a light airplane.',
-                  'Going home, file eAPIS and clear U.S. customs at Oroville (KOMK) or Wenatchee (KEAT); call ahead.'],
+                  'Going home, clear U.S. customs at Oroville (KOMK) or Wenatchee (KEAT). File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.'],
         'around_title': 'Five minutes to town.',
         'around': 'A car rental is listed in the terminal building; RevyCar in town (1-888-587-1772) is another option. Taxis serve the airport (Johnnie’s Taxi, 250-837-3000). Downtown is about 5 minutes away, and the resort base about 10.',
     },

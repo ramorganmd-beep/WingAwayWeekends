@@ -83,13 +83,13 @@ GUIDE = {
                 ('Afternoon', 'Grouse Mountain, weather permitting.'),
                 ('Evening', 'Dinner at Joe Fortes.')]),
             ('DAY 4', 'Home', [
-                ('Before leaving', 'File eAPIS for the return and confirm your U.S. customs airport.'),
+                ('Before leaving', 'File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Fly home', 'Bellingham (KBLI) is about 20 nm away for U.S. customs.')]),
         ],
     },
     'know': [
         ('Prior permission', 'CZBB is listed PPR, and CYHC needs prior notice. Call ahead for both.'),
-        ('Customs', 'eAPIS out, CANPASS in, and a U.S. customs airport such as Bellingham on the way home.'),
+        ('Customs', 'eAPIS out (wait for CBP departure clearance), CANPASS in, and before the flight home, U.S. arrival eAPIS and CBP permission to land at a U.S. airport of entry such as Bellingham.'),
         ('Busy airspace', 'Vancouver terminal area: brief the VFR routes before you go.'),
         ('Best season', 'June to September.'),
     ],

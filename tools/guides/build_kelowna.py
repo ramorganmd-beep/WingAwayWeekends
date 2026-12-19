@@ -20,7 +20,7 @@ GUIDE = {
         'notes': ['Kelowna is an airport of entry. Call CANPASS at 1-888-226-7277 ahead of time, and confirm customs hours before you go.',
                   'Airline traffic: expect sequencing, and brief the tower and terminal procedures.',
                   'Hot summer afternoons: compute density altitude. Wildfire smoke is possible in late summer.',
-                  'Going home, file eAPIS and clear U.S. customs at Oroville (KOMK) or Wenatchee (KEAT); call ahead.'],
+                  'Going home, clear U.S. customs at Oroville (KOMK) or Wenatchee (KEAT). File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.'],
         'around_title': 'Rent a car at the terminal.',
         'around': 'Enterprise, Budget and other rental companies are at the terminal. Downtown and the waterfront are about 20 to 25 minutes south, and the West Kelowna wineries about 35 minutes across the bridge.',
     },

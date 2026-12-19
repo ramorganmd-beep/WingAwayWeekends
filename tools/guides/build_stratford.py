@@ -76,13 +76,13 @@ GUIDE = {
                 ('Evening', 'Dinner at Bijou at the Church.')]),
             ('DAY 3', 'Home', [
                 ('Morning', 'Chocolate from Rheo Thompson for the trip home.'),
-                ('Fly home', 'File eAPIS, then clear U.S. customs at Port Huron or Buffalo.')]),
+                ('Fly home', 'Clear U.S. customs at Port Huron or Buffalo. File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.')]),
         ],
     },
     'know': [
         ('Weekday customs', 'Stratford customs is listed Monday to Friday; Waterloo is the weekend option.'),
         ('Book shows early', 'Popular performances sell out.'),
-        ('Border', 'eAPIS out, CANPASS in, and U.S. customs on the way home.'),
+        ('Border', 'eAPIS out (wait for CBP departure clearance), CANPASS in, and before the flight home, U.S. arrival eAPIS and CBP permission to land at a U.S. airport of entry.'),
         ('Best season', 'June to October.'),
     ],
 }

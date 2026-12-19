@@ -81,14 +81,14 @@ GUIDE = {
                 ('Afternoon', 'Mount Royal and the lookout.'),
                 ('Evening', 'Dinner at Le Club Chasse et Pêche.')]),
             ('DAY 4', 'Home', [
-                ('Before leaving', 'File eAPIS and call your U.S. customs airport.'),
+                ('Before leaving', 'File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Fly home', 'Clear U.S. customs at Plattsburgh or Burlington, then continue south.')]),
         ],
     },
     'know': [
         ('Weekday customs', 'St-Hubert customs is listed Monday to Friday only.'),
         ('French first', 'Signs and menus are in French; English is widely spoken downtown.'),
-        ('Border', 'eAPIS out, CANPASS in, and U.S. customs on the way home.'),
+        ('Border', 'eAPIS out (wait for CBP departure clearance), CANPASS in, and before the flight home, U.S. arrival eAPIS and CBP permission to land at a U.S. airport of entry.'),
         ('Best season', 'May to October; December for the holidays.'),
     ],
 }

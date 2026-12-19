@@ -67,7 +67,7 @@ GUIDE = {
         'intro': 'A sample two-night weekend. No bookings or availability confirmed; customs hours and weather come first.',
         'days': [
             ('FRIDAY', 'Cross & clear customs', [
-                ('Before', 'File your flight plan and eAPIS, and submit your Bahamas declaration.'),
+                ('Before', 'File your flight plan and eAPIS (then wait for CBP departure clearance), and submit your Bahamas declaration.'),
                 ('Late morning', 'Land at MYAM during customs hours, subject to weather and your actual flight plan; clear customs and immigration.'),
                 ('Afternoon', 'Pick up a rental car and check in on the harbor.'),
                 ('Evening', 'Sunset drinks and dinner at Snappas or Colors by the Sea.')]),
@@ -77,7 +77,7 @@ GUIDE = {
                 ('Afternoon', 'A golf cart or bike to the ocean beaches; On Da Beach for a late snack.'),
                 ('Evening', 'Ferry back, or stay the night in Hope Town.')]),
             ('SUNDAY', 'Home through U.S. customs', [
-                ('Morning', 'File eAPIS and your flight plan; call U.S. Customs at your arrival airport.'),
+                ('Morning', 'File your flight plan. File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Midday', 'Fuel up, clear out with Bahamas Customs and pay the departure tax, then fly to a U.S. airport of entry, such as Palm Beach or Fort Pierce.')]),
         ],
     },

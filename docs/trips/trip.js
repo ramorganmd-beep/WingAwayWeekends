@@ -84,9 +84,13 @@ const CLASSB=[['KATL','Atlanta'],['KBOS','Boston'],['KCLT','Charlotte'],['KORD',
 const HIGH=window.WINGAWAY_HIGH||[],ELEV=window.WINGAWAY_ELEV||{};
 function codeOf(x){return x.code||x.airport;}
 function along(a,b,step){const d=nm(a,b),n=Math.max(1,Math.ceil(d/step)),out=[];for(let i=0;i<=n;i++){const t=i/n;out.push({lat:a.lat+(b.lat-a.lat)*t,lon:a.lon+(b.lon-a.lon)*t,k:d*t,d});}return out;}
+// Same CBP wording as tools/guides/border.py (CBP_RETURN / CBP_DEPART); keep them identical.
+const CBP_RETURN="File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.",CBP_DEPART="File departure eAPIS at least 60 minutes before takeoff, then wait for CBP departure clearance, as set out in your eAPIS Notification of Receipt email, before you leave the U.S.";
 function advisories(l){const out=[],a=l.a,b=l.b,seen=new Set();
   {const ca=country(a),cb=country(b);if(ca!==cb){const hc=home?country(home):'US',t=(ca==='BS'||cb==='BS')?['../../flying-to-the-bahamas/','Flying to the Bahamas']:hc==='CA'?['../../flying-to-the-us-from-canada/','Flying to the U.S. from Canada']:['../../quebec-city/#border','the Flying to Canada checklist on our Canadian guides'];
-    out.push('<b>Crosses a border:</b> file eAPIS and a flight plan, and land first at an airport of entry with customs service. See <a href="'+t[0]+'">'+t[1]+'</a>.');}}
+    const see=' See <a href="'+t[0]+'">'+t[1]+'</a>.';
+    if(cb==='US')out.push('<b>Entering the U.S.:</b> '+CBP_RETURN+' File a flight plan for the crossing.'+see);
+    else out.push('<b>Crosses a border:</b> '+(ca==='US'?CBP_DEPART+' ':'')+'File a flight plan and land first at an airport of entry with customs service.'+see);}}
   for(const [pt,role] of [[a,'departure'],[b,'arrival']]){let best=null,bd=1e9;for(const c of CLASSB){const d=nm(pt,c);if(d<bd){bd=d;best=c;}}
     if(best&&bd<=30&&!seen.has(best.n)){seen.add(best.n);out.push(esc(codeOf(pt))+' is '+(bd<2?'inside':'about '+Math.round(bd)+' nm from '+best.c+', under or near')+' the '+best.n+' Class B: brief the '+role+' and the shelf altitudes.');}}
   const P=along(a,b,10).filter(p=>p.k>15&&p.d-p.k>15);

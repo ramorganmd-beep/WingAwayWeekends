@@ -64,7 +64,7 @@ GUIDE = {
         'intro': 'A sample two-night weekend. No bookings or availability confirmed; customs hours, fuel and weather come first.',
         'days': [
             ('FRIDAY', 'Cross & clear customs', [
-                ('Before', 'File your flight plan and eAPIS, submit your Bahamas declaration, and fill up for the round trip or a stop at San Andros.'),
+                ('Before', 'File your flight plan and eAPIS (then wait for CBP departure clearance), submit your Bahamas declaration, and fill up for the round trip or a stop at San Andros.'),
                 ('Midday', 'Land at MYAF during customs hours, subject to weather and your actual flight plan; clear customs and meet your lodge.'),
                 ('Afternoon', 'A swim at Captain Bill’s Blue Hole.'),
                 ('Evening', 'Dinner at the lodge.')]),
@@ -73,7 +73,7 @@ GUIDE = {
                 ('Afternoon', 'Androsia batik in Andros Town.'),
                 ('Evening', 'Sunset on the beach.')]),
             ('SUNDAY', 'Home through U.S. customs', [
-                ('Morning', 'File eAPIS and your flight plan; call U.S. Customs at your arrival airport.'),
+                ('Morning', 'File your flight plan. File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Midday', 'Clear out with Bahamas Customs and pay the departure tax, fuel at San Andros if you need it, then fly to a U.S. airport of entry.')]),
         ],
     },

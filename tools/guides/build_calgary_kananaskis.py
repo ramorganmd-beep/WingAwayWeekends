@@ -75,7 +75,7 @@ GUIDE = {
                 ('Evening', 'Dinner in Kananaskis Village or Canmore.')]),
             ('DAY 3', 'Fly on', [
                 ('Morning', 'An early walk, then back to Springbank before the afternoon winds.'),
-                ('Fly', 'On to the next stop, or file eAPIS and clear U.S. customs at Great Falls.')]),
+                ('Fly', 'On to the next stop, or clear U.S. customs at Great Falls: file U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.')]),
         ],
     },
     'know': [

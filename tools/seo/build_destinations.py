@@ -10,6 +10,9 @@ no new claims are written here. The header, newsletter box and footer are copied
 """
 import html, json, re, unicodedata
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'guides'))
+from border import CBP_RETURN  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE = 'https://wingawayweekends.com'
@@ -181,7 +184,7 @@ def state_qa(where, L, sp, code):
         if no:
             a += (f'{names(no)} is not an airport of entry, so land first at one that is. ' if len(no) == 1 else
                   f'These are not airports of entry, so land first at one that is: {names(no)}. ')
-        a += 'Each guide has a border checklist with the details.'
+        a += 'Coming home to the U.S.: ' + CBP_RETURN + ' Each guide has a border checklist with the details.'
         if country == 'Canada':
             a += ' Flights within Canada are domestic, with no customs.'
         out.append((f'Do I need to clear customs to fly to {where}?', a))

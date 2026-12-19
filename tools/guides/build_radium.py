@@ -20,7 +20,7 @@ GUIDE = {
         'notes': ['This is not an airport of entry. From the U.S., clear Canadian customs first, for example at Calgary/Springbank (CYBW) or Kelowna (CYLW).',
                   'The field is in the Rocky Mountain Trench, a long valley with high terrain on both sides; expect valley winds and summer thunderstorms.',
                   'Winter maintenance is limited.',
-                  'Going home, file eAPIS and clear U.S. customs at Spokane (KGEG), about 175 nm, or Great Falls (KGTF), about 250 nm; call ahead.'],
+                  'Going home, clear U.S. customs at Spokane (KGEG), about 175 nm, or Great Falls (KGTF), about 250 nm. File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.'],
         'around_title': 'Stay at the resort, or take the shuttle.',
         'around': 'Fairmont Hot Springs Resort is a few minutes from the runway; ask about a pickup when you book. Valley Vibes Shuttle in Invermere (250-342-5301) runs local trips. No rental car is confirmed nearby; the closest rental offices are in Cranbrook, about 90 minutes south. Radium is about 30 minutes north and Invermere about 20 minutes.',
     },
@@ -76,7 +76,7 @@ GUIDE = {
                 ('Evening', 'Dinner at Horsethief Creek Pub.')]),
             ('DAY 3', 'Home', [
                 ('Morning', 'One last soak.'),
-                ('Fly', 'File eAPIS and clear U.S. customs at Spokane or Great Falls on the way home.')]),
+                ('Fly', 'Clear U.S. customs at Spokane or Great Falls on the way home. File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.')]),
         ],
     },
     'know': [
