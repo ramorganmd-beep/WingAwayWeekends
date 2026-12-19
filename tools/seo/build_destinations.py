@@ -323,7 +323,7 @@ def overview(code, where, region):
     pts = OVERVIEWS.get(code)
     if not pts:
         return ''
-    cs = 'the Canada Flight Supplement' if region == 'Canada' else 'the Chart Supplement'
+    cs = {'Canada': 'the Canada Flight Supplement', 'Bahamas': 'the Bahamas AIP, Bahamas Customs'}.get(region, 'the Chart Supplement')
     return (f'<section class="ds-group" id="flying"><h2>Flying in {e(where)}: what to know</h2><dl class="ds-ov">'
             + ''.join(f'<dt>{e(k)}</dt><dd>{e(v)}</dd>' for k, v in pts)
             + f'</dl><p class="ds-sub">Written for planning, checked {CHECKED}. It doesn’t replace a full preflight briefing: check {cs}, '

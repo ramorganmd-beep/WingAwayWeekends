@@ -4,9 +4,9 @@ With winter here, a lot of us are thinking about the Bahamas. Bimini is about 50
 
 The Flying to the Bahamas checklist, in three steps:
 Before you go: passports, the FCC restricted radiotelephone operator permit and aircraft station license, the CBP user-fee decal, an eAPIS account, life jackets and a fuel plan.
-Flying in: flight plan, outbound eAPIS, first landing at a Bahamas airport of entry, customs and immigration, the $50 processing fee and your cruising permit.
-Coming home: the $29 departure tax, return eAPIS, the call to U.S. Customs, a discrete code before the ADIZ, and landing at a U.S. airport of entry.
-Every item links to the official CBP, FCC and Bahamas sources, with the date we last checked it.
+Flying in: flight plan, outbound eAPIS (then wait for CBP departure clearance before you leave the U.S.), first landing at a Bahamas airport of entry, customs and immigration, the $50 processing fee and your cruising permit.
+Coming home: the $29 departure tax, a discrete code before the ADIZ, and the step people most often miss. File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port's hours, notice window, and ETA rules.
+Every item links to the official CBP, FCC and Bahamas sources, with the date we last checked it, including CBP's own general aviation fact sheet.
 https://wingawayweekends.com/flying-to-the-bahamas/
 
 Eight island guides, each with the airport story first:
@@ -21,6 +21,9 @@ Andros (MYAF): lodges that meet your plane, diving and bonefishing. No fuel.
 
 There's also an eight-night island-hopping trip. Plug in your home airport and your Cirrus, and it shows every leg's distance, time and fuel, and warns you when a stop has no fuel, adding up the legs back to your last fill-up.
 https://wingawayweekends.com/trips/bahamas/
+
+All eight are on one page, with a short pilot Q&A for the islands:
+https://wingawayweekends.com/destinations/bahamas/
 
 Special thanks to Kristy Bolingbroke, Aircraft Sales Director and Cirrus specialist at Aerista, for suggesting it.
 
