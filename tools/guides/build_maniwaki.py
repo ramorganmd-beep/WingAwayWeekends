@@ -19,7 +19,7 @@ GUIDE = {
         'fbo': ['Maniwaki Airport (Régie intermunicipale)', 'Maniwaki Airport, Messines area, QC · ATF 122.8', '819-441-4567', ''],
         'notes': ['The operator is listed as attended 13–22Z from May to September. At other times, 1 hour’s notice and a call-out charge apply. 100LL and Jet A-1 are listed from the Town of Maniwaki; confirm fuel when you call.',
                   'Winter maintenance is limited, with delays for snow removal. This is a May-to-September trip.',
-                  'Leaving Canada, no Canadian customs stop is needed: file eAPIS and fly to a U.S. customs airport such as Ogdensburg (KOGS), about 100 nm south, or Watertown (KART). Call ahead to confirm hours.',
+                  'Leaving Canada, no Canadian customs stop is needed; clear U.S. customs at a U.S. airport of entry such as Ogdensburg (KOGS), about 100 nm south, or Watertown (KART). File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.',
                   'Extend the trip on the way home: the Thousand Islands, by Watertown, for boat tours, castles and St. Lawrence fishing (see our Thousand Islands guide), or Mont-Tremblant, a 51-nm domestic hop east, for hiking and lakes.',
                   'Summer thunderstorms; fog on lakes and rivers on cool mornings.'],
         'around_title': 'Arrange your ride before you go.',
@@ -78,7 +78,7 @@ GUIDE = {
                 ('Afternoon', 'Swim or paddle at Lac Blue Sea, or golf at Algonquin.'),
                 ('Evening', 'Dinner on the terrace at Le Bistro 1887.')]),
             ('DAY 4', 'Home or onward', [
-                ('Before leaving', 'File eAPIS and call your U.S. customs airport.'),
+                ('Before leaving', 'File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Fly', 'Clear U.S. customs at Ogdensburg or Watertown. Stay a night in the Thousand Islands, or continue home.')]),
         ],
     },

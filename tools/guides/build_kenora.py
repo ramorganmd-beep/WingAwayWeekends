@@ -82,14 +82,14 @@ GUIDE = {
                 ('Afternoon', 'Husky the Muskie and McLeod Park.'),
                 ('Evening', 'Dinner downtown.')]),
             ('DAY 4', 'Home', [
-                ('Before leaving', 'File eAPIS for the return and confirm your U.S. customs airport.'),
+                ('Before leaving', 'File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Fly home', 'International Falls (KINL) has U.S. customs about 80 nm southeast.')]),
         ],
     },
     'know': [
         ('Seasonal customs', 'Kenora clears customs only May 15 to October 15.'),
         ('Long flight', 'About 1,180 nm. Plan two fuel stops and four nights.'),
-        ('Border', 'eAPIS out, CANPASS in, and a U.S. customs airport such as International Falls on the way home.'),
+        ('Border', 'eAPIS out (wait for CBP departure clearance), CANPASS in, and before the flight home, U.S. arrival eAPIS and CBP permission to land at a U.S. airport of entry such as International Falls.'),
         ('Best season', 'June to September.'),
     ],
 }

@@ -62,7 +62,7 @@ GUIDE = {
         'intro': 'A sample two-night weekend. No bookings or availability confirmed; customs hours, fuel and weather come first.',
         'days': [
             ('FRIDAY', 'Customs, fuel, then the hop', [
-                ('Before', 'File your flight plan and eAPIS, and submit your Bahamas declaration.'),
+                ('Before', 'File your flight plan and eAPIS (then wait for CBP departure clearance), and submit your Bahamas declaration.'),
                 ('Midday', 'Land at Exuma International (MYEF), clear customs and immigration and fill up.'),
                 ('Afternoon', 'Fly the short hop to Staniel Cay, subject to weather and your runway numbers.'),
                 ('Evening', 'Sunset drinks and dinner at the yacht club.')]),
@@ -72,7 +72,7 @@ GUIDE = {
                 ('Afternoon', 'A sandbar and a nap.'),
                 ('Evening', 'Dinner at the yacht club.')]),
             ('SUNDAY', 'Home through U.S. customs', [
-                ('Morning', 'Fly to an airport of entry with fuel, such as Exuma International or Nassau, to fuel and clear out; file eAPIS and call U.S. Customs.'),
+                ('Morning', 'Fly to an airport of entry with fuel, such as Exuma International or Nassau, to fuel and clear out; then file U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Midday', 'Fly home to a U.S. airport of entry.')]),
         ],
     },

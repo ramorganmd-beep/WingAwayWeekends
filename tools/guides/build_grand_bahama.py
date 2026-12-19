@@ -65,7 +65,7 @@ GUIDE = {
         'intro': 'A sample two-night weekend. No bookings or availability confirmed; customs hours and weather come first.',
         'days': [
             ('FRIDAY', 'Cross & clear customs', [
-                ('Before', 'File your flight plan and eAPIS, and submit your Bahamas declaration.'),
+                ('Before', 'File your flight plan and eAPIS (then wait for CBP departure clearance), and submit your Bahamas declaration.'),
                 ('Afternoon', 'Land at MYGF, subject to weather and your actual flight plan; clear customs and immigration and pick up a rental car.'),
                 ('Evening', 'Dinner at Flying Fish, then the marketplace.')]),
             ('SATURDAY', 'East end', [
@@ -74,7 +74,7 @@ GUIDE = {
                 ('Afternoon', 'Taino Beach or the Garden of the Groves.'),
                 ('Evening', 'Music and dinner at Port Lucaya.')]),
             ('SUNDAY', 'Home through U.S. customs', [
-                ('Morning', 'File eAPIS and your flight plan; call U.S. Customs at your arrival airport.'),
+                ('Morning', 'File your flight plan. File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Midday', 'Fuel up, clear out with Bahamas Customs and pay the departure tax, then fly to a U.S. airport of entry.')]),
         ],
     },

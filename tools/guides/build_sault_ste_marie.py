@@ -18,7 +18,7 @@ GUIDE = {
         'intro': 'KANJ, Sault Ste. Marie Municipal (Sanderson Field), is a city airport with a single 5,234-ft runway. It lies under Sault Ste. Marie (Ontario) tower’s Class D airspace: contact Soo Tower on 118.8 before entering it.',
         'fbo': ['Sanderson Field FBO', 'Sault Ste. Marie Municipal Airport, Sault Ste. Marie, MI', '906-635-0252'],
         'notes': ['Self-serve fuel is available 24 hours by credit card; directories list 100LL and Jet A and crew cars. The FBO operator has changed in recent years, so call ahead. No live fuel price is shown.',
-                  'U.S. Customs is available on request: call 906-632-2631 at least an hour before arrival. Watch for deer and wildlife.',
+                  'U.S. Customs is available on request at 906-632-2631, with at least an hour’s notice. Flying in from Canada? File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules. Watch for deer and wildlife.',
                   'Upper Great Lakes weather: lake fog, gusty winds over open water, lake-effect snow and long winters. About 810 nm from Myrtle Beach: plan a fuel stop and three nights.'],
         'around_title': 'A short ride to the locks.',
         'around': 'Downtown and the locks are a few minutes away by car. Ask about a crew car or arrange a rental. Downtown, the locks, the boat tours and the Valley Camp are close together.',

@@ -66,7 +66,7 @@ GUIDE = {
         'intro': 'A sample two-night weekend. No bookings or availability confirmed; customs hours and weather come first.',
         'days': [
             ('FRIDAY', 'Cross & clear customs', [
-                ('Before', 'Fuel up in Florida for the round trip, file your flight plan and eAPIS, and submit your Bahamas declaration.'),
+                ('Before', 'Fuel up in Florida for the round trip, file your flight plan and eAPIS (then wait for CBP departure clearance), and submit your Bahamas declaration.'),
                 ('Late morning', 'Land at MYBS during customs hours, subject to weather and your actual flight plan; clear customs and immigration.'),
                 ('Afternoon', 'Taxi and water taxi to Alice Town; rent a golf cart, then Radio Beach.'),
                 ('Evening', 'Dinner overlooking the marina.')]),
@@ -76,7 +76,7 @@ GUIDE = {
                 ('Afternoon', 'The Dolphin House Museum and a golf-cart loop of the island.'),
                 ('Evening', 'Sunset at a beach bar.')]),
             ('SUNDAY', 'Home through U.S. customs', [
-                ('Morning', 'File eAPIS and your flight plan; call U.S. Customs at your arrival airport.'),
+                ('Morning', 'File your flight plan. File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Midday', 'Clear out with Bahamas Customs and pay the departure tax, then fly to a U.S. airport of entry, such as Fort Lauderdale Executive or Palm Beach.')]),
         ],
     },

@@ -79,14 +79,14 @@ GUIDE = {
                 ('Afternoon', 'The Canadian Museum of History across the river.'),
                 ('Evening', 'Dinner in the market.')]),
             ('DAY 4', 'Home', [
-                ('Before leaving', 'File eAPIS and call your U.S. customs airport.'),
+                ('Before leaving', 'File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Fly home', 'Clear U.S. customs at Ogdensburg or Watertown, then continue south.')]),
         ],
     },
     'know': [
         ('Customs', 'CYOW is a full airport of entry; Rockcliffe is for CANPASS holders only.'),
         ('Walkable', 'Stay downtown and leave the car behind.'),
-        ('Border', 'eAPIS out, CANPASS in, and U.S. customs on the way home.'),
+        ('Border', 'eAPIS out (wait for CBP departure clearance), CANPASS in, and before the flight home, U.S. arrival eAPIS and CBP permission to land at a U.S. airport of entry.'),
         ('Best season', 'May to October; February for Winterlude.'),
     ],
 }

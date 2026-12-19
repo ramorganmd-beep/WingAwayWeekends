@@ -79,14 +79,14 @@ GUIDE = {
                 ('Afternoon', 'The Distillery District.'),
                 ('Evening', 'Dinner at PAI.')]),
             ('DAY 4', 'Home', [
-                ('Before leaving', 'File eAPIS and call your U.S. customs airport.'),
+                ('Before leaving', 'File U.S. arrival eAPIS and get CBP permission to land at your first U.S. airport of entry before you take off.'),
                 ('Fly home', 'Clear U.S. customs at Niagara Falls or Buffalo, then continue south.')]),
         ],
     },
     'know': [
         ('No car needed', 'Walk the tunnel and use the streetcar.'),
         ('Customs on the field', 'Listed daily; check hours and the curfew.'),
-        ('Border', 'eAPIS out, CANPASS in, and U.S. customs on the way home.'),
+        ('Border', 'eAPIS out (wait for CBP departure clearance), CANPASS in, and before the flight home, U.S. arrival eAPIS and CBP permission to land at a U.S. airport of entry.'),
         ('Best season', 'May to October.'),
     ],
 }

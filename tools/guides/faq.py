@@ -15,6 +15,8 @@ Adds FAQPage JSON-LD. No new facts are written here: fix a fact in the builder o
 """
 import html, json, re, sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from border import CBP_RETURN  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 s = (ROOT / 'docs/destinations.js').read_text()
@@ -65,8 +67,10 @@ def customs(d, page):
     back = [x for x in home if x.startswith('Land first')]
     parts = [sentence(intro)] if intro else []
     parts += [sentence(x) for x in pick] + med
-    if back:
-        parts.append('Coming home: ' + back[0][0].lower() + back[0][1:])
+    if home:
+        # Same CBP wording as the checklists (border.CBP_RETURN): permission to land before leaving the foreign airport.
+        parts.append('Coming home to the U.S.: ' + CBP_RETURN)
+        parts += [sentence(x) for x in back[:1]]
     if d.get('region') == 'Canada':
         parts.append('Flying from within Canada is a domestic flight, with no customs.')
     country = 'Canada' if d.get('region') == 'Canada' else 'the Bahamas'

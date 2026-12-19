@@ -7,6 +7,16 @@ The guide supplies the U.S. customs airports for the return via RETURN below.
 import json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
+# ---- U.S. customs steps, one wording everywhere (checklists, pilot Q&A, trip pages). Checked Dec 19, 2026 against
+# CBP's "General Aviation Lifecycle" fact sheet (Feb 2025): for arrivals, file APIS, contact CBP at the airport of
+# intended arrival and secure permission to land; for departures, file APIS and follow the Notification of Receipt email. ----
+CBP_RETURN = ('File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first '
+              'U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.')
+CBP_DEPART = ('File departure eAPIS at least 60 minutes before takeoff, then wait for CBP departure clearance, as set out in your eAPIS '
+              'Notification of Receipt email, before you leave the U.S.')
+CBP_SOURCE = 'https://www.cbp.gov/sites/default/files/2025-02/25_0206_cbp-ga-lifecycle-fact-sheet.pdf'
+CBP_LINK = f'<a href="{CBP_SOURCE}" target="_blank" rel="noopener">CBP general aviation steps (PDF)</a>'
+
 START, END = '<!--wa-border-->', '<!--/wa-border-->'
 BLOCK = re.compile(re.escape(START) + '.*?' + re.escape(END), re.S)
 FIRST_AOE = {'waskesiu': 'Saskatoon (CYXE)', 'moose-jaw': 'Regina (CYQR)', 'churchill': 'Winnipeg (CYWG)', 'gimli': 'Winnipeg (CYWG)', 'prince-edward-county': 'Kingston (CYGK)', 'drumheller': 'Calgary International (CYYC)', 'tofino': 'Victoria (CYYJ)', 'charlevoix': 'Québec City (CYQB)', 'lunenburg': 'Halifax (CYHZ)', 'maniwaki': 'Ottawa (CYOW)', 'pembroke': 'Ottawa (CYOW)', 'jasper': 'Calgary/Springbank (CYBW)', 'revelstoke': 'Kelowna (CYLW)', 'radium-hot-springs': 'Calgary/Springbank (CYBW) or Kelowna (CYLW)'}
@@ -33,12 +43,12 @@ def block(slug, d):
               '<b>Insurance:</b> proof of liability insurance that meets Canadian requirements, carried on board.',
               '<b>CBP user-fee decal</b> on the aircraft for the return to the U.S.',
               '<b>Flight plan:</b> file one for the border crossing and keep your transponder on with an assigned code.']
-    going = ['File <b>eAPIS</b> at least 60 minutes before leaving the U.S.',
+    going = [CBP_DEPART,
              (f'Call <b>CANPASS at 1-888-226-7277</b> 2 to 48 hours before you arrive, and land at {d["airport"]} within your stated arrival window.' if not d.get('noaoe') else
               f'{d["airport"]} <b>isn’t listed as an airport of entry</b>: call <b>CANPASS at 1-888-226-7277</b> 2 to 48 hours ahead and land first at a Canadian airport of entry, such as {FIRST_AOE.get(slug, "one listed in the Canada Flight Supplement")}, then fly on.'),
              'After landing, follow the CBSA instructions you were given; stay with the aircraft until you are cleared.']
-    home = ['File <b>eAPIS</b> again at least 60 minutes before leaving Canada.',
-            f'Land first at a U.S. airport with customs, such as {ret}. Confirm CBP hours and any advance-notice call before you go.',
+    home = [CBP_RETURN,
+            f'Land first at that U.S. airport of entry, such as {ret}, and stay with the aircraft until CBP clears you.',
             'Fuel in Canada is sold by the liter in Canadian dollars, plus taxes.']
     return (START + '<section id="border" style="padding-top:0"><div style="background:#fbf6ec;border:1px solid #eadcc0;border-radius:3px;padding:20px 22px">'
             '<span class="eyebrow">Crossing the border</span><h2 style="margin:6px 0 8px">Flying to Canada</h2>'
@@ -51,7 +61,7 @@ def block(slug, d):
             '<p style="margin:12px 0 0;font-size:14px;color:#526471">Rules change; check the current requirements before every trip: '
             '<a href="https://www.aopa.org/go-fly/destinations/international-travel/canada" target="_blank" rel="noopener">AOPA’s Canada guide</a> · '
             '<a href="https://www.cbsa-asfc.gc.ca/prog/canpass/menu-eng.html" target="_blank" rel="noopener">CBSA CANPASS</a> · '
-            '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a></p></div></div></section>' + HOMEJS + END)
+            '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> · ' + CBP_LINK + '</p></div></div></section>' + HOMEJS + END)
 
 # ---- The Bahamas (verified Nov 30, 2026 against the Bahamas Ministry of Tourism & Aviation 2026 private pilot guide,
 # bahamas.com pilot FAQs, Bahamas Customs and CBP; see docs/flying-to-the-bahamas/) ----
@@ -64,19 +74,19 @@ BS_BEFORE = ['<b>Passports</b> for everyone aboard, plus your pilot certificate 
              '<b>Insurance:</b> ask your insurer to confirm, in writing, that your policy covers flights to the Bahamas.',
              '<b>Fuel plan:</b> many Bahamas airports have no fuel. Plan the round trip, or a fuel stop at an airport that sells it.']
 BS_GOING = ['File a <b>flight plan</b> (DVFR or IFR) and activate it before you leave Florida.',
-            'File your <b>outbound eAPIS</b> manifest at least 60 minutes before departure. You can file the return one at the same time.',
+            CBP_DEPART + ' You can file the return manifest at the same time.',
             'Make your first landing at a <b>Bahamas airport of entry</b>, during customs hours (typically 9 a.m. to 5 p.m.; check with the airport).',
             'Close your flight plan with Nassau Radio (124.2 or 128.0), or by phone after landing.',
             'Clear <b>Bahamas Customs and Immigration</b>: the inward declaration and cruising permit (form C7A, also done online through Bahamas Customs <a href="https://www.bahamascustoms.gov.bs/imports-and-exports/about-click2clear/" target="_blank" rel="noopener">Click2Clear</a>) and an immigration card for each person. The customs processing fee is $50 per aircraft.',
             'Keep your stamped cruising permit with you. You don’t need a flight plan between islands, except in Nassau’s airspace.']
 BS_HOME = ['Depart from a Bahamas airport of entry. File form C7 (outward), and pay the $29 departure tax for each person, pilots included.',
-           'File your <b>return eAPIS</b> at least 60 minutes before departure, and <b>call U.S. Customs</b> at your arrival airport with your ETA. A flight plan remark is not enough.',
+           CBP_RETURN + ' A flight plan remark is not enough.',
            'File an international flight plan. If you’re flying VFR, get a discrete transponder code from Miami Radio (126.7) <b>before</b> you enter the ADIZ.',
-           'Land first at a U.S. airport with customs, such as Fort Lauderdale Executive (KFXE), Palm Beach (KPBI) or Fort Pierce (KFPR). Confirm CBP hours before you go.',
+           'Land first at that U.S. airport of entry, such as Fort Lauderdale Executive (KFXE), Palm Beach (KPBI) or Fort Pierce (KFPR).',
            'Unload all baggage and go directly to CBP with everyone aboard.']
 BS_LINKS = ('<a href="https://www.bahamas.com/getting-here/private-aviation/pilot-faqs" target="_blank" rel="noopener">Bahamas pilot FAQs</a> · '
             '<a href="https://www.bahamascustoms.gov.bs/" target="_blank" rel="noopener">Bahamas Customs</a> · '
-            '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> · '
+            '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> · ' + CBP_LINK + ' · '
             '<a href="https://www.aopa.org/travel/international-travel/bahamas" target="_blank" rel="noopener">AOPA Bahamas guide</a>')
 def bahamas_block(d):
     return (START + '<section id="border" style="padding-top:0"><div style="background:#eef6f8;border:1px solid #c9e0e6;border-radius:3px;padding:20px 22px">'
@@ -98,16 +108,15 @@ CA2US_BEFORE = ['<b>Passports</b> (or NEXUS cards) for everyone aboard.',
     '<b>eAPIS account:</b> enroll in <a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> ahead of time.',
     '<b>Insurance:</b> confirm in writing that your policy covers flights in the U.S.']
 CA2US_GOING = ['File a <b>flight plan</b> for the border crossing, squawk your assigned code and stay in contact with ATC.',
-    'File your <b>arrival eAPIS</b> manifest at least 60 minutes before departure, and <b>wait for CBP’s approval message</b> before you take off.',
-    '<b>Arrange your arrival with CBP</b> at an airport with customs service: confirm its hours and any advance notice or landing-rights request, and arrive on time.',
-    'Land first at that U.S. customs airport; stay with the aircraft until CBP clears you, then fly on to your destination.']
-CA2US_HOME = ['File your <b>departure eAPIS</b> at least 60 minutes before leaving the U.S.',
+    CBP_RETURN,
+    'Land first at that U.S. airport of entry, on time for your ETA; stay with the aircraft until CBP clears you, then fly on to your destination.']
+CA2US_HOME = [CBP_DEPART,
     'Call the <b>CBSA Telephone Reporting Centre at 1-888-226-7277</b> (905-679-2073 from outside Canada and the U.S.) at least 2 and no more than 48 hours before you arrive. Give your ETA, tail number, airport of arrival and everyone’s details.',
     'Land at a Canadian <b>airport of entry</b> (or a CANPASS-only airport if everyone aboard is a CANPASS Private Aircraft member), and follow CBSA’s instructions. Tell CBSA before you arrive if your ETA changes by more than 30 minutes.',
     'File your flight plan with NAV CANADA as usual; the CBSA call doesn’t replace it.']
 CA2US_LINKS = ('<a href="https://tc.canada.ca/en/aviation/publications/aviation-safety-letter/issue-3-2026/canadian-united-states-us-pilots-flying-importing-aircraft-canada-united-states-america-usa" target="_blank" rel="noopener">Transport Canada</a> · '
     '<a href="https://www.cbsa-asfc.gc.ca/prog/canpass/canpass-6-eng.html" target="_blank" rel="noopener">CBSA reporting</a> · '
-    '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> · '
+    '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> · ' + CBP_LINK + ' · '
     '<a href="https://dtops.cbp.dhs.gov/" target="_blank" rel="noopener">CBP decal (DTOPS)</a>')
 def us_from_canada_block(d):
     return (START + '<section id="border" class="wa-bx-sec" hidden style="padding-top:0"><div style="background:#fbf6ec;border:1px solid #eadcc0;border-radius:3px;padding:20px 22px">'
