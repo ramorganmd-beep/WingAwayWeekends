@@ -2611,3 +2611,15 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Pyramid Lake JNP.JPG by Wheateater — https://commons.wikimedia.org/wiki/File:Pyramid_Lake_JNP.JPG
 - License: Public domain
 - Cropped to 4:3 and resized.
+
+## Saint John & St. Andrews
+
+- Photo by James Ting on Unsplash — https://unsplash.com/photos/two-red-and-blue-boats-dOxhKQbLTYw
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Unsplash location tag: Saint Andrews, NB, Canada
+
+## Magdalen Islands
+
+- Photo by Luc Miousse on Unsplash — https://unsplash.com/photos/a-road-with-grass-and-water-GCwYlXxtzWc
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Unsplash location tag: Îles de la Madeleine, Les Îles-de-la-Madeleine, Canada

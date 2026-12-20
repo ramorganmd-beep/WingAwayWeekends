@@ -472,6 +472,12 @@ PLANS = {
     'prince-edward-county': {
         'day': [('Arrive', 'Land at CPU6 and drive to the County.'), ('Midday', 'Lunch in Wellington.'), ('Afternoon', 'Sandbanks dunes, then fly home.')],
         'extra': [('Morning', 'Breakfast in Bloomfield.'), ('Afternoon', 'Winery visits with a driver.'), ('Evening', 'Dinner at the Drake Devonshire.')]},
+    'saint-john': {
+        'day': [('Arrive', 'Land at CYSJ, clear customs and drive uptown.'), ('Midday', 'Lunch at the City Market.'), ('Afternoon', 'Reversing Falls, then fly home via U.S. customs.')],
+        'extra': [('Morning', 'Whale watching from St. Andrews.'), ('Afternoon', 'Kingsbrae Garden.'), ('Evening', 'Dinner at the Chandler Room.')]},
+    'magdalen-islands': {
+        'day': [('Arrive', 'Fuel at Charlottetown, then land at CYGR.'), ('Midday', 'Lunch in Cap-aux-Meules.'), ('Afternoon', 'The red cliffs, then fly back via Charlottetown.')],
+        'extra': [('Morning', 'La Grave and Le Fumoir d’Antan.'), ('Afternoon', 'A beach or a kitesurf lesson.'), ('Evening', 'Beer at À l’abri de la Tempête.')]},
     'pei': {
         'day': [('Arrive', 'Land at CYYG and drive downtown.'),
                 ('Midday', 'Lunch on the Charlottetown waterfront.'),

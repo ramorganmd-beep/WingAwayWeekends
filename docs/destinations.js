@@ -7496,5 +7496,45 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Canada",
  "family": true,
  "photo": {"slug": "radium-bighorn-sheep", "alt": "Bighorn sheep grazing on a grassy slope in the village of Radium Hot Springs, with the Rocky Mountains behind", "pos": "50% 60%"}
+},
+{
+ "name": "Saint John & St. Andrews by-the-Sea",
+ "state": "New Brunswick",
+ "airport": "CYSJ",
+ "rwy": 7201,
+ "lat": 45.3293,
+ "lon": -65.8906,
+ "desc": "Bay of Fundy weekend: Saint John’s uptown restaurants, city market and Reversing Falls, then whale watching, a grand resort hotel and Kingsbrae Garden in St. Andrews by-the-Sea.",
+ "tags": [
+  "History",
+  "Dining",
+  "Scenic views",
+  "Stays"
+ ],
+ "guide": "saint-john/",
+ "stateCode": "NB",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "saint-john", "remote": "https://images.unsplash.com/photo-1569172557074-ccdf0d85fdcc?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk1MjE2fA&ixlib=rb-4.1.0", "alt": "Red and blue sailboats moored off a wharf in St. Andrews by-the-Sea, New Brunswick, with a lighthouse across the water", "pos": "50% 60%"}
+},
+{
+ "name": "Magdalen Islands",
+ "state": "Québec",
+ "airport": "CYGR",
+ "rwy": 4493,
+ "lat": 47.4247,
+ "lon": -61.7781,
+ "desc": "Islands in the Gulf of St. Lawrence joined by dunes: red cliffs, long beaches, kitesurfing, smoked herring and island cheese. No avgas: Jet A-1 only.",
+ "tags": [
+  "Beach",
+  "Outdoors",
+  "Scenic views",
+  "Dining"
+ ],
+ "guide": "magdalen-islands/",
+ "stateCode": "QC",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "magdalen-islands", "remote": "https://images.unsplash.com/photo-1659114245023-26543e9a75c8?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk1MjE3fA&ixlib=rb-4.1.0", "alt": "Aerial view of the road along a narrow sand dune between the sea and a lagoon in the Magdalen Islands", "pos": "50% 50%"}
 }
 ];

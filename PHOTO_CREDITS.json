@@ -11476,5 +11476,39 @@
    "docs/assets/destinations/jasper-pyramid-lake-960.jpg",
    "docs/assets/destinations/jasper-pyramid-lake-960.webp"
   ]
+ },
+ {
+  "destination": "Saint John & St. Andrews",
+  "title": "Sailboats at St. Andrews by-the-Sea",
+  "photographer": "James Ting",
+  "source_page_url": "https://unsplash.com/photos/two-red-and-blue-boats-dOxhKQbLTYw",
+  "original_image_url": "https://images.unsplash.com/photo-1569172557074-ccdf0d85fdcc?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk1MjE2fA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-20",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "Red and blue sailboats moored off a wharf in St. Andrews by-the-Sea, New Brunswick, with a lighthouse across the water",
+  "date_taken": null,
+  "files": [],
+  "location": "Unsplash location tag: Saint Andrews, NB, Canada"
+ },
+ {
+  "destination": "Magdalen Islands",
+  "title": "The dune road, Îles de la Madeleine",
+  "photographer": "Luc Miousse",
+  "source_page_url": "https://unsplash.com/photos/a-road-with-grass-and-water-GCwYlXxtzWc",
+  "original_image_url": "https://images.unsplash.com/photo-1659114245023-26543e9a75c8?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk1MjE3fA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-20",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "Aerial view of the road along a narrow sand dune between the sea and a lagoon in the Magdalen Islands",
+  "date_taken": null,
+  "files": [],
+  "location": "Unsplash location tag: Îles de la Madeleine, Les Îles-de-la-Madeleine, Canada"
  }
 ]

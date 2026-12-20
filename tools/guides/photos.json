@@ -4520,5 +4520,31 @@
     "h": 720,
     "caption": "Pyramid Lake and Pyramid Mountain · Jasper",
     "credit_html": "Pyramid Lake JNP.JPG by Wheateater, <a href=\"https://commons.wikimedia.org/wiki/File:Pyramid_Lake_JNP.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Cropped to 4:3 and resized."
+  },
+  "saint-john": {
+    "slug": "https://images.unsplash.com/photo-1569172557074-ccdf0d85fdcc?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk1MjE2fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Red and blue sailboats moored off a wharf in St. Andrews by-the-Sea, New Brunswick, with a lighthouse across the water",
+    "w": 960,
+    "h": 720,
+    "caption": "Sailboats at St. Andrews by-the-Sea",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@jamesting?utm_source=wingaway_weekends&utm_medium=referral\">James Ting</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/two-red-and-blue-boats-dOxhKQbLTYw?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "magdalen-islands": {
+    "slug": "https://images.unsplash.com/photo-1659114245023-26543e9a75c8?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk1MjE3fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Aerial view of the road along a narrow sand dune between the sea and a lagoon in the Magdalen Islands",
+    "w": 960,
+    "h": 720,
+    "caption": "The dune road, Îles de la Madeleine",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@jazzlamer?utm_source=wingaway_weekends&utm_medium=referral\">Luc Miousse</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-road-with-grass-and-water-GCwYlXxtzWc?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }
