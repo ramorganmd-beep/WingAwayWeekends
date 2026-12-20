@@ -4570,5 +4570,70 @@
     "h": 720,
     "caption": "A swan on Lake Morton · Lakeland",
     "credit_html": "Swan Lake Morton Picture.jpg by Butter142, <a href=\"https://commons.wikimedia.org/wiki/File:Swan_Lake_Morton_Picture.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Cropped to 4:3 and resized."
+  },
+  "halifax": {
+    "slug": "https://images.unsplash.com/photo-1669589749736-b83e8b6add35?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDAxfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The red-and-white lighthouse at Peggy's Cove, Nova Scotia, on bare granite rocks above the sea",
+    "w": 960,
+    "h": 720,
+    "caption": "Peggy's Cove lighthouse",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@langlops?utm_source=wingaway_weekends&utm_medium=referral\">Robert Langlois</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-lighthouse-on-a-rocky-hill-b1zUUDDt7oY?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "riding-mountain": {
+    "slug": "https://images.unsplash.com/photo-1595486712021-45aaa3896a9e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDAzfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Bicycles parked on a sandy lake beach in Riding Mountain National Park, with boats and a forested shore beyond",
+    "w": 960,
+    "h": 720,
+    "caption": "A lake beach in Riding Mountain National Park",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@brightsoulfilms?utm_source=wingaway_weekends&utm_medium=referral\">A K</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/red-and-black-motocross-dirt-bike-on-dirt-road-during-daytime-IHvHq9GpVGg?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "saskatoon": {
+    "slug": "https://images.unsplash.com/photo-1758649989991-2a152980ae65?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDAzfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An arched concrete bridge across the South Saskatchewan River in Saskatoon, with downtown buildings and trees on the bank",
+    "w": 960,
+    "h": 720,
+    "caption": "The South Saskatchewan River, Saskatoon",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@sodoka?utm_source=wingaway_weekends&utm_medium=referral\">Stanley Odoka</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/arch-bridge-over-a-river-with-autumn-foliage-IO1R-E_zaNs?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "whitehorse-dawson": {
+    "slug": "https://images.unsplash.com/photo-1753777136982-dcd91bfc6c53?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDA0fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A row of brightly painted wooden buildings on a street in Dawson City, Yukon",
+    "w": 960,
+    "h": 720,
+    "caption": "Dawson City, Yukon",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@gabigi?utm_source=wingaway_weekends&utm_medium=referral\">Gabriela</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/colorful-buildings-line-a-quiet-street-in-the-sun-QpXHeW83KOk?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "mammoth-lakes": {
+    "slug": "https://images.unsplash.com/photo-1602743118798-f8b594e15ebd?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDA2fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Lake George in the Mammoth Lakes Basin, a turquoise alpine lake below granite peaks and pine forest",
+    "w": 960,
+    "h": 720,
+    "caption": "Lake George, Mammoth Lakes Basin",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@donsizzle?utm_source=wingaway_weekends&utm_medium=referral\">Don B</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/green-trees-near-lake-during-daytime-_GuMSTaUZDY?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

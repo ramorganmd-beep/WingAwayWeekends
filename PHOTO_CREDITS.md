@@ -2635,3 +2635,33 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Swan Lake Morton Picture.jpg by Butter142 — https://commons.wikimedia.org/wiki/File:Swan_Lake_Morton_Picture.jpg
 - License: CC BY-SA 4.0
 - Cropped to 4:3 and resized.
+
+## Halifax & Peggy's Cove
+
+- Photo by Robert Langlois on Unsplash — https://unsplash.com/photos/a-lighthouse-on-a-rocky-hill-b1zUUDDt7oY
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Unsplash location tag: Peggys Cove, NS, Canada
+
+## Riding Mountain & Clear Lake
+
+- Photo by A K on Unsplash — https://unsplash.com/photos/red-and-black-motocross-dirt-bike-on-dirt-road-during-daytime-IHvHq9GpVGg
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Unsplash location tag: Riding Mountain, MB, Canada
+
+## Saskatoon
+
+- Photo by Stanley Odoka on Unsplash — https://unsplash.com/photos/arch-bridge-over-a-river-with-autumn-foliage-IO1R-E_zaNs
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Unsplash location tag: Saskatoon, SK, Canada
+
+## Whitehorse & Dawson City
+
+- Photo by Gabriela on Unsplash — https://unsplash.com/photos/colorful-buildings-line-a-quiet-street-in-the-sun-QpXHeW83KOk
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Unsplash location tag: Dawson City, YT, Canada
+
+## Mammoth Lakes
+
+- Photo by Don B on Unsplash — https://unsplash.com/photos/green-trees-near-lake-during-daytime-_GuMSTaUZDY
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Unsplash location tag: Lake George, Mammoth Lakes, CA, USA

@@ -7578,5 +7578,106 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Florida",
  "family": true,
  "photo": {"slug": "lakeland-lake-morton-swan", "alt": "A white swan among lily pads at the edge of Lake Morton, with downtown Lakeland across the water", "pos": "30% 60%"}
+},
+{
+ "name": "Halifax & Peggy’s Cove",
+ "state": "Nova Scotia",
+ "airport": "CYHZ",
+ "rwy": 10500,
+ "lat": 44.8797,
+ "lon": -63.5103,
+ "desc": "Atlantic Canada’s harbour city: a waterfront boardwalk, the Citadel’s noon gun, Pier 21 and the Maritime Museum, seafood and craft beer, and the lighthouse at Peggy’s Cove.",
+ "tags": [
+  "History",
+  "Dining",
+  "Scenic views",
+  "Stays"
+ ],
+ "guide": "halifax/",
+ "stateCode": "NS",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "halifax", "remote": "https://images.unsplash.com/photo-1669589749736-b83e8b6add35?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDAxfA&ixlib=rb-4.1.0", "alt": "The red-and-white lighthouse at Peggy's Cove, Nova Scotia, on bare granite rocks above the sea", "pos": "50% 45%"}
+},
+{
+ "name": "Riding Mountain & Clear Lake",
+ "state": "Manitoba",
+ "airport": "CYBR",
+ "rwy": 6505,
+ "lat": 49.91,
+ "lon": -99.9519,
+ "desc": "A national park above the Prairies: Clear Lake and the resort village of Wasagaming, a bison herd, elk and moose, hiking, paddling and golf, via customs and a rental car at Brandon.",
+ "tags": [
+  "Outdoors",
+  "Lake",
+  "Hiking",
+  "Scenic views"
+ ],
+ "guide": "riding-mountain/",
+ "stateCode": "MB",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "riding-mountain", "remote": "https://images.unsplash.com/photo-1595486712021-45aaa3896a9e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDAzfA&ixlib=rb-4.1.0", "alt": "Bicycles parked on a sandy lake beach in Riding Mountain National Park, with boats and a forested shore beyond", "pos": "50% 55%"}
+},
+{
+ "name": "Saskatoon",
+ "state": "Saskatchewan",
+ "airport": "CYXE",
+ "rwy": 8300,
+ "lat": 52.1733,
+ "lon": -106.6997,
+ "desc": "The Prairies’ river city: riverside trails and bridges, Picasso linocuts at Remai Modern, bison at Wanuskewin, and a lively food and brewery scene.",
+ "tags": [
+  "Dining",
+  "History",
+  "Outdoors",
+  "Stays",
+  "No rental car"
+ ],
+ "guide": "saskatoon/",
+ "stateCode": "SK",
+ "region": "Canada",
+ "family": true,
+ "photo": {"slug": "saskatoon", "remote": "https://images.unsplash.com/photo-1758649989991-2a152980ae65?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDAzfA&ixlib=rb-4.1.0", "alt": "An arched concrete bridge across the South Saskatchewan River in Saskatoon, with downtown buildings and trees on the bank", "pos": "50% 55%"}
+},
+{
+ "name": "Whitehorse & Dawson City",
+ "state": "Yukon",
+ "airport": "CYXY",
+ "rwy": 9500,
+ "lat": 60.7096,
+ "lon": -135.0672,
+ "desc": "A summer expedition to the Klondike: Whitehorse on the Yukon River, then a hop north to gold-rush Dawson City, with can-can shows, a gold dredge and the midnight sun.",
+ "tags": [
+  "History",
+  "Outdoors",
+  "Scenic views",
+  "Aviation museums"
+ ],
+ "guide": "whitehorse-dawson/",
+ "stateCode": "YT",
+ "region": "Canada",
+ "family": false,
+ "photo": {"slug": "whitehorse-dawson", "remote": "https://images.unsplash.com/photo-1753777136982-dcd91bfc6c53?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDA0fA&ixlib=rb-4.1.0", "alt": "A row of brightly painted wooden buildings on a street in Dawson City, Yukon", "pos": "50% 55%"}
+},
+{
+ "name": "Mammoth Lakes",
+ "state": "California",
+ "airport": "KMMH",
+ "rwy": 7000,
+ "lat": 37.6241,
+ "lon": -118.8388,
+ "desc": "Eastern Sierra high country: alpine lakes, Devils Postpile, a summit gondola, mountain biking, Hot Creek and big-mountain skiing, from a 7,135-ft airport.",
+ "tags": [
+  "Outdoors",
+  "Hiking",
+  "Lake",
+  "Scenic views"
+ ],
+ "guide": "mammoth-lakes/",
+ "stateCode": "CA",
+ "region": "Central California",
+ "family": true,
+ "photo": {"slug": "mammoth-lakes", "remote": "https://images.unsplash.com/photo-1602743118798-f8b594e15ebd?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDA2fA&ixlib=rb-4.1.0", "alt": "Lake George in the Mammoth Lakes Basin, a turquoise alpine lake below granite peaks and pine forest", "pos": "50% 55%"}
 }
 ];

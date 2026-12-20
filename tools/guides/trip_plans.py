@@ -484,6 +484,21 @@ PLANS = {
     'lakeland': {
         'day': [('Arrive', 'Land at KLAL and visit the Florida Air Museum.'), ('Midday', 'Lunch at The Joinery downtown.'), ('Afternoon', 'Lake Morton’s swans, then fly home before the storms.')],
         'extra': [('Morning', 'A Frank Lloyd Wright tour at Florida Southern.'), ('Afternoon', 'Bok Tower Gardens.'), ('Evening', 'Dinner at Nineteen61.')]},
+    'halifax': {
+        'day': [('Arrive', 'Land at CYHZ, clear customs and drive downtown.'), ('Midday', 'Lunch on the harbour boardwalk.'), ('Afternoon', 'The Citadel, then fly home via U.S. customs.')],
+        'extra': [('Morning', 'Peggy’s Cove.'), ('Afternoon', 'Pier 21 and the Maritime Museum.'), ('Evening', 'Dinner at The Bicycle Thief.')]},
+    'riding-mountain': {
+        'day': [('Arrive', 'Land at CYBR, clear customs and pick up the car.'), ('Midday', 'Lunch in Wasagaming on Clear Lake.'), ('Afternoon', 'The lakeshore trail, then back to Brandon.')],
+        'extra': [('Morning', 'The Lake Audy bison.'), ('Afternoon', 'Paddle Clear Lake.'), ('Evening', 'Dinner at Elkhorn Resort.')]},
+    'saskatoon': {
+        'day': [('Arrive', 'Land at CYXE and clear customs.'), ('Midday', 'Wanuskewin and the bison.'), ('Afternoon', 'Remai Modern and the river, then fly home.')],
+        'extra': [('Morning', 'The farmers’ market.'), ('Afternoon', 'The Western Development Museum.'), ('Evening', 'Dinner at Bistro On B.')]},
+    'whitehorse-dawson': {
+        'day': [('Arrive', 'Land at CYXY.'), ('Midday', 'The S.S. Klondike and the riverfront.'), ('Afternoon', 'Miles Canyon.')],
+        'extra': [('Morning', 'Fly north to Dawson City.'), ('Afternoon', 'Dredge No. 4.'), ('Evening', 'Diamond Tooth Gerties.')]},
+    'mammoth-lakes': {
+        'day': [('Arrive', 'Land at KMMH early.'), ('Midday', 'The gondola to the summit.'), ('Afternoon', 'Convict Lake, then fly out before the afternoon wind.')],
+        'extra': [('Morning', 'Devils Postpile and Rainbow Falls.'), ('Afternoon', 'The Lakes Basin.'), ('Evening', 'Dinner at Skadi.')]},
     'pei': {
         'day': [('Arrive', 'Land at CYYG and drive downtown.'),
                 ('Midday', 'Lunch on the Charlottetown waterfront.'),
