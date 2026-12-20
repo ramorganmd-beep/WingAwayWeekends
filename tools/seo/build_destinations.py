@@ -19,6 +19,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from state_overviews import OVERVIEWS, CHECKED  # noqa: E402
 SITE = 'https://wingawayweekends.com'
 MIN_GUIDES = 4
+# Provinces with too few guides for a page of their own share one regional page (only while every member is under MIN_GUIDES).
+GROUPS = {'ATL': ('Atlantic Canada', ('NS', 'NB', 'PE', 'NL')), 'PRA': ('Canadian Prairies', ('SK', 'MB'))}
 ORDER = ['Northeast', 'Mid-Atlantic', 'Southeast', 'Florida', 'Midwest', 'Heartland', 'Texas', 'Great Plains',
          'Mountain West', 'Southern California', 'Central California', 'Northern California', 'Pacific Northwest',
          'Alaska', 'Hawaii', 'Canada', 'Bahamas']
@@ -30,8 +32,13 @@ def slugify(r):
     return re.sub(r'[^a-z0-9]+', '-', r.lower()).strip('-')
 
 
+def short_label(state):
+    """Short label for link lists (no leading 'the' for the regional pages)."""
+    return state if state in [g[0] for g in GROUPS.values()] else place(state)
+
+
 def place(state):
-    return 'the Bahamas' if state == 'Bahamas' else state
+    return {'Bahamas': 'the Bahamas', 'Canadian Prairies': 'the Canadian Prairies'}.get(state, state)
 
 
 def load():
@@ -342,21 +349,30 @@ def main():
     states = {}
     for d in dests:
         states.setdefault(d.get('stateCode') or d['state'], []).append(d)
+    member = {}
+    for g, (gname, mem) in GROUPS.items():
+        GL = [d for c in mem for d in states.get(c, [])]
+        if len(GL) >= MIN_GUIDES and all(len(states.get(c, [])) < MIN_GUIDES for c in mem):
+            states[g] = GL
+            member.update({c: g for c in mem})
     pages = {}
     for code, L in states.items():
         if len(L) < MIN_GUIDES:
             continue
-        name = L[0]['state']
+        name = GROUPS[code][0] if code in GROUPS else L[0]['state']
         pages[code] = (name, slugify(name))
+    page_of = lambda c: c if c in pages else member.get(c)
     for code, (name, slug) in pages.items():
         L = sorted(states[code], key=lambda d: d['name'])
         n, where = len(L), place(name)
+        Cap = short_label(name)[0].upper() + short_label(name)[1:]
         region = max({d['region'] for d in L}, key=lambda r: sum(d['region'] == r for d in L))
         url = f'{SITE}/destinations/{slug}/'
         rw = [d['rwy'] for d in L if d.get('rwy')]
         aps = sorted({d['airport'] for d in L})
-        sp = [s for s in spots if s['st'] == code]
-        tr = [t for t in trips if any(by_slug.get(x, {}).get('stateCode') == code for x in t['stops'])]
+        codes = set(GROUPS[code][1]) if code in GROUPS else {code}
+        sp = [s for s in spots if s['st'] in codes]
+        tr = [t for t in trips if any(by_slug.get(x, {}).get('stateCode') in codes for x in t['stops'])]
         nb = sorted({(pages[c][0], pages[c][1]) for c, LL in states.items()
                      if c != code and c in pages and any(d['region'] == region for d in LL)})
         title = f'Fly-In Weekend Getaways in {where} ({n} Guides)'
@@ -370,13 +386,13 @@ def main():
         facts = f'Arrival airports: {", ".join(aps)}.'
         if len(rw) >= 2:
             facts += f' Listed runways run from {min(rw):,} to {max(rw):,} ft; always check {"the Canada Flight Supplement" if region == "Canada" else "the Chart Supplement"} for your aircraft.'
-        body = (f'<main class="ds"><p class="ds-crumb"><a href="../../">Home</a> › <a href="../">Destinations</a> › {e(where[0].upper() + where[1:])}</p>'
+        body = (f'<main class="ds"><p class="ds-crumb"><a href="../../">Home</a> › <a href="../">Destinations</a> › {e(Cap)}</p>'
                 f'<span class="eyebrow">{e(region)}</span><h1>Fly-in weekend getaways in {e(where)}</h1>'
                 f'<p class="lede">{e(intro)}</p><p>{e(facts)} Enter your home airport on the <a href="../../">homepage</a> or the '
                 f'<a href="../../map/">map</a> for flight times.</p>'
                 + state_map(name, L, sp, '../../') +
                 overview(code, where, region) +
-                f'<section class="ds-group"><h2>{e(where[0].upper() + where[1:])} fly-in weekend guides</h2><ul class="ds-list">'
+                f'<section class="ds-group"><h2>{e(Cap)} fly-in weekend guides</h2><ul class="ds-list">'
                 + ''.join(li(d, '../../') for d in L) + '</ul></section>')
         groups_i = [(lab, [d for d in L if t in d.get('tags', [])]) for t, lab in INTERESTS]
         fam = [d for d in L if d.get('family')]
@@ -384,7 +400,7 @@ def main():
         groups_i += [('Family-friendly', fam if len(fam) < len(L) else []), ('Pet-friendly', pets)]
         groups_i = [(lab, G) for lab, G in groups_i if G]
         if groups_i:
-            body += (f'<section class="ds-group"><h2>{e(where[0].upper() + where[1:])} fly-ins by interest</h2><dl class="ds-int">'
+            body += (f'<section class="ds-group"><h2>{e(Cap)} fly-ins by interest</h2><dl class="ds-int">'
                      + ''.join(f'<dt>{e(lab)}</dt><dd>' + ' · '.join(f'<a href="../../{e(d["guide"])}">{e(d["name"])}</a>' for d in G) + '</dd>'
                                for lab, G in groups_i) + '</dl></section>')
         qa = state_qa(where, L, sp, code)
@@ -404,7 +420,7 @@ def main():
                      + '</ul></section>')
         if nb:
             body += (f'<section class="ds-group"><h2>More {e(region)} fly-in getaways</h2><p>'
-                     + ' · '.join(f'<a href="../{s}/">{e(place(nm))}</a>' for nm, s in nb)
+                     + ' · '.join(f'<a href="../{s}/">{e(short_label(nm))}</a>' for nm, s in nb)
                      + f' · <a href="../#{slugify(region)}">all {e(region)} guides</a></p></section>')
         body += '</main>'
         ld = {'@context': 'https://schema.org', '@graph': [
@@ -424,8 +440,8 @@ def main():
     nav = ' · '.join(f'<a href="#{slugify(r)}">{e(r)}</a> <span class="ds-n">{len(L)}</span>' for r, L in groups)
     body = ''
     for r, L in groups:
-        sts = sorted({pages[c] for c in {d.get('stateCode') or d['state'] for d in L} if c in pages})
-        stl = ('<p class="ds-states">By state: ' + ' · '.join(f'<a href="{s}/">{e(place(nm))}</a>' for nm, s in sts) + '</p>') if sts else ''
+        sts = sorted({pages[page_of(c)] for c in {d.get('stateCode') or d['state'] for d in L} if page_of(c)})
+        stl = ('<p class="ds-states">By state: ' + ' · '.join(f'<a href="{s}/">{e(short_label(nm))}</a>' for nm, s in sts) + '</p>') if sts else ''
         items = ''.join(
             f'<li><a href="../{e(d["guide"])}">{e(d["name"])}</a> <span class="ds-meta">{e(d.get("state", ""))} · {e(d["airport"])}</span>'
             f'<span class="ds-desc">{e(d.get("desc", ""))}</span></li>' for d in L)
@@ -455,7 +471,7 @@ def main():
     cols = [('United States', [c for c in pages if reg_of[c] not in ('Canada', 'Bahamas')]),
             ('Canada', [c for c in pages if reg_of[c] == 'Canada']), ('Bahamas', [c for c in pages if reg_of[c] == 'Bahamas'])]
     rows = ''.join(f'<p style="margin:8px 0 0;line-height:1.9"><strong style="margin-right:6px">{lab}:</strong> '
-                   + ' · '.join(f'<a href="destinations/{pages[c][1]}/" style="white-space:nowrap">{e(place(pages[c][0]))}</a> <span style="color:#7a8a96;font-size:.8em">{len(states[c])}</span>'
+                   + ' · '.join(f'<a href="destinations/{pages[c][1]}/" style="white-space:nowrap">{e(short_label(pages[c][0]))}</a> <span style="color:#7a8a96;font-size:.8em">{len(states[c])}</span>'
                                 for c in sorted(C, key=lambda c: pages[c][0])) + '</p>' for lab, C in cols if C)
     block = ('<!--wa-states--><section class="wa-states" aria-label="Browse by state" style="border-top:1px solid #dbe3e9;padding:34px 16px">'
              '<div style="max-width:1080px;margin:0 auto;font-size:15px"><h2 style="margin:0 0 4px;font-size:26px">Browse fly-in getaways by state</h2>'
@@ -468,10 +484,11 @@ def main():
     sp_ = ROOT / 'docs/search/index.html'
     t = re.sub(r'<!--wa-state-select-->.*?<!--/wa-state-select-->', '', sp_.read_text(), flags=re.S)
     reg_all = {c: max({d['region'] for d in L}, key=lambda r: sum(d['region'] == r for d in L)) for c, L in states.items()}
-    opt = lambda c: (f'<option value="{pages[c][1]}">' if c in pages else f'<option value="" data-q="{e(states[c][0]["state"])}">') \
+    opt = lambda c: (f'<option value="{pages[page_of(c)][1]}">' if page_of(c) else f'<option value="" data-q="{e(states[c][0]["state"])}">') \
         + f'{e(states[c][0]["state"])} ({len(states[c])})</option>'
-    grp = [('United States', [c for c in states if reg_all[c] not in ('Canada', 'Bahamas')]),
-           ('Canada', [c for c in states if reg_all[c] == 'Canada']), ('Bahamas', [c for c in states if reg_all[c] == 'Bahamas'])]
+    sc = [c for c in states if c not in GROUPS]
+    grp = [('United States', [c for c in sc if reg_all[c] not in ('Canada', 'Bahamas')]),
+           ('Canada', [c for c in sc if reg_all[c] == 'Canada']), ('Bahamas', [c for c in sc if reg_all[c] == 'Bahamas'])]
     sel = ''.join(f'<optgroup label="{lab}">' + ''.join(opt(c) for c in sorted(C, key=lambda c: slugify(states[c][0]['state']))) + '</optgroup>'
                   for lab, C in grp if C)
     block = ('<!--wa-state-select--><section class="sx-card" aria-label="Browse by state"><label for="wa-st">Or browse by state</label>'

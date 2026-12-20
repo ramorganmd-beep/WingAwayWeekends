@@ -94,6 +94,11 @@ def state_page(d):
     slug = re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', st).encode('ascii', 'ignore').decode().lower()).strip('-')
     if slug and (ROOT / 'docs/destinations' / slug / 'index.html').exists():
         return ('the Bahamas' if st == 'Bahamas' else st), slug
+    # provinces that share a regional page (GROUPS in tools/seo/build_destinations.py)
+    for label, gslug, codes in (('Atlantic Canada', 'atlantic-canada', ('NS', 'NB', 'PE', 'NL')),
+                                ('the Canadian Prairies', 'canadian-prairies', ('SK', 'MB'))):
+        if d.get('stateCode') in codes and (ROOT / 'docs/destinations' / gslug / 'index.html').exists():
+            return label, gslug
     return None
 
 

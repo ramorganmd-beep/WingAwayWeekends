@@ -330,4 +330,18 @@ OVERVIEWS = {
         ('Special-use airspace', 'Restricted areas lie over Joint Base McGuire-Dix-Lakehurst and the Warren Grove range in the Pine Barrens. Check them on the sectional and ask ATC whether they are active.'),
         ('Weather and seasons', 'Summer brings haze, afternoon thunderstorms and busy shore weekends; sea fog can close the coast quickly. Hurricane season runs June to November. Winter brings nor’easters and icing.'),
     ],
+    'ATL': [
+        ('Customs and paperwork', 'From the U.S., land first at a Canadian airport of entry, such as Charlottetown, and report to CBSA through CANPASS. Canada doesn’t accept BasicMed or a sport pilot certificate. Each guide has a both-ways border checklist.'),
+        ('Over water', 'The Maritimes are surrounded by cold water. Crossing the Cabot Strait to Newfoundland means more than 50 nm of open ocean; carry life vests, and consider immersion suits and a raft. Plan the shorter crossings to Prince Edward Island and Cape Breton within gliding distance where you can.'),
+        ('Weather and seasons', 'Fog is the big one: it forms quickly along the Bay of Fundy, the Atlantic coast and Newfoundland, often on summer days that start clear. Have alternates inland. Summer and early fall are the main season; winters bring storms and icing.'),
+        ('Time zones and fuel', 'The Maritimes run on Atlantic time, and Newfoundland is a further half hour ahead; give CBSA your ETA in local time. Fuel isn’t confirmed at every stop, so check the Canada Flight Supplement and call ahead.'),
+        ('Uncontrolled airports', 'Many Canadian aerodromes have a mandatory frequency (MF) or an aerodrome traffic frequency (ATF) with set reporting points. Canada also requires survival equipment over sparsely settled areas, including much of Newfoundland and Labrador.'),
+    ],
+    'PRA': [
+        ('Customs and paperwork', 'From the U.S., land first at a Canadian airport of entry and report to CBSA through CANPASS. Canada doesn’t accept BasicMed or a sport pilot certificate. Each guide has a both-ways border checklist.'),
+        ('Distances and the north', 'The Prairies are big and the north is remote. Churchill, on Hudson Bay, has no road access, and the legs north cross long stretches of forest, lakes and muskeg. Canada requires survival equipment over sparsely settled areas; file a flight plan and carry enough fuel for alternates.'),
+        ('Airspace', 'Winnipeg’s international airport has Class C airspace, which in Canada needs a clearance for VFR flight. 15 Wing Moose Jaw, home of military pilot training and the Snowbirds, has busy military traffic around the city; check the Canada Flight Supplement and your VFR Navigation Chart.'),
+        ('Time zones', 'Saskatchewan stays on Central Standard Time all year, with no daylight saving time, while Manitoba changes its clocks. Give CBSA your ETA in local time and say which zone.'),
+        ('Weather and seasons', 'Summer brings thunderstorms, hail and strong winds across the open prairie. Lake Winnipeg is big enough to make its own weather. Winters are long and very cold; summer and early fall are the main season.'),
+    ],
 }
