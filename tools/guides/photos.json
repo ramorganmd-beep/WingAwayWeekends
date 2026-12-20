@@ -4546,5 +4546,29 @@
     "caption": "The dune road, Îles de la Madeleine",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@jazzlamer?utm_source=wingaway_weekends&utm_medium=referral\">Luc Miousse</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-road-with-grass-and-water-GCwYlXxtzWc?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "oshkosh": {
+    "slug": "oshkosh-pioneer-airport",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Vintage aircraft on the grass strip at the EAA’s Pioneer Airport in Oshkosh, with old-style hangars behind",
+    "w": 960,
+    "h": 720,
+    "caption": "Pioneer Airport · EAA Aviation Museum, Oshkosh",
+    "credit_html": "Pioneer Airport.jpg by KDTW Flyer, <a href=\"https://commons.wikimedia.org/wiki/File:Pioneer_Airport.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Cropped to 4:3 and resized."
+  },
+  "lakeland": {
+    "slug": "lakeland-lake-morton-swan",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A white swan among lily pads at the edge of Lake Morton, with downtown Lakeland across the water",
+    "w": 960,
+    "h": 720,
+    "caption": "A swan on Lake Morton · Lakeland",
+    "credit_html": "Swan Lake Morton Picture.jpg by Butter142, <a href=\"https://commons.wikimedia.org/wiki/File:Swan_Lake_Morton_Picture.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Cropped to 4:3 and resized."
   }
 }

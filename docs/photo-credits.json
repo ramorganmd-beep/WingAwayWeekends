@@ -11510,5 +11510,43 @@
   "date_taken": null,
   "files": [],
   "location": "Unsplash location tag: Îles de la Madeleine, Les Îles-de-la-Madeleine, Canada"
+ },
+ {
+  "destination": "Oshkosh",
+  "title": "Pioneer Airport.jpg",
+  "photographer": "KDTW Flyer",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Pioneer_Airport.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-20",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "Vintage aircraft on the grass strip at the EAA’s Pioneer Airport in Oshkosh, with old-style hangars behind",
+  "files": [
+   "docs/assets/destinations/oshkosh-pioneer-airport-480.jpg",
+   "docs/assets/destinations/oshkosh-pioneer-airport-480.webp",
+   "docs/assets/destinations/oshkosh-pioneer-airport-960.jpg",
+   "docs/assets/destinations/oshkosh-pioneer-airport-960.webp"
+  ]
+ },
+ {
+  "destination": "Lakeland",
+  "title": "Swan Lake Morton Picture.jpg",
+  "photographer": "Butter142",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:Swan_Lake_Morton_Picture.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-20",
+  "downloaded_image_url": "1280px Wikimedia thumbnail",
+  "changes": "Cropped to 4:3 and resized.",
+  "alt": "A white swan among lily pads at the edge of Lake Morton, with downtown Lakeland across the water",
+  "files": [
+   "docs/assets/destinations/lakeland-lake-morton-swan-480.jpg",
+   "docs/assets/destinations/lakeland-lake-morton-swan-480.webp",
+   "docs/assets/destinations/lakeland-lake-morton-swan-960.jpg",
+   "docs/assets/destinations/lakeland-lake-morton-swan-960.webp"
+  ]
  }
 ]

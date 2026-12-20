@@ -478,6 +478,12 @@ PLANS = {
     'magdalen-islands': {
         'day': [('Arrive', 'Fuel at Charlottetown, then land at CYGR.'), ('Midday', 'Lunch in Cap-aux-Meules.'), ('Afternoon', 'The red cliffs, then fly back via Charlottetown.')],
         'extra': [('Morning', 'La Grave and Le Fumoir d’Antan.'), ('Afternoon', 'A beach or a kitesurf lesson.'), ('Evening', 'Beer at À l’abri de la Tempête.')]},
+    'oshkosh': {
+        'day': [('Arrive', 'Land at KOSH and park with Basler.'), ('Midday', 'The EAA Aviation Museum.'), ('Afternoon', 'Pioneer Airport if they’re flying, then fly home.')],
+        'extra': [('Morning', 'The Paine Art Center & Gardens.'), ('Afternoon', 'Menominee Park on Lake Winnebago.'), ('Evening', 'A Wisconsin supper club.')]},
+    'lakeland': {
+        'day': [('Arrive', 'Land at KLAL and visit the Florida Air Museum.'), ('Midday', 'Lunch at The Joinery downtown.'), ('Afternoon', 'Lake Morton’s swans, then fly home before the storms.')],
+        'extra': [('Morning', 'A Frank Lloyd Wright tour at Florida Southern.'), ('Afternoon', 'Bok Tower Gardens.'), ('Evening', 'Dinner at Nineteen61.')]},
     'pei': {
         'day': [('Arrive', 'Land at CYYG and drive downtown.'),
                 ('Midday', 'Lunch on the Charlottetown waterfront.'),

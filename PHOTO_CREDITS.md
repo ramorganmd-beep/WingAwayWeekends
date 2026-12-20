@@ -2623,3 +2623,15 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Luc Miousse on Unsplash — https://unsplash.com/photos/a-road-with-grass-and-water-GCwYlXxtzWc
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Unsplash location tag: Îles de la Madeleine, Les Îles-de-la-Madeleine, Canada
+
+## Oshkosh
+
+- Pioneer Airport.jpg by KDTW Flyer — https://commons.wikimedia.org/wiki/File:Pioneer_Airport.jpg
+- License: CC BY-SA 4.0
+- Cropped to 4:3 and resized.
+
+## Lakeland
+
+- Swan Lake Morton Picture.jpg by Butter142 — https://commons.wikimedia.org/wiki/File:Swan_Lake_Morton_Picture.jpg
+- License: CC BY-SA 4.0
+- Cropped to 4:3 and resized.

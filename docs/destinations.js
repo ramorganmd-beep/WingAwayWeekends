@@ -7536,5 +7536,47 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Canada",
  "family": true,
  "photo": {"slug": "magdalen-islands", "remote": "https://images.unsplash.com/photo-1659114245023-26543e9a75c8?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk1MjE3fA&ixlib=rb-4.1.0", "alt": "Aerial view of the road along a narrow sand dune between the sea and a lagoon in the Magdalen Islands", "pos": "50% 50%"}
+},
+{
+ "name": "Oshkosh & the EAA Aviation Museum",
+ "state": "Wisconsin",
+ "airport": "KOSH",
+ "rwy": 8002,
+ "lat": 43.9844,
+ "lon": -88.557,
+ "desc": "The home of EAA: the EAA Aviation Museum and vintage rides at Pioneer Airport, downtown restaurants, a Fox River brewpub and Wisconsin supper clubs. AirVenture 2027 runs July 26 to August 1.",
+ "tags": [
+  "Aviation museums",
+  "Dining",
+  "Lake",
+  "History",
+  "No rental car"
+ ],
+ "guide": "oshkosh/",
+ "stateCode": "WI",
+ "region": "Midwest",
+ "family": true,
+ "photo": {"slug": "oshkosh-pioneer-airport", "alt": "Vintage aircraft on the grass strip at the EAA’s Pioneer Airport in Oshkosh, with old-style hangars behind", "pos": "50% 55%"}
+},
+{
+ "name": "Lakeland & SUN ’n FUN",
+ "state": "Florida",
+ "airport": "KLAL",
+ "rwy": 8500,
+ "lat": 27.9876,
+ "lon": -82.019,
+ "desc": "The home of SUN ’n FUN: the Florida Air Museum by the runway, swans on Lake Morton, Frank Lloyd Wright at Florida Southern and a lively downtown. SUN ’n FUN 2027 runs April 6 to 11.",
+ "tags": [
+  "Aviation museums",
+  "Dining",
+  "History",
+  "Lake",
+  "No rental car"
+ ],
+ "guide": "lakeland/",
+ "stateCode": "FL",
+ "region": "Florida",
+ "family": true,
+ "photo": {"slug": "lakeland-lake-morton-swan", "alt": "A white swan among lily pads at the edge of Lake Morton, with downtown Lakeland across the water", "pos": "30% 60%"}
 }
 ];
