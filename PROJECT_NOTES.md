@@ -621,3 +621,7 @@ On the build page, the first-stop and add-stop pickers are text inputs with a da
 ## Regional pages for small provinces (Dec 20, 2026)
 - build_destinations.py GROUPS: provinces under MIN_GUIDES share one page. Atlantic Canada (NS, NB, PE, NL: /destinations/atlantic-canada/) and the Canadian Prairies (SK, MB: /destinations/canadian-prairies/). A group page only exists while every member is under MIN_GUIDES; once one province reaches 4 guides, rework the group. Overviews: 'ATL' and 'PRA' in state_overviews.py. seo.py state_page() maps those provinces to the group page for breadcrumbs and "More fly-in getaways in…". The search dropdown sends each member province to its group page.
 - All 55 state pages plus the 2 regional pages now have a "Flying in" overview (Dec 20).
+
+## Fly-in events page
+
+- `python3 tools/seo/build_events.py` builds docs/fly-in-events/ (2027 calendar). Dates only from each event’s own site; update EVENTS/PENDING when organisers announce dates. Copperstate (AZ) announced it is ending, so it is left off.

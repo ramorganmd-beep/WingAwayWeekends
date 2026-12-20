@@ -1,6 +1,6 @@
-Subject: Issue #3: Red rocks, every state, and the customs step pilots miss
+Subject: Issue #3: Red rocks, 9 new summer trips, and the customs step pilots miss
 
-Preview text: A Sedona weekend, a page for every state with what to know before you fly there, and the one call to make before you fly home to the U.S.
+Preview text: A Sedona weekend, nine new summer getaways from Oshkosh to the Klondike, the 2027 fly-in calendar, and the one call to make before you fly home to the U.S.
 
 ---
 
@@ -21,7 +21,7 @@ Stay creekside at **L'Auberge de Sedona** or out in Boynton Canyon at **Enchantm
 
 ## New: a page for every state
 
-Every state, province and the Bahamas with four or more guides now has its own page: 55 in all. Each one has:
+Every state, province and the Bahamas with four or more guides now has its own page, and the smaller provinces share pages for Atlantic Canada and the Canadian Prairies: 57 in all. Each one has:
 
 - **Every fly-in getaway in the state**, with a map, grouped by interest: beaches, lakes, hiking, wine, golf, history, aviation museums and more.
 - **Flying in the state: what to know.** The things that catch visiting pilots out: Class B airspace and the easier reliever fields, mountain flying and density altitude, military airspace, seasonal weather, the Grand Canyon and Washington, D.C., special rules, and the national parks where the FAA asks you to stay 2,000 feet up.
@@ -31,6 +31,29 @@ Every state, province and the Bahamas with four or more guides now has its own p
 Search has a new "browse by state" menu too.
 
 [Browse fly-in getaways by state →](https://wingawayweekends.com/destinations/)
+
+## New for summer: nine fly-in getaways
+
+![Peggy's Cove lighthouse, Nova Scotia](https://images.unsplash.com/photo-1669589749736-b83e8b6add35?w=960&q=80)
+*Photo by [Robert Langlois](https://unsplash.com/@langlops?utm_source=wingaway_weekends&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral)*
+
+Nine new guides for summer planning, bringing the total to 379:
+
+- **[Oshkosh & the EAA Aviation Museum](https://wingawayweekends.com/oshkosh/)** (KOSH). A quiet summer weekend at the museum and vintage rides at Pioneer Airport, or come back for AirVenture, July 26 to August 1, 2027.
+- **[Lakeland & SUN 'n FUN](https://wingawayweekends.com/lakeland/)** (KLAL). The Florida Air Museum, Lake Morton's swans and Frank Lloyd Wright. SUN 'n FUN runs April 6 to 11, 2027.
+- **[Saint John & St. Andrews by-the-Sea](https://wingawayweekends.com/saint-john/)** (CYSJ). Bay of Fundy tides, whale watching and a grand old resort hotel.
+- **[Halifax & Peggy's Cove](https://wingawayweekends.com/halifax/)** (CYHZ). A harbour city, the Citadel's noon gun and Canada's most famous lighthouse.
+- **[Magdalen Islands](https://wingawayweekends.com/magdalen-islands/)** (CYGR). Red cliffs and empty beaches in the Gulf of St. Lawrence. No avgas, so bring fuel for the trip home.
+- **[Riding Mountain & Clear Lake](https://wingawayweekends.com/riding-mountain/)** (CYBR). A national park lake village, bison and elk, with customs at Brandon.
+- **[Saskatoon](https://wingawayweekends.com/saskatoon/)** (CYXE). A river city with Picasso linocuts, bison at Wanuskewin and a lively food scene.
+- **[Whitehorse & Dawson City](https://wingawayweekends.com/whitehorse-dawson/)** (CYXY). The Klondike under the midnight sun: an expedition, not a weekend.
+- **[Mammoth Lakes](https://wingawayweekends.com/mammoth-lakes/)** (KMMH). Alpine lakes and a summit gondola, from a 7,135-foot field. Fly early.
+
+## The 2027 fly-in calendar
+
+SUN 'n FUN, AirVenture and the other big fly-ins on one page, with dates and a nearby weekend guide for each.
+
+[See the 2027 fly-in calendar →](https://wingawayweekends.com/fly-in-events/)
 
 ## The customs step pilots miss on the way home
 
@@ -45,7 +68,7 @@ Leaving the U.S. is a separate step: file departure eAPIS, then wait for CBP dep
 
 ## A pilot Q&A on every guide
 
-All 370 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
+All 379 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
 
 ## Send us a pilot report
 
