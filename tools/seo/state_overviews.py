@@ -139,4 +139,58 @@ OVERVIEWS = {
         ('Fuel', 'Many Bahamas airports have no fuel. Plan the round trip, or a fuel stop at an airport that sells it, and call ahead.'),
         ('Weather and seasons', 'Winter and spring are the main season, with occasional cold fronts. Summer brings afternoon thunderstorms, and hurricane season runs June to November.'),
     ],
+    'MA': [
+        ('Airspace', 'Boston Logan sits under Class B airspace. Hanscom Field (KBED) and Norwood are the usual reliever fields for the Boston area.'),
+        ('The islands', 'Nantucket and Martha’s Vineyard are short flights over open water, and both get very busy on summer weekends. Carry life vests, know your glide distance to land, and expect traffic and a queue for parking.'),
+        ('Weather and seasons', 'Sea fog often closes Nantucket, Martha’s Vineyard and Cape Cod, sometimes for hours, even on sunny summer days; have an alternate on the mainland. Winters bring nor’easters, snow and icing. Fall color in the Berkshires is a beautiful time to fly.'),
+        ('Terrain and special-use airspace', 'The Berkshires in the west rise to Mount Greylock, the state’s highest point, at 3,491 ft. Restricted airspace lies over Joint Base Cape Cod on the upper Cape; check it on the sectional.'),
+    ],
+    'KY': [
+        ('Airspace', 'Cincinnati/Northern Kentucky International, just south of the Ohio River, sits under Class B airspace. Louisville and Lexington have Class C.'),
+        ('Terrain', 'Eastern Kentucky is Appalachian ridge country, rising to Black Mountain, the state’s highest point, at 4,145 ft, with few good places for a forced landing. The center and west are rolling and low.'),
+        ('Special-use airspace', 'Restricted areas lie around Fort Knox, south of Louisville, and Fort Campbell on the Tennessee line. Check them on the sectional and ask ATC whether they are active. Big events such as the Kentucky Derby can bring temporary flight restrictions; check NOTAMs.'),
+        ('Weather and seasons', 'Spring brings severe thunderstorms. Summers are hazy and humid with afternoon storms, and morning fog settles in the river valleys. Winter brings icing in clouds.'),
+    ],
+    'AR': [
+        ('Airspace', 'There’s no Class B airspace in Arkansas; Little Rock has Class C. Northwest Arkansas National (KXNA) is the airline airport for Bentonville; smaller fields such as Bentonville (KVBT) are closer to town.'),
+        ('Terrain', 'The Ozarks in the north and the Ouachitas in the west are wooded hills and ridges; Mount Magazine, the state’s highest point, is 2,753 ft. Expect morning fog in the river valleys. The east is flat Delta farmland.'),
+        ('Special-use airspace', 'Military operations areas and restricted areas lie around Little Rock Air Force Base and Fort Chaffee, near Fort Smith. Check the sectional and ask ATC whether they are active.'),
+        ('Weather and seasons', 'Spring brings severe thunderstorms and the occasional tornado. Summers are hot and humid with afternoon storms. Fall color in the Ozarks is a good time to fly.'),
+    ],
+    'AK': [
+        ('Getting there', 'From the lower 48, flying your own plane to Alaska is an expedition, usually up the Alaska Highway through Canada, with Canadian customs both ways. Many visitors fly commercially and book local air taxis and flightseeing instead.'),
+        ('Survival gear', 'Alaska law requires survival equipment aboard most private flights, and long distances between airports make it essential. File a flight plan and carry enough food, clothing and shelter to wait for rescue.'),
+        ('Weather', 'Weather changes fast, especially in the mountain passes and along the coast. Use the FAA weather cameras to see conditions before you go, and have a way to turn back.'),
+        ('Terrain and daylight', 'Mountains, glaciers and open water are everywhere. Daylight runs nearly around the clock in early summer and only a few hours in midwinter; plan around it. Ted Stevens Anchorage International has Class C airspace, and Merrill Field nearby is one of the busiest general aviation airports in the state.'),
+    ],
+    'AL': [
+        ('Airspace', 'There’s no Class B airspace in Alabama; Birmingham, Huntsville, Mobile and Montgomery have Class C.'),
+        ('Special-use airspace', 'The Army’s aviation training center near Enterprise and Dothan, in the southeast, has some of the busiest helicopter traffic in the country, and restricted areas surround Redstone Arsenal at Huntsville. Check the sectional, and ask ATC about traffic and active areas.'),
+        ('Terrain', 'The north has the southern end of the Appalachians; Cheaha Mountain, the state’s highest point, is 2,413 ft. The south runs low and flat to the Gulf Coast.'),
+        ('Weather and seasons', 'Spring brings severe thunderstorms and tornadoes. Summers are hot and humid with afternoon storms, and hurricane season runs June to November on the Gulf Coast. Fall and early spring are the easiest flying.'),
+    ],
+    'WV': [
+        ('Terrain', 'West Virginia is almost entirely mountains, with few flat places for a forced landing; Spruce Knob, the highest point, is 4,863 ft. Plan higher altitudes, routes along the valleys and a careful look at minimum altitudes on the chart.'),
+        ('Airports on ridges', 'Several airports sit on leveled ridgetops, including Charleston’s Yeager Airport (KCRW), which has Class C airspace. Expect drop-offs at the runway ends, and turbulence and wind shear on approach on windy days.'),
+        ('Weather and seasons', 'Morning valley fog is common, especially in summer and fall, and often lasts into mid-morning. Winter brings icing in clouds and snow on the high ground. Fall color is spectacular.'),
+        ('Nearby airspace', 'The eastern panhandle lies near the Washington, D.C., Special Flight Rules Area and Washington’s Class B airspace. Check both on routes east.'),
+    ],
+    'MD': [
+        ('Washington, D.C.', 'The Washington, D.C., Special Flight Rules Area covers much of central Maryland, and the Flight Restricted Zone covers the area closest to Washington. VFR flight within 60 nm of the DCA VOR requires the FAA’s special awareness training, and flying inside the SFRA needs a flight plan, a discrete code and ATC contact. Baltimore/Washington International sits under Class B airspace.'),
+        ('Camp David', 'Prohibited area P-40 surrounds Camp David in the Catoctin Mountains and can expand when the President is there. Check NOTAMs on any route across western Maryland.'),
+        ('Special-use airspace', 'Restricted areas cover Aberdeen Proving Ground at the head of the Chesapeake and the Patuxent River naval air station in southern Maryland. Check them on the sectional and ask ATC whether they are active.'),
+        ('Over water and weather', 'Crossing the Chesapeake Bay to the Eastern Shore means open water; climb to stay within gliding distance of land, or carry life vests. Summers bring haze and afternoon thunderstorms; winter brings icing. The western mountains around Deep Creek Lake get much more snow than the rest of the state.'),
+    ],
+    'IN': [
+        ('Airspace', 'Indianapolis has Class C airspace, as do Fort Wayne, South Bend and Evansville. In the northwest corner, Chicago’s Class B airspace reaches over the state line near Gary.'),
+        ('Special-use airspace', 'Restricted areas lie over the military training ranges in southern Indiana. Check the sectional and ask ATC whether they are active. Major races at the Indianapolis Motor Speedway bring temporary flight restrictions; check NOTAMs.'),
+        ('Terrain', 'Most of Indiana is flat farmland with plenty of places to land. The south is hillier and wooded, around Bloomington, Brown County and French Lick.'),
+        ('Weather and seasons', 'Spring brings severe thunderstorms and the occasional tornado. Summers are hot and humid with afternoon storms. Winter brings icing in clouds and lake-effect snow near Lake Michigan.'),
+    ],
+    'MO': [
+        ('Airspace', 'Kansas City International and St. Louis Lambert each sit under Class B airspace. Downtown Kansas City (KMKC) and Spirit of St. Louis (KSUS) are easier ways into each city. Springfield has Class C airspace.'),
+        ('Terrain', 'The Ozarks cover the south of the state with wooded hills, lakes and river valleys; Taum Sauk Mountain, the highest point, is 1,772 ft. Expect morning fog in the valleys. The north is rolling farmland.'),
+        ('Special-use airspace', 'Restricted areas lie around Fort Leonard Wood, in the Ozarks, and military operations areas cover parts of the state. Check the sectional and ask ATC whether they are active.'),
+        ('Weather and seasons', 'Spring brings severe thunderstorms and tornadoes. Summers are hot and humid with afternoon storms. Winter brings icing in clouds and the occasional ice storm.'),
+    ],
 }
