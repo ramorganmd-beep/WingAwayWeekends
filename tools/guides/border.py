@@ -65,7 +65,7 @@ def block(slug, d):
 
 # ---- The Bahamas (verified Nov 30, 2026 against the Bahamas Ministry of Tourism & Aviation 2026 private pilot guide,
 # bahamas.com pilot FAQs, Bahamas Customs and CBP; see docs/flying-to-the-bahamas/) ----
-BAHAMAS_CHECKED = 'November 30, 2026'
+BAHAMAS_CHECKED = 'December 21, 2026'
 BS_BEFORE = ['<b>Passports</b> for everyone aboard, plus your pilot certificate and medical (the Bahamas accepts FAA BasicMed).',
              '<b>Radio paperwork:</b> an FCC Restricted Radiotelephone Operator Permit for the pilot and an FCC aircraft radio station license for international flight. Get an FCC Registration Number in <a href="https://apps.fcc.gov/cores/userLogin.do" target="_blank" rel="noopener">FCC CORES</a>, then file online; allow time, and carry both on board.',
              '<b>CBP user-fee decal</b> on the aircraft for the return to the U.S., bought online through CBP’s DTOPS system (listed at $38.04 for the year starting October 1, 2026).',
@@ -77,7 +77,7 @@ BS_GOING = ['File a <b>flight plan</b> (DVFR or IFR) and activate it before you 
             CBP_DEPART + ' You can file the return manifest at the same time.',
             'Make your first landing at a <b>Bahamas airport of entry</b>, during customs hours (typically 9 a.m. to 5 p.m.; check with the airport).',
             'Close your flight plan with Nassau Radio (124.2 or 128.0), or by phone after landing.',
-            'Clear <b>Bahamas Customs and Immigration</b>: the inward declaration and cruising permit (form C7A, also done online through Bahamas Customs <a href="https://www.bahamascustoms.gov.bs/imports-and-exports/about-click2clear/" target="_blank" rel="noopener">Click2Clear</a>) and an immigration card for each person. The customs processing fee is $50 per aircraft.',
+            'Clear <b>Bahamas Customs and Immigration</b>: the inward declaration and cruising permit (form C7A, also done online through Bahamas Customs <a href="https://www.bahamascustoms.gov.bs/imports-and-exports/about-click2clear/" target="_blank" rel="noopener">Click2Clear</a>) and an immigration card for each person. Bahamas Customs lists the fee for a private recreational aircraft at $150, inbound only; older sources say $50, so confirm the amount before you go.',
             'Keep your stamped cruising permit with you. You don’t need a flight plan between islands, except in Nassau’s airspace.']
 BS_HOME = ['Depart from a Bahamas airport of entry. File form C7 (outward), and pay the $29 departure tax for each person, pilots included.',
            CBP_RETURN + ' A flight plan remark is not enough.',

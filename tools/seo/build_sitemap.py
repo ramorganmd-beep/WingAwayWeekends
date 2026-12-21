@@ -8,7 +8,7 @@ import datetime, json, re
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 BASE = 'https://wingawayweekends.com/'
-PAGES = ['', 'map/', 'weekend-map/', 'wx/', 'search/', 'destinations/', 'trips/', 'fly-to-lunch/', 'fly-in-events/', 'family/', 'flying-to-the-bahamas/', 'flying-to-the-us-from-canada/', 'flying-to-mexico/']
+PAGES = ['', 'map/', 'weekend-map/', 'wx/', 'search/', 'destinations/', 'trips/', 'fly-to-lunch/', 'fly-in-events/', 'family/', 'flying-to-the-bahamas/', 'bahamas-in-winter/', 'flying-to-the-us-from-canada/', 'flying-to-mexico/']
 EXCLUDE = {'cirrus/'}
 
 def main():

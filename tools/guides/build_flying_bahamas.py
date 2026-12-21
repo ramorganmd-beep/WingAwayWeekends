@@ -13,7 +13,7 @@ def guides():
     s = (ROOT / 'docs/destinations.js').read_text(); s = s[s.index('['):s.rindex(']') + 1]
     return [d for d in json.loads(s) if d.get('region') == 'Bahamas' and d.get('guide') and not d.get('draft')]
 
-FEES = [('Bahamas Customs processing fee', '$50 per aircraft, inbound'),
+FEES = [('Bahamas Customs processing fee', '$150 per private recreational aircraft, inbound only, as listed by Bahamas Customs (older sources say $50; confirm before you go)'),
         ('Bahamas departure tax', '$29 per person, pilots included'),
         ('Landing fees (government airports)', 'About $4 for aircraft up to 4,000 lb, by weight'),
         ('Parking', 'About $3.33 a day up to 6,000 lb, by weight; FBOs in Nassau and Freeport may add ramp fees'),
@@ -46,8 +46,8 @@ def build(out):
             + sec('Step 1', 'Before you go', '<ul>' + li(BS_BEFORE) + '</ul>')
             + sec('Step 2', 'Flying into the Bahamas', '<ul>' + li(BS_GOING) + '</ul>')
             + sec('Step 3', 'Coming home to the U.S.', '<ul>' + li(BS_HOME) + '</ul>')
-            + sec('Fees', 'What it costs', '<table>' + fees + '</table><p style="font-size:14px;color:#526471">Bahamas fees are as published by the Bahamas Ministry of Tourism & Aviation; there is no customs overtime charge for private, non-paid recreational flights.</p>')
-            + sec('Good to know', 'Tips for your first crossing', '<ul>' + li(GOOD) + '</ul>')
+            + sec('Fees', 'What it costs', '<table>' + fees + '</table><p style="font-size:14px;color:#526471">Bahamas fees are as listed by Bahamas Customs and the Bahamas Ministry of Tourism & Aviation, which publish different customs amounts; AOPA has also criticized the fees on recreational flights. Bahamas tourism says there is no customs overtime charge for private, non-paid recreational flights.</p>')
+            + sec('Good to know', 'Tips for your first crossing', '<ul>' + li(GOOD) + '<li>Planning for winter? Read <a href="../bahamas-in-winter/">flying to the Bahamas in winter</a>: cold fronts, crowds and where to start.</li></ul>')
             + sec('Where to go', 'Our Bahamas guides', '<ul>' + cards + '</ul><p>More islands are coming.</p>')
             + sec('Official sources', 'Check before every trip', '<p>' + BS_LINKS + ' · <a href="https://tempo.cdn.tambourine.com/windsong/media/2026-bmot-brochure-privatepilots-69c191801e440.pdf" target="_blank" rel="noopener">2026 Bahamas private pilot guide (PDF)</a></p>'
                   '<p class="note" style="font-size:14px;color:#526471">WingAway Weekends is a planning aid, not an official source. Use current official information for customs, immigration, airspace and preflight decisions. Flight planning and PIC responsibility stay with the pilot.</p>')
