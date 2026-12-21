@@ -183,7 +183,7 @@ def state_qa(where, L, sp, code):
         out.append((f'How long are the runways at {W} fly-in airports?', a + f' Always check {cs} for your aircraft.'))
     nf = [d for d in L if d.get('nofuel')]
     if nf:
-        out.append((f'Which {W} fly-in airports have no fuel?', f'{names(nf)}. Arrive with fuel for the next leg.'))
+        out.append((f'Which {W} fly-in airports have no avgas?', f'{names(nf)}. Arrive with fuel for the next leg.'))
     if sp:
         out.append((f'Where can I fly for lunch in {where}?',
                     'Fly to Lunch lists ' + ', '.join(f'{s["name"]} ({s["code"]})' for s in sp) + '. Call ahead for hours.'))

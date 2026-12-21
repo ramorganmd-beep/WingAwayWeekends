@@ -7531,6 +7531,7 @@ window.WINGAWAY_DESTINATIONS=[
   "Scenic views",
   "Dining"
  ],
+ "nofuel": "avgas",
  "guide": "magdalen-islands/",
  "stateCode": "QC",
  "region": "Canada",
