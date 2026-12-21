@@ -625,3 +625,4 @@ On the build page, the first-stop and add-stop pickers are text inputs with a da
 ## Fly-in events page
 
 - `python3 tools/seo/build_events.py` builds docs/fly-in-events/ (2027 calendar). Dates only from each event’s own site; update EVENTS/PENDING when organisers announce dates. Copperstate (AZ) announced it is ending, so it is left off.
+- `python3 tools/seo/build_mexico.py` builds docs/flying-to-mexico/ (overview, not a checklist; rules in flux per AOPA June/Nov 2026). Mexico guides on hold until spring 2027 re-check.

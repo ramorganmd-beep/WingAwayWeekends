@@ -462,7 +462,8 @@ def main():
             'getting into town, where to stay, where to eat, what to do and a sample weekend.</p>\n'
             '<p>Want flight times from your home airport? Use the <a href="../">homepage</a>, the <a href="../map/">map</a> or <a href="../search/">search</a>. '
             'For a longer trip, see the <a href="../trips/">multi-stop trips</a>; for a day trip, <a href="../fly-to-lunch/">Fly to Lunch</a>; '
-            'for the big fly-ins, the <a href="../fly-in-events/">2027 fly-in calendar</a>.</p>\n'
+            'for the big fly-ins, the <a href="../fly-in-events/">2027 fly-in calendar</a>; '
+            'thinking of Mexico? Read <a href="../flying-to-mexico/">what changed in 2026</a>.</p>\n'
             f'<p class="ds-nav">{nav}</p>\n{body}\n</main>')
     page('docs/destinations/index.html', title, desc, SITE + '/destinations/', ld, body, header, tail, 1)
     # homepage: a crawlable "Browse by state" row above the newsletter box (between <!--wa-states--> markers)
