@@ -4635,5 +4635,17 @@
     "caption": "Lake George, Mammoth Lakes Basin",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@donsizzle?utm_source=wingaway_weekends&utm_medium=referral\">Don B</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/green-trees-near-lake-during-daytime-_GuMSTaUZDY?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "long-island": {
+    "slug": "long-island-deans-blue-hole",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Turquoise water of Dean’s Blue Hole beside a rocky headland and a curving white beach on Long Island, Bahamas",
+    "w": 960,
+    "h": 720,
+    "caption": "Dean’s Blue Hole on Long Island.",
+    "credit_html": "Dean’s Blue Hole.jpg by Oceanwave77, <a href=\"https://commons.wikimedia.org/wiki/File:Dean%E2%80%99s_Blue_Hole.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Cropped to 4:3 and resized."
   }
 }

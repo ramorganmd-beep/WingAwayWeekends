@@ -372,6 +372,15 @@ GROUND = {
         'norental': 'Yes, if your lodge picks you up',
         'checked': 'Dec 2026',
     },
+    'long-island': {
+        'fbo': 'Hawkline Aviation · 242-338-2006 (per AirNav; confirm); customs and fuel listed on the field',
+        'crew': 'Not confirmed; ask Hawkline',
+        'rental': 'Not confirmed: ask your hotel about a driver or rental car; traffic keeps left',
+        'ride': 'Taxis are generally at the airport, per Stella Maris Resort',
+        'town': 'Stella Maris Resort is about half a mile from the airport; Clarence Town and Dean’s Blue Hole are a long drive south',
+        'norental': 'Possible at Stella Maris with taxis; a car or driver makes the island much easier',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

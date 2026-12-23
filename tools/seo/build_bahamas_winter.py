@@ -28,6 +28,7 @@ WHERE = {
     'harbour-island': 'Pink sand beaches, and the busiest time of year: reserve rooms and dinner early.',
     'exumas': 'Elizabeth Harbour fills with cruising sailboats; fuel and customs on Great Exuma.',
     'staniel-cay': 'Swimming pigs and busy boating. A tiny runway and few rooms, so book early.',
+    'long-island': 'Pink sand and reef diving at Stella Maris, with fuel and customs listed at the airport; a quieter, longer island to explore by car.',
     'andros': 'Prime bonefishing and diving season, in the largest and least developed island.',
 }
 

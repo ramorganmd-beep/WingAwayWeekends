@@ -7680,5 +7680,19 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Central California",
  "family": true,
  "photo": {"slug": "mammoth-lakes", "remote": "https://images.unsplash.com/photo-1602743118798-f8b594e15ebd?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk3Nzk5NDA2fA&ixlib=rb-4.1.0", "alt": "Lake George in the Mammoth Lakes Basin, a turquoise alpine lake below granite peaks and pine forest", "pos": "50% 55%"}
+},
+{
+ "name": "Long Island & Stella Maris",
+ "state": "Bahamas",
+ "airport": "MYLS",
+ "rwy": 4019,
+ "lat": 23.5833,
+ "lon": -75.2711,
+ "desc": "A long, quiet Out Island: Stella Maris' pink sand and reef diving, Cape Santa Maria's four-mile beach, Hamilton's Cave and Dean's Blue Hole, from a 4,000-ft strip with fuel.",
+ "tags": ["Beach", "Outdoors", "Scenic views", "Dining"],
+ "guide": "long-island/",
+ "stateCode": "BS",
+ "region": "Bahamas",
+ "photo": {"slug": "long-island-deans-blue-hole", "alt": "Turquoise water of Dean’s Blue Hole beside a rocky headland and a curving white beach on Long Island, Bahamas", "pos": "50% 50%"}
 }
 ];

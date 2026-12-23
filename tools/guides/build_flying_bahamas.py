@@ -35,7 +35,7 @@ def build(out):
             '<meta name="description" content="A pilot’s checklist for flying your own plane to the Bahamas: passports, FCC radio licenses, the CBP decal, eAPIS, flight plans and the ADIZ, Bahamas customs and fees, and clearing U.S. Customs on the way home.">'
             '<title>Flying to the Bahamas | WingAway Weekends</title><link rel="canonical" href="https://wingawayweekends.com/flying-to-the-bahamas/">'
             '<link rel="icon" type="image/png" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="stylesheet" href="../style.css">'
-            '<style>.bs ul{line-height:1.65;padding-left:20px}.bs table{border-collapse:collapse;width:100%;font-size:15px}.bs td{border-top:1px solid #dbe3e9;padding:8px 10px 8px 0;vertical-align:top}.bs td:first-child{font-weight:600;width:45%}</style></head><body>'
+            '<style>.bs ul{line-height:1.65;padding-left:20px}.bs table{border-collapse:collapse;width:100%;font-size:15px}.bs td{border-top:1px solid #dbe3e9;padding:8px 10px 8px 0;vertical-align:top}.bs td:first-child{font-weight:600;width:45%}@media(max-width:480px){header{flex-wrap:wrap;row-gap:8px}header .header-right{flex-wrap:wrap;row-gap:4px;justify-content:flex-end}}</style></head><body>'
             '<a class="skip" href="#main">Skip to content</a>' + header +
             '<main id="main"><div class="destination bs" style="max-width:820px;margin:0 auto;padding:0 16px">'
             '<div class="intro" style="padding-top:26px"><span class="eyebrow">International flight · Pilot checklist</span><h1>Flying to the Bahamas</h1>'

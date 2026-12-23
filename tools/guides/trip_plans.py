@@ -569,6 +569,13 @@ PLANS = {
         'extra': [('Morning', 'Two dives on the barrier reef, or the bonefish flats.'),
                   ('Afternoon', 'Blue Holes National Park.'),
                   ('Evening', 'Dinner at the lodge.')]},
+    'long-island': {
+        'day': [('Arrive', 'Land at Stella Maris (MYLS), clear customs if confirmed, and refuel.'),
+                ('Midday', 'Dean’s Blue Hole and Hamilton’s Cave with a driver or rental car.'),
+                ('Afternoon', 'Cape Santa Maria Beach, then dinner at your resort.')],
+        'extra': [('Morning', 'Clarence Town’s twin churches.'),
+                  ('Afternoon', 'A dive from Stella Maris.'),
+                  ('Evening', 'Drinks at the beach bar.')]},
     'staniel-cay': {
         'day': [('Arrive', 'Clear customs and fuel at an airport of entry, then hop to MYES.'),
                 ('Midday', 'Boat to the swimming pigs and Thunderball Grotto.'),

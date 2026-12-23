@@ -2665,3 +2665,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Don B on Unsplash — https://unsplash.com/photos/green-trees-near-lake-during-daytime-_GuMSTaUZDY
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Unsplash location tag: Lake George, Mammoth Lakes, CA, USA
+
+## Long Island & Stella Maris
+
+- Dean’s Blue Hole.jpg by Oceanwave77 — https://commons.wikimedia.org/wiki/File:Dean%E2%80%99s_Blue_Hole.jpg
+- License: CC BY-SA 4.0
+- Cropped to 4:3 and resized.
