@@ -1,6 +1,6 @@
 Subject: Issue #3: Red rocks, 9 new summer trips, and the customs step pilots miss
 
-Preview text: A Sedona weekend, nine new summer getaways from Oshkosh to the Klondike, the 2027 fly-in calendar, and the one call to make before you fly home to the U.S.
+Preview text: A Sedona weekend, nine new summer getaways, two new multi-stop trips, the Bahamas in winter, the 2027 fly-in calendar, and the one call to make before you fly home to the U.S.
 
 ---
 
@@ -54,6 +54,18 @@ Nine new guides for summer planning, bringing the total to 380:
 SUN 'n FUN, AirVenture and the other big fly-ins on one page, with dates and a nearby weekend guide for each.
 
 [See the 2027 fly-in calendar →](https://wingawayweekends.com/fly-in-events/)
+
+## Two new trips, and the Bahamas in winter
+
+**[The Atlantic Canada loop](https://wingawayweekends.com/trips/atlantic-loop/).** Eight nights: Saint John, Halifax, the Magdalen Islands and Charlottetown. The planner flags the Magdalen Islands' lack of avgas, so you know where to fill up first.
+
+**[The Gulf Coast and Cajun Country](https://wingawayweekends.com/trips/gulf-coast/).** Seven nights: Fairhope on Mobile Bay, New Orleans, Lafayette and Natchez.
+
+**[Flying to the Bahamas in winter](https://wingawayweekends.com/bahamas-in-winter/).** December to April is the best season and the busiest. What cold fronts mean for the Gulf Stream crossing, short days and customs hours, and which island guide to start with.
+
+**[Long Island & Stella Maris](https://wingawayweekends.com/long-island/)** (MYLS) is our newest Bahamas guide: pink sand, reef diving, Hamilton's Cave and Dean's Blue Hole, from a 4,000-foot strip with fuel. Confirm customs and fuel before you count on them.
+
+**A fee to check.** Bahamas Customs lists a $150 inbound fee for a private recreational aircraft, while older sources say $50. We've updated the checklist to say so. If you've flown there recently, reply and tell us what you paid.
 
 ## The customs step pilots miss on the way home
 
