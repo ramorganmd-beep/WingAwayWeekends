@@ -58,3 +58,5 @@ def build(out):
 
 if __name__ == '__main__':
     build(sys.argv[1])
+    import subprocess
+    subprocess.run([sys.executable, str(ROOT / 'tools/guides/newsletter.py'), sys.argv[1]], check=True)
