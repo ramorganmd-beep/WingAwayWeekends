@@ -381,6 +381,15 @@ GROUND = {
         'norental': 'Possible at Stella Maris with taxis; a car or driver makes the island much easier',
         'checked': 'Dec 2026',
     },
+    'columbia': {
+        'fbo': 'Bald Eagle Aviation · 209-533-4616 (per AirNav; confirm)',
+        'crew': 'Not confirmed; ask Bald Eagle',
+        'rental': 'AirNav lists a rental car and a courtesy car at the FBO; confirm when you call',
+        'ride': 'Not confirmed; ask the FBO',
+        'town': 'Columbia State Historic Park is about a mile from the airport; Sonora is about three miles south of the park',
+        'norental': 'Possible with the FBO courtesy car; confirm ahead',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

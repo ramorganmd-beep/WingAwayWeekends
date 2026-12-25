@@ -7694,5 +7694,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "long-island-deans-blue-hole", "alt": "Turquoise water of Dean’s Blue Hole beside a rocky headland and a curving white beach on Long Island, Bahamas", "pos": "50% 50%"}
+},
+{
+ "name": "Columbia & Sonora",
+ "state": "California",
+ "airport": "O22",
+ "rwy": 4673,
+ "lat": 38.0304,
+ "lon": -120.4146,
+ "desc": "A restored Gold Rush town a mile from the runway: free Columbia State Historic Park, Main Street saloons and sweets, a theater and stagecoach rides.",
+ "tags": ["History", "Dining"],
+ "guide": "columbia/",
+ "stateCode": "CA",
+ "region": "Central California",
+ "photo": {"slug": "columbia-wells-fargo", "alt": "The brick Wells Fargo & Co. Express office on Main Street in Columbia State Historic Park, California, with a green iron balcony", "pos": "50% 50%"}
 }
 ];

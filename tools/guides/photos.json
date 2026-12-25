@@ -4647,5 +4647,17 @@
     "h": 720,
     "caption": "Dean’s Blue Hole on Long Island.",
     "credit_html": "Dean’s Blue Hole.jpg by Oceanwave77, <a href=\"https://commons.wikimedia.org/wiki/File:Dean%E2%80%99s_Blue_Hole.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a>. Cropped to 4:3 and resized."
+  },
+  "columbia": {
+    "slug": "columbia-wells-fargo",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The brick Wells Fargo & Co. Express office on Main Street in Columbia State Historic Park, California, with a green iron balcony",
+    "w": 960,
+    "h": 720,
+    "caption": "The Wells Fargo & Co. Express office in Columbia State Historic Park.",
+    "credit_html": "Columbia State Historic Park, California in 2022 - 3.jpg by bilbord99, <a href=\"https://commons.wikimedia.org/wiki/File:Columbia_State_Historic_Park,_California_in_2022_-_3.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>. Cropped to 4:3 and resized."
   }
 }

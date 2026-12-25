@@ -2671,3 +2671,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Dean’s Blue Hole.jpg by Oceanwave77 — https://commons.wikimedia.org/wiki/File:Dean%E2%80%99s_Blue_Hole.jpg
 - License: CC BY-SA 4.0
 - Cropped to 4:3 and resized.
+
+## Columbia & Sonora
+
+- Columbia State Historic Park, California in 2022 - 3.jpg by bilbord99 — https://commons.wikimedia.org/wiki/File:Columbia_State_Historic_Park,_California_in_2022_-_3.jpg
+- License: CC BY 2.0
+- Cropped to 4:3 and resized.
