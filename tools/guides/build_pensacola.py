@@ -1,6 +1,6 @@
 """Generate docs/pensacola/index.html: Pensacola & the National Naval Aviation Museum (KPNS).
 
-Facts checked Dec 27, 2026 from: AirNav (FAA information effective Dec 24, 2026) for the airport; the National Naval Aviation Museum's own
+Facts checked Dec 27, 2026 (hotels added Dec 28 from Lily Hall's own site; Hilton page blocked) from: AirNav (FAA information effective Dec 24, 2026) for the airport; the National Naval Aviation Museum's own
 plan-your-visit and FAQ pages (hours, free admission, base access, REAL ID); Pensacola International Airport's ground-transportation page;
 Visit Pensacola's Hyatt Place listing; Joe Patti's Seafood's own site. Not verified, so left out: the Hyatt Place's own page (blocked),
 other hotels, Blue Angels practice dates, Pensacola Beach and Gulf Islands National Seashore details, distance from the field to the museum.
@@ -30,18 +30,21 @@ GUIDE = {
         'around': 'Rental car counters are on the first level of the terminal at baggage claim, per the airport, and taxis and ride sharing serve the terminal. Ask your FBO about a courtesy or crew car; we could not confirm one. The museum is on Naval Air Station Pensacola, so allow time to reach the West Gate.',
     },
     'stay': {
-        'title': 'A hotel at the airport.',
-        'intro': 'We verified only one place to stay. Book a hotel for your dates, and check what is near the museum and the beach.',
+        'title': 'Downtown boutique, a downtown Hilton or an airport hotel.',
+        'intro': 'Two of these are downtown, a short drive from the museum gate; the Hyatt Place is by the airport. Book for your dates and confirm rates, parking and check-in rules.',
         'cards': [
+            ('Boutique hotel · Old East Hill', 'Lily Hall', 'A 1928 church turned into a 13-room boutique hotel at 415 N. Alcaniz St, about half a mile from Palafox Street by its own count. Check-in is by text code and no one staffs the desk overnight: its site says guests must be 21 or older, only service animals are allowed, and there is no breakfast buffet. Text or call (850) 616-6153, 9 a.m. to 8 p.m.', 'https://lilyhall.com/'),
+            ('Downtown · Hilton', 'Hilton Garden Inn Pensacola Downtown', 'A Hilton Garden Inn in downtown Pensacola, listed by travel sites at 8 South 9th Avenue. We could not read Hilton’s own page, so confirm the address, amenities, parking and rates there.', 'https://www.hilton.com/en/hotels/pnsdngi-hilton-garden-inn-pensacola-downtown'),
             ('Airport hotel · Uptown Pensacola', 'Hyatt Place Pensacola Airport', 'A short distance from the field, with an indoor lap pool, a 24-hour fitness center and Starbucks coffee, per Visit Pensacola’s listing. Innisfree Jet Center mentions special rates for its pilot guests.', 'https://www.visitpensacola.com/listing/hyatt-place-pensacola-airport/1029/'),
             ('Plan more', 'Visit Pensacola', 'The local tourism site lists hotels, beach rentals and restaurants. We have not verified specific beach lodging.', 'https://www.visitpensacola.com/'),
         ],
     },
     'eat': {
-        'title': 'A museum café and the seafood market.',
+        'title': 'A museum café, a wood-fired dinner and the seafood market.',
         'intro': 'Hours change, so check before you go.',
         'cards': [
             ('Lunch · At the museum', 'Cubi Bar Café', 'An “authentic” bar-themed café inside the National Naval Aviation Museum, where the museum suggests you refuel for lunch.', 'https://navalaviationmuseum.org/plan-your-visit/'),
+            ('Dinner · At Lily Hall', 'Brother Fox', 'The restaurant on the ground floor of Lily Hall, which its site says cooks over oak and coal in the evening and was named one of USA TODAY’s 47 Restaurants of the Year. Sister Hen is the bar and second spot in the same building. Check hours and book ahead.', 'https://lilyhall.com/'),
             ('Seafood · Downtown', 'Joe Patti’s Seafood', 'A famous seafood market on South A Street at Main Street. Its site lists hours from 8 a.m. to 6 p.m. daily, a deli, wine and craft beer shop, and a sushi counter on some days. Holiday hours differ.', 'https://www.joepattis.com/'),
         ],
     },
