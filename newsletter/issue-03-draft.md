@@ -1,4 +1,4 @@
-Subject: Issue #3: Red rocks, 9 new summer trips, and the customs step pilots miss
+Subject: Issue #3: Red rocks, 9 new summer getaways, and the customs step pilots miss
 
 Preview text: A Sedona weekend, nine new summer getaways, two new multi-stop trips, a Gold Rush day trip, the Bahamas in winter, the 2027 fly-in calendar, and the one call to make before you fly home to the U.S.
 
