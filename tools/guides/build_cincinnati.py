@@ -29,9 +29,12 @@ GUIDE = {
         'around': 'Downtown Cincinnati is about three miles from the field, according to AirNav. Ask the FBO about a courtesy car, and about a rental car, taxi or ride share. We could not confirm any of these.',
     },
     'stay': {
-        'title': 'Downtown or by the river.',
-        'intro': 'We did not verify specific hotels. The Lunken terminal is being rebuilt as a boutique hotel and restaurant, which the city expects to finish by the end of 2027, so do not count on it yet.',
+        'title': 'An art hotel, the riverfront or the campus.',
+        'intro': 'Two of these are downtown; the Graduate is on the University of Cincinnati campus, about three miles north of downtown, per a venue listing. The Lunken terminal is being rebuilt as a hotel, which the city expects to finish by the end of 2027, so do not count on it yet. Confirm rates and parking.',
         'cards': [
+            ('Art hotel · Downtown', '21c Museum Hotel Cincinnati', 'A museum hotel at 609 Walnut St, (513) 578-6600, in the historic Metropole building. Its site says the contemporary art museum inside is open round the clock and free.', 'https://www.21cmuseumhotels.com/cincinnati/'),
+            ('Riverfront · The Banks', 'AC Hotel by Marriott Cincinnati at The Banks', 'An AC Hotel at 135 Joe Nuxhall Way, per Marriott’s listing, on the riverfront near the Freedom Center. Marriott’s own page would not load for us, so confirm amenities, parking and rates there.', 'https://www.marriott.com/en-us/hotels/cvgbc-ac-hotel-cincinnati-at-the-banks/overview/'),
+            ('University of Cincinnati · Hilton', 'Graduate Cincinnati', 'A Graduate by Hilton at 151 Goodman Dr on the University of Cincinnati campus, per Hilton’s listing. It is not downtown, so check the drive from your plans. Its own page blocked us, so confirm details there.', 'https://www.hilton.com/en/hotels/cvggcgu-graduate-cincinnati/'),
             ('Plan your stay', 'Visit Cincinnati', 'The local tourism site lists hotels, neighborhoods, restaurants and events. We have not verified specific properties.', 'https://www.visitcincy.com/'),
             ('Coming', 'Lunken terminal hotel', 'The city says the former terminal will become a hotel and restaurant. The terminal is closed now; check the city’s announcement for news.', 'https://www.cincinnati-oh.gov/cityofcincinnati/news/city-leaders-break-ground-on-lunken-terminal-renovation-project/'),
         ],
@@ -46,11 +49,12 @@ GUIDE = {
         ],
     },
     'explore': {
-        'title': 'Art Deco, history and a market.',
-        'intro': 'Three good stops within a short drive of each other.',
+        'title': 'Art Deco, history, contemporary art and a market.',
+        'intro': 'Four good stops within a short drive of each other.',
         'items': [
             ('Cincinnati Museum Center at Union Terminal', 'A 1930s Art Deco railway station, at 1301 Western Ave, that houses several museums and an OMNIMAX theater. Its site lists daily hours of 10 a.m. to 5 p.m., closed Thanksgiving and Christmas, with short hours on December 24.', 'https://www.cincymuseum.org/visit/', 'Cincinnati Museum Center'),
             ('National Underground Railroad Freedom Center', 'A museum on the riverfront at 50 East Freedom Way, open Wednesday to Sunday 10 a.m. to 5 p.m. and closed Monday and Tuesday. Its site listed adult tickets at $21.50 and suggests planning three to four hours.', 'https://freedomcenter.org/visit/', 'National Underground Railroad Freedom Center'),
+            ('21c Museum, downtown', 'The contemporary art museum inside the 21c hotel at 609 Walnut St. Its site says it is open round the clock and free of charge, with rotating exhibitions and permanent installations.', 'https://www.21cmuseumhotels.com/cincinnati/museum/', '21c Museum Hotel Cincinnati'),
             ('Findlay Market', 'The public market at 1801 Race St. Its site lists streetcar stops nearby and paid parking, and the market is closed Mondays.', 'https://www.findlaymarket.org/visit/', 'Findlay Market'),
         ],
     },
