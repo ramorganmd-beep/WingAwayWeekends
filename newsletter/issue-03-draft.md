@@ -88,6 +88,8 @@ All 381 guides now end with a short Q&A built from what we've checked: which air
 
 The best tips still come from you. Every guide has a **"Send a pilot report"** link: fuel, crew car, fees, getting to town, anything we got wrong. Even one line helps, and we credit you by name only if you say so. You can also just reply to this email.
 
+This month, tips from pilots who fly there added the airport cafe at French Valley (Temecula) to its guide, and the Carlsbad Jet Center and The Landings restaurant to the Carlsbad guide. If your home field or a favourite stop is missing something, tell us.
+
 Blue skies,
 Ross
 WingAway Weekends
