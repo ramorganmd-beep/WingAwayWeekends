@@ -14,9 +14,11 @@ GUIDE = {
     'pills': ['Family', 'LEGOLAND', 'Beach'],
     'flight': {
         'title': 'Land a few minutes from the park.',
-        'intro': 'KCRQ, McClellan-Palomar, is a towered airport with one runway, 6/24, 4,897 ft long. Atlantic Aviation and Western Flight serve general aviation; the airport charges a landing fee.',
+        'intro': 'KCRQ, McClellan-Palomar, is a towered airport with one runway, 6/24, 4,897 ft long. Atlantic Aviation, Carlsbad Jet Center and Western Flight serve general aviation. AirNav lists a landing fee, but a pilot who flies here told us there is none, so ask when you call.',
         'fbo': ['Atlantic Aviation CRQ', 'McClellan-Palomar Airport, Carlsbad, CA', '760-930-0123', 'https://www.atlanticaviation.com/location/CRQ'],
-        'notes': ['Confirm FBO fees, the landing fee, parking and rental cars. Western Flight (760-438-6800) is the other FBO on the field. No live fuel price is shown.',
+        'notes': ['Confirm FBO fees, the landing fee, parking and rental cars. Western Flight (760-438-6800) is another FBO on the field. No live fuel price is shown.',
+                  'Carlsbad Jet Center (760-891-2800) also sells 100LL and Jet A, per its AirNav page, with fueling hours listed as 6 a.m. to 10 p.m. daily and overnight fee discounts with a fuel purchase. A pilot who flies here says its prices for small general aviation are comparable to Atlantic’s; compare the prices each FBO posts on AirNav before you land.',
+                  'The same pilot says transient parking away from an FBO is extremely limited, so call ahead for a spot.',
                   'Busy Southern California airspace and noise-sensitive neighborhoods: review the noise procedures. A morning marine layer is common, especially May through July; it usually burns off by late morning.'],
         'around_title': 'Rental car or Uber.',
         'around': 'LEGOLAND, the hotels around it and Carlsbad Village are all a short drive from the airport. Arrange a rental car with child seats through the FBO, or use Uber with your own car seats.',
@@ -31,9 +33,10 @@ GUIDE = {
         ],
     },
     'eat': {
-        'title': 'Fish tacos and pizza.',
+        'title': 'An airport lunch, fish tacos and pizza.',
         'intro': 'Casual and kid-friendly; Carlsbad Village is the easy dinner stop.',
         'cards': [
+            ('On the field · Lunch', 'The Landings', 'A restaurant on the airport property at 2198 Palomar Airport Rd, Suite 100, with a runway view, reached by a walkway from the transient parking area per pilot sources. Listings disagree on its hours and some are old, so call (760) 929-0200 before you fly in.', 'https://www.aopa.org/destinations/airports/CRQ/details'),
             ('Dinner · Village', 'Pizza Port Carlsbad', 'A busy, casual brewpub in Carlsbad Village with pizza for the kids and local beer for the grown-ups.', 'https://www.pizzaport.com/'),
             ('Lunch · Near the beach', 'Harbor Fish Cafe', 'Fish tacos, clam chowder and fish and chips on Carlsbad Boulevard, steps from the beach.', 'https://www.harborfishcafe.com/'),
             ('Dinner · Italian', 'Vigilucci’s Cucina Italiana', 'Italian classics on State Street in Carlsbad Village, with outdoor seating.', 'https://www.vigiluccis.com/'),
