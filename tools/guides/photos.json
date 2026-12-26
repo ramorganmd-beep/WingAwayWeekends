@@ -4659,5 +4659,18 @@
     "h": 720,
     "caption": "The Wells Fargo & Co. Express office in Columbia State Historic Park.",
     "credit_html": "Columbia State Historic Park, California in 2022 - 3.jpg by bilbord99, <a href=\"https://commons.wikimedia.org/wiki/File:Columbia_State_Historic_Park,_California_in_2022_-_3.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0\">CC BY 2.0</a>. Cropped to 4:3 and resized."
+  },
+  "pensacola": {
+    "slug": "https://images.unsplash.com/photo-1650240684559-f89e6fca4bc7?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzA1NDY4fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "White sand and blue Gulf water along the Pensacola coast, seen from the Pensacola Lighthouse",
+    "w": 960,
+    "h": 720,
+    "caption": "The Pensacola coast seen from the Pensacola Lighthouse.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@kevinadunlap?utm_source=wingaway_weekends&utm_medium=referral\">Kevin Dunlap</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-view-of-a-beach-from-a-balcony-fvA2fqS459E?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

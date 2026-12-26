@@ -390,6 +390,15 @@ GROUND = {
         'norental': 'Possible with the FBO courtesy car; confirm ahead',
         'checked': 'Dec 2026',
     },
+    'pensacola': {
+        'fbo': 'Innisfree Jet Center · 850-436-4500; Pensacola Aviation Center · 850-434-0636',
+        'crew': 'Not confirmed; ask the FBOs',
+        'rental': 'Rental car counters are in the terminal at baggage claim (per the airport); ask the FBO about a courtesy car',
+        'ride': 'Taxis and ride sharing serve the terminal; taxi rates are set by city ordinance',
+        'town': 'The museum is on NAS Pensacola, reached through the West Gate; downtown Pensacola has Joe Patti’s Seafood',
+        'norental': 'Not really: the museum is on a military base, so plan a car or taxi',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

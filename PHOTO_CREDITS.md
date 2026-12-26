@@ -2677,3 +2677,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Columbia State Historic Park, California in 2022 - 3.jpg by bilbord99 — https://commons.wikimedia.org/wiki/File:Columbia_State_Historic_Park,_California_in_2022_-_3.jpg
 - License: CC BY 2.0
 - Cropped to 4:3 and resized.
+
+## Pensacola & the Naval Aviation Museum
+
+- Photo by Kevin Dunlap on Unsplash — https://unsplash.com/photos/a-view-of-a-beach-from-a-balcony-fvA2fqS459E
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Pensacola Lighthouse, Pensacola, FL, USA

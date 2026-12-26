@@ -11653,5 +11653,22 @@
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "commercial_reuse_verified": true,
   "verification_date": "2026-12-25"
+ },
+ {
+  "destination": "Pensacola & the Naval Aviation Museum",
+  "title": "The Pensacola coast seen from the Pensacola Lighthouse.",
+  "photographer": "Kevin Dunlap",
+  "source_page_url": "https://unsplash.com/photos/a-view-of-a-beach-from-a-balcony-fvA2fqS459E",
+  "original_image_url": "https://images.unsplash.com/photo-1650240684559-f89e6fca4bc7?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzA1NDY4fA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-26",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "White sand and blue Gulf water along the Pensacola coast, seen from the Pensacola Lighthouse",
+  "date_taken": null,
+  "files": [],
+  "location": "Pensacola Lighthouse, Pensacola, FL, USA"
  }
 ]

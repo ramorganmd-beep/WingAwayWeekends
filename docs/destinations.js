@@ -7708,5 +7708,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "CA",
  "region": "Central California",
  "photo": {"slug": "columbia-wells-fargo", "alt": "The brick Wells Fargo & Co. Express office on Main Street in Columbia State Historic Park, California, with a green iron balcony", "pos": "50% 50%"}
+},
+{
+ "name": "Pensacola & the Naval Aviation Museum",
+ "state": "Florida",
+ "airport": "KPNS",
+ "rwy": 7004,
+ "lat": 30.4734,
+ "lon": -87.1866,
+ "desc": "A free National Naval Aviation Museum with more than 150 restored aircraft, from a towered Gulf Coast airport with two FBOs and fuel.",
+ "tags": ["Aviation museums", "History", "Dining"],
+ "guide": "pensacola/",
+ "stateCode": "FL",
+ "region": "Florida",
+ "photo": {"slug": "pensacola", "remote": "https://images.unsplash.com/photo-1650240684559-f89e6fca4bc7?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzA1NDY4fA&ixlib=rb-4.1.0", "alt": "White sand and blue Gulf water along the Pensacola coast, seen from the Pensacola Lighthouse", "pos": "50% 50%"}
 }
 ];
