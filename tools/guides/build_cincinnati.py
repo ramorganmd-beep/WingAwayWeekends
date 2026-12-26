@@ -40,9 +40,14 @@ GUIDE = {
         ],
     },
     'eat': {
-        'title': 'Findlay Market and museum food.',
+        'title': 'Fine dining, brewpubs, Findlay Market and museum food.',
         'intro': 'Hours change, so check before you go.',
         'cards': [
+            ('Dinner · Downtown', 'Boca', 'A restaurant at 114 E 6th St, 513-542-2022. Its site lists lunch Monday to Friday 11 to 2 and dinner nightly, to 9 Monday to Thursday and Sunday, to 10 Friday and Saturday. Reservations are on its site; hours change around holidays.', 'https://www.bocacincinnati.com/'),
+            ('Dinner · Italian', 'Sotto', 'Rustic Italian at 118 E 6th St, (513) 822-5154. Its site lists lunch Monday to Friday 11 to 2 and dinner from 4 p.m. nightly. Reserve ahead.', 'https://www.sottocincinnati.com/'),
+            ('Fine dining · Steakhouse', 'Jeff Ruby’s Steakhouse', 'At 505 Vine St, 513-784-1200. Its site lists dine-in hours from 5 p.m. most nights (4 p.m. Sunday, 4:30 Saturday). Some older listings still show a former Walnut Street address, so use Vine St.', 'https://www.jeffruby.com/locations/cincinnati/'),
+            ('Brewpub · The Banks', 'Cincinnati Lager House', 'The riverfront brewery-restaurant near The Banks and Great American Ball Park, formerly the Moerlein Lager House, renamed in 2026 according to a local newspaper. We could not open its own site, so confirm hours and what it brews now.', 'https://americanisraelite.com/143334-2/'),
+            ('Brewpub · Over-the-Rhine', 'Mellotone Beer Project', 'A brewpub in a renovated church at 1429 Race St, a block from Washington Park, with a restaurant, a lower-level bar and an indoor beer garden, per news reports when it opened in November 2024. Hours at opening were dinner only and closed Mondays; confirm current hours.', 'https://www.fox19.com/2024/11/21/take-look-otrs-newest-elevated-brewpub/'),
             ('Market · Over-the-Rhine', 'Findlay Market', 'A public market at 1801 Race St in Over-the-Rhine. Its site lists hours of Tuesday to Friday 9 a.m. to 6 p.m., Saturday 8 to 6 and Sunday 10 to 4, closed Monday, with a farmers market on Saturday and Sunday mornings.', 'https://www.findlaymarket.org/visit/'),
             ('Lunch · At Union Terminal', 'Cincinnati Museum Center cafés', 'The museum lists food from 11 a.m. to 3 p.m., with a main café on the concourse level and a coffee cart. Vendors keep different hours and take cards only.', 'https://www.cincymuseum.org/visit/'),
             ('Treat · At the airport', 'Graeter’s Ice Cream', 'One FBO’s AirNav listing says it serves its signature Graeter’s Ice Cream. Ask when you call.', 'https://www.airnav.com/airport/KLUK'),
