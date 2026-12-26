@@ -87,7 +87,7 @@ const SPOTS = [
  {code:'0Q5', url:'https://innofthelostcoast.com/', name:'Inn of the Lost Coast', where:'Walk from the runway', meals:['Breakfast','Lunch','Dinner'], food:'Coastal café and bistro',
   desc:'A small resort near the north end of the Shelter Cove runway on California’s Lost Coast, with a bistro and café on the property.',
   pilot:'Shelter Cove: 3,407-foot runway at 73 feet with no services and no instrument approaches. Expect crosswinds, downdrafts and fog year-round; 40-foot drop-off 500 feet north of the Runway 12 end; golf carts, people and deer near the runway. No touch-and-goes; aircraft 12,500 lb or less.', phone:'', checked:'Nov 2026; call ahead to confirm which restaurants are open'},
- {code:'O22', url:'https://www.parks.ca.gov/?page_id=552', name:'Columbia State Historic Park', where:'Walk (under a mile)', meals:['Lunch','Dinner'], food:'Gold Rush town restaurants',
+ {code:'O22', guide:'columbia', url:'https://www.parks.ca.gov/?page_id=552', name:'Columbia State Historic Park', where:'Walk (under a mile)', meals:['Lunch','Dinner'], food:'Gold Rush town restaurants',
   desc:'Walk from the airport into a preserved 1850s Gold Rush town with restaurants, saloons and a candy shop on its main street.',
   pilot:'Columbia: non-towered, 4,673-foot paved runway at 2,121 feet, plus a turf runway. Avoid flying over the state park northeast of the field; CAL FIRE air tankers operate here in fire season; variable winds near the midpoint of Runway 17/35.', phone:'', checked:'Nov 2026; check individual restaurant hours'},
  {code:'PATK', url:'https://www.talkeetnaroadhouse.com/', name:'Talkeetna Roadhouse', where:'Walk into town', meals:['Breakfast','Lunch'], food:'Roadhouse bakery',
@@ -458,6 +458,7 @@ const SPOTS = [
       const links = el('div', 'links');
       if (s.phone) { const a = el('a', 'textlink', s.phone); a.href = 'tel:+1' + s.phone.replace(/-/g, ''); links.append(a); }
       const q = s.name + ', ' + (s.apt ? s.apt[3] + ', ' + s.apt[4] : s.city);
+      if (s.guide) { const g = el('a', 'textlink', 'Weekend guide'); g.href = '../' + s.guide + '/'; links.append(g); }
       if (s.url) { const w = el('a', 'textlink', s.urlText || 'Official site'); w.href = s.url; w.target = '_blank'; w.rel = 'noopener'; links.append(w); }
       const m = el('a', 'textlink', 'Map'); m.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q); m.target = '_blank'; m.rel = 'noopener';
       links.append(m); c.append(links); list.append(c);

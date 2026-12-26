@@ -24,6 +24,7 @@ GUIDE = {
         'notes': ['Call Bald Eagle Aviation before you go to ask about fuel, the landing fee and the courtesy car. Fuel prices change, so we do not list them.',
                   'Runway 17/35 has runway-end safety areas shorter than standard (AirNav). Check your landing and takeoff numbers, especially on hot afternoons at 2,121 ft.',
                   'AirNav lists the turf strip, 11/29, in good condition, but check NOTAMs for closures before you plan to use it.',
+                  'Our fly-to-lunch notes say to avoid flying over the state park northeast of the field, and that CAL FIRE air tankers operate here in fire season, with variable winds near the midpoint of runway 17/35. Check NOTAMs and listen on the CTAF.',
                   'The county’s own airport page would not load for us, so confirm anything critical with the FBO or Tuolumne County.'],
         'around_title': 'About a mile to town: ask about the courtesy car.',
         'around': 'The park is about a mile northeast of the airport. We could not confirm a taxi or rideshare service, so ask Bald Eagle about the courtesy car or the rental car AirNav lists. Sonora is about three miles south of the park.',

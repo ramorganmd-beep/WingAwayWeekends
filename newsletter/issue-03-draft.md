@@ -1,6 +1,6 @@
 Subject: Issue #3: Red rocks, 9 new summer trips, and the customs step pilots miss
 
-Preview text: A Sedona weekend, nine new summer getaways, two new multi-stop trips, the Bahamas in winter, the 2027 fly-in calendar, and the one call to make before you fly home to the U.S.
+Preview text: A Sedona weekend, nine new summer getaways, two new multi-stop trips, a Gold Rush day trip, the Bahamas in winter, the 2027 fly-in calendar, and the one call to make before you fly home to the U.S.
 
 ---
 
@@ -37,7 +37,7 @@ Search has a new "browse by state" menu too.
 ![Peggy's Cove lighthouse, Nova Scotia](https://images.unsplash.com/photo-1669589749736-b83e8b6add35?w=960&q=80)
 *Photo by [Robert Langlois](https://unsplash.com/@langlops?utm_source=wingaway_weekends&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral)*
 
-Nine new guides for summer planning, bringing the total to 380:
+Nine new guides for summer planning, bringing the total to 381:
 
 - **[Oshkosh & the EAA Aviation Museum](https://wingawayweekends.com/oshkosh/)** (KOSH). A quiet summer weekend at the museum and vintage rides at Pioneer Airport, or come back for AirVenture, July 26 to August 1, 2027.
 - **[Lakeland & SUN 'n FUN](https://wingawayweekends.com/lakeland/)** (KLAL). The Florida Air Museum, Lake Morton's swans and Frank Lloyd Wright. SUN 'n FUN runs April 6 to 11, 2027.
@@ -48,6 +48,8 @@ Nine new guides for summer planning, bringing the total to 380:
 - **[Saskatoon](https://wingawayweekends.com/saskatoon/)** (CYXE). A river city with Picasso linocuts, bison at Wanuskewin and a lively food scene.
 - **[Whitehorse & Dawson City](https://wingawayweekends.com/whitehorse-dawson/)** (CYXY). The Klondike under the midnight sun: an expedition, not a weekend.
 - **[Mammoth Lakes](https://wingawayweekends.com/mammoth-lakes/)** (KMMH). Alpine lakes and a summit gondola, from a 7,135-foot field. Fly early.
+
+One more, added since: **[Columbia & Sonora](https://wingawayweekends.com/columbia/)** (O22) is a fly-in day trip, or one night, to a restored Gold Rush town in the Sierra foothills. Columbia State Historic Park is free, a mile from the runway, with 100LL and Jet A on the field. Lunch in a saloon, a theater and stagecoach rides. Call the FBO about the courtesy car and the landing fee.
 
 ## The 2027 fly-in calendar
 
@@ -80,7 +82,7 @@ Leaving the U.S. is a separate step: file departure eAPIS, then wait for CBP dep
 
 ## A pilot Q&A on every guide
 
-All 380 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
+All 381 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
 
 ## Send us a pilot report
 
