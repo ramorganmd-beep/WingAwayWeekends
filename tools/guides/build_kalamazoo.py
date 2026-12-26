@@ -29,9 +29,11 @@ GUIDE = {
         'around': 'The Air Zoo’s Flight Innovation Center is at 6151 Portage Rd, just south of the airport, off I-94 exit 78, but it is not a walk from the FBOs. Ask Duncan about a courtesy car or shuttle, a rental car, or a taxi or ride share. The Flight Discovery Center is a separate building at 3101 E Milham Rd, and the Air Zoo runs an electric shuttle between its two buildings.',
     },
     'stay': {
-        'title': 'Hotels near exit 78.',
-        'intro': 'We did not verify specific hotels. Several chains sit near I-94 exit 78 close to the airport and the Air Zoo, according to booking sites. Book for your dates and confirm rates and parking.',
+        'title': 'Hotels near the airport and downtown.',
+        'intro': 'We could not open the hotels’ own pages, so addresses come from travel listings. Confirm location, rates and parking before you book.',
         'cards': [
+            ('East Kalamazoo · Hilton', 'Tru by Hilton Kalamazoo', 'A Tru by Hilton listed at 5185 E Cork St, Kalamazoo, near I-94 and Sprinkle Rd, phone 269-492-1500, per travel listings. Check Hilton’s page for the address, amenities and distance to the airport and the Air Zoo.', 'https://www.hilton.com/en/hotels/azohkru-tru-kalamazoo'),
+            ('Downtown · Radisson', 'Radisson Plaza Hotel at Kalamazoo Center', 'A Radisson in downtown Kalamazoo, listed at 100 W Michigan Ave. It is a drive from the airport and the Air Zoo. If you want a Radisson nearer the field, travel sites also list a Country Inn & Suites by Radisson at 1912 E Kilgore Rd in Portage.', 'https://www.choicehotels.com/MI608'),
             ('Near the airport', 'Airport-area hotels', 'The airport’s own site has a hotels search for Kalamazoo/Battle Creek International. Look near I-94 exit 78 for the shortest drive to the Air Zoo.', 'https://flymyairport.flyazo.com/from/AZO/hotels'),
             ('Plan more', 'Discover Kalamazoo', 'The local tourism site lists lodging, restaurants and things to do. We have not verified specific properties.', 'https://www.discoverkalamazoo.com/'),
         ],
