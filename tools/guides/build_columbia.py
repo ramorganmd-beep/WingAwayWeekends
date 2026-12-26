@@ -1,7 +1,7 @@
 """Generate docs/columbia/index.html: Columbia & Sonora, California (O22), a fly-in day trip to Columbia State Historic Park.
 
 Facts checked Dec 25, 2026 from: Columbia State Historic Park page on parks.ca.gov (hours, free admission, listed businesses, hotel phone,
-reservation note); AirNav for the airport (FAA information effective Dec 24, 2026). Not verified, so left out: overnight availability at the
+reservation note); AirNav for the airport (FAA information effective Dec 24, 2026). Lodging added Dec 26 from each place’s own site (Chicken Ranch, McCaffrey House). Not verified, so left out: overnight availability at the
 City Hotel and Fallon Hotel, any Sonora hotel or restaurant, the county's own airport page (blocked), fuel prices, 2027 event dates.
 """
 import sys
@@ -11,12 +11,12 @@ from simple_guide import build  # noqa: E402
 GUIDE = {
     'slug': 'columbia', 'name': 'Columbia & Sonora', 'state': 'California', 'number': 381, 'reviewed': 'December 25, 2026',
     'researched': 'December 25, 2026',
-    'airport': 'O22', 'nm': 2019, 'flight_time': '~13 hr 42 <small>min</small>', 'style': 'Fly-in day trip',
+    'airport': 'O22', 'nm': 2019, 'flight_time': '~13 hr 42 <small>min</small>', 'style': 'Car needed',
     'place': 'Columbia, California',
     'description': 'A Gold Rush town you can fly to: land at Columbia Airport, a mile from Columbia State Historic Park, with free admission, restored Main Street buildings, a theater, stagecoach rides and lunch in a saloon.',
     'lede': 'A Gold Rush town, a mile from the runway.',
-    'intro': 'Columbia is a restored Gold Rush town in the Sierra foothills, which the state park calls the “gem of the southern mines.” Columbia State Historic Park is free to enter, and its Main Street has restored buildings, a theater, a coffee and sweets saloon, a restaurant and stagecoach rides. Columbia Airport (O22) is about a mile southwest of the town, with a 4,673-ft paved runway and 100LL and Jet A, so it makes an easy fly-in lunch and stroll. Sonora, the nearest larger town, is about three miles south of the park. We could not verify where to stay overnight, so this guide is written as a day trip.',
-    'pills': ['History', 'Fly-in day trip', 'Free park'],
+    'intro': 'Columbia is a restored Gold Rush town in the Sierra foothills, which the state park calls the “gem of the southern mines.” Columbia State Historic Park is free to enter, and its Main Street has restored buildings, a theater, a coffee and sweets saloon, a restaurant and stagecoach rides. Columbia Airport (O22) is about a mile southwest of the town, with a 4,673-ft paved runway and 100LL and Jet A, so it makes an easy fly-in lunch and stroll. Sonora, the nearest larger town, is about three miles south of the park. For an overnight stay, the historic hotels in the park are worth a call, and the nearby choices below are a short drive away.',
+    'pills': ['History', 'Dining', 'Free park'],
     'flight': {
         'title': 'A county airport with fuel, a mile from town.',
         'intro': 'O22 has a 4,673-ft by 75-ft asphalt runway 17/35 and a 2,607-ft turf strip, 11/29, at 2,121 ft elevation. Bald Eagle Aviation sells 100LL and Jet A, and AirNav lists a courtesy car and a rental car. AirNav also notes a landing fee, so ask when you call. There is no tower: CTAF and UNICOM are 122.975, and AWOS-3 is on 124.65. AirNav data was effective December 24, 2026.',
@@ -29,11 +29,12 @@ GUIDE = {
         'around': 'The park is about a mile northeast of the airport. We could not confirm a taxi or rideshare service, so ask Bald Eagle about the courtesy car or the rental car AirNav lists. Sonora is about three miles south of the park.',
     },
     'stay': {
-        'title': 'Overnight stays: call first.',
-        'intro': 'We could not verify where you can sleep, so plan this as a day trip unless a call turns up a room.',
+        'title': 'A casino resort, a mountain inn and the historic hotels.',
+        'intro': 'You will want a car for any of these; ask Bald Eagle about the courtesy car or the rental car AirNav lists. Distances are driving times from each place’s own site, so confirm them for your route.',
         'cards': [
+            ('Resort · Jamestown', 'Chicken Ranch Casino Resort', 'A casino resort in the Sierra foothills at 9100 People of the Mountain Rd, Jamestown, with suites such as a 450 sq ft one-bedroom, and four restaurants and bars. Gambling is 21 and over, the resort is smoke-free, and only service animals are allowed. Hotel reservations: 888-682-3089.', 'https://www.chickenranchcasino.com/stay'),
+            ('Bed & breakfast · Twain Harte', 'McCaffrey House Bed & Breakfast Inn', 'A three-story mountain lodge in Twain Harte at about 4,000 ft, with gourmet breakfast, a wine reception, free Wi-Fi, an electric car charger and a pet-friendly policy. The inn gives Columbia as about 20 minutes away by car. Phone 209-586-0757.', 'https://www.mccaffreyhouse.com/'),
             ('Historic hotels · Columbia', 'City Hotel & Fallon Hotel', 'The state park’s page shows no online reservations right now and says to call the hotel at 209-532-1479 if your stay is in the next 48 hours. Ask whether rooms are available for your dates.', 'https://www.parks.ca.gov/?page_id=552'),
-            ('Nearby · Sonora', 'Hotels in Sonora', 'Sonora is about three miles south of the park. We have not verified specific hotels, so check the lodging list that AirNav publishes for O22.', 'https://www.airnav.com/airport/O22'),
         ],
     },
     'eat': {
@@ -43,6 +44,7 @@ GUIDE = {
             ('Restaurant · Main Street', 'Bella Union Restaurant and Parlor', 'A restaurant listed by the state park among Columbia’s Main Street businesses.', 'https://www.parks.ca.gov/?page_id=552'),
             ('Saloon · Main Street', 'St. Charles Saloon', 'A food and beverage stop listed by the state park.', 'https://www.parks.ca.gov/?page_id=552'),
             ('Coffee & sweets', 'Brown’s Coffee House and Sweets Saloon', 'A coffee house and sweets shop listed by the state park.', 'https://www.parks.ca.gov/?page_id=552'),
+            ('Resort dining · Jamestown', 'Chicken Ranch Casino Resort restaurants', 'TWLV Kitchen & Bar, the (209) Sports Bar + Kitchen, Perch Rooftop Dining and Wahlburgers, listed on the resort’s site. Check hours before you go.', 'https://www.chickenranchcasino.com/dining'),
         ],
     },
     'explore': {
@@ -64,7 +66,7 @@ GUIDE = {
         ],
     },
     'itinerary': {
-        'intro': 'A sample fly-in day. No lodging, tours or availability confirmed; check the hours and the FBO first.',
+        'intro': 'A sample fly-in day, easy to stretch to a night. No lodging, tours or availability confirmed; check the hours and the FBO first.',
         'days': [
             ('MORNING', 'Fly in', [
                 ('Before', 'Call Bald Eagle Aviation about fuel, the landing fee and the courtesy car, and check NOTAMs.'),
@@ -77,7 +79,7 @@ GUIDE = {
         ],
     },
     'know': [
-        ('Day trip', 'We could not verify overnight lodging. Call 209-532-1479 about the historic hotels before you count on a room.'),
+        ('Lodging', 'Chicken Ranch Casino Resort and McCaffrey House have rooms listed on their own sites; call 209-532-1479 about the historic hotels in the park. Book ahead and confirm rates.'),
         ('Airport', 'One 4,673-ft asphalt runway, no tower, a landing fee and a courtesy car, per AirNav; confirm with the FBO.'),
         ('Park hours', 'Exhibits open daily at 10; they close at 4 from October through April and 5 from May through September.'),
         ('Pilot in command', 'Enjoy the saloon, but save any beer or wine until after the flight home.'),
@@ -86,6 +88,6 @@ GUIDE = {
 
 if __name__ == '__main__':
     build(GUIDE, sys.argv[1])
-    t = open(sys.argv[1]).read().replace(' · Couples · Two nights', ' · Fly-in day trip').replace(' Couples Getaway |', ' |')
-    t = t.replace('<span>WEEKEND STYLE</span><strong>Two nights ', '<span>VISIT</span><strong>A day trip ')
+    t = open(sys.argv[1]).read().replace(' · Couples · Two nights', ' · Fly-in day trip or one night').replace(' Couples Getaway |', ' |')
+    t = t.replace('<span>WEEKEND STYLE</span><strong>Two nights ', '<span>VISIT</span><strong>A day or one night ')
     open(sys.argv[1], 'w').write(t)
