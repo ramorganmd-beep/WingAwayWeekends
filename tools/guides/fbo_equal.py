@@ -4,8 +4,24 @@ The aviation section features one FBO card; the others appear only in notes. Wit
 recommendation. This re-titles the block "The FBOs" and adds a neutral line before the first card. Guides built with
 several equal FBO cards (simple_guide 'fbos') already say it and are skipped. Usage: python3 fbo_equal.py docs/<slug>/index.html
 """
-import re, sys
+import json, re, sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from guide_helpers import fbo  # noqa: E402
+
+EXTRA = json.load(open(Path(__file__).with_name('fbos_extra.json')))
+XMARK = re.compile(r'<!--wa-fboextra-->.*?<!--/wa-fboextra-->', re.S)
+DEST = Path(__file__).parents[2] / 'docs' / 'destinations.js'
+_dest = None
+
+
+def airport(slug):
+    global _dest
+    if _dest is None:
+        t = DEST.read_text()
+        _dest = {d['guide'].strip('/'): d['airport'] for d in json.loads(t[t.index('['):t.rindex(']') + 1]) if d.get('guide')}
+    return _dest.get(slug, '').split()[0]
 
 MARK = re.compile(r'<!--wa-fboeq-->.*?<!--/wa-fboeq-->', re.S)
 NOTE = ('<!--wa-fboeq--><p class="note">More than one FBO serves this airport. The one shown first is not a recommendation: '
@@ -17,26 +33,45 @@ SKIP = {'drummond-island', 'north-shore', 'hunt-country'}  # seaplane bases or t
 ONLY = re.compile(r'only FBO|sole FBO|one FBO', re.I)
 
 
+CARD = re.compile(r'<div class="fbo"><div>.*?</div>(?:<a [^>]*>[^<]*</a>)*</div>', re.S)
+
+
 def process(p):
     if p.parent.name in SKIP:
         return False
-    s = MARK.sub('', p.read_text())
+    orig = p.read_text()
+    had_note = '<!--wa-fboeq-->' in orig
+    s = XMARK.sub('', MARK.sub('', orig))
+    if had_note:
+        s = s.replace('<h3>The FBOs</h3>', '<h3>The FBO</h3>', 1)
     i = s.find('<div class="arrival-main">')
     if i < 0:
         return False
     j = s.find('</section>', i)
     seg = s[i:j]
-    if '<h3>The FBOs</h3>' in seg:
+    if '<h3>The FBOs</h3>' in seg:  # built with several equal cards already
         return False
     notes = ' '.join(re.findall(r'<p class="note">(.*?)</p>', re.sub(r'<!--wa-ground-->.*?<!--/wa-ground-->', '', seg, flags=re.S), flags=re.S))
-    if ONLY.search(notes) or not MULTI.search(notes):
+    extra = EXTRA.get(p.parent.name)
+    if not extra and (ONLY.search(notes) or not MULTI.search(notes)):
+        if s != orig:
+            p.write_text(s)
         return False
     m = re.search(r'<h3>The FBO</h3>', seg)
     if not m:
         return False
-    new = seg[:m.start()] + '<h3>The FBOs</h3>' + NOTE + seg[m.end():]
-    p.write_text(s[:i] + new + s[j:])
-    return True
+    seg = seg[:m.start()] + '<h3>The FBOs</h3>' + NOTE + seg[m.end():]
+    if extra:
+        c = CARD.search(seg)
+        if c:
+            code = airport(p.parent.name)
+            href = f'https://www.airnav.com/airport/{code}'
+            cards = ''.join(fbo(n, f'Listed on AirNav for {code}; confirm details', ph, href) for n, ph in extra)
+            seg = seg[:c.end()] + '<!--wa-fboextra-->' + cards + '<!--/wa-fboextra-->' + seg[c.end():]
+    s = s[:i] + seg + s[j:]
+    if s != orig:
+        p.write_text(s)
+    return s != orig
 
 
 if __name__ == '__main__':
