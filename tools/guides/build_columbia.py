@@ -2,7 +2,7 @@
 
 Facts checked Dec 25, 2026 from: Columbia State Historic Park page on parks.ca.gov (hours, free admission, listed businesses, hotel phone,
 reservation note); AirNav for the airport (FAA information effective Dec 24, 2026). Lodging added Dec 26 from each place’s own site (Chicken Ranch, McCaffrey House). Not verified, so left out: overnight availability at the
-City Hotel and Fallon Hotel, any Sonora hotel or restaurant, the county's own airport page (blocked), fuel prices, 2027 event dates.
+City Hotel and Fallon Hotel (not renting rooms), any Sonora hotel or restaurant, the county's own airport page (blocked), fuel prices, 2027 event dates.
 """
 import sys
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
@@ -15,7 +15,7 @@ GUIDE = {
     'place': 'Columbia, California',
     'description': 'A Gold Rush town you can fly to: land at Columbia Airport, a mile from Columbia State Historic Park, with free admission, restored Main Street buildings, a theater, stagecoach rides and lunch in a saloon.',
     'lede': 'A Gold Rush town, a mile from the runway.',
-    'intro': 'Columbia is a restored Gold Rush town in the Sierra foothills, which the state park calls the “gem of the southern mines.” Columbia State Historic Park is free to enter, and its Main Street has restored buildings, a theater, a coffee and sweets saloon, a restaurant and stagecoach rides. Columbia Airport (O22) is about a mile southwest of the town, with a 4,673-ft paved runway and 100LL and Jet A, so it makes an easy fly-in lunch and stroll. Sonora, the nearest larger town, is about three miles south of the park. For an overnight stay, the historic hotels in the park are worth a call, and the nearby choices below are a short drive away.',
+    'intro': 'Columbia is a restored Gold Rush town in the Sierra foothills, which the state park calls the “gem of the southern mines.” Columbia State Historic Park is free to enter, and its Main Street has restored buildings, a theater, a coffee and sweets saloon, a restaurant and stagecoach rides. Columbia Airport (O22) is about a mile southwest of the town, with a 4,673-ft paved runway and 100LL and Jet A, so it makes an easy fly-in lunch and stroll. Sonora, the nearest larger town, is about three miles south of the park. The park’s historic hotels are attractions rather than places to stay, but a casino resort and a mountain inn nearby have rooms for a longer trip.',
     'pills': ['History', 'Dining', 'Free park'],
     'flight': {
         'title': 'A county airport with fuel, a mile from town.',
@@ -29,12 +29,11 @@ GUIDE = {
         'around': 'The park is about a mile northeast of the airport. We could not confirm a taxi or rideshare service, so ask Bald Eagle about the courtesy car or the rental car AirNav lists. Sonora is about three miles south of the park.',
     },
     'stay': {
-        'title': 'A casino resort, a mountain inn and the historic hotels.',
-        'intro': 'You will want a car for any of these; ask Bald Eagle about the courtesy car or the rental car AirNav lists. Distances are driving times from each place’s own site, so confirm them for your route.',
+        'title': 'A casino resort or a mountain inn.',
+        'intro': 'Columbia’s historic City Hotel and Fallon Hotel are visitor attractions and are not currently renting rooms, so stay nearby. You will want a car for either of these; ask Bald Eagle about the courtesy car or the rental car AirNav lists. Distances are driving times from each place’s own site, so confirm them for your route.',
         'cards': [
             ('Resort · Jamestown', 'Chicken Ranch Casino Resort', 'A casino resort in the Sierra foothills at 9100 People of the Mountain Rd, Jamestown, with suites such as a 450 sq ft one-bedroom, and four restaurants and bars. Gambling is 21 and over, the resort is smoke-free, and only service animals are allowed. Hotel reservations: 888-682-3089.', 'https://www.chickenranchcasino.com/stay'),
             ('Bed & breakfast · Twain Harte', 'McCaffrey House Bed & Breakfast Inn', 'A three-story mountain lodge in Twain Harte at about 4,000 ft, with gourmet breakfast, a wine reception, free Wi-Fi, an electric car charger and a pet-friendly policy. The inn gives Columbia as about 20 minutes away by car. Phone 209-586-0757.', 'https://www.mccaffreyhouse.com/'),
-            ('Historic hotels · Columbia', 'City Hotel & Fallon Hotel', 'The state park’s page shows no online reservations right now and says to call the hotel at 209-532-1479 if your stay is in the next 48 hours. Ask whether rooms are available for your dates.', 'https://www.parks.ca.gov/?page_id=552'),
         ],
     },
     'eat': {
@@ -52,6 +51,7 @@ GUIDE = {
         'intro': 'The park is free to enter, so spend the day on foot.',
         'items': [
             ('Columbia State Historic Park', 'A Gold Rush town the state calls the “gem of the southern mines,” with restored buildings, including the Wells Fargo & Co. Express office on Main Street. Admission and day use are free; exhibits are open daily, 10 to 4 from October through April and 10 to 5 from May through September, and are closed on Thanksgiving and Christmas Day. Dogs are allowed, but not in the historic buildings.', 'https://www.parks.ca.gov/?page_id=552', 'California State Parks'),
+            ('City Hotel & Fallon Hotel', 'Two of the park’s historic hotels. Their rooms are not currently for rent, so treat them as places to see rather than to sleep; call the park at 209-588-9128 about tours and what is open.', 'https://www.parks.ca.gov/?page_id=552', 'California State Parks'),
             ('Fallon Theater', 'A theater inside the park, listed by the state park. Check its schedule for a show.', 'https://www.parks.ca.gov/?page_id=552', 'California State Parks'),
             ('Stagecoach rides', 'Columbia Stage Line and Stable offers stagecoach rides and equestrian tours, as listed by the state park. Call ahead for times and prices.', 'https://www.parks.ca.gov/?page_id=552', 'California State Parks'),
             ('Sonora', 'The nearest larger town, about three miles south of the park. We have not verified specific restaurants or attractions there.', 'https://www.parks.ca.gov/?page_id=552', 'California State Parks'),
@@ -79,7 +79,7 @@ GUIDE = {
         ],
     },
     'know': [
-        ('Lodging', 'Chicken Ranch Casino Resort and McCaffrey House have rooms listed on their own sites; call 209-532-1479 about the historic hotels in the park. Book ahead and confirm rates.'),
+        ('Lodging', 'Chicken Ranch Casino Resort and McCaffrey House have rooms listed on their own sites. The historic hotels in the park are not currently renting rooms. Book ahead and confirm rates.'),
         ('Airport', 'One 4,673-ft asphalt runway, no tower, a landing fee and a courtesy car, per AirNav; confirm with the FBO.'),
         ('Park hours', 'Exhibits open daily at 10; they close at 4 from October through April and 5 from May through September.'),
         ('Pilot in command', 'Enjoy the saloon, but save any beer or wine until after the flight home.'),
