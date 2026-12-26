@@ -7731,10 +7731,24 @@ window.WINGAWAY_DESTINATIONS=[
  "lat": 42.234,
  "lon": -85.5514,
  "desc": "A Smithsonian-affiliated aviation museum with historic aircraft, simulators and a restoration center, just south of a towered airport with a full-service FBO.",
- "tags": ["Aviation museums", "History", "Family"],
+ "tags": ["Aviation museums", "History", "Dining"],
  "guide": "kalamazoo/",
  "stateCode": "MI",
  "region": "Midwest",
  "photo": {"slug": "kalamazoo", "remote": "https://images.unsplash.com/photo-1603931823259-7323c41b8687?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzA1NDc0fA&ixlib=rb-4.1.0", "alt": "Autumn trees reflected in a still lake near Kalamazoo, Michigan", "pos": "50% 50%"}
+},
+{
+ "name": "Cincinnati",
+ "state": "Ohio",
+ "airport": "KLUK",
+ "rwy": 6101,
+ "lat": 39.103,
+ "lon": -84.4176,
+ "desc": "A city weekend from a towered airport three miles from downtown: Union Terminal, the Freedom Center and Findlay Market.",
+ "tags": ["History","Dining"],
+ "guide": "cincinnati/",
+ "stateCode": "OH",
+ "region": "Midwest",
+ "photo": {"slug": "cincinnati", "remote": "https://images.unsplash.com/photo-1635357602792-69a3f1732b10?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzExNjM2fA&ixlib=rb-4.1.0", "alt": "The Art Deco facade and fountain of Union Terminal in Cincinnati", "pos": "50% 50%"}
 }
 ];

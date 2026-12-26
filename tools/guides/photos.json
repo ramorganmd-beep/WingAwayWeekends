@@ -4685,5 +4685,18 @@
     "caption": "Autumn colour on a lake near Kalamazoo.",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@harrisonfitts?utm_source=wingaway_weekends&utm_medium=referral\">Harrison Fitts</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/brown-trees-beside-body-of-water-during-daytime-e9V3c_PLl_Y?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "cincinnati": {
+    "slug": "https://images.unsplash.com/photo-1635357602792-69a3f1732b10?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzExNjM2fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Art Deco facade and fountain of Union Terminal in Cincinnati",
+    "w": 960,
+    "h": 720,
+    "caption": "Union Terminal, home of the Cincinnati Museum Center.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@fcopley2?utm_source=wingaway_weekends&utm_medium=referral\">Fred Copley</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-fountain-in-front-of-a-building-with-a-clock-on-it-n-H7A9vHfak?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

@@ -11687,5 +11687,22 @@
   "date_taken": null,
   "files": [],
   "location": "Kalamazoo, MI, USA"
+ },
+ {
+  "destination": "Cincinnati",
+  "title": "Union Terminal, home of the Cincinnati Museum Center.",
+  "photographer": "Fred Copley",
+  "source_page_url": "https://unsplash.com/photos/a-fountain-in-front-of-a-building-with-a-clock-on-it-n-H7A9vHfak",
+  "original_image_url": "https://images.unsplash.com/photo-1635357602792-69a3f1732b10?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzExNjM2fA&ixlib=rb-4.1.0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "commercial_reuse_verified": true,
+  "verification_date": "2026-12-26",
+  "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+  "changes": "Not copied; served from Unsplash with crop parameters.",
+  "alt": "The Art Deco facade and fountain of Union Terminal in Cincinnati",
+  "date_taken": null,
+  "files": [],
+  "location": "Cincinnati, OH, USA"
  }
 ]

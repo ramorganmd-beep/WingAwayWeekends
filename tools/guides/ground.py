@@ -408,6 +408,15 @@ GROUND = {
         'norental': 'Not really: the Air Zoo is close but not walkable, so plan a car or shuttle',
         'checked': 'Dec 2026',
     },
+    'cincinnati': {
+        'fbo': 'ASRI / Waypoint Aviation · 513-740-8990; Signature Aviation · 513-871-8600 (per AirNav; confirm)',
+        'crew': 'Not confirmed; ask the FBOs',
+        'rental': 'Not confirmed; ask the FBOs about a rental or courtesy car',
+        'ride': 'Not confirmed; ask the FBOs about a taxi or ride share',
+        'town': 'Downtown Cincinnati is about three miles northwest of the field, per AirNav',
+        'norental': 'Possible with a ride share; a car is easier for Union Terminal, the riverfront and Findlay Market',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',
