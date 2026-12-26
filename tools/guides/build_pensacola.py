@@ -21,8 +21,9 @@ GUIDE = {
     'flight': {
         'title': 'A big airport with two general aviation FBOs.',
         'intro': 'KPNS has a control tower and two runways: 17/35, 7,004 by 150 ft of grooved concrete, and 8/26, 7,000 by 150 ft of grooved asphalt, at 121 ft elevation. AirNav lists 100LL and Jet A at both FBOs, Innisfree Jet Center and Pensacola Aviation Center. AirNav data was effective December 24, 2026. Airline traffic is regular, so expect to be sequenced with jets.',
-        'fbo': ['Innisfree Jet Center', 'Pensacola International Airport, Pensacola, FL', '850-436-4500', 'https://www.airnav.com/airport/KPNS'],
-        'notes': ['The other FBO, Pensacola Aviation Center (850-434-0636), also sells 100LL and Jet A. Call both about fuel, ramp fees and parking before you land; prices change, so we do not list them.',
+        'fbos': [['Innisfree Jet Center', 'Pensacola International Airport, Pensacola, FL', '850-436-4500', 'https://www.airnav.com/airport/KPNS'],
+                 ['Pensacola Aviation Center', 'Pensacola International Airport, Pensacola, FL', '850-434-0636', 'https://www.airnav.com/airport/KPNS']],
+        'notes': ['AirNav lists 100LL and Jet A at both. Prices change, so we do not list them.',
                   'Innisfree’s AirNav listing mentions special rates for pilots at the Hyatt Place at the airport. Ask about it when you book.',
                   'AirNav’s remarks mention birds on and near the airport and a black-hole illusion on the night approach to runway 26. Check NOTAMs and the preferred departure runway.',
                   'The Pensacola airport’s own general aviation page covers fly-in details. Confirm fees there or with the FBOs.'],

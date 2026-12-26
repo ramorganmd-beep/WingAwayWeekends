@@ -20,8 +20,9 @@ GUIDE = {
     'flight': {
         'title': 'A city airport close to downtown.',
         'intro': 'KLUK has a control tower and two runways: 3/21, 6,101 by 150 ft of grooved asphalt in excellent condition, and 7/25, 5,127 by 100 ft in fair condition. Field elevation is 482 ft. AirNav lists 100LL and Jet A and a landing fee. AirNav lists tower and ground hours of 0700 to 2300 local, with a CTAF of 118.7 when the tower is closed. The data was effective December 24, 2026.',
-        'fbo': ['ASRI / Waypoint Aviation', 'Lunken Field, Cincinnati, OH', '513-740-8990', 'https://www.airnav.com/airport/KLUK'],
-        'notes': ['Signature Aviation (513-871-8600) is the other FBO listed on AirNav, with fuel, parking, hangars, a terminal and lounge. Call both about fuel, ramp fees and parking before you go; prices change, so we do not list them.',
+        'fbos': [['ASRI / Waypoint Aviation', 'Lunken Field, Cincinnati, OH', '513-740-8990', 'https://www.airnav.com/airport/KLUK'],
+                 ['Signature Aviation', 'Lunken Field, Cincinnati, OH', '513-871-8600', 'https://www.airnav.com/airport/KLUK']],
+        'notes': ['AirNav lists fuel, parking and hangars at both, and a passenger terminal and lounge at Signature. Prices change, so we do not list them.',
                   'The first FBO’s AirNav listing says it has operated from a new location since 2024, offers its signature Graeter’s Ice Cream and was opening a new hangar in late 2026.',
                   'AirNav lists a landing fee. Ask the FBO what it is for your aircraft.',
                   'AirNav remarks mention deer and birds on and near the airport, so brief the arrival and departure.'],

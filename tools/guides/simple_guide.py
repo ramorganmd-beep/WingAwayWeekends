@@ -41,8 +41,9 @@ def build(g, out):
                     style=g['style'], nav=nav)]
     f = g['flight']
     P.append('<section id="flight">' + head('01', 'Aviation & getting around', f['title'], f['intro']) +
-             '<div class="arrival-grid"><div class="arrival-main"><h3>The FBO</h3>' +
-             fbo(*f['fbo']) + ''.join(f'<p class="note">{n}</p>' for n in f['notes']) + _water(f.get('water')) + '</div>'
+             '<div class="arrival-grid"><div class="arrival-main"><h3>' + ('The FBOs' if f.get('fbos') else 'The FBO') + '</h3>' +
+             ''.join(fbo(*x) for x in (f['fbos'] if f.get('fbos') else [f['fbo']])) +
+             ('<p class="note">Listed in alphabetical order. We do not rank FBOs or have any arrangement with them; call each about fuel, fees and parking.</p>' if f.get('fbos') else '') + ''.join(f'<p class="note">{n}</p>' for n in f['notes']) + _water(f.get('water')) + '</div>'
              f'<aside><span class="eyebrow">Getting around</span><h3>{f["around_title"]}</h3><p>{f["around"]}</p></aside></div></section>')
     s = g['stay']
     P.append('<section id="stay">' + head('02', 'Where to stay', s['title'], s['intro']) +
