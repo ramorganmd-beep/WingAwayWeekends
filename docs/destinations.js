@@ -7722,5 +7722,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "FL",
  "region": "Florida",
  "photo": {"slug": "pensacola", "remote": "https://images.unsplash.com/photo-1650240684559-f89e6fca4bc7?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzA1NDY4fA&ixlib=rb-4.1.0", "alt": "White sand and blue Gulf water along the Pensacola coast, seen from the Pensacola Lighthouse", "pos": "50% 50%"}
+},
+{
+ "name": "Kalamazoo & the Air Zoo",
+ "state": "Michigan",
+ "airport": "KAZO",
+ "rwy": 6952,
+ "lat": 42.234,
+ "lon": -85.5514,
+ "desc": "A Smithsonian-affiliated aviation museum with historic aircraft, simulators and a restoration center, just south of a towered airport with a full-service FBO.",
+ "tags": ["Aviation museums", "History", "Family"],
+ "guide": "kalamazoo/",
+ "stateCode": "MI",
+ "region": "Midwest",
+ "photo": {"slug": "kalamazoo", "remote": "https://images.unsplash.com/photo-1603931823259-7323c41b8687?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzA1NDc0fA&ixlib=rb-4.1.0", "alt": "Autumn trees reflected in a still lake near Kalamazoo, Michigan", "pos": "50% 50%"}
 }
 ];

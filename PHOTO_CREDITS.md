@@ -2683,3 +2683,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Kevin Dunlap on Unsplash — https://unsplash.com/photos/a-view-of-a-beach-from-a-balcony-fvA2fqS459E
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Pensacola Lighthouse, Pensacola, FL, USA
+
+## Kalamazoo & the Air Zoo
+
+- Photo by Harrison Fitts on Unsplash — https://unsplash.com/photos/brown-trees-beside-body-of-water-during-daytime-e9V3c_PLl_Y
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Kalamazoo, MI, USA

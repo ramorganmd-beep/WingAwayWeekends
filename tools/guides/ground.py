@@ -399,6 +399,15 @@ GROUND = {
         'norental': 'Not really: the museum is on a military base, so plan a car or taxi',
         'checked': 'Dec 2026',
     },
+    'kalamazoo': {
+        'fbo': 'Duncan Aviation · 269-343-2548 (per the airport; confirm)',
+        'crew': 'Not confirmed; ask Duncan',
+        'rental': 'Listings mention a courtesy car and a rental car at the FBO; confirm when you call',
+        'ride': 'Not confirmed; ask the FBO about a shuttle, taxi or ride share',
+        'town': 'The Air Zoo’s Flight Innovation Center is at 6151 Portage Rd, just south of the airport; downtown Kalamazoo is a few miles north',
+        'norental': 'Not really: the Air Zoo is close but not walkable, so plan a car or shuttle',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',
