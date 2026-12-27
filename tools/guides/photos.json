@@ -4750,5 +4750,17 @@
     "caption": "Lincoln’s monument at Oak Ridge Cemetery in Springfield.",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@teapowered?utm_source=wingaway_weekends&utm_medium=referral\">Patrick Robert Doyle</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-statue-is-surrounded-by-blooming-cherry-blossoms-7t27euwA86o?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "alton-grafton": {
+    "slug": "alton-grafton",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The brick Ruebel Hotel and saloon building on a quiet Main Street in Grafton, Illinois",
+    "w": 960,
+    "h": 640,
+    "caption": "Main Street in Grafton, on the Illinois River.",
+    "credit_html": "Ruebel Hotel, Nyttend on <a href=\"https://commons.wikimedia.org/wiki/File:Ruebel_Hotel.jpg\">Wikimedia Commons</a>, public domain. Cropped and resized for display."
   }
 }

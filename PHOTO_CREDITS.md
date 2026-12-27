@@ -2719,3 +2719,12 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Patrick Robert Doyle on Unsplash — https://unsplash.com/photos/a-statue-is-surrounded-by-blooming-cherry-blossoms-7t27euwA86o
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Oak Ridge Cemetery, Springfield, IL
+
+## Alton, Grafton
+
+- Title: Ruebel Hotel.jpg
+- Photographer: Nyttend
+- Source: https://commons.wikimedia.org/wiki/File:Ruebel_Hotel.jpg
+- License: Public domain (dedicated by the photographer) — https://commons.wikimedia.org/wiki/File:Ruebel_Hotel.jpg
+- Requirements: Public domain; credit provided as a courtesy.
+- Changes: Resized to 960px and 480px wide, cropped to a 3:2 frame, and converted to WebP and progressive JPEG. No AI generation, retouching or color alteration.

@@ -7806,5 +7806,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "IL",
  "region": "Midwest",
  "photo": {"slug": "springfield-il", "remote": "https://images.unsplash.com/photo-1752143460127-e0ff888188db?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzg4NDAxfA&ixlib=rb-4.1.0", "alt": "The Lincoln statue and monument at Oak Ridge Cemetery in Springfield, Illinois, framed by pink blossoms", "pos": "50% 50%"}
+},
+{
+ "name": "Alton, Grafton & Eagle Season",
+ "state": "Illinois",
+ "airport": "KALN",
+ "rwy": 8099,
+ "lat": 38.8903,
+ "lon": -90.046,
+ "desc": "Winter bald eagles on the Mississippi, Eagle Days and a lodge in a state park, from a towered airport with a full-service FBO.",
+ "tags": ["Outdoors","Scenic views","Wine"],
+ "guide": "alton-grafton/",
+ "stateCode": "IL",
+ "region": "Midwest",
+ "photo": {"slug": "alton-grafton", "alt": "The brick Ruebel Hotel and saloon building on a quiet Main Street in Grafton, Illinois", "pos": "50% 50%"}
 }
 ];

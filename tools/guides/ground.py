@@ -453,6 +453,15 @@ GROUND = {
         'norental': 'Not really: downtown sites are close together, but the airport is a few miles out',
         'checked': 'Dec 2026',
     },
+    'alton-grafton': {
+        'fbo': 'West Star Aviation · 618-259-3230 (per AirNav; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO about a courtesy car or rental car',
+        'ride': 'Not confirmed; ask the FBO about a taxi or ride share',
+        'town': 'Alton is about 4 miles west of the airport; Grafton and Pere Marquette State Park are farther up the Great River Road',
+        'norental': 'No: the eagle spots, Alton and Grafton are each a drive',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',
