@@ -40,11 +40,11 @@ GUIDE = {
         ],
     },
     'eat': {
-        'title': 'Basque family-style, Mediterranean and Italian.',
+        'title': 'Basque family-style, breakfast and lunch, Mediterranean and Italian.',
         'intro': 'These four have the best Google ratings among Elko restaurants with a large number of reviews (December 2026). Confirm hours before you go.',
         'cards': [
             ('Basque · 4.6 stars', 'The Star Hotel Basque Dining', '246 W Silver St, 775-738-9925. A Basque family-style restaurant that opened in 1910, rated 4.6 from about 1,930 reviews. Travel Nevada lists Monday to Saturday, 11 a.m. to 9:30 p.m., closed Sundays and major holidays. It is a restaurant, not lodging.', 'http://www.elkostarhotel.com/'),
-            ('American · 4.7 stars', 'McAdoo’s', '382 5th St, 775-777-2299. Google lists it at 4.7 stars from about 627 reviews. We could not open its site, so check its hours.', None),
+            ('Breakfast and lunch · 4.7 stars', 'McAdoo’s', '382 5th St, 775-777-2299. Google lists it at 4.7 stars from about 627 reviews. Open 7 a.m. to 3 p.m., per the owner’s check; confirm the days before you go.', None),
             ('Mediterranean · 4.7 stars', 'Odeh’s Mediterranean Restaurant', '282 11th St, 775-777-0847. Its site lists 11 a.m. to 9 p.m., Monday to Saturday, and closed Sundays. Google lists it at 4.7 stars from about 1,080 reviews.', 'https://odehsmediterraneanrestaurant.com/'),
             ('Italian · 4.5 stars', 'Luciano’s', '351 Silver St, 775-777-1808. Google lists it at 4.5 stars from about 766 reviews. Its site has the menu and reservation details.', 'http://www.lucianosnv.com/'),
         ],
