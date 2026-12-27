@@ -29,9 +29,11 @@ GUIDE = {
         'around': 'The Air Zoo’s Flight Innovation Center is at 6151 Portage Rd, just south of the airport, off I-94 exit 78, but it is not a walk from the FBOs. Ask Duncan about a courtesy car or shuttle, a rental car, or a taxi or ride share. The Flight Discovery Center is a separate building at 3101 E Milham Rd, and the Air Zoo runs an electric shuttle between its two buildings.',
     },
     'stay': {
-        'title': 'Hotels near the airport and downtown.',
-        'intro': 'We could not open the hotels’ own pages, so addresses come from travel listings. Confirm location, rates and parking before you book.',
+        'title': 'Historic inns, hotels near the airport and downtown.',
+        'intro': 'The two inns below are checked against their own sites; for the chains, addresses come from travel listings because their own pages would not open. Confirm location, rates and parking before you book.',
         'cards': [
+            ('Bed & breakfast · Downtown', 'The Kalamazoo House', 'At 447 West South St, 269-382-0880. Its site lists 10 guest rooms and suites, a complimentary two-course breakfast and free parking, close to downtown and Western Michigan University.', 'https://www.thekalamazoohouse.com/'),
+            ('Historic inn · Castle', 'Henderson Castle', 'At 100 Monroe St, 269-344-1827. A bed and breakfast with an on-site chophouse restaurant, a day spa and a rooftop hot tub, per its site. Dinner needs a reservation.', 'https://www.hendersoncastle.com/'),
             ('East Kalamazoo · Hilton', 'Tru by Hilton Kalamazoo', 'A Tru by Hilton listed at 5185 E Cork St, Kalamazoo, near I-94 and Sprinkle Rd, phone 269-492-1500, per travel listings. Check Hilton’s page for the address, amenities and distance to the airport and the Air Zoo.', 'https://www.hilton.com/en/hotels/azohkru-tru-kalamazoo'),
             ('Downtown · Radisson', 'Radisson Plaza Hotel at Kalamazoo Center', 'A Radisson in downtown Kalamazoo, listed at 100 W Michigan Ave. It is a drive from the airport and the Air Zoo. If you want a Radisson nearer the field, travel sites also list a Country Inn & Suites by Radisson at 1912 E Kilgore Rd in Portage.', 'https://www.choicehotels.com/MI608'),
             ('Near the airport', 'Airport-area hotels', 'The airport’s own site has a hotels search for Kalamazoo/Battle Creek International. Look near I-94 exit 78 for the shortest drive to the Air Zoo.', 'https://flymyairport.flyazo.com/from/AZO/hotels'),
