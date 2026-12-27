@@ -1,4 +1,4 @@
-"""Generate docs/elko/index.html: Elko & the Cowboy Poetry Gathering (KEKO).
+"""Generate docs/elko/index.html: Elko, the Ruby Mountains & Basque Dining (KEKO).
 
 Facts checked Dec 28, 2026 from: AirNav (FAA data effective Dec 24, 2026); Western Folklife Center's own site (address, Gathering dates);
 Elko Convention & Visitors Authority (museums, lodging); BLM (California Trail Center hours, admission, phone); Odeh's and Shutters own sites;
@@ -10,14 +10,14 @@ sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from simple_guide import build  # noqa: E402
 
 GUIDE = {
-    'slug': 'elko', 'name': 'Elko & the Cowboy Poetry Gathering', 'state': 'Nevada', 'number': 391, 'reviewed': 'December 28, 2026',
+    'slug': 'elko', 'name': 'Elko, the Ruby Mountains & Basque Dining', 'state': 'Nevada', 'number': 391, 'reviewed': 'December 28, 2026',
     'researched': 'December 28, 2026',
     'airport': 'KEKO', 'nm': 1799, 'flight_time': '~12 hr 15 <small>min</small>', 'style': 'Car needed',
     'place': 'Elko, Nevada',
-    'description': 'Cowboy culture, Basque dinners and the Ruby Mountains: fly into Elko, Nevada, a town that hosts the National Cowboy Poetry Gathering each January, with a 7,454-ft runway and 100LL available 24/7.',
-    'lede': 'Basque dinners, cowboy poets and the Ruby Mountains.',
-    'intro': 'Elko sits in the high desert of northeastern Nevada along Interstate 80. Its airport (KEKO) is one mile west of town, with a 7,454-ft runway and an FBO. The Western Folklife Center hosts the National Cowboy Poetry Gathering here, listed for January 25 to 30, 2027, and the visitors authority calls the Ruby Mountains and Lamoille Canyon the town’s big outdoor draw.',
-    'pills': ['History', 'Dining', 'Scenic views'],
+    'description': 'Fly into Elko, Nevada, for the Ruby Mountains and Lamoille Canyon, a family-style Basque dinner, the California Trail center and a downtown that still feels like the West. A 7,454-ft runway, an FBO and 100LL available 24/7.',
+    'lede': 'Mountains, Basque dinners and the old California Trail.',
+    'intro': 'Elko sits in the high desert of northeastern Nevada along Interstate 80, anchored by the Ruby Mountains. Its airport (KEKO) is one mile west of town, with a 7,454-ft runway and an FBO. The visitors authority lists hiking and wildflowers in Lamoille Canyon, heli-skiing in winter, a downtown mural walk, Basque dining and the rodeo, plus the California Trail Interpretive Center just west of town.',
+    'pills': ['Outdoors', 'Scenic views', 'Dining'],
     'flight': {
         'title': 'A long runway, cold winters and an easy FBO.',
         'intro': 'KEKO has no control tower, and the field is at 5,140 ft. Runway 6/24 is 7,454 by 150 ft of grooved asphalt, with a MALSR on 24 and runway 24 designated the calm-wind runway; runway 12/30 is 3,015 by 60 ft. CTAF/UNICOM is 123.0 and the ASOS is 119.275. AirNav lists 100LL and Jet A, with 100LL available 24/7, and attendance 0500 to 2100. The FAA data was effective December 24, 2026.',
@@ -50,22 +50,23 @@ GUIDE = {
         ],
     },
     'explore': {
-        'title': 'Cowboy poets, a wagon-train center and the Rubies.',
-        'intro': 'Museums are listed by the Elko Convention & Visitors Authority. Hours change by season, so check before you go.',
+        'title': 'The Ruby Mountains, the California Trail and a Western downtown.',
+        'intro': 'Activities and museums are listed by the Elko Convention & Visitors Authority. Hours and road conditions change by season, so check before you go.',
         'items': [
-            ('National Cowboy Poetry Gathering', 'The Western Folklife Center, at 501 Railroad St in the historic Pioneer Hotel building, lists the Gathering for January 25 to 30, 2027. The center also has a gift shop and gallery year round. Book lodging early, since the town fills up.', 'https://www.westernfolklife.org/', 'Western Folklife Center'),
+            ('Ruby Mountains and Lamoille Canyon', 'The visitors authority describes the Ruby Mountains as the area’s anchor, with alpine hiking, wildflowers in Lamoille Canyon, scenic drives and winter sports including heli-skiing. Roads and conditions vary by season, so check before you drive up.', 'https://exploreelko.com/things-to-do/', 'Elko visitors authority'),
             ('California Trail Interpretive Center', 'At 1 Interpretive Center Way, Exit 292 on I-80, about 8 miles west of Elko. BLM lists it open Wednesday to Sunday, 8:30 a.m. to 5 p.m., with free admission, and closed Thanksgiving, Christmas and New Year’s Day; older notices show other schedules, so call 775-738-1849 to confirm.', 'https://www.blm.gov/visit/california-trail-center', 'BLM'),
+            ('Downtown Elko', 'The visitors authority mentions a downtown mural walk, and the Star Hotel and the museums are all in the same few blocks. We did not verify the mural route, so ask at the visitors authority.', 'https://exploreelko.com/things-to-do/', 'Elko visitors authority'),
             ('Northeastern Nevada Museum', 'At 1515 Idaho St, with settler artifacts, a wildlife gallery and mastodon bones from nearby Spring Creek, per the visitors authority. We did not verify its hours.', 'https://exploreelko.com/things-to-do/museums/', 'Elko visitors authority'),
             ('Cowboy Arts & Gear Museum', 'At 542 Commercial St, in the old G.S. Garcia saddle shop, with leather stamping classes and silver engraving demonstrations. We did not verify its hours.', 'https://exploreelko.com/things-to-do/museums/', 'Elko visitors authority'),
-            ('Ruby Mountains and Lamoille Canyon', 'The visitors authority describes hiking, wildflowers and winter sports, including heli-skiing, in the Ruby Mountains. Roads and conditions vary by season, so check before you drive up.', 'https://exploreelko.com/things-to-do/', 'Elko visitors authority'),
+            ('Western Folklife Center', 'At 501 Railroad St in the historic Pioneer Hotel building, with a gift shop and gallery. It also hosts the National Cowboy Poetry Gathering, listed for January 25 to 30, 2027; book lodging early if you go then.', 'https://www.westernfolklife.org/', 'Western Folklife Center'),
         ],
     },
     'events': {
         'url': 'https://exploreelko.com/', 'button': 'See Elko events',
         'cards': [
-            ('January 25 to 30, 2027', 'National Cowboy Poetry Gathering', 'Listed by the Western Folklife Center. Book hotels and a rental car early.'),
             ('Summer', 'Ruby Mountains wildflowers', 'The visitors authority describes wildflowers in Lamoille Canyon.'),
             ('Winter', 'Heli-skiing and cold weather', 'Elko is a cold-temperature airport; check weather and altitude corrections.'),
+            ('January 25 to 30, 2027', 'National Cowboy Poetry Gathering', 'Listed by the Western Folklife Center. Book hotels and a rental car early.'),
         ],
     },
     'itinerary': {
@@ -73,17 +74,17 @@ GUIDE = {
         'days': [
             ('SATURDAY', 'Fly in and dine Basque', [
                 ('Morning', 'Land at KEKO and pick up a rental car.'),
-                ('Afternoon', 'The Western Folklife Center on Railroad St, then the Northeastern Nevada Museum.'),
+                ('Afternoon', 'Downtown: the Northeastern Nevada Museum and the Western Folklife Center.'),
                 ('Evening', 'Family-style dinner at The Star Hotel, Monday to Saturday.')]),
             ('SUNDAY', 'The California Trail and home', [
-                ('Morning', 'The California Trail Interpretive Center, open Wednesday to Sunday, about 8 miles west on I-80.'),
+                ('Morning', 'The California Trail Interpretive Center, open Wednesday to Sunday, about 8 miles west on I-80, or a drive toward the Rubies if the weather is good.'),
                 ('Afternoon', 'Fuel at Mountain West and fly home.')]),
         ],
     },
     'know': [
         ('Cold weather', 'AirNav marks KEKO a cold-temperature airport; apply altitude corrections.'),
         ('High field', 'The field is at 5,140 ft; summer density altitude matters.'),
-        ('Gathering week', 'Book lodging and a car early for the January Gathering.'),
+        ('Busy weeks', 'Lodging fills for events such as the January Gathering; book early.'),
         ('Car needed', 'Elko, the Trail Center and the Rubies are all a drive apart.'),
     ],
 }
