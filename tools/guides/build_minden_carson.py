@@ -55,7 +55,7 @@ GUIDE = {
         'items': [
             ('SoaringNV glider rides', 'At 1142 Airport Rd, on the field. Rides are arranged by phone at (775) 790-8041 or by email, per its site (other listings show 775-782-9595, so confirm). In December 2026 its site listed: Big Sky Ride, about 30 minutes, $219 (bring a friend for $35 more); Tahoe Sky Ride, about 45 minutes, $319; Emerald Bay Adventure, about 60 minutes, $530; and a Discovery Flight with an instructor, $219. Two passengers are limited to 320 lb combined, flights are weather dependent, and every passenger signs a waiver.', 'https://www.soaringnv.com/', 'SoaringNV'),
             ('Genoa', 'Travel Nevada and other sources describe Genoa as the first settlement in what became Nevada, founded in 1851, with the Mormon Station State Historical Park commemorating it. It is a small historic town a few miles south of Carson City on Highway 395.', 'https://travelnevada.com/cities/genoa/', 'Travel Nevada'),
-            ('Nevada State Railroad Museum, Carson City', 'At 2180 South Carson St, (775) 687-6953. Listings give Thursday to Monday, 9 a.m. to 4:30 p.m., closed Tuesday and Wednesday and on Thanksgiving, Christmas and New Year’s Day. The museum’s 2026 timetable lists adults $10 and children under 18 free; train rides cost extra and generally run May through November, with Santa trains in early December. Check the current schedule.', 'https://carsonrailroadmuseum.org/hours-and-location/', 'Nevada State Railroad Museum'),
+            ('Nevada State Railroad Museum, Carson City', 'At 2180 South Carson St, (775) 687-6953. Open daily, 8:30 a.m. to 4:30 p.m., and closed Christmas and New Year’s Day, per the owner’s check. Admission is $10 for adults and free for ages 17 and under. Train rides cost extra and, per the museum’s timetable, generally run May through November, with Santa trains in early December. Check the current schedule.', 'https://carsonrailroadmuseum.org/hours-and-location/', 'Nevada State Railroad Museum'),
             ('Carson City', 'The state capital has more museums and historic sites; the city’s tourism site is the place to start. We did not verify the Nevada State Museum’s hours.', 'https://visitcarsoncity.com/', 'Visit Carson City'),
         ],
     },
@@ -76,7 +76,7 @@ GUIDE = {
                 ('Afternoon', 'Check in at Carson Valley Inn or Genoa, then see Genoa.'),
                 ('Evening', 'Dinner at the steakhouse, or a drink at the Genoa Bar.')]),
             ('SUNDAY', 'Carson City and home', [
-                ('Morning', 'The Nevada State Railroad Museum, open Thursday to Monday.'),
+                ('Morning', 'The Nevada State Railroad Museum, open daily.'),
                 ('Afternoon', 'Fuel and fly home, watching for glider traffic.')]),
         ],
     },
