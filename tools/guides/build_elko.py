@@ -21,11 +21,11 @@ GUIDE = {
     'flight': {
         'title': 'A long runway, cold winters and an easy FBO.',
         'intro': 'KEKO has no control tower, and the field is at 5,140 ft. Runway 6/24 is 7,454 by 150 ft of grooved asphalt, with a MALSR on 24 and runway 24 designated the calm-wind runway; runway 12/30 is 3,015 by 60 ft. CTAF/UNICOM is 123.0 and the ASOS is 119.275. AirNav lists 100LL and Jet A, with 100LL available 24/7, and attendance 0500 to 2100. The FAA data was effective December 24, 2026.',
-        'fbo': ['Mountain West Aviation', 'Full-service FBO, per AirNav · UNICOM 122.7', '775-738-7123', 'https://www.mountainwestaviation.com/'],
+        'fbo': ['Mountain West Aviation', '815 Murray Way · 6 a.m. to 6 p.m. daily, after-hours call-outs at 775-934-4964 · UNICOM 122.7', '775-738-7123', None],
         'notes': ['AirNav lists this as a cold-temperature airport: apply altitude corrections at or below minus 25 C.',
                   'AirNav remarks mention bird activity near the airport from March through September.',
                   'The airport manager’s office is 775-777-7194.',
-                  'Ask the FBO about a courtesy car or rental car, and call for current fuel prices and hours.'],
+                  'Mountain West’s ForeFlight listing (Dec 2026) calls it the only full-service FBO at Elko Regional. It lists plane-side Jet A and 100LL service plus 100LL self-service, Wi-Fi, an Enterprise rental desk and a flight school. Ramp fees may be waived with a minimum fuel purchase, depending on aircraft size and landing weight. Call for current fuel prices.'],
         'around_title': 'You will want a car.',
         'around': 'Elko is spread along Idaho Street and Interstate 80, and the Ruby Mountains are a drive from town. The Western Folklife Center’s own visitor page lists Enterprise (775-738-2899), Hertz (775-738-3147) and Avis (775-738-4426) in Elko; confirm availability, especially during the Gathering.',
     },
@@ -44,7 +44,7 @@ GUIDE = {
         'intro': 'These four have the best Google ratings among Elko restaurants with a large number of reviews (December 2026). Confirm hours before you go.',
         'cards': [
             ('Basque · 4.6 stars', 'The Star Hotel Basque Dining', '246 W Silver St, 775-738-9925. A Basque family-style restaurant that opened in 1910, rated 4.6 from about 1,930 reviews. Travel Nevada lists Monday to Saturday, 11 a.m. to 9:30 p.m., closed Sundays and major holidays. It is a restaurant, not lodging.', 'http://www.elkostarhotel.com/'),
-            ('American · 4.7 stars', 'McAdoo’s', '382 5th St, 775-777-2299. Google lists it at 4.7 stars from about 627 reviews. We could not open its site, so check its hours.', 'http://www.mcadooselko.com/'),
+            ('American · 4.7 stars', 'McAdoo’s', '382 5th St, 775-777-2299. Google lists it at 4.7 stars from about 627 reviews. We could not open its site, so check its hours.', None),
             ('Mediterranean · 4.7 stars', 'Odeh’s Mediterranean Restaurant', '282 11th St, 775-777-0847. Its site lists 11 a.m. to 9 p.m., Monday to Saturday, and closed Sundays. Google lists it at 4.7 stars from about 1,080 reviews.', 'https://odehsmediterraneanrestaurant.com/'),
             ('Italian · 4.5 stars', 'Luciano’s', '351 Silver St, 775-777-1808. Google lists it at 4.5 stars from about 766 reviews. Its site has the menu and reservation details.', 'http://www.lucianosnv.com/'),
         ],
