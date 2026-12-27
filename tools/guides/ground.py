@@ -417,6 +417,15 @@ GROUND = {
         'norental': 'Possible with a ride share; a car is easier for Union Terminal, the riverfront and Findlay Market',
         'checked': 'Dec 2026',
     },
+    'ely': {
+        'crew': 'None: there is no FBO',
+        'rental': 'Not confirmed; ask your lodge or outfitter about a pickup',
+        'ride': 'Not confirmed; arrange a ride before you land',
+        'town': 'Ely is about four miles north of the airport',
+        'norental': 'Not really: arrange a pickup, since we could not confirm a rental car or taxi',
+        'checked': 'Dec 2026', 'nofbo': True,
+        'nofbo_note': 'There is no FBO here: call the airport office above (attended 0800 to 1700; after hours 218-343-8774) before you go.',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

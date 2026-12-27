@@ -7750,5 +7750,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "OH",
  "region": "Midwest",
  "photo": {"slug": "cincinnati", "remote": "https://images.unsplash.com/photo-1635357602792-69a3f1732b10?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzExNjM2fA&ixlib=rb-4.1.0", "alt": "The Art Deco facade and fountain of Union Terminal in Cincinnati", "pos": "50% 50%"}
+},
+{
+ "name": "Ely & the Boundary Waters",
+ "state": "Minnesota",
+ "airport": "KELO",
+ "rwy": 5596,
+ "lat": 47.824,
+ "lon": -91.8293,
+ "desc": "The gateway to a million-acre canoe wilderness, with the International Wolf Center and lakeside lodges, from a small city airport with fuel.",
+ "tags": ["Outdoors", "Lake", "Scenic views"],
+ "guide": "ely/",
+ "stateCode": "MN",
+ "region": "Heartland",
+ "photo": {"slug": "ely", "remote": "https://images.unsplash.com/photo-1647036003492-a74531750323?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzMxMTAzfA&ixlib=rb-4.1.0", "alt": "A kayak on a calm lake with forested shores near Ely, Minnesota", "pos": "50% 50%"}
 }
 ];

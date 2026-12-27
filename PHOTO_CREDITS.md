@@ -2695,3 +2695,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Fred Copley on Unsplash — https://unsplash.com/photos/a-fountain-in-front-of-a-building-with-a-clock-on-it-n-H7A9vHfak
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Cincinnati, OH, USA
+
+## Ely & the Boundary Waters
+
+- Photo by Joe Pohle on Unsplash — https://unsplash.com/photos/a-person-paddling-a-kayak-on-a-calm-lake-Ws0PByekliQ
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Ely, MN, USA
