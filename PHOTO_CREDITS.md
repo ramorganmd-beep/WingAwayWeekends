@@ -2753,12 +2753,6 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Wyoming State Capitol, Cheyenne, WY
 
-## Baton Rouge
-
-- Photo by Vladimir Oprisko on Unsplash — https://unsplash.com/photos/a-bridge-over-a-body-of-water-eO-W7HwfWuA
-- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
-- Location: Baton Rouge, LA
-
 ## Houma
 
 - Photo by Ian Wagg on Unsplash — https://unsplash.com/photos/white-long-beaked-bird-flying-over-tree-bj4Zyt7Nb6Y
@@ -2788,3 +2782,12 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: Copyrighted free use (as tagged on Wikimedia Commons)
 - Requirements: Credit the photographer.
 - Changes: Resized to 960px and 480px wide, cropped to a 3:2 frame, and converted to WebP and progressive JPEG. No AI generation, retouching or color alteration.
+
+## Baton Rouge
+
+- Title: Downtown Baton Rouge
+- Photographer: getmahesh
+- Source: https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge.jpg
+- License: CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+- Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 2.0.
+- Changes: Cropped to a 3:2 frame (removing the photographer's corner watermark), resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.

@@ -11886,23 +11886,6 @@
     "location": "Wyoming State Capitol, Cheyenne, WY"
   },
   {
-    "destination": "Baton Rouge",
-    "title": "The Mississippi River and the Baton Rouge skyline.",
-    "photographer": "Vladimir Oprisko",
-    "source_page_url": "https://unsplash.com/photos/a-bridge-over-a-body-of-water-eO-W7HwfWuA",
-    "original_image_url": "https://images.unsplash.com/photo-1665194976213-cf06ca05edeb?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA1ODgyfA&ixlib=rb-4.1.0",
-    "license": "Unsplash License",
-    "license_url": "https://unsplash.com/license",
-    "commercial_reuse_verified": true,
-    "verification_date": "2026-12-27",
-    "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
-    "changes": "Not copied; served from Unsplash with crop parameters.",
-    "alt": "A truss bridge over the Mississippi River at dusk with the Baton Rouge skyline beyond",
-    "date_taken": null,
-    "files": [],
-    "location": "Baton Rouge, LA"
-  },
-  {
     "destination": "Houma",
     "title": "A great egret in the bayou country near Houma.",
     "photographer": "Ian Wagg",
@@ -12021,6 +12004,50 @@
         "height": 320,
         "bytes": 32804,
         "sha256": "b724fc73c3e874bdb25e0c7691251c9b1f5955dfeb7ffedda29cd3bda16ed0f6"
+      }
+    ]
+  },
+  {
+    "destination": "Baton Rouge",
+    "title": "Downtown Baton Rouge.jpg",
+    "photographer": "getmahesh",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-27",
+    "requirements": "Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 2.0.",
+    "changes": "Cropped to a 3:2 frame (removing the photographer's corner watermark), resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Downtown Baton Rouge at night, lit buildings and the Louisiana skyline reflected in the Mississippi River",
+    "files": [
+      {
+        "path": "docs/assets/destinations/baton-rouge-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 40806,
+        "sha256": "97535bb807e5505cf79ce2b0810cb3381000dd942a26eca77472ae0a5e3c991a"
+      },
+      {
+        "path": "docs/assets/destinations/baton-rouge-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 60959,
+        "sha256": "3dddd546041b7f7b4d93b9e843629c170fd0023df04958b03713d8cd1894ca9a"
+      },
+      {
+        "path": "docs/assets/destinations/baton-rouge-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 14000,
+        "sha256": "34f60281ec70d1c17c7e7d78d874df65d1af693ed64519be81ccc418850ca052"
+      },
+      {
+        "path": "docs/assets/destinations/baton-rouge-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 19357,
+        "sha256": "a693c9c39ccbf17ed29e03001e755f9423a5c4bf41f23de9d846a40535976cb3"
       }
     ]
   }

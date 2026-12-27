@@ -7889,7 +7889,7 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "baton-rouge/",
  "stateCode": "LA",
  "region": "Southeast",
- "photo": {"slug": "baton-rouge", "remote": "https://images.unsplash.com/photo-1665194976213-cf06ca05edeb?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA1ODgyfA&ixlib=rb-4.1.0", "alt": "A truss bridge over the Mississippi River at dusk with the Baton Rouge skyline beyond", "pos": "50% 50%"}
+ "photo": {"slug": "baton-rouge", "alt": "Downtown Baton Rouge at night, lit buildings and the Louisiana skyline reflected in the Mississippi River", "pos": "50% 50%"}
 },
 {
  "name": "Shreveport\u2013Bossier City",
