@@ -16,8 +16,8 @@ GUIDE = {
     'flight': {
         'title': 'A big airline airport with FBOs and customs.',
         'intro': 'CYHZ, Halifax Stanfield International, sits at about 477 ft, northeast of the city. Runway 05/23 is 10,500 ft by 200 ft and runway 14/32 is 7,700 ft by 200 ft, with a control tower (118.4) and airline traffic. 100LL and Jet A-1 are listed. Expect landing, parking and FBO fees; ask your FBO before you go. Confirm everything in the Canada Flight Supplement and NOTAMs.',
-        'fbo': ['Gateway Facilities', 'FBO at CYHZ · 645 Pratt and Whitney Dr · 129.1', '902-873-1900', 'http://yhzgateway.com/'],
-        'notes': ['Other FBOs: the Shell Aerocentre (Innotech, 902-873-3737) and PAL Aviation (902-873-3575).',
+        'fbo': ['Gateway Facilities', 'FBO at CYHZ · 645 Pratt and Whitney Dr · 129.1 · listed 24 hours with crew cars in ForeFlight', '902-873-1900', 'http://yhzgateway.com/'],
+        'notes': ['Phones confirmed against a ForeFlight FBO listing in December 2026. Prices change, so we do not list them.',
                   'CYHZ is listed as an airport of entry. Call CANPASS at 1-888-226-7277 before you go and confirm the current hours and notice.',
                   'Going home, clear U.S. customs at Bangor (KBGR), about 226 nm, or Presque Isle (KPQI), about 219 nm. File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.',
                   'Fog is common on the Nova Scotia coast, especially in late spring and early summer. Have a plan B and a spare day.'],
