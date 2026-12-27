@@ -2746,3 +2746,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Keely Klenke on Unsplash — https://unsplash.com/photos/a-wagon-is-parked-in-front-of-a-building-ghHhvmE5cz4
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Wyoming Territorial Prison State Historic Site, Laramie, WY
+
+## Cheyenne
+
+- Photo by Pete Alexopoulos on Unsplash — https://unsplash.com/photos/a-large-building-with-a-clock-tower-on-top-of-it-iclfdlKzPMY
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Wyoming State Capitol, Cheyenne, WY

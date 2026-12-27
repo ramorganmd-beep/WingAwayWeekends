@@ -489,6 +489,15 @@ GROUND = {
         'norental': 'No: the prison and the mountains are each a drive',
         'checked': 'Dec 2026',
     },
+    'cheyenne': {
+        'fbo': 'Legend AeroServe · 307-634-7079 (per AirNav; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO',
+        'ride': 'Not confirmed',
+        'town': 'Downtown Cheyenne is a few miles south of the airport; AirNav lists the field one mile north of town',
+        'norental': 'No: downtown and the museums are a drive from the field',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

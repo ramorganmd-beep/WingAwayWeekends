@@ -7862,5 +7862,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "WY",
  "region": "Mountain West",
  "photo": {"slug": "laramie", "remote": "https://images.unsplash.com/photo-1693708301934-89613ef22385?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDAzNjM5fA&ixlib=rb-4.1.0", "alt": "The brick Wyoming Territorial Prison behind a black U.S. Marshal prison wagon in Laramie", "pos": "50% 50%"}
+},
+{
+ "name": "Cheyenne, Frontier Days & the Old West",
+ "state": "Wyoming",
+ "airport": "KCYS",
+ "rwy": 9270,
+ "lat": 41.1557,
+ "lon": -104.8118,
+ "desc": "The Old West Museum, the 1886 Union Pacific Depot, the State Capitol and, in late July, Cheyenne Frontier Days, with a big towered runway.",
+ "tags": ["History","Dining","Aviation museums"],
+ "guide": "cheyenne/",
+ "stateCode": "WY",
+ "region": "Mountain West",
+ "photo": {"slug": "cheyenne", "remote": "https://images.unsplash.com/photo-1684788482273-0f50cff592af?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA0NjA3fA&ixlib=rb-4.1.0", "alt": "The Wyoming State Capitol building at the head of a quiet street in Cheyenne", "pos": "50% 50%"}
 }
 ];
