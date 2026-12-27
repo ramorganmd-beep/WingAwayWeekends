@@ -4814,5 +4814,67 @@
     "caption": "The Wyoming State Capitol in Cheyenne.",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@pete_a?utm_source=wingaway_weekends&utm_medium=referral\">Pete Alexopoulos</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-large-building-with-a-clock-tower-on-top-of-it-iclfdlKzPMY?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "baton-rouge": {
+    "slug": "baton-rouge",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Downtown Baton Rouge at night, lit buildings and the Louisiana skyline reflected in the Mississippi River",
+    "w": 960,
+    "h": 640,
+    "caption": "Downtown Baton Rouge at night, beside the Mississippi.",
+    "credit_html": "Downtown Baton Rouge, getmahesh, via <a href=\"https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>. Cropped and resized for display."
+  },
+  "shreveport": {
+    "slug": "https://images.unsplash.com/photo-1564669545744-829dfe264fca?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA1OTIxfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Sunrise over a green forest canopy seen from above near Shreveport",
+    "w": 960,
+    "h": 720,
+    "caption": "Sunrise over the forests of northwest Louisiana.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@preauxmedia?utm_source=wingaway_weekends&utm_medium=referral\">Brandon Knight</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/aerial-view-of-landscape-during-daytime-_cArq7_aN1E?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "lake-charles": {
+    "slug": "lake-charles",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A boardwalk with an arched gateway and a flag beside Lake Charles, with the downtown skyline beyond",
+    "w": 960,
+    "h": 640,
+    "caption": "The boardwalk on Lake Charles, with the downtown skyline beyond.",
+    "credit_html": "Boardwalk at Lake Charles, Louisiana, Peter O'Carroll, via <a href=\"https://commons.wikimedia.org/wiki/File:Boardwalk_at_Lake_Charles,_Louisiana.jpg\">Wikimedia Commons</a>, copyrighted free use. Cropped and resized for display."
+  },
+  "new-iberia": {
+    "slug": "new-iberia",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A live oak draped in Spanish moss in front of the brick Shadows-on-the-Teche house in New Iberia, Louisiana",
+    "w": 960,
+    "h": 640,
+    "caption": "Shadows-on-the-Teche, a historic house and garden on Bayou Teche in New Iberia.",
+    "credit_html": "Shadows-on-the-Teche, Carol M. Highsmith, Library of Congress, via <a href=\"https://commons.wikimedia.org/wiki/File:Shadows-on-the-Teche,_built_as_the_home_of_a_sugar_planter,_is_situated_on_the_banks_of_the_Bayou_Teche_in_the_heart_of_Cajun_Louisiana_LCCN2011631635.tif\">Wikimedia Commons</a>, public domain. Cropped and resized for display."
+  },
+  "houma": {
+    "slug": "https://images.unsplash.com/photo-1533263609567-fc71f524039d?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA1OTIzfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A great egret in flight through a Louisiana cypress swamp",
+    "w": 960,
+    "h": 720,
+    "caption": "A great egret in the bayou country near Houma.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@iwagg?utm_source=wingaway_weekends&utm_medium=referral\">Ian Wagg</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/white-long-beaked-bird-flying-over-tree-bj4Zyt7Nb6Y?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

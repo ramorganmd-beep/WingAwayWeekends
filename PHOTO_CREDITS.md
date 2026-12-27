@@ -2752,3 +2752,42 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Pete Alexopoulos on Unsplash — https://unsplash.com/photos/a-large-building-with-a-clock-tower-on-top-of-it-iclfdlKzPMY
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Wyoming State Capitol, Cheyenne, WY
+
+## Houma
+
+- Photo by Ian Wagg on Unsplash — https://unsplash.com/photos/white-long-beaked-bird-flying-over-tree-bj4Zyt7Nb6Y
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Houma, LA
+
+## Shreveport
+
+- Photo by Brandon Knight on Unsplash — https://unsplash.com/photos/aerial-view-of-landscape-during-daytime-_cArq7_aN1E
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Shreveport, LA
+
+## New Iberia
+
+- Title: Shadows-on-the-Teche (LCCN2011631635)
+- Photographer: Carol M. Highsmith, Library of Congress
+- Source: https://commons.wikimedia.org/wiki/File:Shadows-on-the-Teche,_built_as_the_home_of_a_sugar_planter,_is_situated_on_the_banks_of_the_Bayou_Teche_in_the_heart_of_Cajun_Louisiana_LCCN2011631635.tif
+- License: Public domain (Carol M. Highsmith Archive) — https://www.loc.gov/rr/print/res/rights.html
+- Requirements: Public domain; credit provided as a courtesy.
+- Changes: Resized to 960px and 480px wide, cropped to a 3:2 frame, and converted to WebP and progressive JPEG. No AI generation, retouching or color alteration.
+
+## Lake Charles
+
+- Title: Boardwalk at Lake Charles, Louisiana
+- Photographer: Peter O'Carroll
+- Source: https://commons.wikimedia.org/wiki/File:Boardwalk_at_Lake_Charles,_Louisiana.jpg
+- License: Copyrighted free use (as tagged on Wikimedia Commons)
+- Requirements: Credit the photographer.
+- Changes: Resized to 960px and 480px wide, cropped to a 3:2 frame, and converted to WebP and progressive JPEG. No AI generation, retouching or color alteration.
+
+## Baton Rouge
+
+- Title: Downtown Baton Rouge
+- Photographer: getmahesh
+- Source: https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge.jpg
+- License: CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+- Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 2.0.
+- Changes: Cropped to a 3:2 frame (removing the photographer's corner watermark), resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.
