@@ -1,46 +1,370 @@
 {
- "30a": [["Southern Sky Aviation", "448-217-4557"]],
- "panama-city-beach": [["Southern Sky Aviation", "448-217-4557"]],
- "anna-maria-island": [["Atlantic Aviation", "941-358-9600"], ["Ascension FBO", "941-355-2902"]],
- "austin": [["Signature Aviation", "512-530-5451"], ["Million Air Austin", "737-208-1400"]],
- "birmingham": [["Million Air Birmingham", "659-223-3660"]],
- "black-hills": [["Diamond Aviation", "605-608-4044"]],
- "carlsbad": [["Western Aviation, LLC", "760-438-6800"], ["Carlsbad Jet Center", "760-891-2800"]],
- "colorado-springs": [["jetCenters of Colorado", "877-853-7523"]],
- "crater-lake": [["RMC Aviation", "541-891-9372"]],
- "dahlonega": [["Lanier Flight Center", "678-989-2395"]],
- "lake-lanier": [["Lanier Flight Center", "678-989-2395"]],
- "daytona-beach": [["Yelvington Jet Aviation", "386-257-7791"], ["ATP Jet Center", "386-385-8880"]],
- "estes-park": [["Professional Aircraft Services", "970-679-4633"]],
- "fairbanks": [["FBO Fairbanks / Everts Fuel", "907-474-9494"]],
- "fort-lauderdale": [["Signature Aviation", "954-351-2003"], ["Atlantic Aviation", "954-772-7444"], ["W Aviation FBO", "954-915-7024"], ["Sheltair Aviation", "954-771-2210"]],
- "kansas-city": [["Signature Aviation", "816-842-8484"]],
- "kauai": [["Signature Aviation", "808-245-7440"]],
- "kona": [["Big Island Jet Center", "808-867-2452"], ["Signature Aviation", "808-329-4682"]],
- "las-vegas": [["All In Aviation", "702-255-4622"]],
- "lincoln-ne": [["Atlantic Aviation", "402-475-8600"]],
- "little-rock": [["Signature Aviation", "501-374-6582"]],
- "mccall": [["Dew Aircraft", "208-634-4088"]],
- "missoula": [["Northstar Jet FBO", "406-721-8886"], ["Blackfoot Aviation", "406-519-3757"]],
- "monterey-carmel": [["Del Monte Aviation", "831-373-4151"]],
- "big-sur": [["Del Monte Aviation", "831-373-4151"]],
- "naples": [["Naples Jet Center", "239-649-7900"]],
- "nashville": [["Duncan Aviation", "615-812-8608"]],
- "new-orleans": [["Skyborne FBO", "504-946-3835"], ["Signature Aviation", "504-241-2800"]],
- "oklahoma-city": [["AvionAero FBO", "405-881-2465"]],
- "orlando": [["Velocity Aviation Kissimmee", "407-846-8001"]],
- "palo-duro-canyon": [["Haven FBO", "855-774-2836"]],
- "pittsburgh": [["Atlantic Aviation", "412-267-8000"]],
- "scottsdale": [["Atlantic Aviation", "480-948-2400"], ["Signature Aviation", "480-951-2525"]],
- "seattle": [["Signature Aviation", "206-763-0350"], ["Skyservice Seattle", "206-762-6376"]],
- "sheridan": [["Sheridan Pilots 307", "307-365-2626"]],
- "st-francisville": [["Signature Aviation", "225-356-1401"], ["Williams Jet Center", "225-235-3661"]],
- "st-michaels": [["Easton Jet Service", "410-820-8770"]],
- "thomasville": [["Plane Cents Aero Services", "850-759-9296"], ["RL Aviation", "229-221-0630"]],
- "tucson": [["Executive Air Tucson", "520-445-6375"], ["Tucson Jet Center", "520-746-1411"], ["Atlantic Aviation", "520-889-0593"]],
- "tulsa": [["Riverside Jet Center", "918-904-0634"]],
- "twin-cities": [["St. Paul Flight Center", "651-227-8108"]],
- "wichita": [["Signature Aviation", "316-522-2010"]],
- "yosemite": [["Airborrn Aviation Services", "209-966-2143"]],
- "zion": [["Sandstone Aviation", "435-674-1000"], ["Above View Jet Center", "435-688-2111"]]
+ "30a": [
+  [
+   "Southern Sky Aviation",
+   "448-217-4557"
+  ]
+ ],
+ "panama-city-beach": [
+  [
+   "Southern Sky Aviation",
+   "448-217-4557"
+  ]
+ ],
+ "anna-maria-island": [
+  [
+   "Atlantic Aviation",
+   "941-358-9600"
+  ],
+  [
+   "Ascension FBO",
+   "941-355-2902"
+  ]
+ ],
+ "austin": [
+  [
+   "Signature Aviation",
+   "512-530-5451"
+  ],
+  [
+   "Million Air Austin",
+   "737-208-1400"
+  ]
+ ],
+ "birmingham": [
+  [
+   "Million Air Birmingham",
+   "659-223-3660"
+  ]
+ ],
+ "black-hills": [
+  [
+   "Diamond Aviation",
+   "605-608-4044"
+  ]
+ ],
+ "carlsbad": [
+  [
+   "Western Aviation, LLC",
+   "760-438-6800"
+  ],
+  [
+   "Carlsbad Jet Center",
+   "760-891-2800"
+  ]
+ ],
+ "colorado-springs": [
+  [
+   "jetCenters of Colorado",
+   "877-853-7523"
+  ]
+ ],
+ "crater-lake": [
+  [
+   "RMC Aviation",
+   "541-891-9372"
+  ]
+ ],
+ "dahlonega": [
+  [
+   "Lanier Flight Center",
+   "678-989-2395"
+  ]
+ ],
+ "lake-lanier": [
+  [
+   "Lanier Flight Center",
+   "678-989-2395"
+  ]
+ ],
+ "daytona-beach": [
+  [
+   "Yelvington Jet Aviation",
+   "386-257-7791"
+  ],
+  [
+   "ATP Jet Center",
+   "386-385-8880"
+  ]
+ ],
+ "estes-park": [
+  [
+   "Professional Aircraft Services",
+   "970-679-4633"
+  ]
+ ],
+ "fairbanks": [
+  [
+   "FBO Fairbanks / Everts Fuel",
+   "907-474-9494"
+  ]
+ ],
+ "fort-lauderdale": [
+  [
+   "Signature Aviation",
+   "954-351-2003"
+  ],
+  [
+   "Atlantic Aviation",
+   "954-772-7444"
+  ],
+  [
+   "W Aviation FBO",
+   "954-915-7024"
+  ],
+  [
+   "Sheltair Aviation",
+   "954-771-2210"
+  ]
+ ],
+ "kansas-city": [
+  [
+   "Signature Aviation",
+   "816-842-8484"
+  ]
+ ],
+ "kauai": [
+  [
+   "Signature Aviation",
+   "808-245-7440"
+  ]
+ ],
+ "kona": [
+  [
+   "Big Island Jet Center",
+   "808-867-2452"
+  ],
+  [
+   "Signature Aviation",
+   "808-329-4682"
+  ]
+ ],
+ "las-vegas": [
+  [
+   "All In Aviation",
+   "702-255-4622"
+  ]
+ ],
+ "lincoln-ne": [
+  [
+   "Atlantic Aviation",
+   "402-475-8600"
+  ]
+ ],
+ "little-rock": [
+  [
+   "Signature Aviation",
+   "501-374-6582"
+  ]
+ ],
+ "mccall": [
+  [
+   "Dew Aircraft",
+   "208-634-4088"
+  ]
+ ],
+ "missoula": [
+  [
+   "Northstar Jet FBO",
+   "406-721-8886"
+  ],
+  [
+   "Blackfoot Aviation",
+   "406-519-3757"
+  ]
+ ],
+ "monterey-carmel": [
+  [
+   "Del Monte Aviation",
+   "831-373-4151"
+  ]
+ ],
+ "big-sur": [
+  [
+   "Del Monte Aviation",
+   "831-373-4151"
+  ]
+ ],
+ "naples": [
+  [
+   "Naples Jet Center",
+   "239-649-7900"
+  ]
+ ],
+ "nashville": [
+  [
+   "Duncan Aviation",
+   "615-812-8608"
+  ]
+ ],
+ "new-orleans": [
+  [
+   "Skyborne FBO",
+   "504-946-3835"
+  ],
+  [
+   "Signature Aviation",
+   "504-241-2800"
+  ]
+ ],
+ "oklahoma-city": [
+  [
+   "AvionAero FBO",
+   "405-881-2465"
+  ]
+ ],
+ "orlando": [
+  [
+   "Velocity Aviation Kissimmee",
+   "407-846-8001"
+  ]
+ ],
+ "palo-duro-canyon": [
+  [
+   "Haven FBO",
+   "855-774-2836"
+  ]
+ ],
+ "pittsburgh": [
+  [
+   "Atlantic Aviation",
+   "412-267-8000"
+  ]
+ ],
+ "scottsdale": [
+  [
+   "Atlantic Aviation",
+   "480-948-2400"
+  ],
+  [
+   "Signature Aviation",
+   "480-951-2525"
+  ]
+ ],
+ "seattle": [
+  [
+   "Signature Aviation",
+   "206-763-0350"
+  ],
+  [
+   "Skyservice Seattle",
+   "206-762-6376"
+  ]
+ ],
+ "sheridan": [
+  [
+   "Sheridan Pilots 307",
+   "307-365-2626"
+  ]
+ ],
+ "st-francisville": [
+  [
+   "Signature Aviation",
+   "225-356-1401"
+  ],
+  [
+   "Williams Jet Center",
+   "225-235-3661"
+  ]
+ ],
+ "st-michaels": [
+  [
+   "Easton Jet Service",
+   "410-820-8770"
+  ]
+ ],
+ "thomasville": [
+  [
+   "Plane Cents Aero Services",
+   "850-759-9296"
+  ],
+  [
+   "RL Aviation",
+   "229-221-0630"
+  ]
+ ],
+ "tucson": [
+  [
+   "Executive Air Tucson",
+   "520-445-6375"
+  ],
+  [
+   "Tucson Jet Center",
+   "520-746-1411"
+  ],
+  [
+   "Atlantic Aviation",
+   "520-889-0593"
+  ]
+ ],
+ "tulsa": [
+  [
+   "Riverside Jet Center",
+   "918-904-0634"
+  ]
+ ],
+ "twin-cities": [
+  [
+   "St. Paul Flight Center",
+   "651-227-8108"
+  ]
+ ],
+ "wichita": [
+  [
+   "Signature Aviation",
+   "316-522-2010"
+  ]
+ ],
+ "yosemite": [
+  [
+   "Airborrn Aviation Services",
+   "209-966-2143"
+  ]
+ ],
+ "zion": [
+  [
+   "Sandstone Aviation",
+   "435-674-1000"
+  ],
+  [
+   "Above View Jet Center",
+   "435-688-2111"
+  ]
+ ],
+ "halifax": [
+  [
+   "Shell Aerocentre (Innotech)",
+   "902-873-3737",
+   "FBO at CYHZ; phone from our guide research, confirm when you call",
+   null
+  ],
+  [
+   "PAL Aviation",
+   "902-873-3575",
+   "FBO at CYHZ; phone from our guide research, confirm when you call",
+   null
+  ]
+ ],
+ "ottawa": [
+  [
+   "Innotech / Execaire / Shell Aerocentre",
+   null,
+   "South Field FBO at CYOW · 123.0; confirm details",
+   null
+  ],
+  [
+   "World Fuel Services / Skyservice / Air Elite",
+   "613-739-3776",
+   "South Field FBO at CYOW · 129.85; confirm details",
+   null
+  ]
+ ],
+ "saskatoon": [
+  [
+   "Kreos Aviation",
+   "306-955-7367",
+   "16 Wayne Hicks Ln, Saskatoon; phone from Kreos’s own site",
+   "https://www.kreosaviation.com/"
+  ]
+ ]
 }

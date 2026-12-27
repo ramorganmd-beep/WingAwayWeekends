@@ -66,7 +66,7 @@ def process(p):
         if c:
             code = airport(p.parent.name)
             href = f'https://www.airnav.com/airport/{code}'
-            cards = ''.join(fbo(n, f'Listed on AirNav for {code}; confirm details', ph, href) for n, ph in extra)
+            cards = ''.join(fbo(r[0], r[2] if len(r) > 2 else f'Listed on AirNav for {code}; confirm details', r[1], (r[3] if len(r) > 3 else href)) for r in extra)
             seg = seg[:c.end()] + '<!--wa-fboextra-->' + cards + '<!--/wa-fboextra-->' + seg[c.end():]
     s = s[:i] + seg + s[j:]
     if s != orig:
