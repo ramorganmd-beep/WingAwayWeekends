@@ -11979,5 +11979,49 @@
         "sha256": "74a824da5cfe7ffc7f96927f72f19adb8e2ccc8c8e601a9b0bff8e74925ebe22"
       }
     ]
+  },
+  {
+    "destination": "Lake Charles",
+    "title": "Boardwalk at Lake Charles, Louisiana.jpg",
+    "photographer": "Peter O'Carroll",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Boardwalk_at_Lake_Charles,_Louisiana.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Boardwalk_at_Lake_Charles,_Louisiana.jpg",
+    "license": "Copyrighted free use (Wikimedia Commons)",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Boardwalk_at_Lake_Charles,_Louisiana.jpg",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-27",
+    "requirements": "Credit the photographer; license as stated on the Commons file page.",
+    "changes": "Resized to 960px and 480px wide, cropped to a 3:2 frame, and converted to WebP and progressive JPEG. No AI generation, retouching or color alteration.",
+    "alt": "A boardwalk with an arched gateway and a flag beside Lake Charles, with the downtown skyline beyond",
+    "files": [
+      {
+        "path": "docs/assets/destinations/lake-charles-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 74338,
+        "sha256": "c1c91380149b23f235172ec93fe9d07cc7f4ff328f50ff12990854151ac047de"
+      },
+      {
+        "path": "docs/assets/destinations/lake-charles-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 113419,
+        "sha256": "a4c05bad474d009477a4a5645c19b7fd935e03a2ccbf0213bd3e5afeb4c82e5f"
+      },
+      {
+        "path": "docs/assets/destinations/lake-charles-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 24170,
+        "sha256": "946f439497a164715e585fce08c6a36bfa478d85116552bddf841854b0be8ada"
+      },
+      {
+        "path": "docs/assets/destinations/lake-charles-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 32804,
+        "sha256": "b724fc73c3e874bdb25e0c7691251c9b1f5955dfeb7ffedda29cd3bda16ed0f6"
+      }
+    ]
   }
 ]

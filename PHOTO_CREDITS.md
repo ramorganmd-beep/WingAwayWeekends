@@ -2779,3 +2779,12 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: Public domain (Carol M. Highsmith Archive) — https://www.loc.gov/rr/print/res/rights.html
 - Requirements: Public domain; credit provided as a courtesy.
 - Changes: Resized to 960px and 480px wide, cropped to a 3:2 frame, and converted to WebP and progressive JPEG. No AI generation, retouching or color alteration.
+
+## Lake Charles
+
+- Title: Boardwalk at Lake Charles, Louisiana
+- Photographer: Peter O'Carroll
+- Source: https://commons.wikimedia.org/wiki/File:Boardwalk_at_Lake_Charles,_Louisiana.jpg
+- License: Copyrighted free use (as tagged on Wikimedia Commons)
+- Requirements: Credit the photographer.
+- Changes: Resized to 960px and 480px wide, cropped to a 3:2 frame, and converted to WebP and progressive JPEG. No AI generation, retouching or color alteration.

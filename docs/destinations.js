@@ -7945,6 +7945,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "lake-charles/",
  "stateCode": "LA",
  "region": "Southeast",
- "photo": {"slug": "lake-charles", "alt": "The Lake Charles skyline seen across the lake, with a pelican on a piling in the foreground", "pos": "50% 50%"}
+ "photo": {"slug": "lake-charles", "alt": "A boardwalk with an arched gateway and a flag beside Lake Charles, with the downtown skyline beyond", "pos": "50% 50%"}
 }
 ];
