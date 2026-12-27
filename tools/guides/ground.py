@@ -462,6 +462,15 @@ GROUND = {
         'norental': 'No: the eagle spots, Alton and Grafton are each a drive',
         'checked': 'Dec 2026',
     },
+    'minden-carson': {
+        'fbo': 'Hutt Aviation · 775-782-8277 (per AirNav; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO about a courtesy car or rental car',
+        'ride': 'Not confirmed; ask the FBO about a taxi or ride share',
+        'town': 'Minden and Gardnerville are a few miles south of the field, Genoa is a few miles beyond, and Carson City is to the north; Lake Tahoe is roughly 20 minutes away per Carson Valley Inn',
+        'norental': 'No: Genoa, Carson City and Tahoe are each a drive',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

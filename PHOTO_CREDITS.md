@@ -2728,3 +2728,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: Public domain (dedicated by the photographer) — https://commons.wikimedia.org/wiki/File:Ruebel_Hotel.jpg
 - Requirements: Public domain; credit provided as a courtesy.
 - Changes: Resized to 960px and 480px wide, cropped to a 3:2 frame, and converted to WebP and progressive JPEG. No AI generation, retouching or color alteration.
+
+## Carson Valley
+
+- Photo by Roland Schumann on Unsplash — https://unsplash.com/photos/red-and-green-trees-near-mountain-during-daytime-IRyWXzTnJGA
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Carson Valley, Carson City, NV

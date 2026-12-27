@@ -7820,5 +7820,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "IL",
  "region": "Midwest",
  "photo": {"slug": "alton-grafton", "alt": "The brick Ruebel Hotel and saloon building on a quiet Main Street in Grafton, Illinois", "pos": "50% 50%"}
+},
+{
+ "name": "Minden, Carson Valley & Genoa",
+ "state": "Nevada",
+ "airport": "KMEV",
+ "rwy": 7399,
+ "lat": 39.0003,
+ "lon": -119.751,
+ "desc": "Glider rides from a famous soaring airport, Genoa, Nevada's oldest settlement, and a railroad museum in Carson City, 20 minutes from Lake Tahoe.",
+ "tags": ["Scenic views","History","Dining"],
+ "guide": "minden-carson/",
+ "stateCode": "NV",
+ "region": "Mountain West",
+ "photo": {"slug": "minden-carson", "remote": "https://images.unsplash.com/photo-1603148957292-fe9e16a3f7db?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzk1NDQxfA&ixlib=rb-4.1.0", "alt": "Red and gold autumn trees below snow-dusted mountains in Carson Valley, Nevada", "pos": "50% 50%"}
 }
 ];
