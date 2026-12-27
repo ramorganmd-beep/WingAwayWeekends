@@ -623,7 +623,7 @@ GROUND = {
         'checked': 'Nov 2026',
     },
     'jackson-hole': {
-        'fbo': 'Jackson Hole Flight Services · 307-733-4767',
+        'fbo': 'Jackson Hole Flight Services · 307-733-4767 · 0600-2130 daily, no services after hours (ForeFlight, Dec 2026)',
         'crew': 'Not confirmed; ask when you call ahead',
         'rental': 'Avis, Budget, Enterprise, Hertz and National on site at the airport',
         'ride': 'Uber and Lyft run but can be scarce in peak season; taxis and shuttles too',
