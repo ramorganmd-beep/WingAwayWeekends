@@ -2701,3 +2701,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Joe Pohle on Unsplash — https://unsplash.com/photos/a-person-paddling-a-kayak-on-a-calm-lake-Ws0PByekliQ
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Ely, MN, USA
+
+## Ogden
+
+- Photo by Chase Charaba on Unsplash — https://unsplash.com/photos/brown-rocky-mountain-near-body-of-water-during-daytime-exUTnonJ0D0
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Ogden, UT

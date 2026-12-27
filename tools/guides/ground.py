@@ -426,6 +426,15 @@ GROUND = {
         'checked': 'Dec 2026', 'nofbo': True,
         'nofbo_note': 'There is no FBO here: call the airport office above (attended 0800 to 1700; after hours 218-343-8774) before you go.',
     },
+    'ogden': {
+        'fbo': 'Avflight Ogden · 801-627-0040; Mountain Valley Aviation · 801-394-3400 (per AirNav; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO about a courtesy car or rental car',
+        'ride': 'Not confirmed; ask the FBO about a shuttle, taxi or ride share',
+        'town': 'Downtown Ogden and Historic 25th Street are a few miles northeast; the Hill Aerospace Museum is by the Roy gate near I-15 exit 338, per listings',
+        'norental': 'No: the museum, 25th Street and Ogden Valley are each a drive',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

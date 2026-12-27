@@ -7764,5 +7764,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MN",
  "region": "Heartland",
  "photo": {"slug": "ely", "remote": "https://images.unsplash.com/photo-1647036003492-a74531750323?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4MzMxMTAzfA&ixlib=rb-4.1.0", "alt": "A kayak on a calm lake with forested shores near Ely, Minnesota", "pos": "50% 50%"}
+},
+{
+ "name": "Ogden & the Hill Aerospace Museum",
+ "state": "Utah",
+ "airport": "KOGD",
+ "rwy": 8107,
+ "lat": 41.196,
+ "lon": -112.012,
+ "desc": "A free aerospace museum, Historic 25th Street and Ogden Valley, from a towered airport with two FBOs.",
+ "tags": ["Aviation museums","History","Dining"],
+ "guide": "ogden/",
+ "stateCode": "UT",
+ "region": "Mountain West",
+ "photo": {"slug": "ogden", "remote": "https://images.unsplash.com/photo-1594091607165-5a9fc20f54bf?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzg0NTIxfA&ixlib=rb-4.1.0", "alt": "Mountains rising over the Ogden valley and city in Utah", "pos": "50% 50%"}
 }
 ];

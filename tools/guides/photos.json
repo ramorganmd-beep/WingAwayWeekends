@@ -4711,5 +4711,18 @@
     "caption": "Calm water and forested shores near Ely.",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@joepohle?utm_source=wingaway_weekends&utm_medium=referral\">Joe Pohle</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-person-paddling-a-kayak-on-a-calm-lake-Ws0PByekliQ?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "ogden": {
+    "slug": "https://images.unsplash.com/photo-1594091607165-5a9fc20f54bf?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzg0NTIxfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Mountains rising over the Ogden valley and city in Utah",
+    "w": 960,
+    "h": 720,
+    "caption": "Mountains above Ogden, Utah.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@chasecharaba?utm_source=wingaway_weekends&utm_medium=referral\">Chase Charaba</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/brown-rocky-mountain-near-body-of-water-during-daytime-exUTnonJ0D0?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }
