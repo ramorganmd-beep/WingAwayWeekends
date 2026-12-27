@@ -2,7 +2,7 @@
 
 Facts checked Dec 28, 2026 from: AirNav (FAA data effective Dec 24, 2026); Visit Cheyenne (Frontier Days 2027 dates); the Old West Museum's and the
 Cheyenne Depot Museum's own sites (hours, rates, phones). Hotel and restaurant ratings, addresses and phones come from Google Places listings (Dec 2026).
-Not verified, so left out: Legend AeroServe's own hours and services, courtesy cars, restaurant hours, drive times.
+Legend AeroServe details are from its ForeFlight listing (Dec 2026). Not verified, so left out: restaurant hours, drive times.
 """
 import sys
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
@@ -20,13 +20,13 @@ GUIDE = {
     'flight': {
         'title': 'A towered field with room to spare.',
         'intro': 'KCYS has a control tower: tower 118.7, ground 121.9, approach and departure 124.55, all listed 0600 to 2200, with ATIS 134.425. Field elevation is 6,160 ft. Runway 9/27 is 9,270 by 150 ft of grooved concrete with a MALSR on 27, and runway 13/31 is 6,690 by 150 ft. AirNav lists 100LL, Jet A and Jet A-1, after-hours fuel by calling 307-634-7079, a tiedown fee and no landing fee. The FAA data was effective December 24, 2026.',
-        'fbo': ['Legend AeroServe', 'Full-service FBO, per AirNav · after-hours fuel by phone', '307-634-7079', 'https://www.airnav.com/airport/KCYS'],
+        'fbo': ['Legend AeroServe', '3913 Evans Ave · 6 a.m. to 10 p.m. daily · after-hours fuel by phone', '307-634-7079', 'https://www.airnav.com/airport/KCYS'],
         'notes': ['AirNav’s remarks tell pilots to avoid F.E. Warren Air Force Base at all times; it is close to Cheyenne.',
                   'KCYS is also home to the Wyoming Air National Guard. AirNav notes that parking on the military ramp needs prior permission.',
                   'Expect heavy fly-in traffic and high demand for parking around Frontier Days; call the FBO early.',
-                  'We could not open the FBO’s own site, so call for hours, services, a courtesy car and current fuel prices.'],
+                  'Legend AeroServe’s ForeFlight listing (Dec 2026) shows Avfuel contract fuel, GPU and air start, Type I and IV deicing up to a Boeing 737, a heated hangar, tiedowns, lavatory service, airstairs, baggage handling, charter, an executive conference room, crew cars, and Hertz, Avis and Enterprise rentals. It says facility fees are waived with a fuel purchase and the GPU is discounted with fuel. Call for current fuel prices.'],
         'around_title': 'You will want a car.',
-        'around': 'Downtown Cheyenne and the museums are a few miles south of the airport. Ask Legend AeroServe about a courtesy car, or plan on a rental car or a ride share.',
+        'around': 'Downtown Cheyenne and the museums are a few miles south of the airport. Legend AeroServe lists crew cars and on-site Hertz, Avis and Enterprise rentals; ask about availability, especially during Frontier Days.',
     },
     'stay': {
         'title': 'Highly rated chain hotels, plus a big resort.',

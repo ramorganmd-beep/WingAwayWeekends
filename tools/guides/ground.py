@@ -490,9 +490,9 @@ GROUND = {
         'checked': 'Dec 2026',
     },
     'cheyenne': {
-        'fbo': 'Legend AeroServe · 307-634-7079 (per AirNav; confirm)',
-        'crew': 'Not confirmed; ask the FBO',
-        'rental': 'Not confirmed; ask the FBO',
+        'fbo': 'Legend AeroServe · 307-634-7079 · 6 a.m.-10 p.m. daily (ForeFlight, Dec 2026)',
+        'crew': 'Crew cars listed by the FBO; ask about availability',
+        'rental': 'Hertz, Avis and Enterprise listed by the FBO',
         'ride': 'Not confirmed',
         'town': 'Downtown Cheyenne is a few miles south of the airport; AirNav lists the field one mile north of town',
         'norental': 'No: downtown and the museums are a drive from the field',
