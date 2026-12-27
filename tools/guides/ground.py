@@ -480,6 +480,15 @@ GROUND = {
         'norental': 'No: the Trail Center and the Ruby Mountains are each a drive',
         'checked': 'Dec 2026',
     },
+    'laramie': {
+        'fbo': 'Cowboy Aviation · 307-742-4164 (per AirNav; confirm)',
+        'crew': 'AirNav lists courtesy transportation; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO',
+        'ride': 'Not confirmed',
+        'town': 'Downtown Laramie is about three miles east of the airport per AirNav',
+        'norental': 'No: the prison and the mountains are each a drive',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

@@ -7848,5 +7848,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NV",
  "region": "Mountain West",
  "photo": {"slug": "elko", "remote": "https://images.unsplash.com/photo-1784496016154-0f6d040b452e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzk5MzgyfA&ixlib=rb-4.1.0", "alt": "A deep blue mountain lake among rocky peaks near Elko, Nevada", "pos": "50% 50%"}
+},
+{
+ "name": "Laramie, the Territorial Prison & the Snowy Range",
+ "state": "Wyoming",
+ "airport": "KLAR",
+ "rwy": 8503,
+ "lat": 41.3121,
+ "lon": -105.6753,
+ "desc": "The Wyoming Territorial Prison, Vedauwoo's rocks, the Snowy Range and a historic university-town downtown on the high plains.",
+ "tags": ["History","Outdoors","Scenic views"],
+ "guide": "laramie/",
+ "stateCode": "WY",
+ "region": "Mountain West",
+ "photo": {"slug": "laramie", "remote": "https://images.unsplash.com/photo-1693708301934-89613ef22385?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDAzNjM5fA&ixlib=rb-4.1.0", "alt": "The brick Wyoming Territorial Prison behind a black U.S. Marshal prison wagon in Laramie", "pos": "50% 50%"}
 }
 ];

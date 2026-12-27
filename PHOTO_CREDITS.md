@@ -2740,3 +2740,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by daniel melko on Unsplash — https://unsplash.com/photos/deep-blue-mountain-lake-surrounded-by-rocky-terrain-and-trees-_suOLcg_H4E
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Elko, NV
+
+## Laramie
+
+- Photo by Keely Klenke on Unsplash — https://unsplash.com/photos/a-wagon-is-parked-in-front-of-a-building-ghHhvmE5cz4
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Wyoming Territorial Prison State Historic Site, Laramie, WY
