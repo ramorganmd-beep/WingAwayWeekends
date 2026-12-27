@@ -20,11 +20,11 @@ GUIDE = {
     'flight': {
         'title': 'A long runway at altitude, with a landing fee.',
         'intro': 'KLAR has no control tower, and the field is at 7,284 ft, so density altitude matters in summer. Runway 3/21 is 8,503 by 150 ft of grooved asphalt and runway 12/30 is 6,301 by 100 ft, with approach lights on 30. CTAF/UNICOM is 123.05 and the ASOS is 135.475. AirNav lists 100LL and Jet A, a landing fee, and attendance 0600 to 1900 from October to April and 0700 to 1900 from May to September. The FAA data was effective December 24, 2026.',
-        'fbo': ['Cowboy Aviation', 'Full-service FBO and airport management, per AirNav; AirNav lists courtesy transportation', '307-742-4164', None],
+        'fbo': ['Cowboy Aviation', '555 General Brees Rd · 7 a.m. to 8 p.m. daily · UNICOM 123.05 · also airport management', '307-742-4164', 'https://flylaramie.com/'],
         'notes': ['AirNav lists a landing fee at the airport; ask Cowboy Aviation how it applies to your aircraft.',
                   'Denver Center provides approach and departure service on 125.9 (Cheyenne RCAG); AirNav says to contact Denver Center for clearance if you cannot reach it on the radio.',
                   'Winter weather and snow come early and stay late at 7,284 ft; check conditions before you launch.',
-                  'We could not open the FBO’s own site, so call for hours, courtesy-car availability and current fuel prices.'],
+                  'Cowboy Aviation’s hours and address are from its ForeFlight listing (Dec 2026). AirNav lists courtesy transportation; call to ask what is available, and for current fuel prices.'],
         'around_title': 'You will want a car.',
         'around': 'The Territorial Prison is on Snowy Range Road, downtown is a few miles east, and Vedauwoo and the Snowy Range are farther out. AirNav lists courtesy transportation at Cowboy Aviation, but ask what is actually available; plan on a rental car or a taxi.',
     },
