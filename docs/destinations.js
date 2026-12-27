@@ -7834,5 +7834,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NV",
  "region": "Mountain West",
  "photo": {"slug": "minden-carson", "remote": "https://images.unsplash.com/photo-1603148957292-fe9e16a3f7db?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzk1NDQxfA&ixlib=rb-4.1.0", "alt": "Red and gold autumn trees below snow-dusted mountains in Carson Valley, Nevada", "pos": "50% 50%"}
+},
+{
+ "name": "Elko & the Cowboy Poetry Gathering",
+ "state": "Nevada",
+ "airport": "KEKO",
+ "rwy": 7454,
+ "lat": 40.8249,
+ "lon": -115.7917,
+ "desc": "Basque dinners, the National Cowboy Poetry Gathering and the Ruby Mountains in Nevada's high desert.",
+ "tags": ["History","Dining","Scenic views"],
+ "guide": "elko/",
+ "stateCode": "NV",
+ "region": "Mountain West",
+ "photo": {"slug": "elko", "remote": "https://images.unsplash.com/photo-1784496016154-0f6d040b452e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzk5MzgyfA&ixlib=rb-4.1.0", "alt": "A deep blue mountain lake among rocky peaks near Elko, Nevada", "pos": "50% 50%"}
 }
 ];

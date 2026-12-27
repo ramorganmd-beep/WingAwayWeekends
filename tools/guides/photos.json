@@ -4775,5 +4775,18 @@
     "caption": "Autumn color in Carson Valley, Nevada.",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@tahoe_roland?utm_source=wingaway_weekends&utm_medium=referral\">Roland Schumann</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/red-and-green-trees-near-mountain-during-daytime-IRyWXzTnJGA?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "elko": {
+    "slug": "https://images.unsplash.com/photo-1784496016154-0f6d040b452e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzk5MzgyfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A deep blue mountain lake among rocky peaks near Elko, Nevada",
+    "w": 960,
+    "h": 720,
+    "caption": "A mountain lake near Elko, Nevada.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@damelko?utm_source=wingaway_weekends&utm_medium=referral\">daniel melko</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/deep-blue-mountain-lake-surrounded-by-rocky-terrain-and-trees-_suOLcg_H4E?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

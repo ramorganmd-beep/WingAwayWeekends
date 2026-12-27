@@ -2734,3 +2734,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Roland Schumann on Unsplash — https://unsplash.com/photos/red-and-green-trees-near-mountain-during-daytime-IRyWXzTnJGA
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Carson Valley, Carson City, NV
+
+## Elko
+
+- Photo by daniel melko on Unsplash — https://unsplash.com/photos/deep-blue-mountain-lake-surrounded-by-rocky-terrain-and-trees-_suOLcg_H4E
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Elko, NV

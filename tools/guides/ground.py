@@ -471,6 +471,15 @@ GROUND = {
         'norental': 'No: Genoa, Carson City and Tahoe are each a drive',
         'checked': 'Dec 2026',
     },
+    'elko': {
+        'fbo': 'Mountain West Aviation · 775-738-7123 (per AirNav; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Enterprise 775-738-2899, Hertz 775-738-3147 and Avis 775-738-4426 per the Western Folklife Center (confirm)',
+        'ride': 'Not confirmed',
+        'town': 'Elko is about one mile east of the airport per AirNav, along Idaho St and I-80',
+        'norental': 'No: the Trail Center and the Ruby Mountains are each a drive',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',
