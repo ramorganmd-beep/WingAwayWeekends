@@ -7932,5 +7932,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "LA",
  "region": "Southeast",
  "photo": {"slug": "houma", "remote": "https://images.unsplash.com/photo-1533263609567-fc71f524039d?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA1OTIzfA&ixlib=rb-4.1.0", "alt": "A great egret in flight through a Louisiana cypress swamp", "pos": "50% 50%"}
+},
+{
+ "name": "Lake Charles & the Creole Nature Trail",
+ "state": "Louisiana",
+ "airport": "KLCH",
+ "rwy": 6500,
+ "lat": 30.1261,
+ "lon": -93.2233,
+ "desc": "Southwest Louisiana\u2019s lakefront, seafood, casinos and the Creole Nature Trail, a 180-mile scenic byway through marsh and beach.",
+ "tags": ["Outdoors", "Dining", "Scenic views"],
+ "guide": "lake-charles/",
+ "stateCode": "LA",
+ "region": "Southeast",
+ "photo": {"slug": "lake-charles", "alt": "The Lake Charles skyline seen across the lake, with a pelican on a piling in the foreground", "pos": "50% 50%"}
 }
 ];

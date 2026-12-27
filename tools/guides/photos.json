@@ -4841,7 +4841,18 @@
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@preauxmedia?utm_source=wingaway_weekends&utm_medium=referral\">Brandon Knight</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/aerial-view-of-landscape-during-daytime-_cArq7_aN1E?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   },
-  "lake-charles": {},
+  "lake-charles": {
+    "slug": "lake-charles",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Lake Charles skyline seen across the lake, with a pelican on a piling in the foreground",
+    "w": 960,
+    "h": 640,
+    "caption": "The Lake Charles skyline across the lake.",
+    "credit_html": "Photo supplied for Wing Away Weekends. Cropped and resized for display."
+  },
   "new-iberia": {
     "slug": "new-iberia",
     "widths": [
