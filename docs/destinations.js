@@ -7778,5 +7778,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "UT",
  "region": "Mountain West",
  "photo": {"slug": "ogden", "remote": "https://images.unsplash.com/photo-1594091607165-5a9fc20f54bf?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzg0NTIxfA&ixlib=rb-4.1.0", "alt": "Mountains rising over the Ogden valley and city in Utah", "pos": "50% 50%"}
+},
+{
+ "name": "Cedar City, Cedar Breaks & the Shakespeare Festival",
+ "state": "Utah",
+ "airport": "KCDC",
+ "rwy": 8653,
+ "lat": 37.701,
+ "lon": -113.099,
+ "desc": "Theater at the Utah Shakespeare Festival, red-rock cliffs at Cedar Breaks and a walkable Main Street, from an 8,653-ft runway.",
+ "tags": ["Scenic views","Dining","History"],
+ "guide": "cedar-city/",
+ "stateCode": "UT",
+ "region": "Mountain West",
+ "photo": {"slug": "cedar-city", "remote": "https://images.unsplash.com/photo-1713470092618-c75d16b4a813?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzg1OTU4fA&ixlib=rb-4.1.0", "alt": "Red rock cliffs and forest at Cedar Breaks National Monument in Utah", "pos": "50% 50%"}
 }
 ];

@@ -435,6 +435,15 @@ GROUND = {
         'norental': 'No: the museum, 25th Street and Ogden Valley are each a drive',
         'checked': 'Dec 2026',
     },
+    'cedar-city': {
+        'fbo': 'GateOne Cedar City (formerly Sphere One) · 435-586-4504 (per AirNav; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO about a courtesy car or rental car',
+        'ride': 'Not confirmed; ask the FBO about a taxi or ride share',
+        'town': 'Downtown Cedar City is about 2 miles southeast of the airport; Cedar Breaks and Brian Head are about 40 minutes up the mountain, per Big Yellow Inn',
+        'norental': 'No: Cedar Breaks and the other sights are drives, though downtown is walkable once you are there',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

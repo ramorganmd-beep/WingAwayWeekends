@@ -2707,3 +2707,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Chase Charaba on Unsplash — https://unsplash.com/photos/brown-rocky-mountain-near-body-of-water-during-daytime-exUTnonJ0D0
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Ogden, UT
+
+## Cedar City
+
+- Photo by Jeffrey Eisen on Unsplash — https://unsplash.com/photos/a-very-tall-mountain-with-a-lot-of-trees-on-top-of-it-LEamLDYYkP4
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Cedar Breaks National Monument, UT
