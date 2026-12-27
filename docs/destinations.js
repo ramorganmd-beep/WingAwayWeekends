@@ -7876,5 +7876,61 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "WY",
  "region": "Mountain West",
  "photo": {"slug": "cheyenne", "remote": "https://images.unsplash.com/photo-1684788482273-0f50cff592af?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA0NjA3fA&ixlib=rb-4.1.0", "alt": "The Wyoming State Capitol building at the head of a quiet street in Cheyenne", "pos": "50% 50%"}
+},
+{
+ "name": "Baton Rouge & the Capitol City",
+ "state": "Louisiana",
+ "airport": "KBTR",
+ "rwy": 7500,
+ "lat": 30.5332,
+ "lon": -91.1496,
+ "desc": "The USS Kidd museum, the Old State Capitol, an art and science museum and Creole dinners in Louisiana\u2019s capital, with a 7,500-ft runway and three FBOs.",
+ "tags": ["History", "Dining"],
+ "guide": "baton-rouge/",
+ "stateCode": "LA",
+ "region": "Southeast",
+ "photo": {"slug": "baton-rouge", "remote": "https://images.unsplash.com/photo-1665194976213-cf06ca05edeb?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA1ODgyfA&ixlib=rb-4.1.0", "alt": "A truss bridge over the Mississippi River at dusk with the Baton Rouge skyline beyond", "pos": "50% 50%"}
+},
+{
+ "name": "Shreveport\u2013Bossier City",
+ "state": "Louisiana",
+ "airport": "KSHV",
+ "rwy": 8348,
+ "lat": 32.4466,
+ "lon": -93.8256,
+ "desc": "A Red River weekend: Sci-Port, riverfront casinos, Creole and Cajun dinners and a long runway at a towered airport.",
+ "tags": ["Dining", "History"],
+ "guide": "shreveport/",
+ "stateCode": "LA",
+ "region": "Southeast",
+ "photo": {"slug": "shreveport", "remote": "https://images.unsplash.com/photo-1564669545744-829dfe264fca?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA1OTIxfA&ixlib=rb-4.1.0", "alt": "Sunrise over a green forest canopy seen from above near Shreveport", "pos": "50% 50%"}
+},
+{
+ "name": "New Iberia & Avery Island",
+ "state": "Louisiana",
+ "airport": "KARA",
+ "rwy": 8002,
+ "lat": 30.0378,
+ "lon": -91.8839,
+ "desc": "The TABASCO factory and Jungle Gardens on Avery Island, the Shadows-on-the-Teche and Cajun dining in Bayou Teche country.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "new-iberia/",
+ "stateCode": "LA",
+ "region": "Southeast",
+ "photo": {"slug": "new-iberia", "alt": "A live oak draped in Spanish moss in front of the brick Shadows-on-the-Teche house in New Iberia, Louisiana", "pos": "50% 50%"}
+},
+{
+ "name": "Houma & the Bayou Swamps",
+ "state": "Louisiana",
+ "airport": "KHUM",
+ "rwy": 6509,
+ "lat": 29.5665,
+ "lon": -90.6604,
+ "desc": "Swamp and marsh boat tours, Cajun cooking and the bayous of Terrebonne Parish, with two FBOs at Houma-Terrebonne.",
+ "tags": ["Outdoors", "Dining", "History"],
+ "guide": "houma/",
+ "stateCode": "LA",
+ "region": "Southeast",
+ "photo": {"slug": "houma", "remote": "https://images.unsplash.com/photo-1533263609567-fc71f524039d?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA1OTIzfA&ixlib=rb-4.1.0", "alt": "A great egret in flight through a Louisiana cypress swamp", "pos": "50% 50%"}
 }
 ];
