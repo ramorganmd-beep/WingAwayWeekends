@@ -17,7 +17,7 @@ GUIDE = {
         'title': 'An airport of entry ten minutes from downtown.',
         'intro': 'CYXE, Saskatoon John G. Diefenbaker International, sits at about 1,653 ft. Runway 09/27 is 8,300 ft by 148 ft and runway 15/33 is 6,200 ft by 148 ft. The tower is on 118.3 during the day and evening; overnight, 118.3 becomes a mandatory frequency. ATIS is on 128.4. 100LL and Jet A-1 are listed. General aviation aircraft park on Apron II; the airline apron is off limits. Confirm everything in the Canada Flight Supplement and NOTAMs.',
         'fbo': ['Lockhart Aviation Services', 'FBO at CYXE · Hangar 9, Thayer Ave', '306-242-0088', 'https://yxe.lockhartaviation.com/'],
-        'notes': ['A second FBO, Kreos Aviation, is also on the field (306-955-7367).',
+        'notes': ['Phones were checked against a ForeFlight FBO listing in December 2026: Lockhart (122.85, 0600–2200, call-out 306-242-0088) and Kreos (122.95, 0600–2200).',
                   'CYXE is listed as an airport of entry; in summer, customs is listed about 14–06Z. Call CANPASS at 1-888-226-7277 and confirm the current hours and notice before you go.',
                   'Going home, clear U.S. customs at Minot (KMOT), about 314 nm. File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.',
                   'This is a long trip from the Southeast, about 1,630 nm: plan an overnight each way.',

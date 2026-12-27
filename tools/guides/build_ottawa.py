@@ -17,7 +17,7 @@ GUIDE = {
         'title': 'Clear at the international airport, or Rockcliffe with CANPASS.',
         'intro': 'CYOW, Ottawa Macdonald-Cartier International, has three runways, the longest 14/32 at 10,005 ft, at 377 ft elevation, with a tower, ATIS and Class C airspace. It’s a full airport of entry: call your FBO on its private advisory frequency before landing and ask them to tell customs where you’ll park. The Canada Flight Supplement lists customs clearance at Apron II, 12–05Z, with one hour’s notice.',
         'fbo': ['Ottawa Flying Club (North Field)', '20 Lindbergh Private, Ottawa, ON · private advisory 123.35', '613-523-2142', 'http://ofc.ca/'],
-        'notes': ['Other FBOs are listed on the South Field: Innotech/Execaire/Shell Aerocentre (123.0) and World Fuel Services/Skyservice/Air Elite (129.85, 613-739-3776). 100LL and Jet A-1 are listed; no live fuel price is shown.',
+        'notes': ['Phones and frequencies for the FBOs on this page were checked against a ForeFlight FBO listing in December 2026. 100LL and Jet A-1 are listed; no live fuel price is shown.',
                   'Rockcliffe (CYRO), on the river about 10 minutes from downtown, has a 3,319-ft runway, 100LL with one hour’s notice and the aviation museum next door. It is listed for customs only for CANPASS permit holders (AOE/CAN); without CANPASS, clear at CYOW first. Rockcliffe Flying Club: 613-746-4425, cyro.ca.',
                   'About 715 nm from Myrtle Beach: plan one fuel stop, and a U.S. customs airport such as Ogdensburg or Watertown on the way home. See the Flying to Canada checklist below.',
                   'Long, cold winters, with snow from about December to March; summer thunderstorms.'],

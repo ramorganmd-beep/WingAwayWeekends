@@ -353,15 +353,27 @@
  ],
  "ottawa": [
   [
-   "Innotech / Execaire / Shell Aerocentre",
-   null,
-   "South Field FBO at CYOW · 123.0; confirm details",
+   "Skyservice Ottawa FBO",
+   "613-739-3776",
+   "350 Comet Private · South Field · 129.85 · 24/7 per ForeFlight (Air Elite network)",
+   "https://www.skyservice.com/"
+  ],
+  [
+   "Shell Aerocentre",
+   "613-736-5959",
+   "South Field · 123.0 (per a ForeFlight listing; confirm details)",
    null
   ],
   [
-   "World Fuel Services / Skyservice / Air Elite",
-   "613-739-3776",
-   "South Field FBO at CYOW · 129.85; confirm details",
+   "ASIG",
+   "613-247-8722",
+   "Listed as an FBO in ForeFlight; confirm services when you call",
+   null
+  ],
+  [
+   "NLG Air Inc",
+   "613-316-9182",
+   "Listed as an FBO in ForeFlight; confirm services when you call",
    null
   ]
  ],
@@ -369,7 +381,7 @@
   [
    "Kreos Aviation",
    "306-955-7367",
-   "16 Wayne Hicks Ln, Saskatoon; phone from Kreos’s own site",
+   "Wayne Hicks Ln, Saskatoon · 122.95 · 0600–2200 daily, call-out after 2200 (per ForeFlight)",
    "https://www.kreosaviation.com/"
   ]
  ]
