@@ -2713,3 +2713,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Jeffrey Eisen on Unsplash — https://unsplash.com/photos/a-very-tall-mountain-with-a-lot-of-trees-on-top-of-it-LEamLDYYkP4
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Cedar Breaks National Monument, UT
+
+## Springfield
+
+- Photo by Patrick Robert Doyle on Unsplash — https://unsplash.com/photos/a-statue-is-surrounded-by-blooming-cherry-blossoms-7t27euwA86o
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Oak Ridge Cemetery, Springfield, IL

@@ -444,6 +444,15 @@ GROUND = {
         'norental': 'No: Cedar Breaks and the other sights are drives, though downtown is walkable once you are there',
         'checked': 'Dec 2026',
     },
+    'springfield-il': {
+        'fbo': 'Stellar Aviation of Springfield · 217-523-5080 (per AirNav; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO about a courtesy car or rental car',
+        'ride': 'Not confirmed; ask the FBO about a taxi or ride share',
+        'town': 'Downtown Springfield and the Lincoln sites are about 3 miles southeast of the airport',
+        'norental': 'Not really: downtown sites are close together, but the airport is a few miles out',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

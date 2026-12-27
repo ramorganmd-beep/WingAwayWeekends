@@ -7792,5 +7792,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "UT",
  "region": "Mountain West",
  "photo": {"slug": "cedar-city", "remote": "https://images.unsplash.com/photo-1713470092618-c75d16b4a813?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzg1OTU4fA&ixlib=rb-4.1.0", "alt": "Red rock cliffs and forest at Cedar Breaks National Monument in Utah", "pos": "50% 50%"}
+},
+{
+ "name": "Springfield & Lincoln's Illinois",
+ "state": "Illinois",
+ "airport": "KSPI",
+ "rwy": 8001,
+ "lat": 39.844,
+ "lon": -89.678,
+ "desc": "The Lincoln presidential museum, Lincoln Home tours and a Springfield horseshoe, from a towered Class C airport.",
+ "tags": ["History","Dining"],
+ "guide": "springfield-il/",
+ "stateCode": "IL",
+ "region": "Midwest",
+ "photo": {"slug": "springfield-il", "remote": "https://images.unsplash.com/photo-1752143460127-e0ff888188db?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4Mzg4NDAxfA&ixlib=rb-4.1.0", "alt": "The Lincoln statue and monument at Oak Ridge Cemetery in Springfield, Illinois, framed by pink blossoms", "pos": "50% 50%"}
 }
 ];
