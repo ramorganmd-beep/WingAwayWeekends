@@ -463,7 +463,7 @@ GROUND = {
         'checked': 'Dec 2026',
     },
     'minden-carson': {
-        'fbo': 'Hutt Aviation · 775-782-8277 (per AirNav; confirm)',
+        'fbo': 'Hutt Aviation · 775-782-8277 · 8-5 daily, 24-hour call-out (ForeFlight, Dec 2026)',
         'crew': 'Not confirmed; ask the FBO',
         'rental': 'Not confirmed; ask the FBO about a courtesy car or rental car',
         'ride': 'Not confirmed; ask the FBO about a taxi or ride share',
