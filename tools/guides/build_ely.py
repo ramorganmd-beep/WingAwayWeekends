@@ -50,11 +50,13 @@ GUIDE = {
     },
     'explore': {
         'title': 'Paddle, then meet the wolves.',
-        'intro': 'The Boundary Waters need planning. Permits are the first step.',
+        'intro': 'The Boundary Waters need planning. Permits are the first step, and an outfitter can handle gear, shuttles and permits.',
         'items': [
             ('Boundary Waters Canoe Area Wilderness', 'Recreation.gov says that from May 1 to September 30 overnight paddle, motor or hiking trips, and motorized day trips, need a quota permit reserved through Recreation.gov, and that walk-in permits may be available at an issuing station on the entry day or the day before. From October 1 to April 30, self-issued permits are required for all visitors, from kiosks at entry points and Forest Service offices. Reserve early for summer.', 'https://www.recreation.gov/permits/233396', 'Recreation.gov'),
             ('International Wolf Center', 'At 1396 Highway 169, with exhibits and live wolves. Its site lists winter hours of 10 a.m. to 5 p.m. on Fridays and Saturdays and 10 a.m. to 2 p.m. on Sundays from October 19, 2026 to May 27, 2027, with closures around Thanksgiving and Christmas weekends. We did not verify summer hours.', 'https://www.wolf.org/', 'International Wolf Center'),
-            ('Ely and the outfitters', 'The chamber of commerce site lists tours, outfitters, fishing, hiking and winter activities in the Ely area. We have not verified specific outfitters, so confirm what is included before you book.', 'https://www.ely.org/', 'Ely Chamber of Commerce'),
+            ('Piragis Northwoods Company', 'A full-service canoe outfitter and shop at 105 N Central Ave, toll-free 800-223-6565 or 218-365-6745. Its site lists canoe rental, full and partial outfitting, permits, guided trips, and fly-in trips, shuttles and tows, and says it is open seven days a week (9 to 5, Sundays 10 to 4). Hours may change by season.', 'https://piragis.com/', 'Piragis Northwoods Company'),
+            ('Voyageur North Outfitters', 'A full-service outfitter and resort at 1829 E Sheridan St, 218-365-3251, specializing in Boundary Waters and Quetico canoe trips. Its site lists summer hours of 5 a.m. to 10 p.m. (May 15 to Aug 30), fall by phone and weekday winter hours of 9 to 4.', 'https://www.vnorth.com/', 'Voyageur North Outfitters'),
+            ('More in Ely', 'The chamber of commerce site lists other outfitters, tours, fishing, hiking and winter activities. Confirm what is included before you book.', 'https://www.ely.org/', 'Ely Chamber of Commerce'),
         ],
     },
     'events': {
