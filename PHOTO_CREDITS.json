@@ -12783,5 +12783,188 @@
         "sha256": "d6bf998753c4b6a5c58220ef98701f46b109001451f1bf5e695e836c60516978"
       }
     ]
+  },
+  {
+    "destination": "Hartford",
+    "title": "Downtown Hartford from the air.",
+    "photographer": "Balazs Busznyak",
+    "source_page_url": "https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-jeJWWrldemw",
+    "original_image_url": "https://images.unsplash.com/photo-1611008715987-60499f61074c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDgxNjg0fA&ixlib=rb-4.1.0",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-28",
+    "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+    "changes": "Not copied; served from Unsplash with crop parameters.",
+    "alt": "An aerial view of downtown Hartford at dusk, with the Travelers Tower rising above the city grid and the Connecticut River beyond",
+    "date_taken": null,
+    "files": [],
+    "location": "Hartford, Connecticut"
+  },
+  {
+    "destination": "Keene",
+    "title": "Pumpkins in Keene, known for its fall pumpkin festival.",
+    "photographer": "David Trinks",
+    "source_page_url": "https://unsplash.com/photos/a-group-of-pumpkins-on-shelves-Am5KltwZx0Y",
+    "original_image_url": "https://images.unsplash.com/photo-1663566646695-d38b85e32871?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDgxODM1fA&ixlib=rb-4.1.0",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-28",
+    "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+    "changes": "Not copied; served from Unsplash with crop parameters.",
+    "alt": "Orange and white pumpkins stacked on tiered wooden racks, a fall scene in Keene",
+    "date_taken": null,
+    "files": [],
+    "location": "Keene, New Hampshire"
+  },
+  {
+    "destination": "Concord",
+    "title": "The New Hampshire State House in Concord.",
+    "photographer": "Sam Marquis",
+    "source_page_url": "https://unsplash.com/photos/a-gold-domed-building-with-flags-flying-p17qu_9Pdq0",
+    "original_image_url": "https://images.unsplash.com/photo-1750114784642-6b96b06f9a6b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDgxNjkyfA&ixlib=rb-4.1.0",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-28",
+    "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+    "changes": "Not copied; served from Unsplash with crop parameters.",
+    "alt": "The gold dome of the New Hampshire State House in Concord against a cloudy sky",
+    "date_taken": null,
+    "files": [],
+    "location": "Concord, New Hampshire"
+  },
+  {
+    "destination": "Danbury",
+    "title": "DRM locomotives.jpg",
+    "photographer": "Cr4410",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:DRM_locomotives.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:DRM_locomotives.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Four diesel locomotives in different paint schemes parked on tracks at the Danbury Railway Museum under a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/danbury-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 129960,
+        "sha256": "71bc1de5df0952814a32314221cd1d4749d805f3be0485d0c75e97bfbcc6bc41"
+      },
+      {
+        "path": "docs/assets/destinations/danbury-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 145773,
+        "sha256": "c12f18a236b2e39adc20f91dd3287c997c84c765cb34aaf9f2d7209064271242"
+      },
+      {
+        "path": "docs/assets/destinations/danbury-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 31124,
+        "sha256": "8089a0c285f806e289eae8485f7f87305f56f81c8cf0a9d556da1a51615bffde"
+      },
+      {
+        "path": "docs/assets/destinations/danbury-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 35905,
+        "sha256": "2026b54ccb141d5cfddd97a016f936f25a19af8ec885d3a8a673ebe5fdac6c04"
+      }
+    ]
+  },
+  {
+    "destination": "Windsor Locks",
+    "title": "NEAM.JPG",
+    "photographer": "Ironass",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:NEAM.JPG",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:NEAM.JPG",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The hangar wall of the New England Air Museum with its logo and name painted in large letters",
+    "files": [
+      {
+        "path": "docs/assets/destinations/windsor-locks-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 77730,
+        "sha256": "8c852d0bd32d1550d9951ba2384ed795b02d3b99b83adf1bbac5449a242d808a"
+      },
+      {
+        "path": "docs/assets/destinations/windsor-locks-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 122843,
+        "sha256": "3465f6da9f480181b1b5ef47f64a9a021959902823604114da41345d855940b7"
+      },
+      {
+        "path": "docs/assets/destinations/windsor-locks-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 23198,
+        "sha256": "184088f53b6a4df76841b4854f77f6c7eb0a25c44efc3258baf6cc120752f524"
+      },
+      {
+        "path": "docs/assets/destinations/windsor-locks-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 35898,
+        "sha256": "09c599c290c6163575626e1d99396ec9adc68a3d464bc2e90f77aa8215905c15"
+      }
+    ]
+  },
+  {
+    "destination": "Hanover",
+    "title": "Dartmouth Hall, Dartmouth College - general view.JPG",
+    "photographer": "Daderot",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Dartmouth_Hall,_Dartmouth_College_-_general_view.JPG",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Dartmouth_Hall,_Dartmouth_College_-_general_view.JPG",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Dartmouth Hall, a white Georgian college building with a bell cupola, seen across the green in Hanover",
+    "files": [
+      {
+        "path": "docs/assets/destinations/hanover-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 109228,
+        "sha256": "521fbe6fa1b4b1c9ec18bbe1dadda6f9de5809c5e020ebf3ff3dde44f31ea4c6"
+      },
+      {
+        "path": "docs/assets/destinations/hanover-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 125976,
+        "sha256": "740bd2e5f9f4f86f0f6cde822fd76bdad1e2fd2d3d922f0c690512e2c9b18005"
+      },
+      {
+        "path": "docs/assets/destinations/hanover-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 26142,
+        "sha256": "68cd9b0b7125d12e0ce7c953cdbc24cf670f3aed397ef53955939c6d81b2da96"
+      },
+      {
+        "path": "docs/assets/destinations/hanover-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 32090,
+        "sha256": "2b372890c0dba632112dbb32841f042734824f2726a99de2998b14070c85ef1a"
+      }
+    ]
   }
 ]

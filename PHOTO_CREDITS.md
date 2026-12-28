@@ -2970,3 +2970,48 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Hartford
+
+- Photo by Balazs Busznyak on Unsplash — https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-jeJWWrldemw
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Hartford, Connecticut
+
+## Keene
+
+- Photo by David Trinks on Unsplash — https://unsplash.com/photos/a-group-of-pumpkins-on-shelves-Am5KltwZx0Y
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Keene, New Hampshire
+
+## Concord
+
+- Photo by Sam Marquis on Unsplash — https://unsplash.com/photos/a-gold-domed-building-with-flags-flying-p17qu_9Pdq0
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Concord, New Hampshire
+
+## Danbury
+
+- Title: DRM locomotives.jpg
+- Photographer: Cr4410
+- Source: https://commons.wikimedia.org/wiki/File:DRM_locomotives.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Windsor Locks
+
+- Title: NEAM.JPG
+- Photographer: Ironass
+- Source: https://commons.wikimedia.org/wiki/File:NEAM.JPG
+- License: Public domain — https://creativecommons.org/publicdomain/mark/1.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Hanover
+
+- Title: Dartmouth Hall, Dartmouth College - general view.JPG
+- Photographer: Daderot
+- Source: https://commons.wikimedia.org/wiki/File:Dartmouth_Hall,_Dartmouth_College_-_general_view.JPG
+- License: Public domain — https://creativecommons.org/publicdomain/mark/1.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

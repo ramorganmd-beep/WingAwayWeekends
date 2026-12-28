@@ -5176,5 +5176,80 @@
     "caption": "Lambertville Station on Bridge Street.",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@smithsonian8088?utm_source=wingaway_weekends&utm_medium=referral\">Lexi Zotomayor</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-brick-building-with-a-clock-tower-on-top-of-it-YPjDqQIPMs0?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "hartford": {
+    "slug": "https://images.unsplash.com/photo-1611008715987-60499f61074c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDgxNjg0fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of downtown Hartford at dusk, with the Travelers Tower rising above the city grid and the Connecticut River beyond",
+    "w": 960,
+    "h": 720,
+    "caption": "Downtown Hartford from the air.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@balazsbusznyak?utm_source=wingaway_weekends&utm_medium=referral\">Balazs Busznyak</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/aerial-view-of-city-buildings-during-daytime-jeJWWrldemw?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "danbury": {
+    "slug": "danbury",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Four diesel locomotives in different paint schemes parked on tracks at the Danbury Railway Museum under a blue sky",
+    "w": 960,
+    "h": 640,
+    "caption": "Locomotives at the Danbury Railway Museum.",
+    "credit_html": "DRM locomotives, Cr4410, via <a href=\"https://commons.wikimedia.org/wiki/File:DRM_locomotives.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "windsor-locks": {
+    "slug": "windsor-locks",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The hangar wall of the New England Air Museum with its logo and name painted in large letters",
+    "w": 960,
+    "h": 640,
+    "caption": "The New England Air Museum at Bradley.",
+    "credit_html": "NEAM, Ironass, via <a href=\"https://commons.wikimedia.org/wiki/File:NEAM.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Cropped and resized for display."
+  },
+  "hanover": {
+    "slug": "hanover",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Dartmouth Hall, a white Georgian college building with a bell cupola, seen across the green in Hanover",
+    "w": 960,
+    "h": 640,
+    "caption": "Dartmouth Hall on the Dartmouth green.",
+    "credit_html": "Dartmouth Hall, Dartmouth College - general view, Daderot, via <a href=\"https://commons.wikimedia.org/wiki/File:Dartmouth_Hall,_Dartmouth_College_-_general_view.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public domain</a>. Cropped and resized for display."
+  },
+  "keene": {
+    "slug": "https://images.unsplash.com/photo-1663566646695-d38b85e32871?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDgxODM1fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Orange and white pumpkins stacked on tiered wooden racks, a fall scene in Keene",
+    "w": 960,
+    "h": 720,
+    "caption": "Pumpkins on wooden racks, a fall scene tagged Keene.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@dtrinksrph?utm_source=wingaway_weekends&utm_medium=referral\">David Trinks</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-group-of-pumpkins-on-shelves-Am5KltwZx0Y?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "concord-nh": {
+    "slug": "https://images.unsplash.com/photo-1750114784642-6b96b06f9a6b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDgxNjkyfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The gold dome of the New Hampshire State House in Concord against a cloudy sky",
+    "w": 960,
+    "h": 720,
+    "caption": "The New Hampshire State House in Concord.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@sammarquis?utm_source=wingaway_weekends&utm_medium=referral\">Sam Marquis</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-gold-domed-building-with-flags-flying-p17qu_9Pdq0?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }
