@@ -5252,7 +5252,40 @@
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@sammarquis?utm_source=wingaway_weekends&utm_medium=referral\">Sam Marquis</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-gold-domed-building-with-flags-flying-p17qu_9Pdq0?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   },
-  "quonset-wickford": {},
-  "odessa-de": {},
-  "worcester": {}
+  "quonset-wickford": {
+    "slug": "quonset-wickford",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A Welcome to Historic Wickford sign, established 1709, with spring daffodils in front",
+    "w": 960,
+    "h": 640,
+    "caption": "The Historic Wickford welcome sign.",
+    "credit_html": "Wickford, Rhode Island, Sarah noonan, via <a href=\"https://commons.wikimedia.org/wiki/File:Wickford,_Rhode_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "odessa-de": {
+    "slug": "odessa-de",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Cantwell’s Tavern, a historic two-story red brick building with dormers and chimneys in Odessa, Delaware",
+    "w": 960,
+    "h": 640,
+    "caption": "Cantwell’s Tavern in Odessa.",
+    "credit_html": "Cantwells Tavern Odessa DE, Smallbones, via <a href=\"https://commons.wikimedia.org/wiki/File:Cantwells_Tavern_Odessa_DE.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "worcester": {
+    "slug": "worcester",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The stone front of the Worcester Art Museum with a large ART banner between flagpoles",
+    "w": 960,
+    "h": 640,
+    "caption": "The Worcester Art Museum.",
+    "credit_html": "Worcester Art Museum (Massachusetts), Kenneth C. Zirkel, via <a href=\"https://commons.wikimedia.org/wiki/File:Worcester_Art_Museum_(Massachusetts).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  }
 }

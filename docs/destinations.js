@@ -8381,7 +8381,7 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "quonset-wickford/",
  "stateCode": "RI",
  "region": "Northeast",
- "photo": {"slug": "quonset-wickford", "remote": "", "alt": "", "pos": "50% 50%"}
+ "photo": {"slug": "quonset-wickford", "alt": "A Welcome to Historic Wickford sign, established 1709, with spring daffodils in front", "pos": "50% 50%"}
 },
 {
  "name": "Odessa & Middletown",
@@ -8395,7 +8395,7 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "odessa-de/",
  "stateCode": "DE",
  "region": "Northeast",
- "photo": {"slug": "odessa-de", "remote": "", "alt": "", "pos": "50% 50%"}
+ "photo": {"slug": "odessa-de", "alt": "Cantwell’s Tavern, a historic two-story red brick building with dormers and chimneys in Odessa, Delaware", "pos": "50% 50%"}
 },
 {
  "name": "Worcester & the Art Museum",
@@ -8409,6 +8409,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "worcester/",
  "stateCode": "MA",
  "region": "Northeast",
- "photo": {"slug": "worcester", "remote": "", "alt": "", "pos": "50% 50%"}
+ "photo": {"slug": "worcester", "alt": "The stone front of the Worcester Art Museum with a large ART banner between flagpoles", "pos": "50% 50%"}
 }
 ];

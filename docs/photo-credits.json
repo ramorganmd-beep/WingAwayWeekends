@@ -12966,5 +12966,137 @@
         "sha256": "2b372890c0dba632112dbb32841f042734824f2726a99de2998b14070c85ef1a"
       }
     ]
+  },
+  {
+    "destination": "Quonset & Wickford",
+    "title": "Wickford, Rhode Island.jpg",
+    "photographer": "Sarah noonan",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Wickford,_Rhode_Island.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Wickford,_Rhode_Island.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A Welcome to Historic Wickford sign, established 1709, with spring daffodils in front",
+    "files": [
+      {
+        "path": "docs/assets/destinations/quonset-wickford-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 172348,
+        "sha256": "c00e0e7a8ed18d5a42a8da210abf032c3508782e2a5073ade9856e930b29dc93"
+      },
+      {
+        "path": "docs/assets/destinations/quonset-wickford-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 186201,
+        "sha256": "3ebd2f4d6d7267ec3964089885944dc1ab5997aaa97ee43fa826157213fbe2df"
+      },
+      {
+        "path": "docs/assets/destinations/quonset-wickford-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 45102,
+        "sha256": "0ef50123dee5066eff91b8dd40396a4fb9b3148852e5f52e40bc5156ffb74c71"
+      },
+      {
+        "path": "docs/assets/destinations/quonset-wickford-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 47852,
+        "sha256": "28f0187713ba36ead707306d437440bb32484cfb93b23b9ce5cd6e5a3939430a"
+      }
+    ]
+  },
+  {
+    "destination": "Odessa & Middletown",
+    "title": "Cantwells Tavern Odessa DE.JPG",
+    "photographer": "Smallbones",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Cantwells_Tavern_Odessa_DE.JPG",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Cantwells_Tavern_Odessa_DE.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Cantwell’s Tavern, a historic two-story red brick building with dormers and chimneys in Odessa, Delaware",
+    "files": [
+      {
+        "path": "docs/assets/destinations/odessa-de-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 175878,
+        "sha256": "caedbd8e596d70c770fa6e3d968276f89f36803fe931d9165ea14ff8844d097e"
+      },
+      {
+        "path": "docs/assets/destinations/odessa-de-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 184085,
+        "sha256": "1a7a5b04c3c44622c653ae917dd900972b8aba479aabce24f8c13189d6df02a1"
+      },
+      {
+        "path": "docs/assets/destinations/odessa-de-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 38358,
+        "sha256": "3c245a4aff66a396f32d0172e423051508625ff555397f5c8b86c868bc3853bb"
+      },
+      {
+        "path": "docs/assets/destinations/odessa-de-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 41369,
+        "sha256": "d2f5ec1083637f948cae5f59ce5c300651bb7b5d810f093fc485e5690507d42c"
+      }
+    ]
+  },
+  {
+    "destination": "Worcester & the Art Museum",
+    "title": "Worcester Art Museum (Massachusetts).jpg",
+    "photographer": "Kenneth C. Zirkel",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Worcester_Art_Museum_(Massachusetts).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Worcester_Art_Museum_(Massachusetts).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The stone front of the Worcester Art Museum with a large ART banner between flagpoles",
+    "files": [
+      {
+        "path": "docs/assets/destinations/worcester-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 135198,
+        "sha256": "6cd20e50723f508630707c61af6f615d4816bd8b97f47a1f74aff009a704b549"
+      },
+      {
+        "path": "docs/assets/destinations/worcester-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 154303,
+        "sha256": "a81ec14b090e4b6426d0e69f246dde60c28ceb583f5d3557ecaca987eb5e4cad"
+      },
+      {
+        "path": "docs/assets/destinations/worcester-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 34816,
+        "sha256": "ab248f1fa652a9f79257faf7ffb6af120e5e067e2fc78c926850110ff2b362cf"
+      },
+      {
+        "path": "docs/assets/destinations/worcester-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 40126,
+        "sha256": "16cab509f16aeb87b5369ed9c9369103e6492a1090858f29ce6af53fa8917ced"
+      }
+    ]
   }
 ]

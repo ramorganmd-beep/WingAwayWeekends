@@ -3015,3 +3015,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: Public domain — https://creativecommons.org/publicdomain/mark/1.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Quonset & Wickford
+
+- Title: Wickford, Rhode Island.jpg
+- Photographer: Sarah noonan
+- Source: https://commons.wikimedia.org/wiki/File:Wickford,_Rhode_Island.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Odessa & Middletown
+
+- Title: Cantwells Tavern Odessa DE.JPG
+- Photographer: Smallbones
+- Source: https://commons.wikimedia.org/wiki/File:Cantwells_Tavern_Odessa_DE.JPG
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Worcester & the Art Museum
+
+- Title: Worcester Art Museum (Massachusetts).jpg
+- Photographer: Kenneth C. Zirkel
+- Source: https://commons.wikimedia.org/wiki/File:Worcester_Art_Museum_(Massachusetts).jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
