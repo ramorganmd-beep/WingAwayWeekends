@@ -5027,5 +5027,41 @@
     "h": 640,
     "caption": "An aerial view of Bailey Yard in North Platte.",
     "credit_html": "Union Pacific Railroad’s Bailey Yard (North Platte, NE), Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Union_Pacific_Railroad's_Bailey_Yard_(North_Platte,_NE).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Resized for display."
+  },
+  "pierre": {
+    "slug": "pierre",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The domed South Dakota State Capitol rising above trees beyond Capitol Lake in Pierre, with sunlight on the water",
+    "w": 960,
+    "h": 640,
+    "caption": "The South Dakota State Capitol beyond Capitol Lake in Pierre.",
+    "credit_html": "Capitol and lake, Runner1928, via <a href=\"https://commons.wikimedia.org/wiki/File:Capitol_and_lake.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "mitchell": {
+    "slug": "mitchell",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Mitchell Corn Palace, with onion-shaped domes, corn-mosaic panels and flags, seen from the street corner under a clear blue sky",
+    "w": 960,
+    "h": 640,
+    "caption": "The Mitchell Corn Palace, shown with its 2008 decorations.",
+    "credit_html": "CornPalace2008, Parkerdr, via <a href=\"https://commons.wikimedia.org/wiki/File:CornPalace2008.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "hot-springs-sd": {
+    "slug": "hot-springs-sd",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Mammoth bones and tusks emerging from tan sediment at the Mammoth Site excavation in Hot Springs, South Dakota, with a viewing walkway above",
+    "w": 960,
+    "h": 640,
+    "caption": "Mammoth bones under excavation at the Mammoth Site in Hot Springs.",
+    "credit_html": "Mammoth Site, Hot Springs 4 - mammoth bones, Jllm06, via <a href=\"https://commons.wikimedia.org/wiki/File:Mammoth_Site,_Hot_Springs_4_-_mammoth_bones.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
   }
 }

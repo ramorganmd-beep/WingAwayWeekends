@@ -1604,23 +1604,6 @@
     "location": "Lake of the Ozarks, MO (geotag)"
   },
   {
-    "destination": "Hot Springs",
-    "title": "Hot Springs from above",
-    "photographer": "Reddic Rau",
-    "source_page_url": "https://unsplash.com/photos/an-aerial-view-of-a-city-with-lots-of-trees-aEche9NkwIY",
-    "original_image_url": "https://images.unsplash.com/photo-1697402971617-e885b672330a?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzkzNzQ0Mjk1fA&ixlib=rb-4.1.0",
-    "license": "Unsplash License",
-    "license_url": "https://unsplash.com/license",
-    "commercial_reuse_verified": true,
-    "verification_date": "2026-11-03",
-    "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
-    "changes": "Not copied; served from Unsplash with crop parameters.",
-    "alt": "An aerial view of Hot Springs, Arkansas, among wooded Ouachita hills",
-    "date_taken": null,
-    "files": [],
-    "location": "Hot Springs, AR (geotag)"
-  },
-  {
     "destination": "Bentonville & Crystal Bridges",
     "title": "Crystal Bridges Museum of American Art",
     "photographer": "Far Chinberdiev",
@@ -12390,5 +12373,154 @@
         "sha256": "9a418d510fd1d780eccb37d67ff71b65aae755112cc56fe90cf0217275c38d99"
       }
     ]
+  },
+  {
+    "destination": "Pierre",
+    "title": "Capitol and lake.JPG",
+    "photographer": "Runner1928",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Capitol_and_lake.JPG",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Capitol_and_lake.JPG",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.",
+    "changes": "Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The domed South Dakota State Capitol rising above trees beyond Capitol Lake in Pierre, with sunlight on the water",
+    "files": [
+      {
+        "path": "docs/assets/destinations/pierre-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 85306,
+        "sha256": "938e8e6327a501ddb8d9ebae130224bf283b06f3ab67462b068610e465ceebfc"
+      },
+      {
+        "path": "docs/assets/destinations/pierre-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 111637,
+        "sha256": "e8cce719649a81f5ba5b26d45ca3402e718c70e2c8c69184040e84abfa7aa463"
+      },
+      {
+        "path": "docs/assets/destinations/pierre-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 19948,
+        "sha256": "9eb3b28be1429e8de5fc587a9a9ec822889de41e53c11f2d1c6f6746fc4373cc"
+      },
+      {
+        "path": "docs/assets/destinations/pierre-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 26697,
+        "sha256": "90fe7714c553c3cbe3061ee518ead5d4571e9918d4454930da6605cd9da77a9d"
+      }
+    ]
+  },
+  {
+    "destination": "Mitchell",
+    "title": "CornPalace2008.jpg",
+    "photographer": "Parkerdr",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:CornPalace2008.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:CornPalace2008.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 3.0.",
+    "changes": "Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Mitchell Corn Palace, with onion-shaped domes, corn-mosaic panels and flags, seen from the street corner under a clear blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/mitchell-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 82154,
+        "sha256": "365e6877721bdb66dc7fa570f08dd7193572914d9f0318f599339353b043ec3a"
+      },
+      {
+        "path": "docs/assets/destinations/mitchell-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 109511,
+        "sha256": "e6464036511bd5f2dc47044eeead54744032ac64a0830c4bd74baf1e6925f0ea"
+      },
+      {
+        "path": "docs/assets/destinations/mitchell-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 24578,
+        "sha256": "179d81d235d67c18e9c3c84cdb3180917979854a5c4815d5eac52a6462f87891"
+      },
+      {
+        "path": "docs/assets/destinations/mitchell-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 31915,
+        "sha256": "fc79b8cc2083d6fd71c5402e77d1875b9b262164d39bc390dd2f3545bcb67fd5"
+      }
+    ]
+  },
+  {
+    "destination": "Hot Springs, South Dakota",
+    "title": "Mammoth Site, Hot Springs 4 - mammoth bones.jpg",
+    "photographer": "Jllm06",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Mammoth_Site,_Hot_Springs_4_-_mammoth_bones.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Mammoth_Site,_Hot_Springs_4_-_mammoth_bones.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.",
+    "changes": "Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Mammoth bones and tusks emerging from tan sediment at the Mammoth Site excavation in Hot Springs, South Dakota, with a viewing walkway above",
+    "files": [
+      {
+        "path": "docs/assets/destinations/hot-springs-sd-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 127676,
+        "sha256": "5a2003f9bf6eaad8ad21ed495ecef77b63cbe9dc9e6f776f544c5f6caec5c0b8"
+      },
+      {
+        "path": "docs/assets/destinations/hot-springs-sd-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 155101,
+        "sha256": "5953e7ef43ee158c73ab8717b4d4091f9832cd2be8b1e91c187b74e9c376ef82"
+      },
+      {
+        "path": "docs/assets/destinations/hot-springs-sd-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 37226,
+        "sha256": "caab0f41de2e1337664a104d195e942ae51d2a79c06b935d69104bd70e3eee29"
+      },
+      {
+        "path": "docs/assets/destinations/hot-springs-sd-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 42861,
+        "sha256": "75cc2e2dd6a28241ded068a91058231010a246dc18c0205f9e8ccd46b8c6182e"
+      }
+    ]
+  },
+  {
+    "destination": "Hot Springs",
+    "title": "Hot Springs from above",
+    "photographer": "Reddic Rau",
+    "source_page_url": "https://unsplash.com/photos/an-aerial-view-of-a-city-with-lots-of-trees-aEche9NkwIY",
+    "original_image_url": "https://images.unsplash.com/photo-1697402971617-e885b672330a?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzkzNzQ0Mjk1fA&ixlib=rb-4.1.0",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-11-03",
+    "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+    "changes": "Not copied; served from Unsplash with crop parameters.",
+    "alt": "An aerial view of Hot Springs, Arkansas, among wooded Ouachita hills",
+    "date_taken": null,
+    "files": [],
+    "location": "Hot Springs, AR (geotag)"
   }
 ]

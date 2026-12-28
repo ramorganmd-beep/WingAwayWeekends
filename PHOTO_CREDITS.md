@@ -2877,3 +2877,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Pierre
+
+- Title: Capitol and lake.JPG
+- Photographer: Runner1928
+- Source: https://commons.wikimedia.org/wiki/File:Capitol_and_lake.JPG
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.
+- Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Mitchell
+
+- Title: CornPalace2008.jpg
+- Photographer: Parkerdr
+- Source: https://commons.wikimedia.org/wiki/File:CornPalace2008.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 3.0.
+- Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Hot Springs, South Dakota
+
+- Title: Mammoth Site, Hot Springs 4 - mammoth bones.jpg
+- Photographer: Jllm06
+- Source: https://commons.wikimedia.org/wiki/File:Mammoth_Site,_Hot_Springs_4_-_mammoth_bones.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.
+- Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.

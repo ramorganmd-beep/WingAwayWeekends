@@ -8116,5 +8116,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NE",
  "region": "Great Plains",
  "photo": {"slug": "north-platte", "alt": "An aerial view of Bailey Yard in North Platte, Nebraska, with dozens of curving tracks and strings of freight cars in the world’s largest rail classification yard", "pos": "50% 50%"}
+},
+{
+ "name": "Pierre & the Missouri River",
+ "state": "South Dakota",
+ "airport": "KPIR",
+ "rwy": 6900,
+ "lat": 44.3827,
+ "lon": -100.286,
+ "desc": "South Dakota’s capital on the Missouri River, with a historic Capitol and well-reviewed steakhouses.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "pierre/",
+ "stateCode": "SD",
+ "region": "Great Plains",
+ "photo": {"slug": "pierre", "alt": "The domed South Dakota State Capitol rising above trees beyond Capitol Lake in Pierre, with sunlight on the water", "pos": "50% 50%"}
+},
+{
+ "name": "Mitchell & the Corn Palace",
+ "state": "South Dakota",
+ "airport": "KMHE",
+ "rwy": 6701,
+ "lat": 43.7747,
+ "lon": -98.0386,
+ "desc": "The free Corn Palace, decorated in corn and grain, and a prehistoric village site in eastern South Dakota.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "mitchell/",
+ "stateCode": "SD",
+ "region": "Great Plains",
+ "photo": {"slug": "mitchell", "alt": "The Mitchell Corn Palace, with onion-shaped domes, corn-mosaic panels and flags, seen from the street corner under a clear blue sky", "pos": "50% 50%"}
+},
+{
+ "name": "Hot Springs, the Mammoth Site & Wind Cave",
+ "state": "South Dakota",
+ "airport": "KHSR",
+ "rwy": 4506,
+ "lat": 43.3522,
+ "lon": -103.386,
+ "desc": "A sandstone spa town in the southern Black Hills with an Ice Age mammoth dig and Wind Cave nearby.",
+ "tags": ["History", "Outdoors", "Dining"],
+ "guide": "hot-springs-sd/",
+ "stateCode": "SD",
+ "region": "Great Plains",
+ "photo": {"slug": "hot-springs-sd", "alt": "Mammoth bones and tusks emerging from tan sediment at the Mammoth Site excavation in Hot Springs, South Dakota, with a viewing walkway above", "pos": "50% 50%"}
 }
 ];
