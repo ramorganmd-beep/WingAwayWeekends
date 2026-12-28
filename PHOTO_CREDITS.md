@@ -3042,3 +3042,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Mobile & the Battleship
+
+- Title: USS Alabama (BB-60).jpg
+- Photographer: U.S. Navy (Naval History and Heritage Command)
+- Source: https://commons.wikimedia.org/wiki/File:USS_Alabama_(BB-60).jpg
+- License: Public domain — https://commons.wikimedia.org/wiki/File:USS_Alabama_(BB-60).jpg
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Auburn & the Loveliest Village
+
+- Title: William J. Samford Hall.jpg
+- Photographer: Robert S. Donovan
+- Source: https://commons.wikimedia.org/wiki/File:William_J._Samford_Hall.jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Montgomery & the Civil Rights Trail
+
+- Title: Dexter Avenue King Memorial Baptist Church & Parsonage, Montgomery, Alabama.jpg
+- Photographer: Carol M. Highsmith
+- Source: https://www.loc.gov/pictures/collection/highsm/item/2010637590/
+- License: Public domain (no known restrictions) — https://www.loc.gov/pictures/collection/highsm/item/2010637590/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

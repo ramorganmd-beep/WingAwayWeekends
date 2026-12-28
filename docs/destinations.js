@@ -8410,5 +8410,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MA",
  "region": "Northeast",
  "photo": {"slug": "worcester", "alt": "The stone front of the Worcester Art Museum with a large ART banner between flagpoles", "pos": "50% 50%"}
+},
+{
+ "name": "Mobile & the Battleship",
+ "state": "Alabama",
+ "airport": "KBFM",
+ "rwy": 9618,
+ "lat": 30.6178,
+ "lon": -88.0681,
+ "desc": "The birthplace of Mardi Gras in America and a battleship memorial park on the bay.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "mobile/",
+ "stateCode": "AL",
+ "region": "Southeast",
+ "photo": {"slug": "mobile", "alt": "The battleship USS Alabama at sea in a camouflage paint scheme, photographed in 1942", "pos": "50% 50%"}
+},
+{
+ "name": "Montgomery & the Civil Rights Trail",
+ "state": "Alabama",
+ "airport": "KMGM",
+ "rwy": 9020,
+ "lat": 32.3006,
+ "lon": -86.394,
+ "desc": "A capital city central to the civil rights movement, with memorials and museums.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "montgomery/",
+ "stateCode": "AL",
+ "region": "Southeast",
+ "photo": {"slug": "montgomery", "alt": "The red brick front of Dexter Avenue King Memorial Baptist Church in Montgomery, with its white entrance stairs", "pos": "50% 50%"}
+},
+{
+ "name": "Auburn & the Loveliest Village",
+ "state": "Alabama",
+ "airport": "KAUO",
+ "rwy": 5264,
+ "lat": 32.6151,
+ "lon": -85.4339,
+ "desc": "A college town with an art museum, a nature preserve and a famous drugstore.",
+ "tags": ["Dining","Stays"],
+ "guide": "auburn/",
+ "stateCode": "AL",
+ "region": "Southeast",
+ "photo": {"slug": "auburn", "alt": "Samford Hall, a red brick building with a clock tower, on the Auburn University campus", "pos": "50% 50%"}
 }
 ];

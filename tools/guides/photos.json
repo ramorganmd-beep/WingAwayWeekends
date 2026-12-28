@@ -5287,5 +5287,41 @@
     "h": 640,
     "caption": "The Worcester Art Museum.",
     "credit_html": "Worcester Art Museum (Massachusetts), Kenneth C. Zirkel, via <a href=\"https://commons.wikimedia.org/wiki/File:Worcester_Art_Museum_(Massachusetts).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "mobile": {
+    "slug": "mobile",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The battleship USS Alabama at sea in a camouflage paint scheme, photographed in 1942",
+    "w": 960,
+    "h": 640,
+    "caption": "USS Alabama in 1942; the ship is now a museum in Mobile.",
+    "credit_html": "USS Alabama (BB-60), U.S. Navy (Naval History and Heritage Command), via <a href=\"https://commons.wikimedia.org/wiki/File:USS_Alabama_(BB-60).jpg\">Wikimedia Commons</a>, <a href=\"https://commons.wikimedia.org/wiki/File:USS_Alabama_(BB-60).jpg\">Public domain</a>. Cropped and resized for display."
+  },
+  "montgomery": {
+    "slug": "montgomery",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The red brick front of Dexter Avenue King Memorial Baptist Church in Montgomery, with its white entrance stairs",
+    "w": 960,
+    "h": 640,
+    "caption": "Dexter Avenue King Memorial Baptist Church, where Martin Luther King Jr. served as pastor.",
+    "credit_html": "<a href=\"https://www.loc.gov/pictures/collection/highsm/item/2010637590/\">Dexter Avenue King Memorial Baptist Church &amp; Parsonage, Montgomery, Alabama</a>, Carol M. Highsmith, Library of Congress. No known restrictions on publication. Cropped and resized for display."
+  },
+  "auburn": {
+    "slug": "auburn",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Samford Hall, a red brick building with a clock tower, on the Auburn University campus",
+    "w": 960,
+    "h": 640,
+    "caption": "Samford Hall on the Auburn University campus.",
+    "credit_html": "William J. Samford Hall, Robert S. Donovan, via <a href=\"https://commons.wikimedia.org/wiki/File:William_J._Samford_Hall.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
   }
 }

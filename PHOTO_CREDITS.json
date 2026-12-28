@@ -13098,5 +13098,137 @@
         "sha256": "16cab509f16aeb87b5369ed9c9369103e6492a1090858f29ce6af53fa8917ced"
       }
     ]
+  },
+  {
+    "destination": "Mobile & the Battleship",
+    "title": "USS Alabama (BB-60).jpg",
+    "photographer": "U.S. Navy (Naval History and Heritage Command)",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:USS_Alabama_(BB-60).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:USS_Alabama_(BB-60).jpg",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:USS_Alabama_(BB-60).jpg",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The battleship USS Alabama at sea in a camouflage paint scheme, photographed in 1942",
+    "files": [
+      {
+        "path": "docs/assets/destinations/mobile-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 104184,
+        "sha256": "ac4c11fa6687bc146525fac23c9ca9f3fd32e86ffda12bbe7927a447034c6eba"
+      },
+      {
+        "path": "docs/assets/destinations/mobile-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 117346,
+        "sha256": "804effedfcb7f632e2845f2cf463d550eacd6175844e8088c994523287938d4b"
+      },
+      {
+        "path": "docs/assets/destinations/mobile-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 27916,
+        "sha256": "57f11ff09902b0314f362a833c488a47cd171b69e777ba2862922026ed3f4ea9"
+      },
+      {
+        "path": "docs/assets/destinations/mobile-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 31084,
+        "sha256": "25cd67c1ed36831fde205c569d2c362afeb33e40c64101b08dc6bf1b2252be6b"
+      }
+    ]
+  },
+  {
+    "destination": "Auburn & the Loveliest Village",
+    "title": "William J. Samford Hall.jpg",
+    "photographer": "Robert S. Donovan",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:William_J._Samford_Hall.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:William_J._Samford_Hall.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Samford Hall, a red brick building with a clock tower, on the Auburn University campus",
+    "files": [
+      {
+        "path": "docs/assets/destinations/auburn-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 143374,
+        "sha256": "ecc5ba151247ea918a0520364780bc41a1c8cf203874f5e81074d5e932b501d5"
+      },
+      {
+        "path": "docs/assets/destinations/auburn-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 151880,
+        "sha256": "94de04a53a3de140dfaa3bffbdc1b5d246e72af5788da79e92c5dbae34f76752"
+      },
+      {
+        "path": "docs/assets/destinations/auburn-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 35724,
+        "sha256": "a845b3877969135288cac78ed487bfd8de009184a6df043e98c88deb3b754589"
+      },
+      {
+        "path": "docs/assets/destinations/auburn-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 37540,
+        "sha256": "a4f0ae6fde4ce9d54a1562b91e1eaec59a65c7e1636632a7e08530840c660ac4"
+      }
+    ]
+  },
+  {
+    "destination": "Montgomery & the Civil Rights Trail",
+    "title": "Dexter Avenue King Memorial Baptist Church & Parsonage, Montgomery, Alabama.jpg",
+    "photographer": "Carol M. Highsmith",
+    "source_page_url": "https://www.loc.gov/pictures/collection/highsm/item/2010637590/",
+    "original_image_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/05700/05750v.jpg",
+    "license": "Public domain (no known restrictions)",
+    "license_url": "https://www.loc.gov/pictures/collection/highsm/item/2010637590/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The red brick front of Dexter Avenue King Memorial Baptist Church in Montgomery, with its white entrance stairs",
+    "files": [
+      {
+        "path": "docs/assets/destinations/montgomery-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 97488,
+        "sha256": "6c9d8295064f7c0a8397aa1fe4de454c7e97f37aaa5eb56ecb6e81f35851a798"
+      },
+      {
+        "path": "docs/assets/destinations/montgomery-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 127013,
+        "sha256": "227594b0244b60cc6c752ae65193b7bdeb8bba402636cd301a2b1af1d0201ae0"
+      },
+      {
+        "path": "docs/assets/destinations/montgomery-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 32894,
+        "sha256": "c79ce4b4e840e3cd4b61314e32cf71a59fcd838d786c6ab879731da03077bcf8"
+      },
+      {
+        "path": "docs/assets/destinations/montgomery-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 37946,
+        "sha256": "8a471d89ebde3d3e76cd91dd3cb1a22e881f02f3ee03564ec6e4ab8488089824"
+      }
+    ]
   }
 ]
