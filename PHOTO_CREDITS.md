@@ -2922,3 +2922,27 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Emily Ho on Unsplash — https://unsplash.com/photos/snow-covered-pine-trees-and-mountains-during-daytime-n9T81H5AhaY
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Killington, Vermont
+
+## Grand Forks
+
+- Photo by Jason Rojas on Unsplash — https://unsplash.com/photos/green-and-brown-trees-beside-river-under-white-clouds-during-daytime-TUZC_4DRUm4
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Grand Forks, North Dakota
+
+## Minot
+
+- Title: Minot-StaveChurch.jpg
+- Photographer: MatthewUND
+- Source: https://commons.wikimedia.org/wiki/File:Minot-StaveChurch.jpg
+- License: CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Jamestown
+
+- Title: World's Largest Buffalo (51410332393).jpg
+- Photographer: daveynin
+- Source: https://commons.wikimedia.org/wiki/File:World's_Largest_Buffalo_(51410332393).jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

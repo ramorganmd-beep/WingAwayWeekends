@@ -8200,5 +8200,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "VT",
  "region": "Northeast",
  "photo": {"slug": "rutland", "remote": "https://images.unsplash.com/photo-1594015658586-f74b6f7ada11?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDc1MDI2fA&ixlib=rb-4.1.0", "alt": "Snow-covered evergreens and Green Mountain ridges at the Killington ski area", "pos": "50% 50%"}
+},
+{
+ "name": "Grand Forks & the Red River Greenway",
+ "state": "North Dakota",
+ "airport": "KGFK",
+ "rwy": 7351,
+ "lat": 47.9493,
+ "lon": -97.1761,
+ "desc": "A Red River university city with a contemporary art museum, a riverside greenway and a restored downtown hotel.",
+ "tags": ["Outdoors", "Dining", "Stays"],
+ "guide": "grand-forks/",
+ "stateCode": "ND",
+ "region": "Great Plains",
+ "photo": {"slug": "grand-forks", "remote": "https://images.unsplash.com/photo-1585360063621-2b3a14d9a056?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDc2NzIxfA&ixlib=rb-4.1.0", "alt": "A calm bend of the Red River near Grand Forks lined with autumn trees", "pos": "50% 50%"}
+},
+{
+ "name": "Minot & Scandinavian Heritage Park",
+ "state": "North Dakota",
+ "airport": "KMOT",
+ "rwy": 7700,
+ "lat": 48.2594,
+ "lon": -101.28,
+ "desc": "The Magic City of the northern prairie, with a Nordic heritage park, a zoo and an air museum, and customs service on the field.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "minot/",
+ "stateCode": "ND",
+ "region": "Great Plains",
+ "photo": {"slug": "minot", "alt": "The Gol Stave Church replica at Scandinavian Heritage Park in Minot, a dark timber church with dragon-head gables, in late light", "pos": "50% 50%"}
+},
+{
+ "name": "Jamestown & the World’s Largest Buffalo",
+ "state": "North Dakota",
+ "airport": "KJMS",
+ "rwy": 6502,
+ "lat": 46.9297,
+ "lon": -98.6782,
+ "desc": "A giant concrete buffalo, a pioneer village and a bison discovery center on I-94.",
+ "tags": ["History", "Outdoors", "Dining"],
+ "guide": "jamestown-nd/",
+ "stateCode": "ND",
+ "region": "Great Plains",
+ "photo": {"slug": "jamestown-nd", "alt": "The World’s Largest Buffalo, a giant concrete bison statue on a hilltop in Jamestown, North Dakota, with a sign reading World’s Largest Buffalo 1959", "pos": "50% 50%"}
 }
 ];
