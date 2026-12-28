@@ -8242,5 +8242,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "ND",
  "region": "Great Plains",
  "photo": {"slug": "jamestown-nd", "alt": "The World’s Largest Buffalo, a giant concrete bison statue on a hilltop in Jamestown, North Dakota, with a sign reading World’s Largest Buffalo 1959", "pos": "50% 50%"}
+},
+{
+ "name": "Morristown & Washington’s Headquarters",
+ "state": "New Jersey",
+ "airport": "KMMU",
+ "rwy": 5998,
+ "lat": 40.7994,
+ "lon": -74.4149,
+ "desc": "A Revolutionary War winter encampment park and a lively downtown.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "morristown/",
+ "stateCode": "NJ",
+ "region": "Northeast",
+ "photo": {"slug": "morristown", "remote": "", "alt": "", "pos": "50% 50%"}
+},
+{
+ "name": "Sussex County & High Point",
+ "state": "New Jersey",
+ "airport": "KFWN",
+ "rwy": 3506,
+ "lat": 41.2002,
+ "lon": -74.6228,
+ "desc": "Hill country in New Jersey’s northwest corner with the state’s highest point.",
+ "tags": ["Outdoors", "Scenic views", "Dining"],
+ "guide": "sussex-nj/",
+ "stateCode": "NJ",
+ "region": "Northeast",
+ "photo": {"slug": "sussex-nj", "remote": "", "alt": "", "pos": "50% 50%"}
+},
+{
+ "name": "Millville & the WWII Air Field Museum",
+ "state": "New Jersey",
+ "airport": "KMIV",
+ "rwy": 6003,
+ "lat": 39.3678,
+ "lon": -75.0722,
+ "desc": "A WWII airfield museum on the field and a glassmaking arts center.",
+ "tags": ["Aviation museums", "History", "Dining"],
+ "guide": "millville/",
+ "stateCode": "NJ",
+ "region": "Northeast",
+ "photo": {"slug": "millville", "remote": "", "alt": "", "pos": "50% 50%"}
 }
 ];
