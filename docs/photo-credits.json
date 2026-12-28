@@ -12678,5 +12678,110 @@
         "sha256": "b5849f4ba45578a71b75fd9ad33404d0f97a99befdfa94642ccec29838c27e01"
       }
     ]
+  },
+  {
+    "destination": "Lambertville",
+    "title": "Lambertville Station on Bridge Street.",
+    "photographer": "Lexi Zotomayor",
+    "source_page_url": "https://unsplash.com/photos/a-brick-building-with-a-clock-tower-on-top-of-it-YPjDqQIPMs0",
+    "original_image_url": "https://images.unsplash.com/photo-1715363767320-68f941956b44?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDgxNDc0fA&ixlib=rb-4.1.0",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-28",
+    "requirements": "Unsplash API guidelines: hotlink from images.unsplash.com, credit the photographer and Unsplash with links, and register the download. Image is not stored in the repository.",
+    "changes": "Not copied; served from Unsplash with crop parameters.",
+    "alt": "The old Lambertville Station restaurant and inn, a brick and timber building on Bridge Street",
+    "date_taken": null,
+    "files": [],
+    "location": "Lambertville, New Jersey"
+  },
+  {
+    "destination": "Morristown",
+    "title": "Ford Mansion, Morristown, 2012.jpg",
+    "photographer": "Shinya Suzuki",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Ford_Mansion,_Morristown,_2012.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Ford_Mansion,_Morristown,_2012.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The white Georgian Ford Mansion at Morristown National Historical Park, behind a National Park Service sign and a large tree on spring grass",
+    "files": [
+      {
+        "path": "docs/assets/destinations/morristown-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 245740,
+        "sha256": "1a6b48f25dd9dcc4db3a32d9ca7ee47191c0a0b497bdcfa2d3a1da2596ea39a6"
+      },
+      {
+        "path": "docs/assets/destinations/morristown-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 229073,
+        "sha256": "9d4a7f8dca6403e2598a1c867c77297fc30b6028c3f5d1416f754e68a5e38422"
+      },
+      {
+        "path": "docs/assets/destinations/morristown-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 55714,
+        "sha256": "6bb63f23f31e1f445611e00f6878ae2a0b807a213a70fac905118682deb73582"
+      },
+      {
+        "path": "docs/assets/destinations/morristown-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 52986,
+        "sha256": "123a891b8c657f3907c2ed3ed300ec251137a023ed80460f16e980bc5d479ac4"
+      }
+    ]
+  },
+  {
+    "destination": "Sussex County",
+    "title": "View of the High Point Monument from the Appalachian Trail.jpg",
+    "photographer": "FeldBum",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:View_of_the_High_Point_Monument_from_the_Appalachian_Trail.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:View_of_the_High_Point_Monument_from_the_Appalachian_Trail.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The High Point Monument, a slim stone obelisk, seen across rocky ground and summer woods from the Appalachian Trail",
+    "files": [
+      {
+        "path": "docs/assets/destinations/sussex-nj-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 28082,
+        "sha256": "43a95693928a6cb8cf20ab23289820995b6aec3fb42051db946dd21db2f2a68d"
+      },
+      {
+        "path": "docs/assets/destinations/sussex-nj-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 46160,
+        "sha256": "fa7a5dd91b2b2839251afdedea140f86ec0072e3fd19c465ea56ed3bb7db3608"
+      },
+      {
+        "path": "docs/assets/destinations/sussex-nj-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 9234,
+        "sha256": "58ac089e456d274b11b2eff6f2d1ac8b947aa4a4061612df79dd58c4ce8da6ea"
+      },
+      {
+        "path": "docs/assets/destinations/sussex-nj-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 13804,
+        "sha256": "d6bf998753c4b6a5c58220ef98701f46b109001451f1bf5e695e836c60516978"
+      }
+    ]
   }
 ]

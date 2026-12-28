@@ -5140,7 +5140,41 @@
     "caption": "The World’s Largest Buffalo in Jamestown.",
     "credit_html": "World's Largest Buffalo (51410332393), daveynin, via <a href=\"https://commons.wikimedia.org/wiki/File:World's_Largest_Buffalo_(51410332393).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
   },
-  "morristown": {},
-  "sussex-nj": {},
-  "millville": {}
+  "morristown": {
+    "slug": "morristown",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The white Georgian Ford Mansion at Morristown National Historical Park, behind a National Park Service sign and a large tree on spring grass",
+    "w": 960,
+    "h": 640,
+    "caption": "The Ford Mansion at Morristown National Historical Park.",
+    "credit_html": "Ford Mansion, Morristown, 2012, Shinya Suzuki, via <a href=\"https://commons.wikimedia.org/wiki/File:Ford_Mansion,_Morristown,_2012.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "sussex-nj": {
+    "slug": "sussex-nj",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The High Point Monument, a slim stone obelisk, seen across rocky ground and summer woods from the Appalachian Trail",
+    "w": 960,
+    "h": 640,
+    "caption": "The High Point Monument from the Appalachian Trail.",
+    "credit_html": "View of the High Point Monument from the Appalachian Trail, FeldBum, via <a href=\"https://commons.wikimedia.org/wiki/File:View_of_the_High_Point_Monument_from_the_Appalachian_Trail.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "lambertville": {
+    "slug": "https://images.unsplash.com/photo-1715363767320-68f941956b44?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDgxNDc0fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The old Lambertville Station restaurant and inn, a brick and timber building on Bridge Street",
+    "w": 960,
+    "h": 720,
+    "caption": "Lambertville Station on Bridge Street.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@smithsonian8088?utm_source=wingaway_weekends&utm_medium=referral\">Lexi Zotomayor</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-brick-building-with-a-clock-tower-on-top-of-it-YPjDqQIPMs0?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  }
 }

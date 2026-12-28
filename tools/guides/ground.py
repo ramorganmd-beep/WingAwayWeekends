@@ -750,12 +750,12 @@ GROUND = {
         'norental': 'No: plan on a rental car',
         'checked': 'Dec 2026',
     },
-    'millville': {
-        'fbo': 'Big Sky Aviation · 856-825-3160 (per AirNav and directories; confirm)',
+    'lambertville': {
+        'fbo': 'FlightServ 609-583-4705 · Signature 609-771-9500 (per directories; confirm)',
         'crew': 'Not confirmed; ask the FBO',
         'rental': 'Not confirmed; ask the FBO',
         'ride': 'Not confirmed',
-        'town': 'The airport is about two miles southwest of Millville per AirNav; confirm',
+        'town': 'The airport is about twelve miles from Lambertville; confirm',
         'norental': 'No: plan on a rental car',
         'checked': 'Dec 2026',
     },

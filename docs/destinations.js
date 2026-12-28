@@ -8255,7 +8255,7 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "morristown/",
  "stateCode": "NJ",
  "region": "Northeast",
- "photo": {"slug": "morristown", "remote": "", "alt": "", "pos": "50% 50%"}
+ "photo": {"slug": "morristown", "alt": "The white Georgian Ford Mansion at Morristown National Historical Park, behind a National Park Service sign and a large tree on spring grass", "pos": "50% 50%"}
 },
 {
  "name": "Sussex County & High Point",
@@ -8269,20 +8269,20 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "sussex-nj/",
  "stateCode": "NJ",
  "region": "Northeast",
- "photo": {"slug": "sussex-nj", "remote": "", "alt": "", "pos": "50% 50%"}
+ "photo": {"slug": "sussex-nj", "alt": "The High Point Monument, a slim stone obelisk, seen across rocky ground and summer woods from the Appalachian Trail", "pos": "50% 50%"}
 },
 {
- "name": "Millville & the WWII Air Field Museum",
+ "name": "Lambertville & the Delaware River",
  "state": "New Jersey",
- "airport": "KMIV",
- "rwy": 6003,
- "lat": 39.3678,
- "lon": -75.0722,
- "desc": "A WWII airfield museum on the field and a glassmaking arts center.",
- "tags": ["Aviation museums", "History", "Dining"],
- "guide": "millville/",
+ "airport": "KTTN",
+ "rwy": 6006,
+ "lat": 40.2767,
+ "lon": -74.8135,
+ "desc": "A Delaware River antiques town with a weekend flea market and a bridge to New Hope.",
+ "tags": ["Dining","Stays"],
+ "guide": "lambertville/",
  "stateCode": "NJ",
  "region": "Northeast",
- "photo": {"slug": "millville", "remote": "", "alt": "", "pos": "50% 50%"}
+ "photo": {"slug": "lambertville", "remote": "https://images.unsplash.com/photo-1715363767320-68f941956b44?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDgxNDc0fA&ixlib=rb-4.1.0", "alt": "The old Lambertville Station restaurant and inn, a brick and timber building on Bridge Street", "pos": "50% 50%"}
 }
 ];

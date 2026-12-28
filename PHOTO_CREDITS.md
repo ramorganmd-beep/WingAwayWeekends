@@ -2946,3 +2946,27 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Lambertville
+
+- Photo by Lexi Zotomayor on Unsplash — https://unsplash.com/photos/a-brick-building-with-a-clock-tower-on-top-of-it-YPjDqQIPMs0
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Lambertville, New Jersey
+
+## Morristown
+
+- Title: Ford Mansion, Morristown, 2012.jpg
+- Photographer: Shinya Suzuki
+- Source: https://commons.wikimedia.org/wiki/File:Ford_Mansion,_Morristown,_2012.jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Sussex County
+
+- Title: View of the High Point Monument from the Appalachian Trail.jpg
+- Photographer: FeldBum
+- Source: https://commons.wikimedia.org/wiki/File:View_of_the_High_Point_Monument_from_the_Appalachian_Trail.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
