@@ -7946,5 +7946,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "LA",
  "region": "Southeast",
  "photo": {"slug": "lake-charles", "alt": "A boardwalk with an arched gateway and a flag beside Lake Charles, with the downtown skyline beyond", "pos": "50% 50%"}
+},
+{
+ "name": "Vicksburg & the Civil War Park",
+ "state": "Mississippi",
+ "airport": "KVKS",
+ "rwy": 5000,
+ "lat": 32.2398,
+ "lon": -90.9279,
+ "desc": "The Vicksburg National Military Park, the USS Cairo and river-town dinners above the Mississippi.",
+ "tags": ["History", "Dining", "Scenic views"],
+ "guide": "vicksburg/",
+ "stateCode": "MS",
+ "region": "Southeast",
+ "photo": {"slug": "vicksburg", "remote": "https://images.unsplash.com/photo-1606605853156-e6e0181b7662?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2MDcyfA&ixlib=rb-4.1.0", "alt": "A towboat pushing barges under a steel truss bridge on the Mississippi River at Vicksburg", "pos": "50% 50%"}
+},
+{
+ "name": "Biloxi & the Gulf Coast",
+ "state": "Mississippi",
+ "airport": "KGPT",
+ "rwy": 9002,
+ "lat": 30.4073,
+ "lon": -89.0701,
+ "desc": "Oysters, beachfront casino resorts and two museums on the Mississippi Gulf Coast, from a towered airport with an ILS.",
+ "tags": ["Beach", "Dining", "Stays"],
+ "guide": "biloxi/",
+ "stateCode": "MS",
+ "region": "Southeast",
+ "photo": {"slug": "biloxi", "remote": "https://images.unsplash.com/photo-1768878545084-2db288e01b32?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2MDczfA&ixlib=rb-4.1.0", "alt": "Sea oats on a sandy Gulf Coast beach at sunset near Biloxi", "pos": "50% 50%"}
+},
+{
+ "name": "Tupelo, Elvis’s Birthplace & the Natchez Trace",
+ "state": "Mississippi",
+ "airport": "KTUP",
+ "rwy": 7150,
+ "lat": 34.2681,
+ "lon": -88.7699,
+ "desc": "Elvis Presley’s birthplace and museum, a restored downtown hotel and a towered runway in northeast Mississippi.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "tupelo/",
+ "stateCode": "MS",
+ "region": "Southeast",
+ "photo": {"slug": "tupelo", "remote": "https://images.unsplash.com/photo-1603309577572-7e0fd060f597?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2MDc0fA&ixlib=rb-4.1.0", "alt": "A lakeside patio with benches and a cross at Tupelo, Mississippi", "pos": "50% 50%"}
 }
 ];
