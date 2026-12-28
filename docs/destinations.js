@@ -8030,5 +8030,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "IA",
  "region": "Heartland",
  "photo": {"slug": "sioux-city", "remote": "https://images.unsplash.com/photo-1575404644723-94e5dc43b1bd?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2NzYxfA&ixlib=rb-4.1.0", "alt": "A weathered brick industrial building with tall windows in Sioux City, Iowa", "pos": "50% 50%"}
+},
+{
+ "name": "Hutchinson, the Cosmosphere & the Salt Mine",
+ "state": "Kansas",
+ "airport": "KHUT",
+ "rwy": 7003,
+ "lat": 38.0655,
+ "lon": -97.8606,
+ "desc": "A space museum and a salt mine 650 feet underground in central Kansas.",
+ "tags": ["Aviation museums", "History", "Dining"],
+ "guide": "hutchinson/",
+ "stateCode": "KS",
+ "region": "Great Plains",
+ "photo": {"slug": "hutchinson", "remote": "", "alt": "", "pos": "50% 50%"}
+},
+{
+ "name": "Dodge City & Boot Hill",
+ "state": "Kansas",
+ "airport": "KDDC",
+ "rwy": 6899,
+ "lat": 37.7634,
+ "lon": -99.9656,
+ "desc": "Boot Hill Museum, a brewery and Wyatt Earp Boulevard on the Santa Fe Trail.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "dodge-city/",
+ "stateCode": "KS",
+ "region": "Great Plains",
+ "photo": {"slug": "dodge-city", "remote": "", "alt": "", "pos": "50% 50%"}
+},
+{
+ "name": "Topeka & Brown v. Board of Education",
+ "state": "Kansas",
+ "airport": "KTOP",
+ "rwy": 5099,
+ "lat": 39.0725,
+ "lon": -95.6228,
+ "desc": "The Brown v. Board of Education National Historical Park and downtown dinners in the Kansas capital.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "topeka/",
+ "stateCode": "KS",
+ "region": "Great Plains",
+ "photo": {"slug": "topeka", "remote": "https://images.unsplash.com/photo-1720986315797-4fc9662ac04e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE3NjQ0fA&ixlib=rb-4.1.0", "alt": "The Kansas State Capitol dome and columns framed by trees in Topeka", "pos": "50% 50%"}
 }
 ];
