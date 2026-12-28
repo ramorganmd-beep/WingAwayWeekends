@@ -8046,5 +8046,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "KS",
  "region": "Great Plains",
  "photo": {"slug": "topeka", "remote": "https://images.unsplash.com/photo-1720986315797-4fc9662ac04e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE3NjQ0fA&ixlib=rb-4.1.0", "alt": "The Kansas State Capitol dome and columns framed by trees in Topeka", "pos": "50% 50%"}
+},
+{
+ "name": "Dodge City & Boot Hill",
+ "state": "Kansas",
+ "airport": "KDDC",
+ "rwy": 6899,
+ "lat": 37.7634,
+ "lon": -99.9656,
+ "desc": "Boot Hill Museum, a brewery and Wyatt Earp Boulevard on the Santa Fe Trail.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "dodge-city/",
+ "stateCode": "KS",
+ "region": "Great Plains",
+ "photo": {"slug": "dodge-city", "alt": "El Capitan, a bronze longhorn steer statue, under a tree on Front Street in Dodge City with brick storefronts behind", "pos": "50% 50%"}
 }
 ];

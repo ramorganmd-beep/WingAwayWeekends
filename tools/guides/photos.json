@@ -4967,5 +4967,17 @@
     "caption": "The Kansas State Capitol in Topeka.",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@nhuenerfuerst?utm_source=wingaway_weekends&utm_medium=referral\">Nils Huenerfuerst</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-large-building-with-a-dome-on-top-of-it-gcwIEH5_xok?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "dodge-city": {
+    "slug": "dodge-city",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "El Capitan, a bronze longhorn steer statue, under a tree on Front Street in Dodge City with brick storefronts behind",
+    "w": 960,
+    "h": 640,
+    "caption": "El Capitan, the longhorn statue on Front Street in downtown Dodge City.",
+    "credit_html": "Dodge City Longhorn, Gerald B. Keane, via <a href=\"https://commons.wikimedia.org/wiki/File:Dodge_City_Longhorn.jpg\">Wikimedia Commons</a>, public domain. Cropped and resized for display."
   }
 }
