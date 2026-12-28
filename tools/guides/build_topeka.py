@@ -9,7 +9,7 @@ from simple_guide import build  # noqa: E402
 GUIDE = {'slug': 'topeka',
  'name': 'Topeka & Brown v. Board of Education',
  'state': 'Kansas',
- 'number': 407,
+ 'number': 405,
  'reviewed': 'December 28, 2026',
  'researched': 'December 28, 2026',
  'airport': 'KTOP',

@@ -9,7 +9,7 @@ from simple_guide import build  # noqa: E402
 GUIDE = {'slug': 'dodge-city',
  'name': 'Dodge City & Boot Hill',
  'state': 'Kansas',
- 'number': 406,
+ 'number': 407,
  'reviewed': 'December 28, 2026',
  'researched': 'December 28, 2026',
  'airport': 'KDDC',

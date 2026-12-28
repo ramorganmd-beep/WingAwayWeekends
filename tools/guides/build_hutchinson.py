@@ -9,7 +9,7 @@ from simple_guide import build  # noqa: E402
 GUIDE = {'slug': 'hutchinson',
  'name': 'Hutchinson, the Cosmosphere & the Salt Mine',
  'state': 'Kansas',
- 'number': 405,
+ 'number': 406,
  'reviewed': 'December 28, 2026',
  'researched': 'December 28, 2026',
  'airport': 'KHUT',
