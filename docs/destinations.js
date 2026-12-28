@@ -8368,5 +8368,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NH",
  "region": "Northeast",
  "photo": {"slug": "concord-nh", "remote": "https://images.unsplash.com/photo-1750114784642-6b96b06f9a6b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDgxNjkyfA&ixlib=rb-4.1.0", "alt": "The gold dome of the New Hampshire State House in Concord against a cloudy sky", "pos": "50% 50%"}
+},
+{
+ "name": "Quonset & Wickford",
+ "state": "Rhode Island",
+ "airport": "KOQU",
+ "rwy": 7000,
+ "lat": 41.5971,
+ "lon": -71.4121,
+ "desc": "A harbor village of shops and restaurants and a former naval air station.",
+ "tags": ["Dining", "History", "Stays"],
+ "guide": "quonset-wickford/",
+ "stateCode": "RI",
+ "region": "Northeast",
+ "photo": {"slug": "quonset-wickford", "remote": "", "alt": "", "pos": "50% 50%"}
+},
+{
+ "name": "Odessa & Middletown",
+ "state": "Delaware",
+ "airport": "KEVY",
+ "rwy": 4488,
+ "lat": 39.5206,
+ "lon": -75.7203,
+ "desc": "A historic canal-era village with restored houses, near Chesapeake City.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "odessa-de/",
+ "stateCode": "DE",
+ "region": "Northeast",
+ "photo": {"slug": "odessa-de", "remote": "", "alt": "", "pos": "50% 50%"}
+},
+{
+ "name": "Worcester & the Art Museum",
+ "state": "Massachusetts",
+ "airport": "KORH",
+ "rwy": 7001,
+ "lat": 42.2673,
+ "lon": -71.8757,
+ "desc": "New England’s second-largest city, with a major art museum and a nature and science center.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "worcester/",
+ "stateCode": "MA",
+ "region": "Northeast",
+ "photo": {"slug": "worcester", "remote": "", "alt": "", "pos": "50% 50%"}
 }
 ];
