@@ -8158,5 +8158,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "SD",
  "region": "Great Plains",
  "photo": {"slug": "hot-springs-sd", "alt": "Mammoth bones and tusks emerging from tan sediment at the Mammoth Site excavation in Hot Springs, South Dakota, with a viewing walkway above", "pos": "50% 50%"}
+},
+{
+ "name": "Montpelier & the State House",
+ "state": "Vermont",
+ "airport": "KMPV",
+ "rwy": 5000,
+ "lat": 44.2035,
+ "lon": -72.5623,
+ "desc": "The gold-domed State House, a maple sugarworks and independent restaurants in Vermont’s small capital.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "montpelier/",
+ "stateCode": "VT",
+ "region": "Northeast",
+ "photo": {"slug": "montpelier", "remote": "https://images.unsplash.com/photo-1576360471669-85f87b68ca8b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDc1MDI1fA&ixlib=rb-4.1.0", "alt": "The gold dome of the Vermont State House against a stormy sky in Montpelier", "pos": "50% 50%"}
+},
+{
+ "name": "Bennington & the Grandma Moses Museum",
+ "state": "Vermont",
+ "airport": "KDDH",
+ "rwy": 3704,
+ "lat": 42.8913,
+ "lon": -73.2463,
+ "desc": "A Revolutionary War monument, a museum with Grandma Moses paintings and Old Bennington in Vermont’s southwest corner.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "bennington/",
+ "stateCode": "VT",
+ "region": "Northeast",
+ "photo": {"slug": "bennington", "remote": "https://images.unsplash.com/photo-1748042354205-25411d681738?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDc1MDI2fA&ixlib=rb-4.1.0", "alt": "Looking out through a wooden covered bridge to autumn trees and a white house near Bennington", "pos": "50% 50%"}
+},
+{
+ "name": "Rutland & Killington",
+ "state": "Vermont",
+ "airport": "KRUT",
+ "rwy": 5304,
+ "lat": 43.5294,
+ "lon": -72.9496,
+ "desc": "The gateway to Killington skiing, with a historic downtown theatre and well-reviewed local restaurants.",
+ "tags": ["Stays", "Outdoors", "Dining"],
+ "guide": "rutland/",
+ "stateCode": "VT",
+ "region": "Northeast",
+ "photo": {"slug": "rutland", "remote": "https://images.unsplash.com/photo-1594015658586-f74b6f7ada11?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDc1MDI2fA&ixlib=rb-4.1.0", "alt": "Snow-covered evergreens and Green Mountain ridges at the Killington ski area", "pos": "50% 50%"}
 }
 ];

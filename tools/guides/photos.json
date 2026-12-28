@@ -5063,5 +5063,44 @@
     "h": 640,
     "caption": "Mammoth bones under excavation at the Mammoth Site in Hot Springs.",
     "credit_html": "Mammoth Site, Hot Springs 4 - mammoth bones, Jllm06, via <a href=\"https://commons.wikimedia.org/wiki/File:Mammoth_Site,_Hot_Springs_4_-_mammoth_bones.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "montpelier": {
+    "slug": "https://images.unsplash.com/photo-1576360471669-85f87b68ca8b?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDc1MDI1fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The gold dome of the Vermont State House against a stormy sky in Montpelier",
+    "w": 960,
+    "h": 720,
+    "caption": "The gold dome of the Vermont State House in Montpelier.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@pbernardon?utm_source=wingaway_weekends&utm_medium=referral\">Pascal Bernardon</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/man-statue-uRFNOxaFceQ?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "bennington": {
+    "slug": "https://images.unsplash.com/photo-1748042354205-25411d681738?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDc1MDI2fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Looking out through a wooden covered bridge to autumn trees and a white house near Bennington",
+    "w": 960,
+    "h": 720,
+    "caption": "Looking through a covered bridge near Bennington.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@riverbum?utm_source=wingaway_weekends&utm_medium=referral\">Phyllis Lilienthal</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/inside-a-covered-bridge-looking-out-at-a-house-bvdsdQUAxe8?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "rutland": {
+    "slug": "https://images.unsplash.com/photo-1594015658586-f74b6f7ada11?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDc1MDI2fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Snow-covered evergreens and Green Mountain ridges at the Killington ski area",
+    "w": 960,
+    "h": 720,
+    "caption": "Snow-covered trees and ridges at Killington.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@ohylime?utm_source=wingaway_weekends&utm_medium=referral\">Emily Ho</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/snow-covered-pine-trees-and-mountains-during-daytime-n9T81H5AhaY?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

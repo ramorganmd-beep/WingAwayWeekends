@@ -2904,3 +2904,21 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.
 - Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Montpelier
+
+- Photo by Pascal Bernardon on Unsplash — https://unsplash.com/photos/man-statue-uRFNOxaFceQ
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Montpelier, Vermont
+
+## Bennington
+
+- Photo by Phyllis Lilienthal on Unsplash — https://unsplash.com/photos/inside-a-covered-bridge-looking-out-at-a-house-bvdsdQUAxe8
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Bennington, Vermont
+
+## Rutland
+
+- Photo by Emily Ho on Unsplash — https://unsplash.com/photos/snow-covered-pine-trees-and-mountains-during-daytime-n9T81H5AhaY
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Killington, Vermont
