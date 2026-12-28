@@ -8088,5 +8088,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "KS",
  "region": "Great Plains",
  "photo": {"slug": "hutchinson", "alt": "Visitors in hard hats ride an open tram down a wide, dimly lit tunnel cut in rock salt at the Kansas Underground Salt Museum in Hutchinson", "pos": "50% 50%"}
+},
+{
+ "name": "Kearney & the Platte River Cranes",
+ "state": "Nebraska",
+ "airport": "KEAR",
+ "rwy": 7094,
+ "lat": 40.727,
+ "lon": -99.0068,
+ "desc": "The Great Platte River Road Archway and the sandhill crane migration on the Platte River in central Nebraska.",
+ "tags": ["Outdoors", "History", "Dining"],
+ "guide": "kearney/",
+ "stateCode": "NE",
+ "region": "Great Plains",
+ "photo": {"slug": "kearney", "alt": "The Great Platte River Road Archway, a log-fronted museum building and steel arch spanning Interstate 80 in Kearney, Nebraska, with a covered wagon in the foreground", "pos": "50% 50%"}
 }
 ];

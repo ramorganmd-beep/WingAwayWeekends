@@ -9,7 +9,7 @@ from simple_guide import build  # noqa: E402
 GUIDE = {'slug': 'kearney',
  'name': 'Kearney & the Platte River Cranes',
  'state': 'Nebraska',
- 'number': 408,
+ 'number': 409,
  'reviewed': 'December 29, 2026',
  'researched': 'December 29, 2026',
  'airport': 'KEAR',

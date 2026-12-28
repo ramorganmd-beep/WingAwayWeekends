@@ -2859,3 +2859,12 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Kearney
+
+- Title: Archway (Kearney NE) over I-80
+- Photographer: Rochkind
+- Source: https://commons.wikimedia.org/wiki/File:Archway_(Kearney_NE)_over_I-80.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.
+- Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.

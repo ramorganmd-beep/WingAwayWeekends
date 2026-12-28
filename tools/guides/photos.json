@@ -5003,5 +5003,17 @@
     "h": 640,
     "caption": "A tram ride through the Kansas Underground Salt Museum in Hutchinson.",
     "credit_html": "Great hall-tram, undergrounddarkride, via <a href=\"https://commons.wikimedia.org/wiki/File:Great_hall-tram.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "kearney": {
+    "slug": "kearney",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Great Platte River Road Archway, a log-fronted museum building and steel arch spanning Interstate 80 in Kearney, Nebraska, with a covered wagon in the foreground",
+    "w": 960,
+    "h": 640,
+    "caption": "The Great Platte River Road Archway over Interstate 80 in Kearney.",
+    "credit_html": "Archway (Kearney NE) over I-80, Rochkind, via <a href=\"https://commons.wikimedia.org/wiki/File:Archway_(Kearney_NE)_over_I-80.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
   }
 }

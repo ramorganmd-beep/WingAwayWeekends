@@ -633,6 +633,15 @@ GROUND = {
         'norental': 'No: plan on a rental car',
         'checked': 'Dec 2026',
     },
+    'kearney': {
+        'fbo': 'Kearney Flight Services · 308-234-4072 (per airport directories; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO',
+        'ride': 'Not confirmed',
+        'town': 'The airport is about three miles northwest of Kearney per AirNav',
+        'norental': 'No: plan on a rental car',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

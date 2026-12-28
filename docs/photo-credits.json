@@ -12302,5 +12302,49 @@
         "sha256": "a81d8909dd872c8e49761aa41e178fdd6fdb4e006b67d3dc885fd9007a973f18"
       }
     ]
+  },
+  {
+    "destination": "Kearney",
+    "title": "Archway (Kearney NE) over I-80.jpg",
+    "photographer": "Rochkind",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Archway_(Kearney_NE)_over_I-80.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Archway_(Kearney_NE)_over_I-80.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.",
+    "changes": "Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Great Platte River Road Archway, a log-fronted museum building and steel arch spanning Interstate 80 in Kearney, Nebraska, with a covered wagon in the foreground",
+    "files": [
+      {
+        "path": "docs/assets/destinations/kearney-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 121424,
+        "sha256": "399f713e63edb2b2340594fe812ab38cb6f28f18c537a4bb9fe86099bedcdab6"
+      },
+      {
+        "path": "docs/assets/destinations/kearney-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 153075,
+        "sha256": "579e2ed0056bec103d2fa533afc145eeb074631749fb4373ecd39542a73b9b28"
+      },
+      {
+        "path": "docs/assets/destinations/kearney-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 33216,
+        "sha256": "00cf4b1591b21d55dd94fe55037ef7e94c36d8afc222db46f033aaa30433faad"
+      },
+      {
+        "path": "docs/assets/destinations/kearney-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 41432,
+        "sha256": "962af507bea0487d4a555ba5b0f954b22f5ccefcd0f7ee2650dc8df938e8f8dc"
+      }
+    ]
   }
 ]
