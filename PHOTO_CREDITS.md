@@ -2791,3 +2791,21 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
 - Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 2.0.
 - Changes: Cropped to a 3:2 frame (removing the photographer's corner watermark), resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Vicksburg
+
+- Photo by Justin Wilkens on Unsplash — https://unsplash.com/photos/white-and-blue-boat-on-sea-under-bridge-during-daytime-dq3ujEmzV0s
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Vicksburg, MS
+
+## Biloxi
+
+- Photo by Jennifer Simmons on Unsplash — https://unsplash.com/photos/grassy-dunes-on-a-sandy-beach-at-sunset-RDjTzByqnOk
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Biloxi, MS
+
+## Tupelo
+
+- Photo by Emily Finch on Unsplash — https://unsplash.com/photos/brown-wooden-picnic-table-near-body-of-water-during-daytime-pFZFWeaEiw8
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Tupelo, MS
