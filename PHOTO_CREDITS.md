@@ -2809,3 +2809,21 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Emily Finch on Unsplash — https://unsplash.com/photos/brown-wooden-picnic-table-near-body-of-water-during-daytime-pFZFWeaEiw8
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Tupelo, MS
+
+## Mason City
+
+- Photo by Joel Drzycimski on Unsplash — https://unsplash.com/photos/corn-field-under-gray-sky-81nemsKg32I
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Mason City, IA
+
+## Cedar Rapids
+
+- Photo by Joel Drzycimski on Unsplash — https://unsplash.com/photos/a-group-of-houses-with-a-pole-TKT-ifOkEyc
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Cedar Rapids, IA
+
+## Sioux City
+
+- Photo by Brian Stalter on Unsplash — https://unsplash.com/photos/brown-and-orange-high-rise-building-H3KWBTqG0eE
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Sioux City, IA

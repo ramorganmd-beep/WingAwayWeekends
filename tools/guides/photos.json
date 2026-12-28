@@ -4915,5 +4915,44 @@
     "caption": "A lakeside spot in Tupelo.",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@emilydafinchy?utm_source=wingaway_weekends&utm_medium=referral\">Emily Finch</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/brown-wooden-picnic-table-near-body-of-water-during-daytime-pFZFWeaEiw8?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "mason-city": {
+    "slug": "https://images.unsplash.com/photo-1538700438846-e9d63862fd52?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2NzM0fA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Ripe corn stalks in a field under an overcast sky near Mason City, Iowa",
+    "w": 960,
+    "h": 720,
+    "caption": "Corn country in north Iowa.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@angrytortilla?utm_source=wingaway_weekends&utm_medium=referral\">Joel Drzycimski</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/corn-field-under-gray-sky-81nemsKg32I?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "cedar-rapids": {
+    "slug": "https://images.unsplash.com/photo-1665414649127-cb09b6c710af?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2NzYwfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Houses with gabled roofs on a Cedar Rapids street in Iowa",
+    "w": 960,
+    "h": 720,
+    "caption": "A Cedar Rapids neighborhood.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@angrytortilla?utm_source=wingaway_weekends&utm_medium=referral\">Joel Drzycimski</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-group-of-houses-with-a-pole-TKT-ifOkEyc?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "sioux-city": {
+    "slug": "https://images.unsplash.com/photo-1575404644723-94e5dc43b1bd?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2NzYxfA&ixlib=rb-4.1.0",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A weathered brick industrial building with tall windows in Sioux City, Iowa",
+    "w": 960,
+    "h": 720,
+    "caption": "Brick buildings in Sioux City.",
+    "remote": "unsplash",
+    "credit_html": "Photo by <a href=\"https://unsplash.com/@brianstalter?utm_source=wingaway_weekends&utm_medium=referral\">Brian Stalter</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/brown-and-orange-high-rise-building-H3KWBTqG0eE?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
   }
 }

@@ -7988,5 +7988,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MS",
  "region": "Southeast",
  "photo": {"slug": "tupelo", "remote": "https://images.unsplash.com/photo-1603309577572-7e0fd060f597?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2MDc0fA&ixlib=rb-4.1.0", "alt": "A lakeside patio with benches and a cross at Tupelo, Mississippi", "pos": "50% 50%"}
+},
+{
+ "name": "Mason City & Frank Lloyd Wright",
+ "state": "Iowa",
+ "airport": "KMCW",
+ "rwy": 6501,
+ "lat": 43.1576,
+ "lon": -93.3316,
+ "desc": "Frank Lloyd Wright’s Stockman House and Park Inn Hotel, plus Clear Lake’s shore, in north-central Iowa.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "mason-city/",
+ "stateCode": "IA",
+ "region": "Heartland",
+ "photo": {"slug": "mason-city", "remote": "https://images.unsplash.com/photo-1538700438846-e9d63862fd52?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2NzM0fA&ixlib=rb-4.1.0", "alt": "Ripe corn stalks in a field under an overcast sky near Mason City, Iowa", "pos": "50% 50%"}
+},
+{
+ "name": "Cedar Rapids & Czech Village",
+ "state": "Iowa",
+ "airport": "KCID",
+ "rwy": 8600,
+ "lat": 41.8844,
+ "lon": -91.7108,
+ "desc": "The National Czech & Slovak Museum and a strong downtown restaurant scene, from a towered Class C airport.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "cedar-rapids/",
+ "stateCode": "IA",
+ "region": "Heartland",
+ "photo": {"slug": "cedar-rapids", "remote": "https://images.unsplash.com/photo-1665414649127-cb09b6c710af?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2NzYwfA&ixlib=rb-4.1.0", "alt": "Houses with gabled roofs on a Cedar Rapids street in Iowa", "pos": "50% 50%"}
+},
+{
+ "name": "Sioux City & the Lewis and Clark Trail",
+ "state": "Iowa",
+ "airport": "KSUX",
+ "rwy": 9002,
+ "lat": 42.4026,
+ "lon": -96.3844,
+ "desc": "Lewis and Clark history, the Sergeant Floyd Monument and a downtown brewery scene on the Missouri River.",
+ "tags": ["History", "Dining", "Scenic views"],
+ "guide": "sioux-city/",
+ "stateCode": "IA",
+ "region": "Heartland",
+ "photo": {"slug": "sioux-city", "remote": "https://images.unsplash.com/photo-1575404644723-94e5dc43b1bd?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2NzYxfA&ixlib=rb-4.1.0", "alt": "A weathered brick industrial building with tall windows in Sioux City, Iowa", "pos": "50% 50%"}
 }
 ];
