@@ -18,7 +18,7 @@ GUIDE = {
         'intro': '6S2, Florence Municipal, is a city airport at about 50 ft with one 3,000-ft runway, about a mile from downtown. It is non-towered (CTAF/UNICOM 122.8).',
         'fbo': ['Florence Municipal Airport (city)', 'Florence, OR · city 541-997-3437', '541-997-3437'],
         'notes': ['Self-serve 100LL and Jet A are listed. Pilot reports mention a courtesy car run by volunteers; call ahead. No live fuel price is shown.',
-                  'Coastal weather: summer marine layer and fog that can sit on the coast until midday, strong afternoon north winds in summer, and wet winters. About 2,170 nm from Myrtle Beach: two long days each way. Plan a week.'],
+                  'Coastal weather: summer marine layer and fog that can sit on the coast until midday, strong afternoon north winds in summer, and wet winters.'],
         'around_title': 'Walk to Old Town.',
         'around': 'Old Town and the river are about a mile from the airport, an easy walk. Rent a car for the dunes, Sea Lion Caves and Heceta Head.',
         'water': {
@@ -84,7 +84,6 @@ GUIDE = {
         ],
     },
     'know': [
-        ('Very long flight', 'About 2,170 nm from Myrtle Beach: two long days each way.'),
         ('Short runway', '3,000 ft; afternoon crosswinds in summer.'),
         ('Fog', 'Summer mornings can be fogged in; plan late-morning departures.'),
         ('Seaplane lakes', 'Woahink and Siltcoos are public-use; call before landing.'),

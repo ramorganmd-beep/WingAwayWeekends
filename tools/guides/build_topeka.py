@@ -20,7 +20,7 @@ GUIDE = {'slug': 'topeka',
  'description': 'The Brown v. Board of Education National Historical Park and a downtown restaurant scene, from Topeka’s towered Philip Billard '
                 'Municipal airport near the Kansas River.',
  'lede': 'A landmark civil-rights park and downtown dinners.',
- 'intro': 'Topeka, the capital of Kansas, sits on the Kansas River about 870 nm from Myrtle Beach. Philip Billard Municipal (KTOP) is a towered '
+ 'intro': 'Topeka, the capital of Kansas, sits on the Kansas River. Philip Billard Municipal (KTOP) is a towered '
           'airport on the north side of the river, a short drive from downtown. The Brown v. Board of Education National Historical Park, in the '
           'former Monroe Elementary School, is the main draw, and its admission is free.',
  'pills': ['History', 'Dining', 'Stays'],

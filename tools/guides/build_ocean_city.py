@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KOXB, Ocean City Municipal Airport, is a non-towered field on the mainland a few minutes from the beach and about 10 minutes from Berlin.',
         fbo=('Ocean City Municipal Airport', 'Ocean City Municipal Airport, Berlin, MD', '410-213-2471'),
         notes=['The airport runs its own fuel and services. Confirm hours, fees and rental cars. No live fuel price is shown.',
-               'Summer weekends are busy with banner-tow and sightseeing traffic. About 335 nm from Myrtle Beach.'],
+               'Summer weekends are busy with banner-tow and sightseeing traffic.'],
         around_title='A car for the coast.',
         around='The boardwalk is walkable, and a bus runs along Coastal Highway; a car covers Berlin and Assateague.'),
     stay=dict(title='Oceanfront or a historic small-town inn.', intro='Rates and availability need travel dates. Summer books early.',

@@ -15,7 +15,7 @@ GUIDE = {
     'place': 'Houma, Louisiana',
     'description': 'Swamp and marsh boat tours, Cajun cooking and the bayous of Terrebonne Parish: fly into Houma-Terrebonne, a towered airport with a 6,509-ft runway and two FBOs, and be on the water in the morning.',
     'lede': 'Swamp tours, Cajun cooking and bayou country.',
-    'intro': 'Houma sits in Louisiana’s Bayou Country, southwest of New Orleans, about 650 nm from Myrtle Beach. Houma-Terrebonne (KHUM) is a towered airport three miles southeast of town, with a 6,509-ft runway and two FBOs. Explore Houma, the local visitors bureau, lists swamp and marsh boat tours, plantations, museums and trails, and the Cajun restaurants below have some of the best Google ratings in town.',
+    'intro': 'Houma sits in Louisiana’s Bayou Country, southwest of New Orleans. Houma-Terrebonne (KHUM) is a towered airport three miles southeast of town, with a 6,509-ft runway and two FBOs. Explore Houma, the local visitors bureau, lists swamp and marsh boat tours, plantations, museums and trails, and the Cajun restaurants below have some of the best Google ratings in town.',
     'pills': ['Outdoors', 'Dining', 'History'],
     'flight': {
         'title': 'A busy helicopter airport at sea level.',

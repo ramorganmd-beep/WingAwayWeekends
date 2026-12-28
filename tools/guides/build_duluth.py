@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KDLH, Duluth International, is a towered airport about 15 minutes from Canal Park.',
         fbo=('Vantage Aviation · Duluth', '4535 Airport Approach Road, Duluth, MN 55811', '218-727-2911'),
         notes=['Some directories list the FBO as Monaco Air Duluth; the airport site names Vantage Aviation. Confirm the name, hours and fees, and ask about rental cars. No live fuel price is shown.',
-               'This is a long trip, about 1,000 nm from Myrtle Beach, so plan one or two fuel stops and three or four nights. Lake Superior brings fog, low clouds and early winter. Review the sectional and current NOTAMs.'],
+               'Lake Superior brings fog, low clouds and early winter. Review the sectional and current NOTAMs.'],
         around_title='You’ll want a car.',
         around='Canal Park and the Lakewalk are walkable; the North Shore drive needs a car.'),
     stay=dict(title='By the lake.', intro='Rates and availability need travel dates; summer and fall fill early.',

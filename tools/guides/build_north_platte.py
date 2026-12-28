@@ -20,7 +20,7 @@ GUIDE = {'slug': 'north-platte',
  'description': 'The world’s largest rail yard viewed from the Golden Spike Tower and Buffalo Bill’s ranch, from a non-towered airport with an ILS, '
                 'an 8,001-ft runway and a Trego-Dugan FBO.',
  'lede': 'The biggest rail yard in the world and Buffalo Bill’s ranch.',
- 'intro': 'North Platte, in west-central Nebraska, is over 1,100 nm from Myrtle Beach, a long two-leg trip. North Platte Regional (KLBF) is a '
+ 'intro': 'North Platte sits in west-central Nebraska. North Platte Regional (KLBF) is a '
           'non-towered field with an ILS and an 8,001-ft runway, and Trego-Dugan Aviation is on the field. The Golden Spike Tower overlooks Bailey '
           'Yard, the largest rail yard in the world, and Buffalo Bill’s Scout’s Rest Ranch is in town.',
  'pills': ['History', 'Dining', 'Stays'],

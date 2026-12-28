@@ -19,7 +19,7 @@ GUIDE = {
         'fbo': ['Millinocket Municipal Airport (town)', 'Millinocket, ME', '207-723-6649'],
         'notes': ['The town runs the airport. 100LL and Jet A are listed; FAA remarks say fuel is available 24 hours by credit card. Call for parking and attendance. No live fuel price is shown.',
                   'Wildlife on and near the runways; watch for deer and moose.',
-                  'Northern New England weather: low clouds and fog, fast-changing mountain weather near Katahdin, and long winters. About 860 nm from Myrtle Beach: plan a fuel stop and three or four nights.'],
+                  'Northern New England weather: low clouds and fog, fast-changing mountain weather near Katahdin, and long winters.'],
         'around_title': 'You’ll need a ride.',
         'around': 'There is no public transit. Arrange a rental car or a pickup with your lodge ahead of time. Baxter State Park’s south gate is about 18 miles from town.',
         'water': {

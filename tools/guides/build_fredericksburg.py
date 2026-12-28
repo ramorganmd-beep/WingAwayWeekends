@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='T82, Gillespie County Airport, is about two miles south of downtown, with the Hangar Hotel and its diner right on the field.',
         fbo=('Fredericksburg FBO', '217 Airport Road, Fredericksburg, TX 78624', '830-997-3313'),
         notes=['Listed hours are 8 a.m. to 6 p.m. daily, with after-hours service for a fee by arrangement. Ask about rental cars, parking and fees. No live fuel price is shown.',
-               'This is a long trip, about 1,040 nm from Myrtle Beach: plan one or two fuel stops and three or four nights. Summer heat raises density altitude; spring brings storms. Review the sectional and current NOTAMs.'],
+               'Summer heat raises density altitude; spring brings storms. Review the sectional and current NOTAMs.'],
         around_title='A car for the Hill Country.',
         around='Main Street is walkable. Use a car, or a winery shuttle, for Wine Road 290 and Enchanted Rock.'),
     stay=dict(title='On the airport or on Main Street.', intro='Rates and availability need travel dates.',

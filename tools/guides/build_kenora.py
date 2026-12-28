@@ -20,7 +20,7 @@ GUIDE = {
         'notes': ['100LL and Jet A-1 are listed, with services 11–24Z (call-out charge after hours). Landing fees apply. No live fuel price is shown.',
                   'Outside May 15 to October 15 there is no customs at Kenora: from the U.S., clear first at an airport of entry such as Winnipeg (CYWG).',
                   'Lake-country weather: summer thunderstorms, morning fog over the lake, wildfire smoke some summers and long, very cold winters. The caution in the Canada Flight Supplement warns of aerobatics over the airport at times.',
-                  'About 1,180 nm from Myrtle Beach: a long day with two fuel stops, or overnight on the way. Coming from the U.S.? See the Flying to Canada checklist below.'],
+                  'Coming from the U.S.? See the Flying to Canada checklist below.'],
         'around_title': 'Car to town, or land at the harbour.',
         'around': 'Enterprise serves the airport from an office nearby: call when you land and they’ll pick you up. Town is about 10 minutes away. Downtown and the harbourfront are walkable, and boat tours, rentals and water taxis leave from the docks.',
         'water': {

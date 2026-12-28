@@ -15,7 +15,7 @@ GUIDE = {
     'place': 'New Iberia, Louisiana',
     'description': 'Hot sauce, gardens and a Bayou Teche house: fly into Acadiana Regional, tour the TABASCO factory and Jungle Gardens on Avery Island, see Shadows-on-the-Teche and eat Cajun in New Iberia, with an 8,002-ft runway and a full-service FBO.',
     'lede': 'Hot sauce, a Teche plantation house and Cajun dinners.',
-    'intro': 'New Iberia sits on Bayou Teche in the heart of Cajun Louisiana, about 700 nm from Myrtle Beach. Acadiana Regional (KARA) is a towered airport four miles northwest of town, with an 8,002-ft runway and Freeman Jet Center on the field. Avery Island, home of TABASCO, is a short drive away, and the restaurants below have some of the best Google ratings in town.',
+    'intro': 'New Iberia sits on Bayou Teche in the heart of Cajun Louisiana. Acadiana Regional (KARA) is a towered airport four miles northwest of town, with an 8,002-ft runway and Freeman Jet Center on the field. Avery Island, home of TABASCO, is a short drive away, and the restaurants below have some of the best Google ratings in town.',
     'pills': ['History', 'Dining', 'Outdoors'],
     'flight': {
         'title': 'A long runway, a tower and a Freeman FBO.',

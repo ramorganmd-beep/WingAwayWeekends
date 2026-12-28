@@ -17,7 +17,7 @@ GUIDE = {
         'intro': 'KPYM, Plymouth Municipal Airport, is a non-towered field with two paved runways (06/24, 4,650 ft, and 15/33, 4,350 ft), about 5 miles from the waterfront. Plane Jane’s Place, a breakfast-and-lunch diner, is on the field.',
         'fbo': ['Plymouth Municipal Airport', '246 South Meadow Road, Plymouth, MA · 100LL and Jet A', '508-746-2020', 'https://www.pymairport.com/'],
         'notes': ['Confirm FBO hours, fees and ground transportation. No live fuel price is shown.',
-                  'Watch for coastal fog and low ceilings off Cape Cod Bay. About 630 nm from Myrtle Beach: plan a fuel stop and two or three nights.'],
+                  'Watch for coastal fog and low ceilings off Cape Cod Bay.'],
         'around_title': 'Uber or a rental car.',
         'around': 'Downtown and the waterfront are walkable; take an Uber or a rental car from the airport and to Plimoth Patuxet or The Pinehills.',
     },
@@ -78,7 +78,6 @@ GUIDE = {
     'know': [
         ('Book in this order', 'Lodging first, then Plimoth Patuxet tickets and dinner reservations.'),
         ('Two runways', 'Runways 06/24 (4,650 ft) and 15/33 (4,350 ft), both paved. Confirm fuel and parking.'),
-        ('Long flight', 'About 630 nm from Myrtle Beach. Plan a fuel stop and extra nights.'),
         ('Best seasons', 'May to October, plus the Thanksgiving weekend celebration.'),
     ],
     'spa': {'title': 'The spa at Mirbeau', 'body': 'A full-service spa resort in The Pinehills, rated Forbes Four-Star every year since 2023.'},

@@ -16,7 +16,7 @@ GUIDE = {
     'place': 'Baton Rouge, Louisiana',
     'description': 'A capital-city weekend on the Mississippi: the USS Kidd museum, the Old State Capitol, an art and science museum and Creole dinners, with a towered airport, a 7,500-ft runway and three FBOs.',
     'lede': 'A battleship museum, an old capitol and Creole dinners.',
-    'intro': 'Baton Rouge sits on the Mississippi, about 650 nm from Myrtle Beach, a long afternoon in a Cirrus. Baton Rouge Metropolitan (KBTR) is a towered airport four miles north of downtown, with a 7,500-ft runway and three FBOs. Downtown has the USS Kidd Veterans Museum, the Louisiana Art & Science Museum and Louisiana’s Old State Capitol, and the restaurants below are within a short drive.',
+    'intro': 'Baton Rouge sits on the Mississippi. Baton Rouge Metropolitan (KBTR) is a towered airport four miles north of downtown, with a 7,500-ft runway and three FBOs. Downtown has the USS Kidd Veterans Museum, the Louisiana Art & Science Museum and Louisiana’s Old State Capitol, and the restaurants below are within a short drive.',
     'pills': ['History', 'Dining', 'Aviation museums'],
     'flight': {
         'title': 'A towered airport with three FBOs.',

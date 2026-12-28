@@ -20,7 +20,7 @@ GUIDE = {'slug': 'hot-springs-sd',
  'description': 'A sandstone-built spa town in the southern Black Hills with an Ice Age mammoth dig site and Wind Cave nearby, from a small field '
                 'with a 4,506-ft runway and 100LL only.',
  'lede': 'A sandstone spa town and an Ice Age dig.',
- 'intro': 'Hot Springs sits in the southern Black Hills, about 1,281 nm from Myrtle Beach, a long two-leg trip. Hot Springs Municipal (KHSR) is a '
+ 'intro': 'Hot Springs sits in the southern Black Hills. Hot Springs Municipal (KHSR) is a '
           'small non-towered field with a 4,506-ft runway and 100LL only. The Mammoth Site, a working Ice Age dig, is in town, and Wind Cave '
           'National Park is a drive away.',
  'pills': ['History', 'Outdoors', 'Dining'],

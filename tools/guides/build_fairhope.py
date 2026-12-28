@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KCQF, H.L. “Sonny” Callahan Airport, is a non-towered field on the east side of Fairhope, about 10 minutes from downtown.',
         fbo=('Flightline First Fairhope', 'H.L. “Sonny” Callahan Airport, Fairhope, AL', '251-572-4626'),
         notes=['Confirm FBO hours, overnight fees and courtesy-car or rental options. No live fuel price is shown.',
-               'Summer brings afternoon storms, and hurricane season runs June to November. About 495 nm from Myrtle Beach: a long nonstop leg or a fuel stop.'],
+               'Summer brings afternoon storms, and hurricane season runs June to November.'],
         around_title='A car for the bay.',
         around='Downtown Fairhope is walkable; a car covers Point Clear, Bellingrath and the battleship.'),
     stay=dict(title='A grand resort or a downtown inn.', intro='Rates and availability need travel dates.',

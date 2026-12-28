@@ -18,7 +18,7 @@ GUIDE = {
         'intro': 'KCLM, William R. Fairchild International, is a non-towered Port of Port Angeles airport with a 6,347-ft main runway and a shorter 3,255-ft runway, about 3 miles from downtown.',
         'fbo': ['Citizen Air (formerly Rite Bros. Aviation)', 'Fairchild International Airport, Port Angeles, WA', '360-452-6226', 'https://portofpa.com/air/william-r-fairchild-intl-airport-clm/'],
         'notes': ['100LL and Jet A are listed, self-serve and full-serve. The Port has offered a free first night of parking with a fuel purchase; ask when you call. No live fuel price is shown.',
-                  'Pacific Northwest weather: marine layer and low ceilings much of the year, mountain obscuration over the Olympics, and clear, dry summers. About 2,160 nm from Myrtle Beach: two long days each way with several fuel stops. Plan a week.'],
+                  'Pacific Northwest weather: marine layer and low ceilings much of the year, mountain obscuration over the Olympics, and clear, dry summers.'],
         'around_title': 'A car for the park.',
         'around': 'Rent a car for Hurricane Ridge and Lake Crescent. Downtown, the waterfront trail and the Victoria ferry are walkable from the harbor hotels.',
         'water': {
@@ -81,7 +81,6 @@ GUIDE = {
         ],
     },
     'know': [
-        ('Very long flight', 'About 2,160 nm from Myrtle Beach: two long days each way.'),
         ('Passports', 'For the Victoria ferry.'),
         ('Park roads', 'Check Hurricane Ridge road status and hours before you go.'),
         ('Best season', 'July to September.'),

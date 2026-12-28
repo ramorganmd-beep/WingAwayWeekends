@@ -652,7 +652,7 @@ GROUND = {
         'checked': 'Dec 2026',
     },
     'pierre': {
-        'fbo': 'Mustang Aviation · 605-224-9000 (per airport directories; confirm)',
+        'fbo': 'Mustang Aviation · 605-224-9000 · 4000 Airport Rd. · 0600-2200, 24 hr on call (per ForeFlight)',
         'crew': 'Not confirmed; ask the FBO',
         'rental': 'Not confirmed; ask the FBO',
         'ride': 'Not confirmed',

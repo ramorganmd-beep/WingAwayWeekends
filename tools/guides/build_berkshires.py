@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KPSF, Pittsfield Municipal, is a non-towered airport south of Pittsfield, about 15 minutes from Lenox and 25 from Stockbridge.',
         fbo=('Lyon Aviation', '832 Tamarack Road, Pittsfield, MA 01201', '413-443-6700'),
         notes=['Ask about rental cars, parking, fees and hours. No live fuel price is shown.',
-               'Hilly terrain surrounds the field, with valley fog on fall mornings. About 590 nm from Myrtle Beach; plan a fuel stop. Review the sectional and current NOTAMs.'],
+               'Hilly terrain surrounds the field, with valley fog on fall mornings. Review the sectional and current NOTAMs.'],
         around_title='You’ll need a car.',
         around='Lenox, Stockbridge, Great Barrington and Williamstown are spread along the valley.'),
     stay=dict(title='Grand estate, spa or classic inn.', intro='Rates and availability need travel dates; Tanglewood weekends fill early.',

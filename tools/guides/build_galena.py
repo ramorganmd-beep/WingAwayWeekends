@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KDBQ, Dubuque Regional, is a towered airport in Iowa, about 30 minutes from Galena across the Mississippi.',
         fbo=('Dubuque Jet Center', '11000 Airport Road, Dubuque, IA 52003', '563-589-4136'),
         notes=['Ask about rental cars, parking, fees and hours. No live fuel price is shown.',
-               'The Mississippi River valley can bring fog and gusty winds. About 760 nm from Myrtle Beach: plan a fuel stop and consider a third night. Review the sectional and current NOTAMs.'],
+               'The Mississippi River valley can bring fog and gusty winds. Review the sectional and current NOTAMs.'],
         around_title='A car, then walk.',
         around='Rent a car at Dubuque. Downtown Galena is walkable; the hills, wineries and Eagle Ridge need a car.'),
     stay=dict(title='Downtown or in the hills.', intro='Rates and availability need travel dates.',

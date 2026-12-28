@@ -20,7 +20,7 @@ GUIDE = {'slug': 'mason-city',
  'description': 'Frank Lloyd Wright’s Stockman House, a hotel he designed and Clear Lake’s shore, from a non-towered airport with an ILS and a '
                 '6,501-ft runway in north Iowa.',
  'lede': 'Frank Lloyd Wright, small-town Iowa and Clear Lake.',
- 'intro': 'Mason City sits in north-central Iowa, a long 880 nm from Myrtle Beach, a full day of flying in a Cirrus. Mason City Municipal (KMCW) is '
+ 'intro': 'Mason City sits in north-central Iowa. Mason City Municipal (KMCW) is '
           'a non-towered field with an ILS and a 6,501-ft runway. The town has an unusual cluster of Frank Lloyd Wright buildings, including the '
           'Stockman House and the Historic Park Inn Hotel, and Clear Lake is a short drive west.',
  'pills': ['History', 'Dining', 'Stays'],

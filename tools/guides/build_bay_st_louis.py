@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KHSA, Stennis International Airport, is a towered field with a long runway, about 15 minutes north of Old Town Bay St. Louis.',
         fbo=('Million Air Stennis', 'Stennis International Airport, Bay St. Louis, MS', '228-463-2389'),
         notes=['Confirm FBO hours, ramp fees and rental-car or courtesy-car options. No live fuel price is shown.',
-               'Expect military and training traffic. Summer brings afternoon storms, and hurricane season runs June to November. About 570 nm from Myrtle Beach: plan a fuel stop or a long nonstop leg.'],
+               'Expect military and training traffic. Summer brings afternoon storms, and hurricane season runs June to November.'],
         around_title='Bring a car.',
         around='Old Town is walkable; a car covers the airport, INFINITY and Ocean Springs.'),
     stay=dict(title='A small inn or a resort on the coast.', intro='Rates and availability need travel dates.',

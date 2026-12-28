@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KPSM, Portsmouth International at Pease, is a towered former Air Force base with a long runway, about 10 minutes from downtown.',
         fbo=('Port City Air', '104 Grafton Drive, Portsmouth, NH 03801', '603-430-1111', 'https://www.portcityair.com/'),
         notes=['Port City Air is open 24 hours. Ask about rental cars, parking and fees. No live fuel price is shown.',
-               'Boston’s Class B airspace lies to the south. Coastal fog is common. About 680 nm from Myrtle Beach, so plan a fuel stop. Review the sectional and current NOTAMs.'],
+               'Boston’s Class B airspace lies to the south. Coastal fog is common. Review the sectional and current NOTAMs.'],
         around_title='Walk downtown.',
         around='Market Square, the harbor, Strawbery Banke and Prescott Park are all walkable. Use a car for New Castle and the coast.'),
     stay=dict(title='Downtown or by the sea.', intro='Rates and availability need travel dates.',

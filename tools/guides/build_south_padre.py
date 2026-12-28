@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KPIL, Port Isabel–Cameron County Airport, is a non-towered field on the mainland, about 15 minutes from the Queen Isabella Causeway and the island.',
         fbo=('Southwind Airlines (FBO) · Port Isabel–Cameron County Airport', 'Port Isabel–Cameron County Airport, Los Fresnos, TX 78566', '956-559-6677'),
         notes=['Sources give different FBO phone numbers, so confirm. Listed hours are 8 a.m. to 5 p.m. Arrange a rental car ahead. No live fuel price is shown.',
-               'SpaceX’s Starbase at Boca Chica is nearby; launches bring TFRs and closures, so check NOTAMs closely. The Mexican border is close; brief the ADIZ and airspace. About 1,060 nm from Myrtle Beach: plan one or two fuel stops and three or four nights.'],
+               'SpaceX’s Starbase at Boca Chica is nearby; launches bring TFRs and closures, so check NOTAMs closely. The Mexican border is close; brief the ADIZ and airspace.'],
         around_title='A car, then flip-flops.',
         around='The island is small and easy to explore; a car helps for the causeway and Port Isabel.'),
     stay=dict(title='On the beach.', intro='Rates and availability need travel dates; spring break is busiest.',

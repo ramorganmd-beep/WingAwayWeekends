@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KLOU, Bowman Field, is a towered GA airport, one of the oldest in the country, about 15 minutes from downtown.',
         fbo=('Louisville Executive Aviation', 'Bowman Field, Louisville, KY', '502-292-4800'),
         notes=['Confirm FBO hours, fees and cars. No live fuel price is shown.',
-               'Bowman sits under the Louisville Class C. Derby week brings very heavy traffic and special procedures. About 425 nm from Myrtle Beach.'],
+               'Bowman sits under the Louisville Class C. Derby week brings very heavy traffic and special procedures.'],
         around_title='Rideshare downtown.',
         around='Downtown and Whiskey Row are walkable; use a car for Churchill Downs and the Highlands.'),
     stay=dict(title='Grand old hotels and an art hotel.', intro='Rates and availability need travel dates. Derby week is booked a year ahead.',

@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KLEX, Blue Grass Airport, is a towered airport directly across Versailles Road from Keeneland and about 15 minutes from downtown.',
         fbo=('Signature Aviation', 'Blue Grass Airport, Lexington, KY', '859-255-7724'),
         notes=['Confirm FBO hours, fees and rental cars; race meets bring heavy traffic. No live fuel price is shown.',
-               'About 380 nm from Myrtle Beach, over the Appalachians; check weather over the mountains.'],
+               ''],
         around_title='Rent a car.',
         around='Horse farms, distilleries and Shaker Village are spread across the countryside.'),
     stay=dict(title='Art hotel, historic inn or the countryside.', intro='Rates and availability need travel dates. Race meets book early.',

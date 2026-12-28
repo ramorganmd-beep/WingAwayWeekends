@@ -20,7 +20,7 @@ GUIDE = {'slug': 'grand-island',
  'description': 'A railroad-town pioneer museum with a winter ice rink, Platte River cranes in season and a towered airport with a 7,002-ft runway '
                 'and a Trego-Dugan FBO in central Nebraska.',
  'lede': 'A pioneer-town museum and the Platte River.',
- 'intro': 'Grand Island is a central-Nebraska city on the Platte, about 1,020 nm from Myrtle Beach. Central Nebraska Regional (KGRI) is a towered '
+ 'intro': 'Grand Island is a central-Nebraska city on the Platte. Central Nebraska Regional (KGRI) is a towered '
           'airport with a 7,002-ft runway and Trego-Dugan Aviation on the field. The Stuhr Museum of the Prairie Pioneer is the main attraction, and '
           'in late winter the Platte River sandhill cranes are close by.',
  'pills': ['History', 'Dining', 'Outdoors'],

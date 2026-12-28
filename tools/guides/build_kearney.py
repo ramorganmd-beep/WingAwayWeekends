@@ -20,7 +20,7 @@ GUIDE = {'slug': 'kearney',
  'description': 'The Great Platte River Road Archway and, in late winter, the sandhill crane migration on the Platte River, from a non-towered '
                 'airport with a 7,094-ft runway and a Kearney Flight Services FBO.',
  'lede': 'The Platte River, a pioneer-road archway and sandhill cranes.',
- 'intro': 'Kearney sits on the Platte River in central Nebraska, over 1,000 nm from Myrtle Beach, an overnight-leg trip for a Cirrus. Kearney '
+ 'intro': 'Kearney sits on the Platte River in central Nebraska. Kearney '
           'Regional (KEAR) is a non-towered field with a 7,094-ft runway and Kearney Flight Services on the field. The Great Platte River Road '
           'Archway spans Interstate 80, and each late winter sandhill cranes gather along the Platte, one of the best-known wildlife gatherings in '
           'the country.',

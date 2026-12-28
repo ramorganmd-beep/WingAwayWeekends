@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='4M1, Carroll County Airport, is a small airport west of Berryville, about 20 minutes from Eureka Springs.',
         fbo=('Carroll County Airport', '518 County Road 308, Berryville, AR 72616', '870-423-8393'),
         notes=['A small field with self-serve 100LL. Call ahead about hours, parking and a rental car or ride into town. No live fuel price is shown.',
-               'Ozark hills and ridges surround the field. About 740 nm from Myrtle Beach: plan a fuel stop and consider a third night. Review the sectional and current NOTAMs.'],
+               'Ozark hills and ridges surround the field. Review the sectional and current NOTAMs.'],
         around_title='A car, then the trolley.',
         around='Downtown’s steep streets are best on foot or by the town trolley. Park once and walk.'),
     stay=dict(title='A grand hotel on the hill or right downtown.', intro='Rates and availability need travel dates.',

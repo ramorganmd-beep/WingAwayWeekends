@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KBBG, Branson Airport, is a towered field south of town, about 20 minutes from Big Cedar Lodge and the Branson strip.',
         fbo=('Branson Jet Center', '130 Wright Brothers Drive, Hollister, MO 65672', '417-334-8234'),
         notes=['Ask about rental cars, parking and fees. No live fuel price is shown.',
-               'Ozark hills surround the field. Springfield’s airspace lies to the north. About 720 nm from Myrtle Beach: plan a fuel stop and consider a third night. Review the sectional and current NOTAMs.'],
+               'Ozark hills surround the field. Springfield’s airspace lies to the north. Review the sectional and current NOTAMs.'],
         around_title='You’ll want a car.',
         around='The lodge, the lakes and the shows are spread out; traffic on the main strip can be slow on weekends.'),
     stay=dict(title='A lake lodge or a castle on the hill.', intro='Rates and availability need travel dates.',

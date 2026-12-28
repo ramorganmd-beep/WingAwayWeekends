@@ -15,7 +15,7 @@ GUIDE = {
     'place': 'Vicksburg, Mississippi',
     'description': 'A Mississippi River weekend: the Vicksburg National Military Park and the USS Cairo, bluff-top dining and a river-town downtown, from a 5,000-ft uncontrolled runway with fuel.',
     'lede': 'A Civil War battlefield, an ironclad and river-town dinners.',
-    'intro': 'Vicksburg sits on the bluffs above the Mississippi, about 610 nm from Myrtle Beach. Vicksburg Municipal (KVKS) is a non-towered field south of town with a 5,000-ft runway and fuel. The Vicksburg National Military Park, with its tour road and the recovered ironclad USS Cairo, is the reason most people come, and downtown Washington Street has the restaurants below.',
+    'intro': 'Vicksburg sits on the bluffs above the Mississippi. Vicksburg Municipal (KVKS) is a non-towered field south of town with a 5,000-ft runway and fuel. The Vicksburg National Military Park, with its tour road and the recovered ironclad USS Cairo, is the reason most people come, and downtown Washington Street has the restaurants below.',
     'pills': ['History', 'Dining', 'Scenic views'],
     'flight': {
         'title': 'A small non-towered field with fuel.',

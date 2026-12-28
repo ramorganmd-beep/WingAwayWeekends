@@ -19,7 +19,7 @@ GUIDE = {
         'fbo': ['Stratford Air Services', 'Stratford Municipal Airport, Stratford, ON', '519-271-4881'],
         'notes': ['Customs (AOE/15) is listed only on weekdays, 14–22Z Monday to Friday, except holidays. Arrive on a weekday, or clear first at Waterloo (CYKF), about 20 nm east, which lists general aviation customs daily with two hours’ notice.',
                   '100LL and Jet A are listed; no live fuel price is shown. Call ahead about parking and tie-downs.',
-                  'About 590 nm from Myrtle Beach: plan one fuel stop, and a U.S. customs airport such as Port Huron or Buffalo on the way home. See the Flying to Canada checklist below.',
+                  'Plan a U.S. customs airport such as Port Huron or Buffalo on the way home. See the Flying to Canada checklist below.',
                   'Southern Ontario weather: summer thunderstorms, and lake-effect snow and icing in winter.'],
         'around_title': 'A short taxi ride.',
         'around': 'Stratford City Cabs (519-272-2222) can take you the two miles into town; call ahead. Enterprise has an office in Stratford (519-275-3800) if you want a car for St. Jacobs or the countryside. Downtown, the theatres, the river and the restaurants are all within walking distance.',

@@ -15,7 +15,7 @@ P = [page_start(
     pills=['Live music', 'Dining', 'History'],
     photo='nashville', widths=[480, 960], alt='Nashville skyline reflected in the Cumberland River', img_w=960, img_h=640,
     caption='Nashville from the Cumberland River', airport='KJWN', nm=419, flight_time='~3 hr 3 <small>min</small>',
-    style='Rideshare', estimate_extra='At about three hours from KMYR, consider a fuel stop and plan for winds aloft across the Appalachians. ', nav=NAV)]
+    style='Rideshare', estimate_extra='', nav=NAV)]
 
 P.append('<section id="flight">' + head('01', 'Aviation & getting around', 'Land at Tune, not BNA.',
     'KJWN, John C. Tune Airport, is Nashville’s general aviation reliever, west of downtown and far easier than the airline airport.') +
@@ -123,7 +123,7 @@ P.append('<section id="itinerary">' + head('07', 'Suggested itinerary', 'Friday 
 P.append('<section id="know">' + head('08', 'Good to know', 'Keep the weekend easy to change.',
     'These details make the difference between an appealing list and a usable getaway.') +
     know([('Book in this order', 'Show tickets first, then hotel, Locust and the spa.'),
-          ('A longer flight', 'About three hours from KMYR. Consider a fuel stop and a backup day for weather.'),
+          ('A longer flight', 'Consider a fuel stop and a backup day for weather.'),
           ('Busy weekends', 'Bachelorette parties and festivals make Broadway crowded. Germantown is the quieter base.'),
           ('Dates come next', 'Hotel rates, show tickets and restaurant hours are date-dependent. No availability or live price is implied here.')]) +
     '</section>')

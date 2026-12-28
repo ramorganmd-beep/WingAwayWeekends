@@ -20,7 +20,7 @@ GUIDE = {'slug': 'dodge-city',
  'description': 'The Old West on the Santa Fe Trail: Boot Hill Museum, a brewery and Wyatt Earp Boulevard, from a non-towered airport with an ILS '
                 'and a Crotts Aircraft Service FBO.',
  'lede': 'Cowboys, Boot Hill and a Santa Fe Trail town.',
- 'intro': 'Dodge City is the Old West on the high plains of southwest Kansas, over 1,050 nm from Myrtle Beach, a two-leg trip for a Cirrus. Dodge '
+ 'intro': 'Dodge City is the Old West on the high plains of southwest Kansas. Dodge '
           'City Regional (KDDC) is a non-towered field with an ILS and a 6,899-ft runway, and Crotts Aircraft Service is on the field. Boot Hill '
           'Museum recreates the town’s cattle-drive past.',
  'pills': ['History', 'Dining', 'Outdoors'],

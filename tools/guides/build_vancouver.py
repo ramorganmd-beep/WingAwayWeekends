@@ -19,7 +19,7 @@ GUIDE = {
         'fbo': ['Boundary Bay Air Services', 'Boundary Bay Airport, Delta, BC', '866-946-2922', 'https://czbb.com/'],
         'notes': ['100LL (truck, or 24-hour cardlock) and Jet A-1 are listed. Customs (CANPASS) is listed for 14–05Z, about 7 a.m. to 10 p.m. Pacific daylight time; confirm current hours. No live fuel price is shown.',
                   'Busy airspace: Boundary Bay is one of Canada’s busiest training airports, under Vancouver’s terminal area. Brief the VFR routes and the tower and ground frequencies, and expect lots of student traffic.',
-                  'Pacific Northwest weather: marine stratus, rain and low ceilings much of the year, with clearer summers. About 2,150 nm from Myrtle Beach: two long days each way. Plan a week.',
+                  'Pacific Northwest weather: marine stratus, rain and low ceilings much of the year, with clearer summers.',
                   'Coming from the U.S.? See the Flying to Canada checklist below.'],
         'around_title': 'Rent a car, or take a taxi downtown.',
         'around': 'The Canada Flight Supplement lists car rental and taxis at the terminal. Downtown is about 40 minutes north by road. Downtown, the seawall, Stanley Park and the harbour are walkable, and the SeaBus and SkyTrain cover the rest.',

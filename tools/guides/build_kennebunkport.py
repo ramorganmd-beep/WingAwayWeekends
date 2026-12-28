@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KSFM, Sanford Seacoast Regional, is a non-towered airport inland, about 25 minutes from Kennebunkport.',
         fbo=('Southern Maine Aviation', '199 Airport Road, Sanford, ME 04073', '207-324-8919'),
         notes=['Ask about rental cars, parking, fees and hours. No live fuel price is shown.',
-               'Portsmouth’s airspace lies to the south. Coastal fog and low clouds are common in summer. About 700 nm from Myrtle Beach; plan a fuel stop. Review the sectional and current NOTAMs.'],
+               'Portsmouth’s airspace lies to the south. Coastal fog and low clouds are common in summer. Review the sectional and current NOTAMs.'],
         around_title='You’ll want a car.',
         around='Dock Square and the harbor are walkable once you arrive; a car helps for the beaches, Ocean Avenue and the coast.'),
     stay=dict(title='A famous inn, an ocean view or a grand old hotel.', intro='Rates and availability need travel dates.',

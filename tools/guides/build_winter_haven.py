@@ -19,7 +19,7 @@ GUIDE = {
         'fbo': ['City of Winter Haven FBO', '2073 U.S. Highway 92 W, Winter Haven, FL', '863-845-0748', 'https://www.mywinterhaven.com/'],
         'notes': ['The city lists FBO hours of 7 a.m. to 7 p.m. daily, with self-serve fuel 24 hours. Sources disagree on the CTAF frequency; check a current chart. No live fuel price is shown.',
                   'Central Florida brings afternoon thunderstorms most summer days. Plan to arrive and leave in the morning.',
-                  'About 370 nm from Myrtle Beach. Many piston singles will want a fuel stop.'],
+                  ''],
         'around_title': 'Ride to the parks.',
         'around': 'LEGOLAND and Peppa Pig Theme Park are on the south side of town, roughly 15 minutes by car from the airport. Rideshare works for a park weekend; rent a car if you also want Bok Tower Gardens or the lakes.',
         'water': {

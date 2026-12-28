@@ -19,7 +19,7 @@ GUIDE = {'slug': 'hutchinson',
  'place': 'Hutchinson, Kansas',
  'description': 'A space museum and a salt mine 650 feet underground in central Kansas, from a towered airport with an ILS and a Wells Aircraft FBO.',
  'lede': 'A space museum and a salt mine 650 feet down.',
- 'intro': 'Hutchinson sits in central Kansas, about 955 nm from Myrtle Beach, an overnight leg for most flights. Hutchinson Regional (KHUT) is a '
+ 'intro': 'Hutchinson sits in central Kansas. Hutchinson Regional (KHUT) is a '
           'towered airport with an ILS and a 7,003-ft runway. The Cosmosphere, a space museum, and Strataca, a salt mine museum, are the reasons to '
           'come, and the restaurants below have some of the best Google ratings in town.',
  'pills': ['Aviation museums', 'History', 'Dining'],

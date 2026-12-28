@@ -19,7 +19,7 @@ GUIDE = {
         'fbo': ['Yellowstone Airport FBO', 'Yellowstone Airport, West Yellowstone, MT', '406-646-7359', 'https://yellowstoneairport.mdt.mt.gov/'],
         'notes': ['Directories disagree on the current FBO operator’s name, so call 406-646-7359 for fuel, parking and hours. 100LL and Jet A are listed. No live fuel price is shown.',
                   'Density altitude is the big risk: summer afternoons push it well above 9,000 ft. Fly early, compute performance, and expect afternoon thunderstorms over the mountains.',
-                  'About 1,620 nm from Myrtle Beach: two long days each way. Plan a week, or overnight on the way out and back.'],
+                  ''],
         'around_title': 'A car for the park.',
         'around': 'Avis and Budget have seasonal counters at the airport; reserve well ahead. Town is a few minutes away, and Old Faithful is about 30 miles into the park.',
         'water': {

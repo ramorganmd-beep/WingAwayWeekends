@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KHOT, Memorial Field, is a city airport about 10 minutes from downtown Hot Springs.',
         fbo=('City of Hot Springs FBO · Memorial Field', '525 Airport Road, Hot Springs, AR 71913', '501-321-6750'),
         notes=['Ask about rental cars, parking, fees and hours. No live fuel price is shown.',
-               'The Ouachita Mountains rise around the city. About 700 nm from Myrtle Beach: plan a fuel stop and consider a third night. Review the sectional and current NOTAMs.'],
+               'The Ouachita Mountains rise around the city. Review the sectional and current NOTAMs.'],
         around_title='Walk Bathhouse Row.',
         around='Downtown and Bathhouse Row are walkable. A car helps for the gardens and Hot Springs Mountain.'),
     stay=dict(title='Historic grandeur or boutique suites.', intro='Rates and availability need travel dates.',

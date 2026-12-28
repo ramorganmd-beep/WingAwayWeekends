@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KMKC, Charles B. Wheeler Downtown Airport, is a towered airport across the Missouri River from downtown, about 5 minutes from the skyline. The TWA Museum is on the field.',
         fbo=('Atlantic Aviation', 'Charles B. Wheeler Downtown Airport, Kansas City, MO', '816-949-8900'),
         notes=['A second FBO operates on the field (816-842-8484). Confirm hours, fees and cars; 100LL availability varies by FBO. No live fuel price is shown.',
-               'Brief the Kansas City Class B. About 825 nm from Myrtle Beach: plan one or two fuel stops and three nights.'],
+               'Brief the Kansas City Class B.'],
         around_title='Streetcar or car.',
         around='The free KC Streetcar runs from River Market through downtown to Union Station; a car or rideshare covers the Plaza and barbecue spots.'),
     stay=dict(title='Near the Plaza or downtown.', intro='Rates and availability need travel dates.',

@@ -15,7 +15,7 @@ GUIDE = {
     'place': 'Lake Charles, Louisiana',
     'description': 'Seafood on the lakefront, casino resorts and the Creole Nature Trail, a scenic byway through marsh, beach and bird country: fly into Lake Charles Regional, a towered airport with a 6,500-ft runway and a Freeman FBO.',
     'lede': 'Lakefront seafood, casinos and a marsh-and-beach byway.',
-    'intro': 'Lake Charles sits in southwest Louisiana near the Texas line, about 760 nm from Myrtle Beach. Lake Charles Regional (KLCH) is a towered airport five miles south of town, with a 6,500-ft runway and Freeman Jet Center on the field. The local visitors bureau lists casino resorts, a lakefront, museums, Mardi Gras and the Creole Nature Trail, a byway through beaches and bayous that is a favorite with birders.',
+    'intro': 'Lake Charles sits in southwest Louisiana near the Texas line. Lake Charles Regional (KLCH) is a towered airport five miles south of town, with a 6,500-ft runway and Freeman Jet Center on the field. The local visitors bureau lists casino resorts, a lakefront, museums, Mardi Gras and the Creole Nature Trail, a byway through beaches and bayous that is a favorite with birders.',
     'pills': ['Outdoors', 'Dining', 'Scenic views'],
     'flight': {
         'title': 'A towered airport at sea level.',

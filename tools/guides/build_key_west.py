@@ -15,7 +15,7 @@ P = [page_start(
     pills=['Island evenings', 'Aviation history', 'On the water'],
     photo='key-west-duval', widths=[480, 960, 1600], alt='Palm-lined Duval Street in Key West', img_w=960, img_h=688,
     caption='Duval Street', airport='KEYW', nm=567, flight_time='~4 hr 2 <small>min</small>',
-    style='On foot + bikes', estimate_extra='At about four hours from KMYR, most piston aircraft will need a fuel stop. The route includes long stretches over water. ', nav=NAV)]
+    style='On foot + bikes', estimate_extra='', nav=NAV)]
 
 P.append('<section id="flight">' + head('01', 'Aviation & getting around', 'Plan this one carefully.',
     'KEYW, Key West International, is a towered airline airport at the end of the Keys, with restricted and military airspace nearby (Naval Air Station Key West).') +

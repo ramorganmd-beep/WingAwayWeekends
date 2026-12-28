@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KHSV, Huntsville International, is a towered airport about 15 minutes from the Space & Rocket Center and downtown.',
         fbo=('Signature Aviation', 'Huntsville International Airport, Huntsville, AL', '256-772-9341'),
         notes=['Huntsville Executive Airport (KMDQ), north of the city, is a non-towered alternative with its own FBO (256-828-1403). Confirm hours, fees and cars. No live fuel price is shown.',
-               'About 395 nm from Myrtle Beach. Expect mountain-adjacent weather and summer afternoon storms.'],
+               ''],
         around_title='Rent a car.',
         around='Downtown is walkable, but the space center, garden and Monte Sano need a car.'),
     stay=dict(title='Downtown or next to the rockets.', intro='Rates and availability need travel dates.',

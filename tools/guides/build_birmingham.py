@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KBHM, Birmingham–Shuttlesworth International, is a towered airport about 10 minutes from downtown. The Southern Museum of Flight is beside the field.',
         fbo=('Atlantic Aviation', 'Birmingham–Shuttlesworth International Airport, Birmingham, AL', '205-849-5520'),
         notes=['Million Air Birmingham is a second FBO on the field. Confirm hours, fees and rental cars. No live fuel price is shown.',
-               'About 390 nm from Myrtle Beach. Summer brings afternoon storms.'],
+               ''],
         around_title='Rent a car.',
         around='Downtown is compact, but Barber, Vulcan and Mountain Brook need a car or rideshare.'),
     stay=dict(title='A historic downtown hotel or a Mountain Brook retreat.', intro='Rates and availability need travel dates.',

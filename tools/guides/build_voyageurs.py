@@ -18,8 +18,7 @@ GUIDE = {
         'intro': 'KINL, Falls International (Einarson Field), is a non-towered field with a 7,400-ft main runway and a customs port. Einarson Flying Service, a family business, is the FBO and manages the airport.',
         'fbo': ['Einarson Flying Service', 'Falls International Airport, International Falls, MN', '218-283-4461'],
         'notes': ['100LL and Jet A are listed. Call ahead for hours, hangar space and after-hours service. No live fuel price is shown.',
-                  'Border-lakes weather: morning fog, fast summer storms, wildfire smoke some summers and long, very cold winters. Ice covers the lakes from about November to May.',
-                  'About 1,100 nm from Myrtle Beach: a long day with two fuel stops. Plan four or more nights, or overnight on the way.'],
+                  'Border-lakes weather: morning fog, fast summer storms, wildfire smoke some summers and long, very cold winters. Ice covers the lakes from about November to May.'],
         'around_title': 'Car to the lake, then a boat.',
         'around': 'Arrange a rental car ahead (ask the FBO) for the 12-mile drive to the Rainy Lake Visitor Center and the lodges. In the park, travel is by tour boat, water taxi, rental boat or houseboat.',
         'water': {

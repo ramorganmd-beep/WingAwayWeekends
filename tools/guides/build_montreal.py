@@ -19,7 +19,7 @@ GUIDE = {
         'fbo': ['H-18 FBO', 'Montréal Metropolitan Airport, Longueuil, QC · private advisory 122.8', '450-468-4400'],
         'notes': ['Plan to arrive on a weekday: customs at St-Hubert isn’t listed on weekends or holidays. Leaving Canada on a Sunday is fine, since Canada has no outbound customs.',
                   'LUX FBO (514-312-1885) is another option. 100LL and Jet A-1 are listed; no live fuel price is shown. Ask the FBO about parking for the weekend, since the Canada Flight Supplement notes limits on extended parking.',
-                  'About 755 nm from Myrtle Beach: plan one fuel stop, and a U.S. customs airport such as Plattsburgh or Burlington on the way home. See the Flying to Canada checklist below.',
+                  'Plan a U.S. customs airport such as Plattsburgh or Burlington on the way home. See the Flying to Canada checklist below.',
                   'Busy Class C airspace around Montréal-Trudeau to the west. Winters are long and cold, with snow and ice from about December to March.'],
         'around_title': 'Cross the river, then walk.',
         'around': 'Taxis and car rental are listed at the airport; Enterprise has an office in St-Hubert (579-274-1004). Old Montreal is about 20 to 30 minutes over the Jacques-Cartier or Champlain bridge, depending on traffic. Once you’re downtown, walk, take the Métro or a taxi; parking is expensive, so many visitors skip the car.',

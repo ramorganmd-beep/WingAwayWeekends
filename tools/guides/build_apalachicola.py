@@ -20,7 +20,7 @@ GUIDE = {
         'notes': ['Centric lists 100LL and Jet A, hangars and ground handling. No live fuel price is shown; call about the landing fee and overnight parking.',
                   'The Chart Supplement lists unlit trees in several approaches. Review the restricted and military operating areas around Tyndall and Eglin, and current NOTAMs.',
                   'Gulf weather: summer afternoon thunderstorms, fog on cool mornings and hurricane season from June to November.',
-                  'About 390 nm from Myrtle Beach: nonstop for many piston singles, but plan a fuel reserve.'],
+                  ''],
         'around_title': 'Rental car at the FBO.',
         'around': 'Quest Car Rental works from the FBO (850-290-8282); reserve ahead. Downtown Apalachicola is about 5 minutes away and walkable once you’re there. St. George Island is about 25 minutes across the bridge.',
     },

@@ -20,7 +20,7 @@ GUIDE = {'slug': 'mitchell',
  'description': 'The Corn Palace, a free roadside landmark decorated in corn and grain, and an archeological village site, from a non-towered '
                 'airport with a 6,701-ft runway and 24-hour 100LL.',
  'lede': 'A palace decorated in corn.',
- 'intro': 'Mitchell, in eastern South Dakota off Interstate 90, is about 1,077 nm from Myrtle Beach. Mitchell Municipal (KMHE) is a non-towered '
+ 'intro': 'Mitchell sits in eastern South Dakota, off Interstate 90. Mitchell Municipal (KMHE) is a non-towered '
           'field with a 6,701-ft runway and 24-hour 100LL. The Corn Palace is a free downtown landmark, and a prehistoric Native American village '
           'site is just north of town.',
  'pills': ['History', 'Dining', 'Outdoors'],

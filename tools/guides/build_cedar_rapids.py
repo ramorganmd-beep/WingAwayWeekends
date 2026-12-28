@@ -20,7 +20,7 @@ GUIDE = {'slug': 'cedar-rapids',
  'description': 'The National Czech & Slovak Museum, a downtown restaurant scene and a Class C airport with an 8,600-ft runway and a Signature FBO, '
                 'in eastern Iowa.',
  'lede': 'Czech heritage, downtown dinners and a big airport.',
- 'intro': 'Cedar Rapids is Iowa’s second city, about 780 nm from Myrtle Beach. The Eastern Iowa Airport (KCID) is a towered Class C airport with an '
+ 'intro': 'Cedar Rapids is Iowa’s second city. The Eastern Iowa Airport (KCID) is a towered Class C airport with an '
           '8,600-ft runway, an ILS and a Signature FBO. The National Czech & Slovak Museum & Library anchors the city’s Czech heritage, and downtown '
           'has several of the best-rated restaurants we found in Iowa.',
  'pills': ['History', 'Dining', 'Stays'],

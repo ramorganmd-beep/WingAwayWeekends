@@ -9,7 +9,7 @@ GUIDE = {
     'reviewed': 'December 11, 2026', 'researched': 'December 11, 2026',
     'airport': 'KEWN', 'nm': 125, 'flight_time': '~1 hr 5 <small>min</small>', 'style': 'Rental car or taxi; downtown is walkable',
     'place': 'New Bern, North Carolina',
-    'description': 'North Carolina’s colonial capital, where the Neuse and Trent rivers meet: Tryon Palace and its gardens, the drugstore where Pepsi was born, riverfront hotels and a walkable downtown of brick sidewalks and old churches. About an hour from Myrtle Beach.',
+    'description': 'North Carolina’s colonial capital, where the Neuse and Trent rivers meet: Tryon Palace and its gardens, the drugstore where Pepsi was born, riverfront hotels and a walkable downtown of brick sidewalks and old churches.',
     'lede': 'Two rivers, a palace and the first Pepsi.',
     'intro': 'New Bern is the second-oldest town in North Carolina and was its colonial capital. The downtown sits on a point between the Neuse and Trent rivers, with riverfront hotels, Union Point Park at the tip and blocks of 18th- and 19th-century houses. Tryon Palace, the rebuilt governor’s mansion, anchors the south end of town; the Birthplace of Pepsi is a few blocks away on Middle Street. Coastal Carolina Regional, a towered airport with a full-service FBO, is about 10 minutes from downtown.',
     'pills': ['History', 'Riverfront', 'Walkable'],

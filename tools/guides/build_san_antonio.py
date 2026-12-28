@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KSSF, Stinson Municipal, dates to 1915 and sits on the south side of the city, about 15 minutes from downtown and minutes from Mission San José.',
         fbo=('GateOne Stinson (Imperial Aviation)', '8535 Mission Road, Suite 108, San Antonio, TX 78214', '210-922-1203'),
         notes=['Listed hours are about 7:30 a.m. to 6 p.m. weekdays and 8 a.m. to 5 p.m. weekends. Ask about rental cars, parking and fees. No live fuel price is shown.',
-               'San Antonio International’s Class C airspace and nearby military bases are busy. About 1,030 nm from Myrtle Beach: plan one or two fuel stops and three or four nights. Review the sectional and current NOTAMs.'],
+               'San Antonio International’s Class C airspace and nearby military bases are busy. Review the sectional and current NOTAMs.'],
         around_title='Rideshare, then walk.',
         around='Downtown, the River Walk and the Pearl are linked by the river path. A car helps for the missions.'),
     stay=dict(title='A brewhouse, a grande dame or a riverside hideaway.', intro='Rates and availability need travel dates.',

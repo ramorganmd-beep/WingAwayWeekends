@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KMRB, Eastern West Virginia Regional Airport, is a towered field about 35 minutes from Berkeley Springs.',
         fbo=('Eastern WV Regional Airport FBO', 'Eastern West Virginia Regional Airport, Martinsburg, WV', '304-262-2507'),
         notes=['Confirm FBO hours, fees and rental cars. No live fuel price is shown.',
-               'The DC Special Flight Rules Area lies to the east; check your route. About 345 nm from Myrtle Beach.'],
+               'The DC Special Flight Rules Area lies to the east; check your route.'],
         around_title='Rent a car.',
         around='The town is walkable, but you need a car for the drive and for Cacapon.'),
     stay=dict(title='A historic inn or a woodland retreat.', intro='Rates and availability need travel dates.',

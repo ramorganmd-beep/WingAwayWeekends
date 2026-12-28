@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KIER, Natchitoches Regional Airport, is a non-towered field a few minutes from downtown.',
         fbo=('Natchitoches Regional Airport', 'Natchitoches Regional Airport, Natchitoches, LA', '318-352-0994'),
         notes=['The airport runs its own FBO. Confirm hours, fees and ground transportation. No live fuel price is shown.',
-               'Summer brings afternoon storms. About 725 nm from Myrtle Beach: plan a fuel stop and three nights.'],
+               'Summer brings afternoon storms.'],
         around_title='Arrange a car.',
         around='The historic district is walkable; you need a car for the Cane River plantations.'),
     stay=dict(title='Sleep in a historic B&B.', intro='Rates and availability need travel dates. The Christmas festival books up a year ahead.',

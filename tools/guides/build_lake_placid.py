@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KLKP, Lake Placid Airport, is a small mountain field about a mile south of the village.',
         fbo=('Adirondack Flying Service', 'Lake Placid Airport, 27 Airport Lane, Lake Placid, NY 12946', '518-523-2473'),
         notes=['A small field with limited services. Call ahead about fuel, tie-downs, hours and a taxi or rental car. No live fuel price is shown.',
-               'Mountain flying: high peaks surround the field, with turbulence, valley fog and fast-changing weather, and winter conditions from November to April. Check runway length and performance. About 680 nm from Myrtle Beach; plan a fuel stop.'],
+               'Mountain flying: high peaks surround the field, with turbulence, valley fog and fast-changing weather, and winter conditions from November to April. Check runway length and performance.'],
         around_title='Walk the village.',
         around='Main Street, Mirror Lake and the Olympic Center are walkable. A car helps for Whiteface, the ski jumps and trailheads.'),
     stay=dict(title='Lakeside or in the woods.', intro='Rates and availability need travel dates.',

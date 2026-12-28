@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KNEW, New Orleans Lakefront Airport, is a towered field on a peninsula in Lake Pontchartrain, with an art deco terminal from 1934. It is much closer to the French Quarter than MSY.',
         fbo=('Flightline First', 'New Orleans Lakefront Airport, New Orleans, LA 70126', '504-244-4448'),
         notes=['Skyborne (504-946-3835) is a second FBO on the field. Confirm hours, ramp and overnight fees and courtesy-car availability. No live fuel price is shown.',
-               'New Orleans Class B airspace surrounds the field; brief the arrival and the lake procedures. Summer brings afternoon storms, and hurricane season runs June to November. About 610 nm from Myrtle Beach: plan a fuel stop and three nights.'],
+               'New Orleans Class B airspace surrounds the field; brief the arrival and the lake procedures. Summer brings afternoon storms, and hurricane season runs June to November.'],
         around_title='Leave the car behind.',
         around='The French Quarter is best on foot; the St. Charles streetcar reaches the Garden District, and a rideshare from the airport takes about 15 minutes.'),
     stay=dict(title='A grand hotel or a French Quarter classic.', intro='Rates and availability need travel dates. Book early for festival weekends.',

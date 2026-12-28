@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KMEM, Memphis International, is a busy towered airport and FedEx’s home base, about 15 minutes from downtown.',
         fbo=('Wilson Air Center', 'Memphis International Airport, Memphis, TN', '901-345-2992'),
         notes=['Wilson Air Center is a well-regarded GA FBO. General DeWitt Spain Airport (M01), just north of downtown, is a quieter non-towered alternative (901-358-0028). Confirm hours, fees and cars. No live fuel price is shown.',
-               'Expect heavy cargo traffic at night and a Class B arrival. About 555 nm from Myrtle Beach: plan a fuel stop or a long nonstop leg.'],
+               'Expect heavy cargo traffic at night and a Class B arrival.'],
         around_title='Rideshare downtown.',
         around='Downtown and Beale Street are walkable; use a car or rideshare for Graceland, Stax and Sun Studio.'),
     stay=dict(title='The South’s grand hotel, or Elvis’s.', intro='Rates and availability need travel dates.',

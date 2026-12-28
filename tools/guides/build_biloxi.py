@@ -15,7 +15,7 @@ GUIDE = {
     'place': 'Biloxi, Mississippi',
     'description': 'Oysters, beachfront casino resorts, two museums and the Gulf of Mexico: fly into Gulfport-Biloxi, a towered airport with a 9,002-ft runway and a Million Air FBO, about a quarter-hour drive from Biloxi.',
     'lede': 'Oysters, casino resorts and the Gulf of Mexico.',
-    'intro': 'Biloxi is the heart of Mississippi’s Gulf Coast, about 550 nm from Myrtle Beach and a shorter flight than most of our Louisiana guides. Gulfport-Biloxi International (KGPT) is a towered airport with a 9,002-ft runway, an ILS and a Million Air FBO. The beachfront has casino resorts, and the Ohr-O’Keefe Museum and the Maritime & Seafood Industry Museum are in town.',
+    'intro': 'Biloxi is the heart of Mississippi’s Gulf Coast. Gulfport-Biloxi International (KGPT) is a towered airport with a 9,002-ft runway, an ILS and a Million Air FBO. The beachfront has casino resorts, and the Ohr-O’Keefe Museum and the Maritime & Seafood Industry Museum are in town.',
     'pills': ['Beach', 'Dining', 'Stays'],
     'flight': {
         'title': 'A big runway with a Million Air.',

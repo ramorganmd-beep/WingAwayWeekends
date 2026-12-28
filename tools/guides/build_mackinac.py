@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KMCD, Mackinac Island Airport, sits on the island’s plateau, about a mile and a half from downtown. It is run by the Mackinac Island State Park Commission.',
         fbo=('Mackinac Island Airport (state park; not a full-service FBO)', 'Mackinac Island, MI 49757', '906-847-3231', 'https://www.mackinacparks.com/'),
         notes=['Call ahead about landing and parking fees, fuel, hours and seasonal operations. The island is busiest from June to August; arrange a horse-drawn taxi to town from the airport.',
-               'Runway 8/26 is about 3,500 feet, on high ground with trees at both ends; Lake Huron winds bring crosswinds and fog. Brief performance and an alternate such as Pellston. About 780 nm from Myrtle Beach: plan a fuel stop, and consider a third night.'],
+               'Runway 8/26 is about 3,500 feet, on high ground with trees at both ends; Lake Huron winds bring crosswinds and fog. Brief performance and an alternate such as Pellston.'],
         around_title='Leave the car behind (you have to).',
         around='Walk, rent bikes or take horse-drawn taxis and carriage tours. The island is about eight miles around.'),
     stay=dict(title='A grand porch or the water’s edge.', intro='Rates and availability need travel dates. Most hotels are open roughly May to October.',

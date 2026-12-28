@@ -19,7 +19,7 @@ GUIDE = {
         'fbo': ['Ottawa Flying Club (North Field)', '20 Lindbergh Private, Ottawa, ON · private advisory 123.35', '613-523-2142', 'http://ofc.ca/'],
         'notes': ['Phones and frequencies for the FBOs on this page were checked against a ForeFlight FBO listing in December 2026. 100LL and Jet A-1 are listed; no live fuel price is shown.',
                   'Rockcliffe (CYRO), on the river about 10 minutes from downtown, has a 3,319-ft runway, 100LL with one hour’s notice and the aviation museum next door. It is listed for customs only for CANPASS permit holders (AOE/CAN); without CANPASS, clear at CYOW first. Rockcliffe Flying Club: 613-746-4425, cyro.ca.',
-                  'About 715 nm from Myrtle Beach: plan one fuel stop, and a U.S. customs airport such as Ogdensburg or Watertown on the way home. See the Flying to Canada checklist below.',
+                  'Plan a U.S. customs airport such as Ogdensburg or Watertown on the way home. See the Flying to Canada checklist below.',
                   'Long, cold winters, with snow from about December to March; summer thunderstorms.'],
         'around_title': 'A short taxi ride.',
         'around': 'Taxis and car rental are at the airport terminal; downtown is about 20 minutes away. From Rockcliffe, it’s about 10 minutes. Downtown Ottawa, Parliament Hill, the ByWard Market and most museums are within walking distance of each other, so you can skip the car.',

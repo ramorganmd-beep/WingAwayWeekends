@@ -20,8 +20,7 @@ GUIDE = {'slug': 'pierre',
  'description': 'South Dakota’s state capital on the Missouri River, with a historic Capitol, steakhouses and Fort Pierre across the water, from a '
                 'non-towered airport with two 6,900-ft-class runways and a Mustang Aviation FBO.',
  'lede': 'The state capitol on the Missouri River.',
- 'intro': 'Pierre is South Dakota’s capital, on the Missouri River in the middle of the state, about 1,180 nm from Myrtle Beach, a long two-leg '
-          'trip. Pierre Regional (KPIR) is a non-towered field with two runways of nearly 7,000 feet and Mustang Aviation on the field. The State '
+ 'intro': 'Pierre is South Dakota’s capital, on the Missouri River in the middle of the state. Pierre Regional (KPIR) is a non-towered field with two runways of nearly 7,000 feet and Mustang Aviation on the field. The State '
           'Capitol is the main sight, and the town has well-reviewed steakhouses.',
  'pills': ['History', 'Dining', 'Outdoors'],
  'flight': {'title': 'Two long runways and a Mustang Aviation FBO.',
@@ -29,10 +28,10 @@ GUIDE = {'slug': 'pierre',
                      'Runway 13/31 is 6,900 by 100 ft of grooved asphalt with an approach lighting system on runway 31, and runway 7/25 is 6,880 by '
                      '100 ft. AirNav lists 100LL and Jet A, attendance 0500 to 2400 Monday to Friday and 0500 to 2200 on weekends, and major '
                      'airframe service. The FAA data was effective December 24, 2026.',
-            'fbo': ['Mustang Aviation', 'Fuel and services, per airport directories', '605-224-9000', 'https://www.airnav.com/airport/KPIR'],
+            'fbo': ['Mustang Aviation', '4000 Airport Rd. Open 0600 to 2200, with 24-hour service by on-call arrangement (per ForeFlight)', '605-224-9000', 'https://www.airnav.com/airport/KPIR'],
             'notes': ['AirNav notes birds on and near the airport and no line of sight between the ends of runway 7/25.',
                       'The airport office number is 605-773-7447.',
-                      'Call the FBO about fuel prices, ramp fees, hours and courtesy cars; we did not verify them.'],
+                      'Call the FBO about fuel prices, ramp fees and courtesy cars; we did not verify them.'],
             'around_title': 'You will want a car.',
             'around': 'The Capitol and downtown are a drive from the field. Ask Mustang Aviation about a courtesy car, or plan on a rental car or a '
                       'ride share.'},

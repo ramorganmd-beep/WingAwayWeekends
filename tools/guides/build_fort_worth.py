@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KFTW, Fort Worth Meacham International, is a towered airport just north of downtown, about five minutes from the Stockyards.',
         fbo=('Texas Jet', '200 Texas Way, Fort Worth, TX 76106', '817-624-8438'),
         notes=['Texas Jet is open 24 hours. Ask about rental cars, parking and fees. No live fuel price is shown.',
-               'Meacham sits under the Dallas–Fort Worth Class B airspace, among the busiest in the country. Brief your arrival carefully. About 930 nm from Myrtle Beach: plan a fuel stop and three nights. Review the sectional and current NOTAMs.'],
+               'Meacham sits under the Dallas–Fort Worth Class B airspace, among the busiest in the country. Brief your arrival carefully. Review the sectional and current NOTAMs.'],
         around_title='Rideshare, then walk.',
         around='The Stockyards are walkable. The museums and downtown are a short ride away.'),
     stay=dict(title='In the Stockyards or downtown.', intro='Rates and availability need travel dates.',

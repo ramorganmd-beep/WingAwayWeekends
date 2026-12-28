@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KLFT, Lafayette Regional Airport, is a towered airport about 10 minutes from downtown and River Ranch.',
         fbo=('Signature Aviation', 'Lafayette Regional Airport, Lafayette, LA', '337-234-3100'),
         notes=['Confirm FBO hours, fees and rental-car pickup. No live fuel price is shown.',
-               'Summer brings afternoon storms, and hurricane season runs June to November. About 700 nm from Myrtle Beach: plan a fuel stop and three nights.'],
+               'Summer brings afternoon storms, and hurricane season runs June to November.'],
         around_title='Rent a car.',
         around='Breaux Bridge, Lake Martin and Avery Island are spread out; you need a car.'),
     stay=dict(title='A boutique hotel, a guest house or a bayou B&B.', intro='Rates and availability need travel dates. Book early for festival weekends.',

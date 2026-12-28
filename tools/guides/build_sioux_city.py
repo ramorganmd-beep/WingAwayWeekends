@@ -20,8 +20,7 @@ GUIDE = {'slug': 'sioux-city',
  'description': 'Lewis and Clark history, a bluff-top monument and a downtown brewery scene on the Missouri River, from a towered airport with a '
                 '9,002-ft runway in northwest Iowa.',
  'lede': 'The Missouri River, Lewis and Clark and a downtown brewery.',
- 'intro': 'Sioux City sits where Iowa, Nebraska and South Dakota meet on the Missouri River, about 975 nm from Myrtle Beach, our farthest Iowa guide '
-          'and an overnight-leg trip for most flights. Sioux Gateway (KSUX) is a towered airport shared with the Air National Guard, with a 9,002-ft '
+ 'intro': 'Sioux City sits where Iowa, Nebraska and South Dakota meet on the Missouri River. Sioux Gateway (KSUX) is a towered airport shared with the Air National Guard, with a 9,002-ft '
           'runway. The Lewis & Clark Interpretive Center and the Sergeant Floyd Monument tell the story of the expedition’s passage here in 1804.',
  'pills': ['History', 'Dining', 'Scenic views'],
  'flight': {'title': 'A towered field shared with the Air National Guard.',

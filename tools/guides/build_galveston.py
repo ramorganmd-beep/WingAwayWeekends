@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KGLS, Scholes International at Galveston, is a towered airport on the island, about 10 minutes from the Strand and the seawall.',
         fbo=('Island Jet Center', '2115 Terminal Drive, Galveston, TX 77554', '409-572-2555'),
         notes=['Directories list two FBO names here, Island Jet Center and Galveston Aviation Services; confirm the current operator, hours and fees. No live fuel price is shown.',
-               'Houston’s Class B airspace lies to the north. Summer brings afternoon storms, and hurricane season runs June to November. About 860 nm from Myrtle Beach: plan a fuel stop and three nights.'],
+               'Houston’s Class B airspace lies to the north. Summer brings afternoon storms, and hurricane season runs June to November.'],
         around_title='A car or the trolley.',
         around='The Strand and downtown are walkable; a car or the island trolley helps for the seawall and beaches.'),
     stay=dict(title='A grande dame on the Gulf or a downtown classic.', intro='Rates and availability need travel dates.',

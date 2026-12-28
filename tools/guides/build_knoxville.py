@@ -17,7 +17,7 @@ GUIDE = {
         'intro': 'KTYS, McGhee Tyson Airport, is a towered airport in Class C airspace with two long runways (05L/23R, 10,000 ft, and 05R/23L, 9,000 ft), about 25 minutes south of downtown. Cirrus’s Vision Center (sales, delivery, training and service) is on the field. For an airport minutes from downtown, Knoxville Downtown Island Airport (KDKX, non-towered, 3,499 ft runway) sits on the Tennessee River.',
         'fbo': ['Signature Knoxville', '2343 W General Aviation Drive, Alcoa, TN · open 24 hours', '865-970-9000', 'https://www.signatureaviation.com/locations/tys'],
         'notes': ['Confirm FBO fees, parking and ground transportation. No live fuel price is shown.',
-                  'Class C airspace: contact approach before entering. About 280 nm from Myrtle Beach, roughly two hours over the mountains; check winds, ceilings and terrain.'],
+                  'Class C airspace: contact approach before entering.'],
         'around_title': 'Rental car or Uber.',
         'around': 'Rent a car or take an Uber the 25 minutes downtown; downtown, Market Square, the Old City and World’s Fair Park are walkable. A car also makes the Smokies an easy day trip.',
     },
@@ -78,7 +78,7 @@ GUIDE = {
     'know': [
         ('Book in this order', 'Lodging first (check the football schedule), then J.C. Holdway and a rental car.'),
         ('Two airports', 'KTYS has the long runways, the tower and the Cirrus Vision Center; KDKX (3,499 ft) is closer to downtown.'),
-        ('Mountain flying', 'About 280 nm from Myrtle Beach over the Appalachians: check winds, ceilings and terrain.'),
+        ('Mountain flying', 'Check winds, ceilings and terrain over the Appalachians.'),
         ('Cirrus owners', 'The Vision Center is on the field at KTYS; contact Cirrus ahead about a visit.'),
     ],
 }

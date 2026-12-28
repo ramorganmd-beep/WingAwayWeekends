@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KBKW, Raleigh County Memorial Airport, sits on a plateau at about 2,500 feet, about 30 minutes from Fayetteville and the bridge.',
         fbo=('Raleigh County Memorial Airport', 'Raleigh County Memorial Airport, Beaver, WV', '304-255-0476'),
         notes=['Confirm FBO hours, fees and rental cars. No live fuel price is shown.',
-               'Mountain terrain: check ceilings, density altitude and ridge winds. About 270 nm from Myrtle Beach.'],
+               'Mountain terrain: check ceilings, density altitude and ridge winds.'],
         around_title='Rent a car.',
         around='The park, bridge and Fayetteville are spread out; you need a car.'),
     stay=dict(title='A cabin by the gorge.', intro='Rates and availability need travel dates. Bridge Day weekend books far ahead.',

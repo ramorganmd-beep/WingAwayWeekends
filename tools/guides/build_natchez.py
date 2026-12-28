@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KHEZ, Natchez–Adams County Airport, is a non-towered field northeast of town, a short drive from downtown and the bluff.',
         fbo=('Natchez–Adams County Airport', 'Natchez–Adams County Airport, Natchez, MS', '601-442-3142'),
         notes=['The airport sells fuel and handles parking; confirm hours, overnight fees and ground transportation before you go. No live fuel price is shown.',
-               'Summer brings afternoon storms. About 640 nm from Myrtle Beach: plan a fuel stop and three nights.'],
+               'Summer brings afternoon storms.'],
         around_title='Arrange a car ahead.',
         around='Downtown and the bluff are walkable, but you will want a car for the mansions, Longwood and the Trace. Arrange a rental or ride before you land.'),
     stay=dict(title='Sleep in a historic mansion.', intro='Rates and availability need travel dates. Book early for Pilgrimage weeks.',

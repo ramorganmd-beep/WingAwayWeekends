@@ -13,9 +13,9 @@ GUIDE = {
     'researched': 'December 28, 2026',
     'airport': 'KTUP', 'nm': 491, 'flight_time': '~3 hr 20 <small>min</small>', 'style': 'Car needed',
     'place': 'Tupelo, Mississippi',
-    'description': 'Elvis Presley’s birthplace and museum, a historic downtown hotel and a 7,150-ft towered runway: a short northern Mississippi weekend from Myrtle Beach.',
+    'description': 'Elvis Presley’s birthplace and museum, a historic downtown hotel and a 7,150-ft towered runway: a northern Mississippi weekend.',
     'lede': 'Elvis’s first home, a historic hotel and downtown dinners.',
-    'intro': 'Tupelo, in northeast Mississippi, is the closest of our three new Mississippi guides at about 490 nm from Myrtle Beach. Tupelo Regional (KTUP) is a towered airport with a 7,150-ft runway, an ILS and Tupelo Aviation on the field. Elvis Presley was born here, and the Birthplace and museum are the main draw, with a restored downtown hotel and well-rated restaurants nearby.',
+    'intro': 'Tupelo, in northeast Mississippi, is one of our three new Mississippi guides. Tupelo Regional (KTUP) is a towered airport with a 7,150-ft runway, an ILS and Tupelo Aviation on the field. Elvis Presley was born here, and the Birthplace and museum are the main draw, with a restored downtown hotel and well-rated restaurants nearby.',
     'pills': ['History', 'Dining', 'Stays'],
     'flight': {
         'title': 'A towered airport with a long runway.',

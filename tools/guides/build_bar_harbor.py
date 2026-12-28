@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KBHB, Hancock County–Bar Harbor, sits on the mainland in Trenton, about 20 minutes from downtown Bar Harbor.',
         fbo=('Modern Aviation · Bar Harbor', '112 Caruso Drive, Trenton, ME 04605', '207-667-5534', 'https://bhbairport.com/general.html'),
         notes=['Ask the FBO about rental cars, overnight parking and fees. No live fuel price is shown.',
-               'This is a long trip, about 800 nm from Myrtle Beach; you may need a fuel stop depending on your aircraft, and it’s worth considering a three-night weekend. Coastal fog is frequent in summer. Review the sectional and current NOTAMs.'],
+               'Coastal fog is frequent in summer. Review the sectional and current NOTAMs.'],
         around_title='A car, then the park shuttle.',
         around='Rent a car for the weekend. In season, the free Island Explorer buses link Bar Harbor with the park’s trailheads and beaches.'),
     stay=dict(title='On the harbor or in town.', intro='Harborfront hotels and a gracious inn. Rates and availability need travel dates.',

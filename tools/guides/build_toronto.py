@@ -18,7 +18,7 @@ GUIDE = {
         'fbo': ['Stolport FBO', 'Hangar 1, Billy Bishop Toronto City Airport · private advisory 130.57', '416-203-1144', 'http://www.stolport.com/'],
         'notes': ['Porter FBO (416-203-2424, 123.35) is also listed. 100LL and Jet A-1 are available; no live fuel price is shown. Expect fees for landing, parking and handling; call ahead about overnight parking.',
                   'The airport has a nighttime curfew and noise rules for most aircraft; check current hours and the Canada Flight Supplement before you plan an evening arrival. Watch for birds over the lake and the CN Tower and downtown towers just north.',
-                  'About 600 nm from Myrtle Beach: plan one fuel stop, and a U.S. customs airport such as Niagara Falls or Buffalo on the way home. See the Flying to Canada checklist below.',
+                  'Plan a U.S. customs airport such as Niagara Falls or Buffalo on the way home. See the Flying to Canada checklist below.',
                   'Lake Ontario weather: summer thunderstorms, lake-effect clouds and snow in winter, and gusty crosswinds.'],
         'around_title': 'Through the tunnel, then the streetcar.',
         'around': 'The pedestrian tunnel and the ferry run during airport hours and are the only way on and off the island. From the mainland terminal at Bathurst Street, the waterfront streetcar and taxis reach downtown hotels in about 10 minutes. Toronto is easy without a car: walk, take the subway and streetcars, or use taxis and rideshare.',

@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KLIT, Bill and Hillary Clinton National Airport, is a towered airport about 10 minutes from downtown and the River Market.',
         fbo=('Atlantic Aviation', 'Clinton National Airport, Little Rock, AR', '501-376-7777'),
         notes=['Signature Aviation (501-374-6582) is a second FBO. Confirm hours, fees and rental cars. No live fuel price is shown.',
-               'Summer brings afternoon storms. About 665 nm from Myrtle Beach: plan a fuel stop and three nights.'],
+               'Summer brings afternoon storms.'],
         around_title='Rent a car.',
         around='Downtown and the River Market are walkable; a car or bikes cover the trail, the bridge and Pinnacle Mountain.'),
     stay=dict(title='A grand old hotel or a boutique stay.', intro='Rates and availability need travel dates.',

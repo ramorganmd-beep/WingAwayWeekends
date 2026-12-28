@@ -70,14 +70,14 @@ PLANS = {
                   ('Afternoon', 'Barboursville Vineyards and its Jefferson-designed ruins, with lunch at the winery.'),
                   ('Evening', 'A relaxed dinner at your estate hotel.')]},
     'nashville': {
-        'day': [('A long day', 'At about three hours each way from KMYR, Nashville is a stretch for a day trip; it works better from closer airports.'),
+        'day': [('A long day', 'Nashville is a stretch for a day trip; it works better from closer airports.'),
                 ('Midday', 'Ryman Auditorium tour and lunch downtown.'),
                 ('Afternoon', 'Country Music Hall of Fame, then back to KJWN with daylight to spare.')],
         'extra': [('Morning', 'Brunch and a wander through The Gulch or 12 South.'),
                   ('Afternoon', 'A tour of a historic home or a distillery outside town (you’ll want a car).'),
                   ('Evening', 'A quieter listening room for songwriters, then dinner at The Optimist.')]},
     'key-west': {
-        'day': [('Not a day trip', 'At about four hours each way from KMYR, Key West is not a day trip from most of the Southeast.'),
+        'day': [('Not a day trip', 'Key West is not a day trip from most of the Southeast.'),
                 ('If you are closer', 'From south Florida airports: lunch at First Flight, then a bike loop through Old Town.'),
                 ('Afternoon', 'Hemingway Home, then back to the FBO well before it closes.')],
         'extra': [('Morning', 'A snorkel or sail trip on the reef, or a lazy beach morning at Casa Marina.'),

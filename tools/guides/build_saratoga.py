@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='5B2, Saratoga County Airport, sits just west of the city, about 10 minutes from Broadway.',
         fbo=('North American Flight Services', '405 Greenfield Avenue, Ballston Spa, NY 12020', '518-885-5470'),
         notes=['Directories list hours from about 7:30 a.m. to dusk. Ask about rental cars or a taxi, parking and fees, and expect very busy weekends during the summer racing season. No live fuel price is shown.',
-               'At about 600 nm from Myrtle Beach, plan a fuel stop. Albany’s Class C airspace lies to the south. Review the sectional and current NOTAMs.'],
+               'Albany’s Class C airspace lies to the south. Review the sectional and current NOTAMs.'],
         around_title='Walk downtown.',
         around='Broadway, the restaurants and Congress Park are walkable. Use a car or taxi for the racetrack, the state park and SPAC in summer.'),
     stay=dict(title='Grand, intimate or in the park.', intro='Rates and availability need travel dates, and racing season is much pricier.',

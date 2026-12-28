@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KSUE, Door County Cherryland Airport, is just outside Sturgeon Bay, about 30 minutes from Fish Creek and 45 from Ephraim and Sister Bay.',
         fbo=('Tailwind Flight Center', '3538 Park Drive, Sturgeon Bay, WI 54235', '920-746-2581'),
         notes=['Ask about rental cars, parking, fees and hours. No live fuel price is shown.',
-               'Lake effect weather and fog are common, especially in spring and summer. About 780 nm from Myrtle Beach: plan a fuel stop and consider a third night. Review the sectional and current NOTAMs.'],
+               'Lake effect weather and fog are common, especially in spring and summer. Review the sectional and current NOTAMs.'],
         around_title='You’ll want a car.',
         around='The villages are strung along Highway 42 on the bay side and Highway 57 on the lake side. Each is walkable once you park.'),
     stay=dict(title='A historic inn or a bay view.', intro='Rates and availability need travel dates; summer and fall fill early.',

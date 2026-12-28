@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KUOX, University–Oxford Airport, is owned by the University of Mississippi and sits a few minutes from the Square.',
         fbo=('General Aviation Services', 'University–Oxford Airport, Oxford, MS', '662-234-2036'),
         notes=['Confirm FBO hours, overnight parking and ground transportation before you go. No live fuel price is shown.',
-               'Ole Miss home football weekends bring heavy traffic and booked-out hotels; check the schedule. About 530 nm from Myrtle Beach: plan a fuel stop or a long nonstop leg.'],
+               'Ole Miss home football weekends bring heavy traffic and booked-out hotels; check the schedule.'],
         around_title='Walk the Square.',
         around='Stay near the Square and walk to dinner; a rental car or rideshare covers the airport and Rowan Oak.'),
     stay=dict(title='Stay near the Square.', intro='Rates and availability need travel dates. Avoid home football and graduation weekends unless that is the point.',

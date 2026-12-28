@@ -20,7 +20,7 @@ GUIDE = {
         'notes': ['100LL, Jet A and UL94 are listed; for fuel after hours call 863-655-6455. No live fuel price is shown.',
                   'Race weeks are very busy, especially the 12 Hours of Sebring in March: expect special procedures, NOTAMs, parking reservations and higher fees. Check with the FBO before you plan a race-week trip.',
                   'Central Florida weather: summer afternoon thunderstorms almost daily, and fog on some winter mornings.',
-                  'About 390 nm from Myrtle Beach: nonstop for many piston singles, but plan a fuel reserve.'],
+                  ''],
         'around_title': 'A car for town and the park.',
         'around': 'The Runway Cafe is on the field, and the Seven Sebring Raceway Hotel is at the track next door; ask the FBO about getting there. For downtown (about 15 minutes) and Highlands Hammock, you’ll want a car: Enterprise in Sebring is at 863-385-6969, and the FBO can help with rental arrangements.',
     },

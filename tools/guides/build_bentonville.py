@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KVBT, Bentonville Municipal–Louise M. Thaden Field, is a few minutes from downtown. It is named for the Bentonville-born pilot who won the first women’s air derby and the 1936 Bendix race.',
         fbo=('Legends Air Center', '2205 SW I Street, Bentonville, AR 72712', '479-254-0817'),
         notes=['Sources disagree on the FBO phone number, so confirm it. Ask about rental cars, bikes, parking and fees. Airship Coffee is on the field. No live fuel price is shown.',
-               'Northwest Arkansas National (KXNA) and Razorback Approach are nearby. About 770 nm from Myrtle Beach: plan a fuel stop and consider a third night. Review the sectional and current NOTAMs.'],
+               'Northwest Arkansas National (KXNA) and Razorback Approach are nearby. Review the sectional and current NOTAMs.'],
         around_title='Bikes do most of the work.',
         around='Paved trails link the square, Crystal Bridges and the Momentary. Rent bikes downtown, or drive the short distances.'),
     stay=dict(title='An art hotel or a short ride away.', intro='Rates and availability need travel dates.',

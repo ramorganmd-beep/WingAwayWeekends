@@ -15,7 +15,7 @@ GUIDE = {
     'place': 'Shreveport, Louisiana',
     'description': 'A Red River weekend in northwest Louisiana: Sci-Port, riverfront casinos, Creole and seafood dinners and a towered airport with an 8,348-ft runway and a full-service FBO.',
     'lede': 'Red River dinners, a science center and a big runway.',
-    'intro': 'Shreveport and its twin city Bossier City sit on the Red River in northwest Louisiana, about 750 nm from Myrtle Beach. Shreveport Regional (KSHV) is a towered airport four miles southwest of town, with an 8,348-ft runway and Signature Aviation on the field. The visitors bureau lists casinos, museums, a byway and a calendar of festivals, and the restaurants below have some of the best Google ratings in town.',
+    'intro': 'Shreveport and its twin city Bossier City sit on the Red River in northwest Louisiana. Shreveport Regional (KSHV) is a towered airport four miles southwest of town, with an 8,348-ft runway and Signature Aviation on the field. The visitors bureau lists casinos, museums, a byway and a calendar of festivals, and the restaurants below have some of the best Google ratings in town.',
     'pills': ['Dining', 'History', 'Aviation museums'],
     'flight': {
         'title': 'A big towered airport with one FBO.',

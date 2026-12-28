@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KUUU, Newport State Airport, is a small, non-towered field in Middletown, about 10 minutes from downtown Newport.',
         fbo=('FlightLevel Aviation · Newport', '211 Airport Access Road, Middletown, RI 02842', '401-846-9400', 'https://flightlevelaviation.com/?p=1084'),
         notes=['FlightLevel lists hours of 8 a.m. to 4 p.m. and rental cars through Enterprise with prior arrangement. Ask about weekend tie-downs and fees. No live fuel price is shown.',
-               'At about 600 nm from Myrtle Beach, most piston aircraft will need a fuel stop. Coastal fog is common, and Providence’s Class C airspace lies to the north. Review the sectional and current NOTAMs.'],
+               'Coastal fog is common, and Providence’s Class C airspace lies to the north. Review the sectional and current NOTAMs.'],
         around_title='Walk once you arrive.',
         around='Downtown, the harbor and Bellevue Avenue are walkable or a short ride apart. A car helps for Ocean Drive and Castle Hill.'),
     stay=dict(title='Choose your view of the water.', intro='An oceanfront inn, a Cliff Walk mansion or a harbor-view hideaway. Rates and availability need travel dates.',

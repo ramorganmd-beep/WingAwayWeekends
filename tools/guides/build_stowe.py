@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KMVL, Morrisville–Stowe State Airport, is a small state-owned field about 15 minutes north of Stowe village.',
         fbo=('Morrisville–Stowe State Airport (no full-service FBO listed)', '2305 Laporte Road, Morrisville, VT 05661'),
         notes=['Directories list no full-service FBO here, so confirm fuel, parking and ground transport before you go, and arrange a rental car or taxi from Stowe ahead. For full services, Heritage Aviation at Burlington (KBTV, 228 Aviation Avenue, South Burlington) is about 45 minutes from Stowe.',
-               'Mountain flying: Mount Mansfield and the Green Mountains rise just south and west of the field. Expect valley fog and gusty winds, and winter weather from November to April. This is about 700 nm from Myrtle Beach; plan a fuel stop.'],
+               'Mountain flying: Mount Mansfield and the Green Mountains rise just south and west of the field. Expect valley fog and gusty winds, and winter weather from November to April.'],
         around_title='You’ll need a car.',
         around='The village, the mountain resorts and the Mountain Road restaurants are spread along a few miles. The Stowe Recreation Path is perfect on foot or by bike.'),
     stay=dict(title='Mountain resort or village inn.', intro='Rates and availability need travel dates.',

@@ -16,7 +16,7 @@ GUIDE = dict(
         intro='KCPS, St. Louis Downtown Airport, is a towered field in Cahokia, Illinois, about 15 minutes from the Arch and downtown.',
         fbo=('Jet Aviation', 'St. Louis Downtown Airport, Cahokia Heights, IL', '618-646-8262'),
         notes=['Spirit of St. Louis Airport (KSUS), west of the city, is an alternative with a Signature FBO (636-532-8882) and is closer to Forest Park and the western suburbs. Confirm hours, fees and cars. No live fuel price is shown.',
-               'Brief the St. Louis Class B. About 620 nm from Myrtle Beach: plan a fuel stop and three nights.'],
+               'Brief the St. Louis Class B.'],
         around_title='Rent a car or rideshare.',
         around='Downtown is compact, but Forest Park, The Hill and Ted Drewes are spread out.'),
     stay=dict(title='Near the park or by the river.', intro='Rates and availability need travel dates.',
