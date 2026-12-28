@@ -1,6 +1,6 @@
 Subject: Issue #3: Red rocks, 9 new summer getaways, and the customs step pilots miss
 
-Preview text: A Sedona weekend, nine new summer getaways, two new multi-stop trips, a Gold Rush day trip, fourteen newly added fly-in weekends, the Bahamas in winter, the 2027 fly-in calendar, and the one call to make before you fly home to the U.S.
+Preview text: A Sedona weekend, nine new summer getaways, two new multi-stop trips, a Gold Rush day trip, twenty-two newly added fly-in weekends, the Bahamas in winter, the 2027 fly-in calendar, and the one call to make before you fly home to the U.S.
 
 ---
 
@@ -37,7 +37,7 @@ Search has a new "browse by state" menu too.
 ![Peggy's Cove lighthouse, Nova Scotia](https://images.unsplash.com/photo-1669589749736-b83e8b6add35?w=960&q=80)
 *Photo by [Robert Langlois](https://unsplash.com/@langlops?utm_source=wingaway_weekends&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral)*
 
-Nine new guides for summer planning, bringing the total to 398:
+Nine new guides for summer planning, bringing the total to 406:
 
 - **[Oshkosh & the EAA Aviation Museum](https://wingawayweekends.com/oshkosh/)** (KOSH). A quiet summer weekend at the museum and vintage rides at Pioneer Airport, or come back for AirVenture, July 26 to August 1, 2027.
 - **[Lakeland & SUN 'n FUN](https://wingawayweekends.com/lakeland/)** (KLAL). The Florida Air Museum, Lake Morton's swans and Frank Lloyd Wright. SUN 'n FUN runs April 6 to 11, 2027.
@@ -49,7 +49,7 @@ Nine new guides for summer planning, bringing the total to 398:
 - **[Whitehorse & Dawson City](https://wingawayweekends.com/whitehorse-dawson/)** (CYXY). The Klondike under the midnight sun: an expedition, not a weekend.
 - **[Mammoth Lakes](https://wingawayweekends.com/mammoth-lakes/)** (KMMH). Alpine lakes and a summit gondola, from a 7,135-foot field. Fly early.
 
-Fourteen more, added since:
+Twenty-two more, added since:
 
 - **[Columbia & Sonora](https://wingawayweekends.com/columbia/)** (O22). A fly-in day trip, or one night, to a restored Gold Rush town in the Sierra foothills. Columbia State Historic Park is free, a mile from the runway, with 100LL and Jet A on the field. Call the FBO about the courtesy car and the landing fee.
 - **[Pensacola & the Naval Aviation Museum](https://wingawayweekends.com/pensacola/)** (KPNS). A free museum with more than 150 restored aircraft, from a towered airport with two FBOs. Everyone 18 or older needs a REAL ID or passport at the base gate.
@@ -65,6 +65,10 @@ Fourteen more, added since:
 - **[Laramie, the Territorial Prison & the Snowy Range](https://wingawayweekends.com/laramie/)** (KLAR). A frontier prison museum and mountain scenery, with Cowboy Aviation on the field.
 - **[Cheyenne, Frontier Days & the Old West](https://wingawayweekends.com/cheyenne/)** (KCYS). Frontier Days runs July 23 to August 1, 2027, with Legend AeroServe on the field.
 - **[Five Louisiana weekends](https://wingawayweekends.com/destinations/louisiana/)**: Baton Rouge (KBTR), Shreveport (KSHV), Lake Charles and the Creole Nature Trail (KLCH), New Iberia and Avery Island, home of TABASCO (KARA), and Houma's swamp tours (KHUM).
+- **[Three Mississippi weekends](https://wingawayweekends.com/destinations/mississippi/)**: Vicksburg and its Civil War park (KVKS), Biloxi and the Gulf Coast (KGPT), and Tupelo, Elvis's birthplace (KTUP).
+- **[Three Iowa weekends](https://wingawayweekends.com/destinations/iowa/)**: Mason City and Frank Lloyd Wright (KMCW), Cedar Rapids and Czech Village (KCID), and Sioux City on the Lewis and Clark Trail (KSUX).
+- **[Topeka & Brown v. Board of Education](https://wingawayweekends.com/topeka/)** (KTOP). A free National Park Service site in the former Monroe school, a short drive from the airport.
+- **[Dodge City & Boot Hill](https://wingawayweekends.com/dodge-city/)** (KDDC). The Old West on the Santa Fe Trail, from a non-towered field with an ILS.
 
 ## The 2027 fly-in calendar
 
@@ -97,7 +101,7 @@ Leaving the U.S. is a separate step: file departure eAPIS, then wait for CBP dep
 
 ## A pilot Q&A on every guide
 
-All 398 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
+All 406 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
 
 ## Send us a pilot report
 
