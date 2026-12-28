@@ -3096,3 +3096,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Cumberland & the Scenic Railroad
+
+- Title: WMSR 501.jpg
+- Photographer: WMSRailroad
+- Source: https://commons.wikimedia.org/wiki/File:WMSR_501.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Port Clinton & the Lake Erie Shore
+
+- Title: Downtown Port Clinton from the air.jpg
+- Photographer: Nyttend
+- Source: https://commons.wikimedia.org/wiki/File:Downtown_Port_Clinton_from_the_air.jpg
+- License: Public domain — https://commons.wikimedia.org/wiki/File:Downtown_Port_Clinton_from_the_air.jpg
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Madison & Clifty Falls
+
+- Title: Main Street, Madison, IN (48517105226).jpg
+- Photographer: Warren LeMay
+- Source: https://commons.wikimedia.org/wiki/File:Main_Street,_Madison,_IN_(48517105226).jpg
+- License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

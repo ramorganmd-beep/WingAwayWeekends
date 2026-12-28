@@ -13362,5 +13362,137 @@
         "sha256": "a8effa84119363a7d86fbf46478b361fbcde2f106444d341296a22931875b2db"
       }
     ]
+  },
+  {
+    "destination": "Cumberland & the Scenic Railroad",
+    "title": "WMSR 501.jpg",
+    "photographer": "WMSRailroad",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:WMSR_501.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:WMSR_501.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A red diesel locomotive pulling a train beside a paved trail through green woods near Cumberland, Maryland",
+    "files": [
+      {
+        "path": "docs/assets/destinations/cumberland-md-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 238902,
+        "sha256": "d05e39696c3348ca80f6f370b2649e477f6f4afd147a2b14044dfa0103f5bd01"
+      },
+      {
+        "path": "docs/assets/destinations/cumberland-md-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 220489,
+        "sha256": "92fd3077da8d0f159f9fd419295edffd57a0c29f0de1dba77dde15f789a56348"
+      },
+      {
+        "path": "docs/assets/destinations/cumberland-md-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 57664,
+        "sha256": "e2f309ebdcd2908fbf540213c9d3d528cc2e6d3d526166d21fda25d96f49f262"
+      },
+      {
+        "path": "docs/assets/destinations/cumberland-md-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 52793,
+        "sha256": "da97e4e4577eebdd0b9146e6bfed9af57a280fcc5bcb5a45d9b1ac3c37e8d148"
+      }
+    ]
+  },
+  {
+    "destination": "Port Clinton & the Lake Erie Shore",
+    "title": "Downtown Port Clinton from the air.jpg",
+    "photographer": "Nyttend",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Downtown_Port_Clinton_from_the_air.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Downtown_Port_Clinton_from_the_air.jpg",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Downtown_Port_Clinton_from_the_air.jpg",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of downtown Port Clinton, Ohio, with its harbor on Lake Erie",
+    "files": [
+      {
+        "path": "docs/assets/destinations/port-clinton-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 130912,
+        "sha256": "8d8b4979d71d2818d00b6b39069d045493bb2e1c5afb2e899c0843a64e365a38"
+      },
+      {
+        "path": "docs/assets/destinations/port-clinton-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 144435,
+        "sha256": "5c9af503e6620fb1d2138bab46a907f453916480837db3017e95b36d3e59d183"
+      },
+      {
+        "path": "docs/assets/destinations/port-clinton-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 33898,
+        "sha256": "16ff97f59b71ae0c41bd6b4600a5990d8295b4d8a91ff332de6bfff7f79cfa17"
+      },
+      {
+        "path": "docs/assets/destinations/port-clinton-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 37126,
+        "sha256": "6326d366beab54a4e0d19463e9f110121f46b0f02b5780e9107e41e1793ed911"
+      }
+    ]
+  },
+  {
+    "destination": "Madison & Clifty Falls",
+    "title": "Main Street, Madison, IN (48517105226).jpg",
+    "photographer": "Warren LeMay",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Main_Street,_Madison,_IN_(48517105226).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Main_Street,_Madison,_IN_(48517105226).jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Historic brick storefronts along Main Street in Madison, Indiana, under a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/madison-in-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 129720,
+        "sha256": "4fba8a4218d71b8a785c27a4b8951cbbe235535a06ccf3c29d70c1e2e125d271"
+      },
+      {
+        "path": "docs/assets/destinations/madison-in-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 144336,
+        "sha256": "2be2df458adc509f165b7f756017231d00d45bdba8c142d9da3e22fae2cb3acb"
+      },
+      {
+        "path": "docs/assets/destinations/madison-in-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 33550,
+        "sha256": "42c7517c162bf1b1414a07030fa834eda3ad66bcc4bd9b2cde111ec171039ba2"
+      },
+      {
+        "path": "docs/assets/destinations/madison-in-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 37256,
+        "sha256": "a983a373cc7d44f78b29ef557893e8b5c61fe2e75c84c4811e122b351a82d850"
+      }
+    ]
   }
 ]

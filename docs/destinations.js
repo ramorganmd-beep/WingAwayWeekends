@@ -8494,5 +8494,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MD",
  "region": "Mid-Atlantic",
  "photo": {"slug": "frederick", "alt": "Frederick City Hall, a red brick building with a cupola, seen across a landscaped plaza", "pos": "50% 50%"}
+},
+{
+ "name": "Cumberland & the Scenic Railroad",
+ "state": "Maryland",
+ "airport": "KCBE",
+ "rwy": 3929,
+ "lat": 39.6154,
+ "lon": -78.7609,
+ "desc": "A railroad town at the end of the Great Allegheny Passage and the C&O Canal towpath.",
+ "tags": ["History", "Outdoors", "Dining"],
+ "guide": "cumberland-md/",
+ "stateCode": "MD",
+ "region": "Mid-Atlantic",
+ "photo": {"slug": "cumberland-md", "alt": "A red diesel locomotive pulling a train beside a paved trail through green woods near Cumberland, Maryland", "pos": "50% 50%"}
+},
+{
+ "name": "Port Clinton & the Lake Erie Shore",
+ "state": "Ohio",
+ "airport": "KPCW",
+ "rwy": 5646,
+ "lat": 41.5163,
+ "lon": -82.8686,
+ "desc": "A Lake Erie harbor town with an aviation museum on the airport and ferries to the islands.",
+ "tags": ["Aviation museums", "Dining", "Beach"],
+ "guide": "port-clinton/",
+ "stateCode": "OH",
+ "region": "Midwest",
+ "photo": {"slug": "port-clinton", "alt": "An aerial view of downtown Port Clinton, Ohio, with its harbor on Lake Erie", "pos": "50% 50%"}
+},
+{
+ "name": "Madison & Clifty Falls",
+ "state": "Indiana",
+ "airport": "KIMS",
+ "rwy": 5000,
+ "lat": 38.7589,
+ "lon": -85.4654,
+ "desc": "A large historic river town on the Ohio, with a state park with waterfalls.",
+ "tags": ["History", "Outdoors", "Dining"],
+ "guide": "madison-in/",
+ "stateCode": "IN",
+ "region": "Midwest",
+ "photo": {"slug": "madison-in", "alt": "Historic brick storefronts along Main Street in Madison, Indiana, under a blue sky", "pos": "50% 50%"}
 }
 ];

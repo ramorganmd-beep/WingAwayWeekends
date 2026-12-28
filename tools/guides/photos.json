@@ -5359,5 +5359,41 @@
     "h": 640,
     "caption": "Frederick City Hall.",
     "credit_html": "Frederick City Hall April 2014, Zellfaze, via <a href=\"https://commons.wikimedia.org/wiki/File:Frederick_City_Hall_April_2014.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Cropped and resized for display."
+  },
+  "cumberland-md": {
+    "slug": "cumberland-md",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A red diesel locomotive pulling a train beside a paved trail through green woods near Cumberland, Maryland",
+    "w": 960,
+    "h": 640,
+    "caption": "A Western Maryland Scenic Railroad train beside the trail.",
+    "credit_html": "WMSR 501, WMSRailroad, via <a href=\"https://commons.wikimedia.org/wiki/File:WMSR_501.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "port-clinton": {
+    "slug": "port-clinton",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of downtown Port Clinton, Ohio, with its harbor on Lake Erie",
+    "w": 960,
+    "h": 640,
+    "caption": "Downtown Port Clinton and its harbor from the air.",
+    "credit_html": "Downtown Port Clinton from the air, Nyttend, via <a href=\"https://commons.wikimedia.org/wiki/File:Downtown_Port_Clinton_from_the_air.jpg\">Wikimedia Commons</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Downtown_Port_Clinton_from_the_air.jpg\">Public domain</a>. Cropped and resized for display."
+  },
+  "madison-in": {
+    "slug": "madison-in",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Historic brick storefronts along Main Street in Madison, Indiana, under a blue sky",
+    "w": 960,
+    "h": 640,
+    "caption": "Historic storefronts on Main Street in Madison.",
+    "credit_html": "Main Street, Madison, IN (48517105226), Warren LeMay, via <a href=\"https://commons.wikimedia.org/wiki/File:Main_Street,_Madison,_IN_(48517105226).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Cropped and resized for display."
   }
 }
