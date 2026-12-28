@@ -10,7 +10,7 @@ from simple_guide import build  # noqa: E402
 GUIDE = {'slug': 'holmes-county',
  'name': 'Holmes County & Amish Country',
  'state': 'Ohio',
- 'number': 443,
+ 'number': 442,
  'reviewed': 'December 29, 2026',
  'researched': 'December 29, 2026',
  'airport': '10G',
