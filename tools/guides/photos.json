@@ -4967,5 +4967,17 @@
     "caption": "The Kansas State Capitol in Topeka.",
     "remote": "unsplash",
     "credit_html": "Photo by <a href=\"https://unsplash.com/@nhuenerfuerst?utm_source=wingaway_weekends&utm_medium=referral\">Nils Huenerfuerst</a> on <a href=\"https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral\">Unsplash</a> (<a href=\"https://unsplash.com/photos/a-large-building-with-a-dome-on-top-of-it-gcwIEH5_xok?utm_source=wingaway_weekends&utm_medium=referral\">source</a>). Shown from Unsplash under the Unsplash License."
+  },
+  "dodge-city": {
+    "slug": "dodge-city",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A bronze Texas longhorn steer statue under a tree on a Dodge City street with brick storefronts behind",
+    "w": 960,
+    "h": 640,
+    "caption": "The longhorn statue in downtown Dodge City.",
+    "credit_html": "Photo supplied for Wing Away Weekends. Cropped and resized for display."
   }
 }
