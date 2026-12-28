@@ -2841,3 +2841,12 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Source: https://commons.wikimedia.org/wiki/File:Dodge_City_Longhorn.jpg
 - License: Public domain, dedicated by the copyright holder (per the Commons file page)
 - Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration. The statue shown is the work of its sculptor, Jasper D'Ambrosi.
+
+## Grand Island
+
+- Title: Stuhr Museum 03
+- Photographer: Myotus
+- Source: https://commons.wikimedia.org/wiki/File:Stuhr_Museum_03.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.
+- Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.

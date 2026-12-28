@@ -9,7 +9,7 @@ from simple_guide import build  # noqa: E402
 GUIDE = {'slug': 'grand-island',
  'name': 'Grand Island & the Stuhr Museum',
  'state': 'Nebraska',
- 'number': 409,
+ 'number': 407,
  'reviewed': 'December 29, 2026',
  'researched': 'December 29, 2026',
  'airport': 'KGRI',

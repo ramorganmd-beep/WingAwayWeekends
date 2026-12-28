@@ -12213,5 +12213,49 @@
         "sha256": "ad9a2bcc32f6dbb53c8c2d9909ebce39ceef6bfca3a13518d6551239c90e59b0"
       }
     ]
+  },
+  {
+    "destination": "Grand Island",
+    "title": "Stuhr Museum 03.jpg",
+    "photographer": "Myotus",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Stuhr_Museum_03.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Stuhr_Museum_03.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.",
+    "changes": "Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The white, flat-roofed Stuhr Museum building on a circular island in a pond under a wide sky in Grand Island, Nebraska",
+    "files": [
+      {
+        "path": "docs/assets/destinations/grand-island-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 46318,
+        "sha256": "ddb124f5dbd525c1028a400b8eae72cc8137ad5ddd88f4bf584518401e8a1093"
+      },
+      {
+        "path": "docs/assets/destinations/grand-island-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 75473,
+        "sha256": "55fd4026dddae9f435a8ef2424337812f34f6a3e44983c9ebdc53ee559c13d37"
+      },
+      {
+        "path": "docs/assets/destinations/grand-island-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 13304,
+        "sha256": "02696dd4965006590763911d40ee619a95e3c228762e23dc512b5a1d460a6455"
+      },
+      {
+        "path": "docs/assets/destinations/grand-island-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 22148,
+        "sha256": "887fb9a08ffe52d9da29f601f190ffb6bd73e5d66ed3aa335838405da3cafb14"
+      }
+    ]
   }
 ]

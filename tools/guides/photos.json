@@ -4980,7 +4980,16 @@
     "caption": "El Capitan, the longhorn statue on Front Street in downtown Dodge City.",
     "credit_html": "Dodge City Longhorn, Gerald B. Keane, via <a href=\"https://commons.wikimedia.org/wiki/File:Dodge_City_Longhorn.jpg\">Wikimedia Commons</a>, public domain. Cropped and resized for display."
   },
-  "kearney": {},
-  "grand-island": {},
-  "north-platte": {}
+  "grand-island": {
+    "slug": "grand-island",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The white, flat-roofed Stuhr Museum building on a circular island in a pond under a wide sky in Grand Island, Nebraska",
+    "w": 960,
+    "h": 640,
+    "caption": "The Stuhr Museum of the Prairie Pioneer in Grand Island.",
+    "credit_html": "Stuhr Museum 03, Myotus, via <a href=\"https://commons.wikimedia.org/wiki/File:Stuhr_Museum_03.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  }
 }
