@@ -69,7 +69,7 @@ def customs(d, page):
     parts += [sentence(x) for x in pick] + med
     if home:
         # Same CBP wording as the checklists (border.CBP_RETURN): permission to land before leaving the foreign airport.
-        parts.append('Coming home to the U.S.: ' + CBP_RETURN)
+        parts.append('Coming home to the U.S.: ' + re.sub(r'<[^>]+>', '', CBP_RETURN))
         parts += [sentence(x) for x in back[:1]]
     if d.get('region') == 'Canada':
         parts.append('Flying from within Canada is a domestic flight, with no customs.')

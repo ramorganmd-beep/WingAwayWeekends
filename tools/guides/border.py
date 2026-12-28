@@ -10,8 +10,9 @@ ROOT = Path(__file__).resolve().parents[2]
 # ---- U.S. customs steps, one wording everywhere (checklists, pilot Q&A, trip pages). Checked Dec 19, 2026 against
 # CBP's "General Aviation Lifecycle" fact sheet (Feb 2025): for arrivals, file APIS, contact CBP at the airport of
 # intended arrival and secure permission to land; for departures, file APIS and follow the Notification of Receipt email. ----
-CBP_RETURN = ('File U.S. arrival eAPIS at least 60 minutes before takeoff. Before leaving the foreign airport, contact CBP at your first '
-              'U.S. airport of entry and obtain permission to land. Confirm that port’s hours, notice window, and ETA rules.')
+CBP_RETURN = ('File U.S. arrival eAPIS at least 60 minutes before takeoff and wait for the confirmation email. <b>Do not take off until CBP has given you permission to land:</b> '
+              'before leaving the foreign airport, contact CBP at your first U.S. airport of entry, get permission to land, and note the officer’s name and phone number. '
+              'Confirm that port’s hours, notice window, and ETA rules.')
 CBP_DEPART = ('File departure eAPIS at least 60 minutes before takeoff, then wait for CBP departure clearance, as set out in your eAPIS '
               'Notification of Receipt email, before you leave the U.S.')
 CBP_SOURCE = 'https://www.cbp.gov/sites/default/files/2025-02/25_0206_cbp-ga-lifecycle-fact-sheet.pdf'
@@ -46,10 +47,10 @@ def block(slug, d):
     going = [CBP_DEPART,
              (f'Call <b>CANPASS at 1-888-226-7277</b> 2 to 48 hours before you arrive, and land at {d["airport"]} within your stated arrival window.' if not d.get('noaoe') else
               f'{d["airport"]} <b>isn’t listed as an airport of entry</b>: call <b>CANPASS at 1-888-226-7277</b> 2 to 48 hours ahead and land first at a Canadian airport of entry, such as {FIRST_AOE.get(slug, "one listed in the Canada Flight Supplement")}, then fly on.'),
-             'After landing, follow the CBSA instructions you were given; stay with the aircraft until you are cleared.']
+             '<b>Immediately after landing, call the same CBSA number (1-888-226-7277) again to report your arrival.</b> Everyone stays with the aircraft until CBSA authorizes you to leave. <i>Reader tip, not verified by us:</i> listen to the phone menu for the arrival option; one pilot reports it is answered faster than the line for flights that have not yet left.']
     home = [CBP_RETURN,
             f'Land first at that U.S. airport of entry, such as {ret}, and stay with the aircraft until CBP clears you.',
-            'Fuel in Canada is sold by the liter in Canadian dollars, plus taxes.']
+            'Fuel in Canada is sold by the liter in Canadian dollars, plus taxes. Prices differ from the U.S., so compare before you cross and consider topping off before the return if your range and weight allow.']
     return (START + '<section id="border" style="padding-top:0"><div style="background:#fbf6ec;border:1px solid #eadcc0;border-radius:3px;padding:20px 22px">'
             '<span class="eyebrow">Crossing the border</span><h2 style="margin:6px 0 8px">Flying to Canada</h2>'
             '<div class="wa-bx-ca" hidden><p style="margin:0">Flying from your home field in Canada? This is a domestic flight: no customs, eAPIS or CANPASS needed. The checklist below is for pilots coming from the U.S.</p></div><div class="wa-bx-us">'
