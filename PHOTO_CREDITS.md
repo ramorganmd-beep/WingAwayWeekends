@@ -3123,3 +3123,21 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Hannibal & Mark Twain’s Hometown
+
+- Title: Mark Twain Boyhood Home 1.jpg
+- Photographer: Andrew Balet
+- Source: https://commons.wikimedia.org/wiki/File:Mark_Twain_Boyhood_Home_1.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Holmes County & Amish Country
+
+- Title: Amish farm, Holmes County Ohio.jpg
+- Photographer: Valereee
+- Source: https://commons.wikimedia.org/wiki/File:Amish_farm,_Holmes_County_Ohio.jpg
+- License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

@@ -8536,5 +8536,33 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "IN",
  "region": "Midwest",
  "photo": {"slug": "madison-in", "alt": "Historic brick storefronts along Main Street in Madison, Indiana, under a blue sky", "pos": "50% 50%"}
+},
+{
+ "name": "Hannibal & Mark Twain’s Hometown",
+ "state": "Missouri",
+ "airport": "KHAE",
+ "rwy": 4400,
+ "lat": 39.7258,
+ "lon": -91.4351,
+ "desc": "Mark Twain’s boyhood town on the Mississippi, with a famous cave and a river-front Main Street.",
+ "tags": ["History", "Dining", "Scenic views"],
+ "guide": "hannibal/",
+ "stateCode": "MO",
+ "region": "Heartland",
+ "photo": {"slug": "hannibal", "alt": "The white clapboard Mark Twain Boyhood Home in Hannibal, Missouri, beside a stone wall and a white fence", "pos": "50% 50%"}
+},
+{
+ "name": "Holmes County & Amish Country",
+ "state": "Ohio",
+ "airport": "10G",
+ "rwy": 4400,
+ "lat": 40.5384,
+ "lon": -81.9547,
+ "desc": "The heart of Ohio’s Amish Country, with farm stays, bakeries and family-style restaurants.",
+ "tags": ["Dining","Stays"],
+ "guide": "holmes-county/",
+ "stateCode": "OH",
+ "region": "Midwest",
+ "photo": {"slug": "holmes-county", "alt": "A red barn and white farmhouse on green hills with plowed fields in the foreground in Holmes County, Ohio", "pos": "50% 50%"}
 }
 ];

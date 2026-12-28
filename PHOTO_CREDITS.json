@@ -13494,5 +13494,93 @@
         "sha256": "a983a373cc7d44f78b29ef557893e8b5c61fe2e75c84c4811e122b351a82d850"
       }
     ]
+  },
+  {
+    "destination": "Hannibal & Mark Twain’s Hometown",
+    "title": "Mark Twain Boyhood Home 1.jpg",
+    "photographer": "Andrew Balet",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Mark_Twain_Boyhood_Home_1.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Mark_Twain_Boyhood_Home_1.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The white clapboard Mark Twain Boyhood Home in Hannibal, Missouri, beside a stone wall and a white fence",
+    "files": [
+      {
+        "path": "docs/assets/destinations/hannibal-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 117114,
+        "sha256": "e52ba58066b8c00024c253dc52db13b7d8831202eeadf65bebb61b78222cb6a7"
+      },
+      {
+        "path": "docs/assets/destinations/hannibal-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 136101,
+        "sha256": "3bec37211569c320a068bfec480680a913ec2422716b2a78364685aef5c887cf"
+      },
+      {
+        "path": "docs/assets/destinations/hannibal-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 27076,
+        "sha256": "8032462151343b737de9114ecc0abc3249e198b66ac3f208cffc92dbf1bf930f"
+      },
+      {
+        "path": "docs/assets/destinations/hannibal-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 32727,
+        "sha256": "89b17f8fd130ec3826e23ece7919882730c0a7bc216ddedb0bb429b4237dff85"
+      }
+    ]
+  },
+  {
+    "destination": "Holmes County & Amish Country",
+    "title": "Amish farm, Holmes County Ohio.jpg",
+    "photographer": "Valereee",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Amish_farm,_Holmes_County_Ohio.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Amish_farm,_Holmes_County_Ohio.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A red barn and white farmhouse on green hills with plowed fields in the foreground in Holmes County, Ohio",
+    "files": [
+      {
+        "path": "docs/assets/destinations/holmes-county-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 223682,
+        "sha256": "8b61cd1dce578e513f0748b7aad7bd7299d2e24688f9a8f29fc0580b25ca4858"
+      },
+      {
+        "path": "docs/assets/destinations/holmes-county-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 217392,
+        "sha256": "ac246740385e19fa74fe710235ffc874cd5586366a38361c5e245a1cbedb7ff5"
+      },
+      {
+        "path": "docs/assets/destinations/holmes-county-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 48022,
+        "sha256": "7f99fac12def2f82d819dbc815a321a163fcceabfa50a859ac6c78d51dc6500f"
+      },
+      {
+        "path": "docs/assets/destinations/holmes-county-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 47582,
+        "sha256": "8941f40fff240ee0dbcb092750cc2d2fb87ec0756a674a66c47d399b4686aca3"
+      }
+    ]
   }
 ]

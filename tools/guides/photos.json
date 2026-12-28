@@ -5395,5 +5395,29 @@
     "h": 640,
     "caption": "Historic storefronts on Main Street in Madison.",
     "credit_html": "Main Street, Madison, IN (48517105226), Warren LeMay, via <a href=\"https://commons.wikimedia.org/wiki/File:Main_Street,_Madison,_IN_(48517105226).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Cropped and resized for display."
+  },
+  "hannibal": {
+    "slug": "hannibal",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The white clapboard Mark Twain Boyhood Home in Hannibal, Missouri, beside a stone wall and a white fence",
+    "w": 960,
+    "h": 640,
+    "caption": "The Mark Twain Boyhood Home in Hannibal.",
+    "credit_html": "Mark Twain Boyhood Home 1, Andrew Balet, via <a href=\"https://commons.wikimedia.org/wiki/File:Mark_Twain_Boyhood_Home_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "holmes-county": {
+    "slug": "holmes-county",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A red barn and white farmhouse on green hills with plowed fields in the foreground in Holmes County, Ohio",
+    "w": 960,
+    "h": 640,
+    "caption": "A farm in Holmes County, Ohio.",
+    "credit_html": "Amish farm, Holmes County Ohio, Valereee, via <a href=\"https://commons.wikimedia.org/wiki/File:Amish_farm,_Holmes_County_Ohio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Cropped and resized for display."
   }
 }
