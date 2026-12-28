@@ -2827,3 +2827,9 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Brian Stalter on Unsplash — https://unsplash.com/photos/brown-and-orange-high-rise-building-H3KWBTqG0eE
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Sioux City, IA
+
+## Topeka
+
+- Photo by Nils Huenerfuerst on Unsplash — https://unsplash.com/photos/a-large-building-with-a-dome-on-top-of-it-gcwIEH5_xok
+- License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
+- Location: Topeka, KS

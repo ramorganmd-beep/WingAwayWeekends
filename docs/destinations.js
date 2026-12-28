@@ -8030,5 +8030,21 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "IA",
  "region": "Heartland",
  "photo": {"slug": "sioux-city", "remote": "https://images.unsplash.com/photo-1575404644723-94e5dc43b1bd?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE2NzYxfA&ixlib=rb-4.1.0", "alt": "A weathered brick industrial building with tall windows in Sioux City, Iowa", "pos": "50% 50%"}
+},
+
+
+{
+ "name": "Topeka & Brown v. Board of Education",
+ "state": "Kansas",
+ "airport": "KTOP",
+ "rwy": 5099,
+ "lat": 39.0725,
+ "lon": -95.6228,
+ "desc": "The Brown v. Board of Education National Historical Park and downtown dinners in the Kansas capital.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "topeka/",
+ "stateCode": "KS",
+ "region": "Great Plains",
+ "photo": {"slug": "topeka", "remote": "https://images.unsplash.com/photo-1720986315797-4fc9662ac04e?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDE3NjQ0fA&ixlib=rb-4.1.0", "alt": "The Kansas State Capitol dome and columns framed by trees in Topeka", "pos": "50% 50%"}
 }
 ];
