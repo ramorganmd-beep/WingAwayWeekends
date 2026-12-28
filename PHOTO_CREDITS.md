@@ -2833,3 +2833,11 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - Photo by Nils Huenerfuerst on Unsplash — https://unsplash.com/photos/a-large-building-with-a-dome-on-top-of-it-gcwIEH5_xok
 - License: Unsplash License — https://unsplash.com/license (served from Unsplash per API guidelines)
 - Location: Topeka, KS
+
+## Dodge City
+
+- Title: Dodge City Longhorn (El Capitan statue)
+- Photographer: Gerald B. Keane
+- Source: https://commons.wikimedia.org/wiki/File:Dodge_City_Longhorn.jpg
+- License: Public domain, dedicated by the copyright holder (per the Commons file page)
+- Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration. The statue shown is the work of its sculptor, Jasper D'Ambrosi.

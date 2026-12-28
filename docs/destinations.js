@@ -8059,6 +8059,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "dodge-city/",
  "stateCode": "KS",
  "region": "Great Plains",
- "photo": {"slug": "dodge-city", "alt": "A bronze Texas longhorn steer statue under a tree on a Dodge City street with brick storefronts behind", "pos": "50% 50%"}
+ "photo": {"slug": "dodge-city", "alt": "El Capitan, a bronze longhorn steer statue, under a tree on Front Street in Dodge City with brick storefronts behind", "pos": "50% 50%"}
 }
 ];
