@@ -37,7 +37,7 @@ Search has a new "browse by state" menu too.
 ![Peggy's Cove lighthouse, Nova Scotia](https://images.unsplash.com/photo-1669589749736-b83e8b6add35?w=960&q=80)
 *Photo by [Robert Langlois](https://unsplash.com/@langlops?utm_source=wingaway_weekends&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral)*
 
-Nine new guides for summer planning, bringing the total to 407:
+Nine new guides for summer planning, bringing the total to 413:
 
 - **[Oshkosh & the EAA Aviation Museum](https://wingawayweekends.com/oshkosh/)** (KOSH). A quiet summer weekend at the museum and vintage rides at Pioneer Airport, or come back for AirVenture, July 26 to August 1, 2027.
 - **[Lakeland & SUN 'n FUN](https://wingawayweekends.com/lakeland/)** (KLAL). The Florida Air Museum, Lake Morton's swans and Frank Lloyd Wright. SUN 'n FUN runs April 6 to 11, 2027.
@@ -49,7 +49,7 @@ Nine new guides for summer planning, bringing the total to 407:
 - **[Whitehorse & Dawson City](https://wingawayweekends.com/whitehorse-dawson/)** (CYXY). The Klondike under the midnight sun: an expedition, not a weekend.
 - **[Mammoth Lakes](https://wingawayweekends.com/mammoth-lakes/)** (KMMH). Alpine lakes and a summit gondola, from a 7,135-foot field. Fly early.
 
-Twenty-three more, added since:
+Twenty-nine more, added since:
 
 - **[Columbia & Sonora](https://wingawayweekends.com/columbia/)** (O22). A fly-in day trip, or one night, to a restored Gold Rush town in the Sierra foothills. Columbia State Historic Park is free, a mile from the runway, with 100LL and Jet A on the field. Call the FBO about the courtesy car and the landing fee.
 - **[Pensacola & the Naval Aviation Museum](https://wingawayweekends.com/pensacola/)** (KPNS). A free museum with more than 150 restored aircraft, from a towered airport with two FBOs. Everyone 18 or older needs a REAL ID or passport at the base gate.
@@ -70,6 +70,10 @@ Twenty-three more, added since:
 - **[Topeka & Brown v. Board of Education](https://wingawayweekends.com/topeka/)** (KTOP). A free National Park Service site in the former Monroe school, a short drive from the airport.
 - **[Dodge City & Boot Hill](https://wingawayweekends.com/dodge-city/)** (KDDC). The Old West on the Santa Fe Trail, from a non-towered field with an ILS.
 - **[Grand Island & the Stuhr Museum](https://wingawayweekends.com/grand-island/)** (KGRI). A prairie-pioneer museum with a winter ice rink, from a towered airport with a Trego-Dugan FBO.
+- **[Hutchinson, the Cosmosphere & the Salt Mine](https://wingawayweekends.com/hutchinson/)** (KHUT). A space museum and a salt mine 650 feet underground, from a towered airport with an ILS.
+- **[Kearney & the Platte River Cranes](https://wingawayweekends.com/kearney/)** (KEAR). The Archway over I-80 and, in late winter, sandhill cranes on the Platte.
+- **[North Platte & Bailey Yard](https://wingawayweekends.com/north-platte/)** (KLBF). The world's largest rail yard and Buffalo Bill's ranch, from a field with an ILS and an 8,001-ft runway.
+- **[Three South Dakota weekends](https://wingawayweekends.com/destinations/south-dakota/)**: Pierre and the state Capitol (KPIR), Mitchell and the Corn Palace (KMHE), and Hot Springs, the Mammoth Site and Wind Cave (KHSR).
 
 ## The 2027 fly-in calendar
 
@@ -102,7 +106,7 @@ Leaving the U.S. is a separate step: file departure eAPIS, then wait for CBP dep
 
 ## A pilot Q&A on every guide
 
-All 407 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
+All 413 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
 
 ## Send us a pilot report
 
