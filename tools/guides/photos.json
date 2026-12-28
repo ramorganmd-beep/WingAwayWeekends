@@ -5323,5 +5323,41 @@
     "h": 640,
     "caption": "Samford Hall on the Auburn University campus.",
     "credit_html": "William J. Samford Hall, Robert S. Donovan, via <a href=\"https://commons.wikimedia.org/wiki/File:William_J._Samford_Hall.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "charleston-wv": {
+    "slug": "charleston-wv",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The gold dome of the West Virginia State Capitol rising behind a statue of Abraham Lincoln",
+    "w": 960,
+    "h": 640,
+    "caption": "The West Virginia State Capitol and its gold dome.",
+    "credit_html": "Front view of WV Capitol building with Lincoln Statue, Coal town guy, via <a href=\"https://commons.wikimedia.org/wiki/File:Front_view_of_WV_Capitol_building_with_Lincoln_Statue.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "wheeling": {
+    "slug": "wheeling",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A black and white 1977 view through a stone tower arch along the Wheeling Suspension Bridge deck and its cables",
+    "w": 960,
+    "h": 640,
+    "caption": "The Wheeling Suspension Bridge, photographed in 1977 for the Historic American Engineering Record.",
+    "credit_html": "WheelingSuspBridge, Jack E. Boucher, Historic American Engineering Record, via <a href=\"https://commons.wikimedia.org/wiki/File:WheelingSuspBridge.jpg\">Wikimedia Commons</a>, <a href=\"https://commons.wikimedia.org/wiki/File:WheelingSuspBridge.jpg\">Public domain</a>. Cropped and resized for display."
+  },
+  "frederick": {
+    "slug": "frederick",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Frederick City Hall, a red brick building with a cupola, seen across a landscaped plaza",
+    "w": 960,
+    "h": 640,
+    "caption": "Frederick City Hall.",
+    "credit_html": "Frederick City Hall April 2014, Zellfaze, via <a href=\"https://commons.wikimedia.org/wiki/File:Frederick_City_Hall_April_2014.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Cropped and resized for display."
   }
 }

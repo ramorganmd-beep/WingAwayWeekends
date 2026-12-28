@@ -8452,5 +8452,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "AL",
  "region": "Southeast",
  "photo": {"slug": "auburn", "alt": "Samford Hall, a red brick building with a clock tower, on the Auburn University campus", "pos": "50% 50%"}
+},
+{
+ "name": "Charleston & the Gold Dome",
+ "state": "West Virginia",
+ "airport": "KCRW",
+ "rwy": 6715,
+ "lat": 38.3731,
+ "lon": -81.5932,
+ "desc": "West Virginia’s capital, with a gold-domed Capitol, a market and a state forest.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "charleston-wv/",
+ "stateCode": "WV",
+ "region": "Mid-Atlantic",
+ "photo": {"slug": "charleston-wv", "alt": "The gold dome of the West Virginia State Capitol rising behind a statue of Abraham Lincoln", "pos": "50% 50%"}
+},
+{
+ "name": "Wheeling & Oglebay",
+ "state": "West Virginia",
+ "airport": "KHLG",
+ "rwy": 5002,
+ "lat": 40.175,
+ "lon": -80.6465,
+ "desc": "A river city with a historic suspension bridge and a large resort park.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "wheeling/",
+ "stateCode": "WV",
+ "region": "Mid-Atlantic",
+ "photo": {"slug": "wheeling", "alt": "A black and white 1977 view through a stone tower arch along the Wheeling Suspension Bridge deck and its cables", "pos": "50% 50%"}
+},
+{
+ "name": "Frederick & Carroll Creek",
+ "state": "Maryland",
+ "airport": "KFDK",
+ "rwy": 5819,
+ "lat": 39.4175,
+ "lon": -77.3743,
+ "desc": "A historic brick downtown, a creek-side park and a strong restaurant scene.",
+ "tags": ["History","Dining"],
+ "guide": "frederick/",
+ "stateCode": "MD",
+ "region": "Mid-Atlantic",
+ "photo": {"slug": "frederick", "alt": "Frederick City Hall, a red brick building with a cupola, seen across a landscaped plaza", "pos": "50% 50%"}
 }
 ];

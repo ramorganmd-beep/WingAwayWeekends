@@ -13230,5 +13230,137 @@
         "sha256": "8a471d89ebde3d3e76cd91dd3cb1a22e881f02f3ee03564ec6e4ab8488089824"
       }
     ]
+  },
+  {
+    "destination": "Charleston & the Gold Dome",
+    "title": "Front view of WV Capitol building with Lincoln Statue.jpg",
+    "photographer": "Coal town guy",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Front_view_of_WV_Capitol_building_with_Lincoln_Statue.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Front_view_of_WV_Capitol_building_with_Lincoln_Statue.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The gold dome of the West Virginia State Capitol rising behind a statue of Abraham Lincoln",
+    "files": [
+      {
+        "path": "docs/assets/destinations/charleston-wv-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 61018,
+        "sha256": "ba700d500bd7b88ad3bedbe12aa148f4744c8f7c0d361f682fbacd67cebf2131"
+      },
+      {
+        "path": "docs/assets/destinations/charleston-wv-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 82242,
+        "sha256": "fc254925d49d8aa3611d29be1713b916714f9fbdd0a8098049bd04849613421c"
+      },
+      {
+        "path": "docs/assets/destinations/charleston-wv-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 16646,
+        "sha256": "4755b738f712e00faf7acfe5f98f462bfb14101638b70d80aaae5b24f50f9015"
+      },
+      {
+        "path": "docs/assets/destinations/charleston-wv-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 23269,
+        "sha256": "fd064fd1e9d9a0664c285a55a85a13817df4ec91f0ada3868115096e579441a6"
+      }
+    ]
+  },
+  {
+    "destination": "Wheeling & Oglebay",
+    "title": "WheelingSuspBridge.jpg",
+    "photographer": "Jack E. Boucher, Historic American Engineering Record",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:WheelingSuspBridge.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:WheelingSuspBridge.jpg",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:WheelingSuspBridge.jpg",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A black and white 1977 view through a stone tower arch along the Wheeling Suspension Bridge deck and its cables",
+    "files": [
+      {
+        "path": "docs/assets/destinations/wheeling-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 180162,
+        "sha256": "8615965be7763829e9ab4e592e519f5bf473b03cda39d86c65f1fbebe16e8abc"
+      },
+      {
+        "path": "docs/assets/destinations/wheeling-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 187749,
+        "sha256": "f9d6e3d9b79fa2c81efc0926be2a485129b6b325b643241957354c7fd171db31"
+      },
+      {
+        "path": "docs/assets/destinations/wheeling-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 44862,
+        "sha256": "c1d28075be2122fc86f382ea1e6fc4306d6c449614f08870084419b291c6aafd"
+      },
+      {
+        "path": "docs/assets/destinations/wheeling-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 46979,
+        "sha256": "c3a451dec2e4412df8560f641c9d430225797b01a2c0dbd6d4c45987a8f57972"
+      }
+    ]
+  },
+  {
+    "destination": "Frederick & Carroll Creek",
+    "title": "Frederick City Hall April 2014.JPG",
+    "photographer": "Zellfaze",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Frederick_City_Hall_April_2014.JPG",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Frederick_City_Hall_April_2014.JPG",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Frederick City Hall, a red brick building with a cupola, seen across a landscaped plaza",
+    "files": [
+      {
+        "path": "docs/assets/destinations/frederick-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 183658,
+        "sha256": "eb441e6d076823d3e555808690f084466d204215502aea895de90d0c9b7d80da"
+      },
+      {
+        "path": "docs/assets/destinations/frederick-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 192064,
+        "sha256": "67005bad641745e0028b2fccb9b244ee2c1d5c12875e91226b7d33eb0d553543"
+      },
+      {
+        "path": "docs/assets/destinations/frederick-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 43712,
+        "sha256": "33f452e7bed89911c99fc6e1fd0ada18e2373674fa72ab886b285b24679ae01a"
+      },
+      {
+        "path": "docs/assets/destinations/frederick-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 45678,
+        "sha256": "a8effa84119363a7d86fbf46478b361fbcde2f106444d341296a22931875b2db"
+      }
+    ]
   }
 ]

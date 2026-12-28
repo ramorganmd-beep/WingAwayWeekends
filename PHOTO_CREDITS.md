@@ -3069,3 +3069,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: Public domain (no known restrictions) — https://www.loc.gov/pictures/collection/highsm/item/2010637590/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Charleston & the Gold Dome
+
+- Title: Front view of WV Capitol building with Lincoln Statue.jpg
+- Photographer: Coal town guy
+- Source: https://commons.wikimedia.org/wiki/File:Front_view_of_WV_Capitol_building_with_Lincoln_Statue.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Wheeling & Oglebay
+
+- Title: WheelingSuspBridge.jpg
+- Photographer: Jack E. Boucher, Historic American Engineering Record
+- Source: https://commons.wikimedia.org/wiki/File:WheelingSuspBridge.jpg
+- License: Public domain — https://commons.wikimedia.org/wiki/File:WheelingSuspBridge.jpg
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Frederick & Carroll Creek
+
+- Title: Frederick City Hall April 2014.JPG
+- Photographer: Zellfaze
+- Source: https://commons.wikimedia.org/wiki/File:Frederick_City_Hall_April_2014.JPG
+- License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
