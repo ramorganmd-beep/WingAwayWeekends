@@ -8060,5 +8060,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "KS",
  "region": "Great Plains",
  "photo": {"slug": "dodge-city", "alt": "El Capitan, a bronze longhorn steer statue, under a tree on Front Street in Dodge City with brick storefronts behind", "pos": "50% 50%"}
+},
+{
+ "name": "Kearney & the Platte River Cranes",
+ "state": "Nebraska",
+ "airport": "KEAR",
+ "rwy": 7094,
+ "lat": 40.727,
+ "lon": -99.0068,
+ "desc": "The Great Platte River Road Archway and the sandhill crane migration on the Platte River in central Nebraska.",
+ "tags": ["Outdoors", "History", "Dining"],
+ "guide": "kearney/",
+ "stateCode": "NE",
+ "region": "Great Plains",
+ "photo": {"slug": "kearney", "remote": "", "alt": "", "pos": "50% 50%"}
+},
+{
+ "name": "Grand Island & the Stuhr Museum",
+ "state": "Nebraska",
+ "airport": "KGRI",
+ "rwy": 7002,
+ "lat": 40.9675,
+ "lon": -98.3096,
+ "desc": "A pioneer-town museum with a winter ice rink, in central Nebraska on the Platte.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "grand-island/",
+ "stateCode": "NE",
+ "region": "Great Plains",
+ "photo": {"slug": "grand-island", "remote": "", "alt": "", "pos": "50% 50%"}
+},
+{
+ "name": "North Platte & Bailey Yard",
+ "state": "Nebraska",
+ "airport": "KLBF",
+ "rwy": 8001,
+ "lat": 41.1262,
+ "lon": -100.6836,
+ "desc": "The world’s largest rail yard and Buffalo Bill’s ranch in west-central Nebraska.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "north-platte/",
+ "stateCode": "NE",
+ "region": "Great Plains",
+ "photo": {"slug": "north-platte", "remote": "", "alt": "", "pos": "50% 50%"}
 }
 ];
