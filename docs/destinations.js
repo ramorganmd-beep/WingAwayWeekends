@@ -8074,5 +8074,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NE",
  "region": "Great Plains",
  "photo": {"slug": "grand-island", "alt": "The white, flat-roofed Stuhr Museum building on a circular island in a pond under a wide sky in Grand Island, Nebraska", "pos": "50% 50%"}
+},
+{
+ "name": "Hutchinson, the Cosmosphere & the Salt Mine",
+ "state": "Kansas",
+ "airport": "KHUT",
+ "rwy": 7003,
+ "lat": 38.0655,
+ "lon": -97.8606,
+ "desc": "A space museum and a salt mine 650 feet underground in central Kansas.",
+ "tags": ["Aviation museums", "History", "Dining"],
+ "guide": "hutchinson/",
+ "stateCode": "KS",
+ "region": "Great Plains",
+ "photo": {"slug": "hutchinson", "alt": "Visitors in hard hats ride an open tram down a wide, dimly lit tunnel cut in rock salt at the Kansas Underground Salt Museum in Hutchinson", "pos": "50% 50%"}
 }
 ];

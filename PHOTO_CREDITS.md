@@ -2850,3 +2850,12 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.
 - Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Hutchinson
+
+- Title: Great hall-tram
+- Photographer: undergrounddarkride (via Flickr)
+- Source: https://commons.wikimedia.org/wiki/File:Great_hall-tram.jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.

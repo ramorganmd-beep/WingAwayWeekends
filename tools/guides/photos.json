@@ -4991,5 +4991,17 @@
     "h": 640,
     "caption": "The Stuhr Museum of the Prairie Pioneer in Grand Island.",
     "credit_html": "Stuhr Museum 03, Myotus, via <a href=\"https://commons.wikimedia.org/wiki/File:Stuhr_Museum_03.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "hutchinson": {
+    "slug": "hutchinson",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Visitors in hard hats ride an open tram down a wide, dimly lit tunnel cut in rock salt at the Kansas Underground Salt Museum in Hutchinson",
+    "w": 960,
+    "h": 640,
+    "caption": "A tram ride through the Kansas Underground Salt Museum in Hutchinson.",
+    "credit_html": "Great hall-tram, undergrounddarkride, via <a href=\"https://commons.wikimedia.org/wiki/File:Great_hall-tram.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
   }
 }

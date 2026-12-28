@@ -12257,5 +12257,50 @@
         "sha256": "887fb9a08ffe52d9da29f601f190ffb6bd73e5d66ed3aa335838405da3cafb14"
       }
     ]
+  },
+  {
+    "destination": "Hutchinson",
+    "title": "Great hall-tram.jpg",
+    "photographer": "undergrounddarkride",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Great_hall-tram.jpg",
+    "original_image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Great_hall-tram.jpg",
+    "flickr_source": "https://www.flickr.com/photos/57619553@N05/5304100599/",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Visitors in hard hats ride an open tram down a wide, dimly lit tunnel cut in rock salt at the Kansas Underground Salt Museum in Hutchinson",
+    "files": [
+      {
+        "path": "docs/assets/destinations/hutchinson-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 105766,
+        "sha256": "967c50974a6b93ba73d05c8e8cb22a056588c10078ca49203eded7d6bfb1f3ad"
+      },
+      {
+        "path": "docs/assets/destinations/hutchinson-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 128731,
+        "sha256": "041ff336c965694e47d0d139bee4caca924548cace45d98da5d5cc6ffd02612d"
+      },
+      {
+        "path": "docs/assets/destinations/hutchinson-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 23292,
+        "sha256": "4e70a6282320f3be487bdf544ea6f3f3d626500a862f0f35b44831e8d3fc6baf"
+      },
+      {
+        "path": "docs/assets/destinations/hutchinson-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 31268,
+        "sha256": "a81d8909dd872c8e49761aa41e178fdd6fdb4e006b67d3dc885fd9007a973f18"
+      }
+    ]
   }
 ]

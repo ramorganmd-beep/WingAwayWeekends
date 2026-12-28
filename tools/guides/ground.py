@@ -624,6 +624,15 @@ GROUND = {
         'norental': 'No: plan on a rental car',
         'checked': 'Dec 2026',
     },
+    'hutchinson': {
+        'fbo': 'Wells Aircraft · 620-663-1546 (per airport directories; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO',
+        'ride': 'Not confirmed',
+        'town': 'The airport is about three miles north of Hutchinson per AirNav',
+        'norental': 'No: plan on a rental car',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',
