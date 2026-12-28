@@ -2868,3 +2868,12 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Requirements: Attribution and ShareAlike: credit the photographer, link the license, and indicate changes; adaptations stay under CC BY-SA 4.0.
 - Changes: Cropped to a 3:2 frame, resized to 960px and 480px wide, and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## North Platte
+
+- Title: Union Pacific Railroad's Bailey Yard (North Platte, NE)
+- Photographer: Quintin Soloviev
+- Source: https://commons.wikimedia.org/wiki/File:Union_Pacific_Railroad's_Bailey_Yard_(North_Platte,_NE).jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

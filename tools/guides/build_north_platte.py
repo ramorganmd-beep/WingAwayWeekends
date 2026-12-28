@@ -9,7 +9,7 @@ from simple_guide import build  # noqa: E402
 GUIDE = {'slug': 'north-platte',
  'name': 'North Platte & Bailey Yard',
  'state': 'Nebraska',
- 'number': 409,
+ 'number': 410,
  'reviewed': 'December 29, 2026',
  'researched': 'December 29, 2026',
  'airport': 'KLBF',

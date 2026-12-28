@@ -642,6 +642,15 @@ GROUND = {
         'norental': 'No: plan on a rental car',
         'checked': 'Dec 2026',
     },
+    'north-platte': {
+        'fbo': 'Trego-Dugan Aviation · 308-532-5864 (per airport directories; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO',
+        'ride': 'Not confirmed',
+        'town': 'The airport is about five miles northeast of North Platte per AirNav',
+        'norental': 'No: plan on a rental car',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

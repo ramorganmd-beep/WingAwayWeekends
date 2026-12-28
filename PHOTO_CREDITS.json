@@ -12346,5 +12346,49 @@
         "sha256": "962af507bea0487d4a555ba5b0f954b22f5ccefcd0f7ee2650dc8df938e8f8dc"
       }
     ]
+  },
+  {
+    "destination": "North Platte",
+    "title": "Union Pacific Railroad's Bailey Yard (North Platte, NE).jpg",
+    "photographer": "Quintin Soloviev",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Union_Pacific_Railroad's_Bailey_Yard_(North_Platte,_NE).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Union_Pacific_Railroad's_Bailey_Yard_(North_Platte,_NE).jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of Bailey Yard in North Platte, Nebraska, with dozens of curving tracks and strings of freight cars in the world’s largest rail classification yard",
+    "files": [
+      {
+        "path": "docs/assets/destinations/north-platte-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 157240,
+        "sha256": "a50ec7624d0767fefd1959e0a192060b01e4031478ea8b142c5f7ba3ebb5b321"
+      },
+      {
+        "path": "docs/assets/destinations/north-platte-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 180989,
+        "sha256": "1f8197acd3fc57f069db511df1e5800e2ff2912eb7b942c00fcebe25a6182cc6"
+      },
+      {
+        "path": "docs/assets/destinations/north-platte-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 40370,
+        "sha256": "6917365e667737324a672ff09f249701e892f0c5d8743702a374acda7d1df49e"
+      },
+      {
+        "path": "docs/assets/destinations/north-platte-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 45717,
+        "sha256": "9a418d510fd1d780eccb37d67ff71b65aae755112cc56fe90cf0217275c38d99"
+      }
+    ]
   }
 ]

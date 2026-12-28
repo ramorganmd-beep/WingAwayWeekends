@@ -5015,5 +5015,17 @@
     "h": 640,
     "caption": "The Great Platte River Road Archway over Interstate 80 in Kearney.",
     "credit_html": "Archway (Kearney NE) over I-80, Rochkind, via <a href=\"https://commons.wikimedia.org/wiki/File:Archway_(Kearney_NE)_over_I-80.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "north-platte": {
+    "slug": "north-platte",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of Bailey Yard in North Platte, Nebraska, with dozens of curving tracks and strings of freight cars in the world’s largest rail classification yard",
+    "w": 960,
+    "h": 640,
+    "caption": "An aerial view of Bailey Yard in North Platte.",
+    "credit_html": "Union Pacific Railroad’s Bailey Yard (North Platte, NE), Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Union_Pacific_Railroad's_Bailey_Yard_(North_Platte,_NE).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Resized for display."
   }
 }

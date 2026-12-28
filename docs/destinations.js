@@ -8102,5 +8102,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NE",
  "region": "Great Plains",
  "photo": {"slug": "kearney", "alt": "The Great Platte River Road Archway, a log-fronted museum building and steel arch spanning Interstate 80 in Kearney, Nebraska, with a covered wagon in the foreground", "pos": "50% 50%"}
+},
+{
+ "name": "North Platte & Bailey Yard",
+ "state": "Nebraska",
+ "airport": "KLBF",
+ "rwy": 8001,
+ "lat": 41.1262,
+ "lon": -100.6836,
+ "desc": "The world’s largest rail yard and Buffalo Bill’s ranch in west-central Nebraska.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "north-platte/",
+ "stateCode": "NE",
+ "region": "Great Plains",
+ "photo": {"slug": "north-platte", "alt": "An aerial view of Bailey Yard in North Platte, Nebraska, with dozens of curving tracks and strings of freight cars in the world’s largest rail classification yard", "pos": "50% 50%"}
 }
 ];
