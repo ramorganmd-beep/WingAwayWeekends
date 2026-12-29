@@ -73,7 +73,7 @@ def main():
             f'Several states were Level 4. Check the <a href="{STATE}" target="_blank" rel="noopener">current advisory</a> for every state you will land in or overfly.</p></section>\n'
             '<section class="ds-group"><h2>Mexico weekend guides</h2>'
             '<p style="max-width:820px">Our Mexico weekend guides so far are <a href="../cabo-san-lucas/">Cabo San Lucas</a>, <a href="../cancun/">Cancún</a>, <a href="../cozumel/">Cozumel</a> and <a href="../merida/">Mérida</a>. We are holding other Mexico guides, for places such as Loreto and La Paz, until the entry rules settle. '
-            'Meanwhile, the <a href="../flying-to-the-bahamas/">Bahamas</a> and <a href="../flying-to-the-us-from-canada/">Canada</a> checklists cover '
+            'Flying from Florida? Read <a href="../mexico-routes-from-florida/">routes, Cuba and overwater precautions</a>. Meanwhile, the <a href="../flying-to-the-bahamas/">Bahamas</a> and <a href="../flying-to-the-us-from-canada/">Canada</a> checklists cover '
             'the other international weekends, and the <a href="../fly-in-events/">2027 fly-in calendar</a> lists the big U.S. events, where Mexico forums are common. '
             'Flown to Mexico recently? <a href="mailto:hello@wingawayweekends.com?subject=Flying%20to%20Mexico%20report">Tell us what happened</a>; we will update this page.</p></section>\n'
             '</main>')
