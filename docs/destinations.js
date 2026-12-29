@@ -8774,5 +8774,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "AK",
  "region": "Alaska",
  "photo": {"slug": "skagway", "alt": "An aerial view of Skagway with the airstrip, harbor and mountains in a narrow valley", "pos": "50% 50%"}
+},
+{
+ "name": "Vernal & Dinosaur Country",
+ "state": "Utah",
+ "airport": "KVEL",
+ "rwy": 7000,
+ "lat": 40.4409,
+ "lon": -109.5099,
+ "desc": "Dinosaurland: a fossil quarry wall, a field house and the Green River country.",
+ "tags": ["Outdoors", "History", "Scenic views"],
+ "guide": "vernal/",
+ "stateCode": "UT",
+ "region": "Mountain West",
+ "photo": {"slug": "vernal", "alt": "Fossil dinosaur vertebrae and bones embedded in a rock wall at Dinosaur National Monument", "pos": "50% 50%"}
+},
+{
+ "name": "Carson City & Lake Tahoe",
+ "state": "Nevada",
+ "airport": "KCXP",
+ "rwy": 6101,
+ "lat": 39.1922,
+ "lon": -119.7342,
+ "desc": "Nevada’s small capital, with a railroad museum, a historic main street and Lake Tahoe nearby.",
+ "tags": ["History", "Scenic views", "Dining"],
+ "guide": "carson-city/",
+ "stateCode": "NV",
+ "region": "Mountain West",
+ "photo": {"slug": "carson-city", "alt": "The Nevada State Capitol in Carson City with its white cupola, flags and autumn trees", "pos": "50% 50%"}
+},
+{
+ "name": "Casper & the Oregon Trail",
+ "state": "Wyoming",
+ "airport": "KCPR",
+ "rwy": 10165,
+ "lat": 42.898,
+ "lon": -106.464,
+ "desc": "A North Platte River city on the emigrant trails, with a trails center and a reconstructed fort.",
+ "tags": ["History", "Outdoors", "Dining"],
+ "guide": "casper/",
+ "stateCode": "WY",
+ "region": "Mountain West",
+ "photo": {"slug": "casper", "alt": "The city of Casper and the plains beyond seen from a pine-lined turnout on Casper Mountain", "pos": "50% 50%"}
 }
 ];

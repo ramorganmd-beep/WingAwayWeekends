@@ -5599,5 +5599,41 @@
     "h": 640,
     "caption": "An aerial view of Skagway and its narrow valley.",
     "credit_html": "Skagway aerial view, Christopher Michel, via <a href=\"https://commons.wikimedia.org/wiki/File:Skagway_aerial_view.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "vernal": {
+    "slug": "vernal",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Fossil dinosaur vertebrae and bones embedded in a rock wall at Dinosaur National Monument",
+    "w": 960,
+    "h": 640,
+    "caption": "Fossil bones in the quarry wall at Dinosaur National Monument.",
+    "credit_html": "Dinosaur National Monument vertebrae, James St. John, via <a href=\"https://commons.wikimedia.org/wiki/File:Dinosaur_National_Monument_vertebrae.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "carson-city": {
+    "slug": "carson-city",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Nevada State Capitol in Carson City with its white cupola, flags and autumn trees",
+    "w": 960,
+    "h": 640,
+    "caption": "The Nevada State Capitol in Carson City.",
+    "credit_html": "Nevada State Capitol Building - Carson City, Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Nevada_State_Capitol_Building_-_Carson_City.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>. Cropped and resized for display."
+  },
+  "casper": {
+    "slug": "casper",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The city of Casper and the plains beyond seen from a pine-lined turnout on Casper Mountain",
+    "w": 960,
+    "h": 640,
+    "caption": "Casper seen from Casper Mountain.",
+    "credit_html": "Casper from Casper Mountain, Milonica, via <a href=\"https://commons.wikimedia.org/wiki/File:Casper_from_Casper_Mountain.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
   }
 }

@@ -3276,3 +3276,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Vernal & Dinosaur Country
+
+- Title: Dinosaur National Monument vertebrae.jpg
+- Photographer: James St. John
+- Source: https://commons.wikimedia.org/wiki/File:Dinosaur_National_Monument_vertebrae.jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Carson City & Lake Tahoe
+
+- Title: Nevada State Capitol Building - Carson City.jpg
+- Photographer: Quintin Soloviev
+- Source: https://commons.wikimedia.org/wiki/File:Nevada_State_Capitol_Building_-_Carson_City.jpg
+- License: CC0 — https://creativecommons.org/publicdomain/zero/1.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Casper & the Oregon Trail
+
+- Title: Casper from Casper Mountain.jpg
+- Photographer: Milonica
+- Source: https://commons.wikimedia.org/wiki/File:Casper_from_Casper_Mountain.jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

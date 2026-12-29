@@ -14242,5 +14242,137 @@
         "sha256": "a01687b6c93f013f33b6856327888cc5d76c51bf162952d6d7b807fd2ef50fda"
       }
     ]
+  },
+  {
+    "destination": "Vernal & Dinosaur Country",
+    "title": "Dinosaur National Monument vertebrae.jpg",
+    "photographer": "James St. John",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Dinosaur_National_Monument_vertebrae.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Dinosaur_National_Monument_vertebrae.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Fossil dinosaur vertebrae and bones embedded in a rock wall at Dinosaur National Monument",
+    "files": [
+      {
+        "path": "docs/assets/destinations/vernal-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 199218,
+        "sha256": "27246a5e6e8eb8915d073b651414cdf5e17214ab23d1496714e8fbc8835402d0"
+      },
+      {
+        "path": "docs/assets/destinations/vernal-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 190464,
+        "sha256": "636dc63b0796544c546b2383df4552eb707e10ccaf64b85f44efd73ecfcb17c9"
+      },
+      {
+        "path": "docs/assets/destinations/vernal-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 47442,
+        "sha256": "8e97f00b06cbaf9d0d05b64a49d6010d2e72340a16eefe95f689038bc3f137ca"
+      },
+      {
+        "path": "docs/assets/destinations/vernal-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 46271,
+        "sha256": "90a9f57dcca277bc92bae5c207362e5ea41cab0cef31b38c52ddf27fb49192e7"
+      }
+    ]
+  },
+  {
+    "destination": "Carson City & Lake Tahoe",
+    "title": "Nevada State Capitol Building - Carson City.jpg",
+    "photographer": "Quintin Soloviev",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Nevada_State_Capitol_Building_-_Carson_City.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Nevada_State_Capitol_Building_-_Carson_City.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Nevada State Capitol in Carson City with its white cupola, flags and autumn trees",
+    "files": [
+      {
+        "path": "docs/assets/destinations/carson-city-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 200114,
+        "sha256": "0d9854a08a8cc2b51e347ffc0a00ad6cf7151e07a4c03f19ea2850bcd60895da"
+      },
+      {
+        "path": "docs/assets/destinations/carson-city-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 206558,
+        "sha256": "11e8e48446bbb8625c848b17f00d1b3e4178bf980ba14835d0b6c64387db752c"
+      },
+      {
+        "path": "docs/assets/destinations/carson-city-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 47118,
+        "sha256": "185aeb0b5af55d0ece19caf33c2c6048098f0bbe4c5f1182503e195bac2a9990"
+      },
+      {
+        "path": "docs/assets/destinations/carson-city-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 48643,
+        "sha256": "8e63561a39902650e30fcd35829d6f7a4759fcef4b75ca0415ab68c6df4eda93"
+      }
+    ]
+  },
+  {
+    "destination": "Casper & the Oregon Trail",
+    "title": "Casper from Casper Mountain.jpg",
+    "photographer": "Milonica",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Casper_from_Casper_Mountain.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Casper_from_Casper_Mountain.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The city of Casper and the plains beyond seen from a pine-lined turnout on Casper Mountain",
+    "files": [
+      {
+        "path": "docs/assets/destinations/casper-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 190712,
+        "sha256": "6396497a7a3b645290b861b8a069e8c9dcd19e339a8e9a9d7ff04183a7046104"
+      },
+      {
+        "path": "docs/assets/destinations/casper-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 200647,
+        "sha256": "ed6e63e9acf98b0b0dbb2d88e394da63b338bafdbc5c8eb3a47bbc6845f449e1"
+      },
+      {
+        "path": "docs/assets/destinations/casper-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 44440,
+        "sha256": "a4491609ca6e701900e5cdc17014d4af9dbfec54cd62fbb57332296f021ff852"
+      },
+      {
+        "path": "docs/assets/destinations/casper-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 47393,
+        "sha256": "47b5ccb7aa4c00e757ae2cdb35e63f680c5b4877868d1d835f3445d470d2579c"
+      }
+    ]
   }
 ]
