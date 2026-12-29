@@ -49,7 +49,7 @@
 <script>
 (function(){
 const LIVE='https://ramorganmd-beep.github.io/WingAwayWeekends/wx/data/',LOCAL='../wx/data/';
-const AP=window.WINGAWAY_AIRPORTS||[],D=(window.WINGAWAY_DESTINATIONS||[]).filter(d=>d.guide&&!d.draft&&isFinite(d.lat)&&isFinite(d.lon)&&d.region!=='Canada'&&d.region!=='Bahamas');
+const AP=window.WINGAWAY_AIRPORTS||[],D=(window.WINGAWAY_DESTINATIONS||[]).filter(d=>d.guide&&!d.draft&&isFinite(d.lat)&&isFinite(d.lon)&&d.region!=='Canada'&&d.region!=='Bahamas'&&d.region!=='Mexico');
 const H=3600e3,DAY=24*H,NAMES=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const CC={VFR:'#2e9b47',MVFR:'#2369c9',IFR:'#d0362b',LIFR:'#c23bc4'},OC={good:'#2e9b47',mixed:'#d99a26',poor:'#d0362b'};
 const $=id=>document.getElementById(id),svg=d3.select('#m'),W=975,HT=610;

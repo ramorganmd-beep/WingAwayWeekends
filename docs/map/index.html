@@ -34,49 +34,54 @@
 <script src="../destinations.js?v=202612141900"></script><script src="d3.min.js"></script><script src="topojson-client.min.js"></script>
 <script>
 (function(){
-const REGIONS=[['Southeast','#d9e4ea',['37','45','13','47','01','28','22']],['Florida','#cfe7e2',['12']],['Mid-Atlantic','#efd9b4',['51','54','24','34','10','11']],['Northeast','#dfe8d3',['42','36','50','33','25','09','44','23']],['Midwest','#ead7e2',['21','39','26','18','17','55']],['Heartland','#e6dcc8',['29','19','27','05']],['Texas','#f0d2c6',['48']],['Great Plains','#e4e6c3',['38','46','31','20','40']],['Mountain West','#ddd6ec',['08','35','56','16','49','04','30','32']],['Southern California','#f3e3b3',['06']],['Central California','#f3e3b3',['06']],['Northern California','#f3e3b3',['06']],['Pacific Northwest','#cfe0d6',['41','53']],['Alaska','#d6e3ef',['02']],['Hawaii','#f6dfe6',['15']],['Canada','#e2d6cc',[]],['Bahamas','#cfe2ec',[]]];
+const REGIONS=[['Southeast','#d9e4ea',['37','45','13','47','01','28','22']],['Florida','#cfe7e2',['12']],['Mid-Atlantic','#efd9b4',['51','54','24','34','10','11']],['Northeast','#dfe8d3',['42','36','50','33','25','09','44','23']],['Midwest','#ead7e2',['21','39','26','18','17','55']],['Heartland','#e6dcc8',['29','19','27','05']],['Texas','#f0d2c6',['48']],['Great Plains','#e4e6c3',['38','46','31','20','40']],['Mountain West','#ddd6ec',['08','35','56','16','49','04','30','32']],['Southern California','#f3e3b3',['06']],['Central California','#f3e3b3',['06']],['Northern California','#f3e3b3',['06']],['Pacific Northwest','#cfe0d6',['41','53']],['Alaska','#d6e3ef',['02']],['Hawaii','#f6dfe6',['15']],['Canada','#e2d6cc',[]],['Mexico','#e9d7bf',[]],['Bahamas','#cfe2ec',[]]];
 const COLOR={};REGIONS.forEach(([n,c,ids])=>ids.forEach(i=>COLOR[i]=c));
 const preview=/[?&]preview=1/.test(location.search);
 const D=(window.WINGAWAY_DESTINATIONS||[]).filter(d=>d.guide&&(preview||!d.draft)&&isFinite(d.lat)&&isFinite(d.lon));
 const sel=document.getElementById('region'),svg=d3.select('#m'),tip=document.getElementById('tip'),box=document.getElementById('box');
 const W=975,H=610;
+{const o=document.createElement('option');o.value='North America';o.textContent='All of North America ('+D.filter(d=>d.region!=='Hawaii').length+')';sel.appendChild(o);}
 REGIONS.forEach(([n])=>{const k=D.filter(d=>d.region===n).length;if(!k)return;const o=document.createElement('option');o.value=n;o.textContent=n+' ('+k+')';sel.appendChild(o);});
 const leg=document.getElementById('legend');
 [...new Map(REGIONS.map(([n,c])=>[n.includes('California')?'California':n,c]))].forEach(([n,c])=>{const s=document.createElement('span');s.innerHTML='<i style="background:'+c+'"></i>'+n;s.onclick=()=>{sel.value=n==='California'?'Central California':n;draw();};leg.appendChild(s);});
-let states=null,canada=null;
-Promise.all([d3.json('states-10m.json'),d3.json('canada-50m.json').catch(()=>null)]).then(([us,ca])=>{states=topojson.feature(us,us.objects.states).features;if(ca)canada=topojson.feature(ca,ca.objects.canada);fromHash();draw();});
+let states=null,canada=null,mexico=null;
+Promise.all([d3.json('states-10m.json'),d3.json('canada-50m.json').catch(()=>null),d3.json('mexico-50m.json').catch(()=>null)]).then(([us,ca,mx])=>{states=topojson.feature(us,us.objects.states).features;if(ca)canada=topojson.feature(ca,ca.objects.canada);if(mx)mexico=mx;fromHash();draw();});
 function fromHash(){const m=decodeURIComponent(location.hash.replace(/^#/,''));if([...sel.options].some(o=>o.value===m))sel.value=m;}
 window.addEventListener('hashchange',()=>{fromHash();draw();});
 sel.addEventListener('change',()=>{history.replaceState(null,'',sel.value?'#'+encodeURIComponent(sel.value):location.pathname+location.search);draw();});
-function tabWx(){const t=document.getElementById('tab-wx');if(t)t.href='../weekend-map/'+(sel.value&&sel.value!=='Canada'&&sel.value!=='Bahamas'?'?region='+encodeURIComponent(sel.value):'');}sel.addEventListener('change',tabWx);window.addEventListener('hashchange',tabWx);setTimeout(tabWx,0);
+function tabWx(){const t=document.getElementById('tab-wx');if(t)t.href='../weekend-map/'+(sel.value&&!['Canada','Bahamas','Mexico','North America'].includes(sel.value)?'?region='+encodeURIComponent(sel.value):'');}sel.addEventListener('change',tabWx);window.addEventListener('hashchange',tabWx);setTimeout(tabWx,0);
 function bbox(pts){let x0=180,x1=-180,y0=90,y1=-90;pts.forEach(d=>{x0=Math.min(x0,d.lon);x1=Math.max(x1,d.lon);y0=Math.min(y0,d.lat);y1=Math.max(y1,d.lat);});
   const px=Math.max(1.6,(x1-x0)*.18),py=Math.max(1.2,(y1-y0)*.18);x0-=px;x1+=px;y0-=py;y1+=py;
   return {type:'Feature',geometry:{type:'Polygon',coordinates:[[[x0,y0],[x0,y1],[x1,y1],[x1,y0],[x0,y0]]]}};}
 function draw(){tabWx();
   if(!states)return;const r=sel.value;svg.selectAll('*').remove();
-  const pts=r?D.filter(d=>d.region===r):D;
+  const NA=r==='North America';
+  const pts=NA?D.filter(d=>d.region!=='Hawaii'):r?D.filter(d=>d.region===r):D;
   let proj;
   if(!r){proj=d3.geoAlbersUsa().fitExtent([[10,10],[W-10,H-10]],{type:'FeatureCollection',features:states.filter(f=>!['60','66','69','72','78'].includes(f.id))});}
+  else if(NA){const b=bbox(pts);proj=d3.geoConicConformal().parallels([30,55]).rotate([100,0]).fitExtent([[10,10],[W-10,H-10]],b);}
   else{const c=d3.geoCentroid(bbox(pts));proj=d3.geoConicConformal().parallels([c[1]-3,c[1]+3]).rotate([-c[0],0]).fitExtent([[20,20],[W-20,H-20]],bbox(pts));}
   const path=d3.geoPath(proj);
   // Canada: the whole-country view uses Albers USA, which cannot draw Canada, so use the matching plain Albers projection there.
   const cproj=r?proj:d3.geoAlbers().scale(proj.scale()).translate(proj.translate()).clipExtent([[0,0],[W,H]]);
-  if(canada)svg.append('path').datum(canada).attr('class','ca').attr('d',d3.geoPath(cproj)).attr('fill',r==='Canada'?'#e2d6cc':'#efece6').attr('stroke','#fff').attr('stroke-width',1);
+  if(canada)svg.append('path').datum(canada).attr('class','ca').attr('d',d3.geoPath(cproj)).attr('fill',r==='Canada'||NA?'#e2d6cc':'#efece6').attr('stroke','#fff').attr('stroke-width',1);
+  if(mexico)svg.append('path').datum(mexico).attr('class','mx').attr('d',d3.geoPath(cproj)).attr('fill',r==='Mexico'||NA?'#e9d7bf':'#efece6').attr('stroke','#fff').attr('stroke-width',1);
   svg.append('g').selectAll('path').data(states).join('path').attr('class','st').attr('d',path)
-    .attr('fill',d=>{const c=COLOR[d.id]||'#ebe8e1';if(!r)return c;const reg=REGIONS.find(x=>x[0]===r);return reg&&reg[2].includes(d.id)?c:'#ebe8e1';});
+    .attr('fill',d=>{const c=COLOR[d.id]||'#ebe8e1';if(!r)return c;const reg=REGIONS.find(x=>x[0]===r);if(NA)return c;return reg&&reg[2].includes(d.id)?c:'#ebe8e1';});
   const g=svg.append('g');const P=[];
-  pts.forEach(d=>{const xy=((d.region==='Canada'||d.region==='Bahamas')?cproj:proj)([d.lon,d.lat]);if(!xy)return;P.push([d,xy]);});
+  pts.forEach(d=>{const xy=((d.region==='Canada'||d.region==='Bahamas'||d.region==='Mexico')?cproj:proj)([d.lon,d.lat]);if(!xy)return;if(!r&&(xy[0]<4||xy[0]>W-4||xy[1]<4||xy[1]>H-4))return;P.push([d,xy]);});
   const a=g.selectAll('a').data(P).join('a').attr('href',([d])=>'../'+d.guide+(preview?'?preview=1':'')).attr('aria-label',([d])=>d.name+', '+d.state);
-  a.append('circle').attr('class','dot').attr('cx',([,p])=>p[0]).attr('cy',([,p])=>p[1]).attr('r',r?6.5:4.8)
+  a.append('circle').attr('class','dot').attr('cx',([,p])=>p[0]).attr('cy',([,p])=>p[1]).attr('r',NA?3.6:r?6.5:4.8)
    .on('mouseenter',(e,[d,p])=>{const b=box.getBoundingClientRect(),s=b.width/W;tip.textContent=d.name+' · '+d.airport;tip.style.left=(p[0]*s)+'px';tip.style.top=(p[1]*s)+'px';tip.style.display='block';})
    .on('mouseleave',()=>{tip.style.display='none';});
-  if(r){const placed=P.map(([,p])=>[p[0]-6,p[1]-6,p[0]+6,p[1]+6]);const hit=b=>b[0]<2||b[2]>W-2||b[1]<2||b[3]>H-2||placed.some(q=>!(b[2]<q[0]||b[0]>q[2]||b[3]<q[1]||b[1]>q[3]));
+  if(r&&!NA){const placed=P.map(([,p])=>[p[0]-6,p[1]-6,p[0]+6,p[1]+6]);const hit=b=>b[0]<2||b[2]>W-2||b[1]<2||b[3]>H-2||placed.some(q=>!(b[2]<q[0]||b[0]>q[2]||b[3]<q[1]||b[1]>q[3]));
     P.slice().sort((a,b)=>a[1][0]-b[1][0]).forEach(([d,p])=>{const t=d.name.replace(/ & .*| National Park.*|,.*/,'');const w=t.length*6.3;
       const opts=[[p[0]+9,p[1]+4,'start'],[p[0]-9,p[1]+4,'end'],[p[0],p[1]-10,'middle'],[p[0],p[1]+19,'middle']];
       for(const [x,y,an] of opts){const x0=an==='start'?x:an==='end'?x-w:x-w/2;const b=[x0,y-11,x0+w,y+2];if(hit(b))continue;placed.push(b);
         g.append('text').attr('class','lbl').attr('x',x).attr('y',y).attr('text-anchor',an).text(t);break;}});}
-  document.getElementById('count').textContent=pts.length+' guide'+(pts.length===1?'':'s')+(r?' in '+(r==='Bahamas'?'the Bahamas':r):' in all 50 states'+(D.some(d=>d.region==='Canada')?', Canada':'')+(D.some(d=>d.region==='Bahamas')?' and the Bahamas':''));
-  const L=document.getElementById('list');const groups=r?[[r,pts]]:REGIONS.map(([n])=>[n,D.filter(d=>d.region===n)]).filter(x=>x[1].length);
+  const hid=D.length-pts.length,cnt=document.getElementById('count');cnt.textContent=(r?pts.length:P.length)+' guide'+((r?pts.length:P.length)===1?'':'s')+(NA?' across the U.S., Canada, Mexico and the Bahamas (Hawaii is not on this map)':r?' in '+(r==='Bahamas'?'the Bahamas':r):' on this map');
+  if(!r){const far=1;if(far){cnt.appendChild(document.createTextNode(' · '));const a2=document.createElement('a');a2.href='#North America';a2.textContent='See all of North America, including Canada, Mexico and the Bahamas';cnt.appendChild(a2);}}
+  const L=document.getElementById('list');const groups=(r&&!NA)?[[r,pts]]:REGIONS.map(([n])=>[n,D.filter(d=>d.region===n)]).filter(x=>x[1].length);
   L.innerHTML='<ul class="map-list">'+groups.map(([n,ds])=>'<li><h3>'+n+'</h3></li>'+ds.slice().sort((x,y)=>x.name.localeCompare(y.name)).map(d=>'<li><a href="../'+d.guide+(preview?'?preview=1':'')+'">'+esc(d.name)+'</a><small>'+esc(d.state)+' · '+esc(d.airport)+'</small></li>').join('')).join('')+'</ul>';
 }
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
