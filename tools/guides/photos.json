@@ -5827,5 +5827,41 @@
     "h": 640,
     "caption": "Main Street in Dauphin.",
     "credit_html": "Main Street P5270038, Intermedichbo, via <a href=\"https://commons.wikimedia.org/wiki/File:Main_Street_P5270038.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "fredericton": {
+    "slug": "fredericton",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of downtown Fredericton on the Saint John River with a long bridge crossing the water",
+    "w": 960,
+    "h": 640,
+    "caption": "Fredericton and the Saint John River from above.",
+    "credit_html": "Fredericton, New Brunswick skyline, Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Fredericton,_New_Brunswick_skyline.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "summerside": {
+    "slug": "summerside",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of Summerside’s harbour, waterfront and downtown on Prince Edward Island",
+    "w": 960,
+    "h": 640,
+    "caption": "Summerside’s harbour and downtown from above.",
+    "credit_html": "Summerside, Prince Edward Island, Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Summerside,_Prince_Edward_Island.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "gander": {
+    "slug": "gander",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of the town of Gander and the airport surrounded by forest on approach",
+    "w": 960,
+    "h": 640,
+    "caption": "Gander and its airport on approach.",
+    "credit_html": "Landing in Gander, Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Landing_in_Gander.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
   }
 }

@@ -9047,5 +9047,48 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MB",
  "region": "Canada",
  "photo": {"slug": "dauphin", "alt": "Main Street in Dauphin, Manitoba, with a railway crossing, trees and a blue sky", "pos": "50% 50%"}
+},
+{
+ "name": "Fredericton & the Saint John River",
+ "state": "New Brunswick",
+ "airport": "CYFC",
+ "rwy": 8010,
+ "lat": 45.8689,
+ "lon": -66.5372,
+ "desc": "A riverside capital with the Beaverbrook Art Gallery, the Garrison District and a Saturday market.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "fredericton/",
+ "stateCode": "NB",
+ "region": "Canada",
+ "photo": {"slug": "fredericton", "alt": "An aerial view of downtown Fredericton on the Saint John River with a long bridge crossing the water", "pos": "50% 50%"}
+},
+{
+ "name": "Summerside & the Island’s West End",
+ "state": "Prince Edward Island",
+ "airport": "CYSU",
+ "rwy": 8000,
+ "lat": 46.4406,
+ "lon": -63.8336,
+ "desc": "A harbour city with a restored waterfront, a brewery and diner dining, and an 8,000-ft runway.",
+ "tags": ["Beach", "Dining", "Stays"],
+ "guide": "summerside/",
+ "noaoe": true,
+ "stateCode": "PE",
+ "region": "Canada",
+ "photo": {"slug": "summerside", "alt": "An aerial view of Summerside’s harbour, waterfront and downtown on Prince Edward Island", "pos": "50% 50%"}
+},
+{
+ "name": "Gander & the Aviation Crossroads",
+ "state": "Newfoundland and Labrador",
+ "airport": "CYQX",
+ "rwy": 10200,
+ "lat": 48.937,
+ "lon": -54.5681,
+ "desc": "A town built around a North Atlantic airport, with an aviation museum and the Come From Away story.",
+ "tags": ["History", "Aviation museums", "Lake"],
+ "guide": "gander/",
+ "stateCode": "NL",
+ "region": "Canada",
+ "photo": {"slug": "gander", "alt": "An aerial view of the town of Gander and the airport surrounded by forest on approach", "pos": "50% 50%"}
 }
 ];

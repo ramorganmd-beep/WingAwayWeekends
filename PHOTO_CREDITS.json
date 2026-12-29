@@ -15078,5 +15078,137 @@
         "sha256": "d465640ea698b2d900f978a0a11640dcdba6cdfb66c56d72a6169b4ba75565dc"
       }
     ]
+  },
+  {
+    "destination": "Fredericton & the Saint John River",
+    "title": "Fredericton, New Brunswick skyline.jpg",
+    "photographer": "Quintin Soloviev",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Fredericton,_New_Brunswick_skyline.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Fredericton,_New_Brunswick_skyline.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of downtown Fredericton on the Saint John River with a long bridge crossing the water",
+    "files": [
+      {
+        "path": "docs/assets/destinations/fredericton-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 127384,
+        "sha256": "6411d9c8fcabdce7421ff2b7b63b29f1f34415ce5321b324710461884c65dce7"
+      },
+      {
+        "path": "docs/assets/destinations/fredericton-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 140803,
+        "sha256": "9e2947f99293dc8db60851f05026a3480b44d18262b0fa11afc3b982176ba3fc"
+      },
+      {
+        "path": "docs/assets/destinations/fredericton-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 33636,
+        "sha256": "c4dd5b6a58391c61d8b1b83a30b3211ea055f3a8942c6f72fbce56590087f451"
+      },
+      {
+        "path": "docs/assets/destinations/fredericton-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 36813,
+        "sha256": "968c2f05771ec3c8bc23f74a2f114db87d49edc7e1d1cae2477c5bfb1d968f19"
+      }
+    ]
+  },
+  {
+    "destination": "Summerside & the Island’s West End",
+    "title": "Summerside, Prince Edward Island.jpg",
+    "photographer": "Quintin Soloviev",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Summerside,_Prince_Edward_Island.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Summerside,_Prince_Edward_Island.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of Summerside’s harbour, waterfront and downtown on Prince Edward Island",
+    "files": [
+      {
+        "path": "docs/assets/destinations/summerside-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 202544,
+        "sha256": "70f3890c71a724fc8f13088c4a948079f5f4494d7d95a2f036d253f0b90ceb40"
+      },
+      {
+        "path": "docs/assets/destinations/summerside-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 200187,
+        "sha256": "cd75deaa20912fe12c0b722e56b1c7dd4d766b1e52598ffad17360a1d3e23f2a"
+      },
+      {
+        "path": "docs/assets/destinations/summerside-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 49668,
+        "sha256": "711802904d4c08da2fe24027850c64347e019a77bdc17aaff9ff831a53a9225c"
+      },
+      {
+        "path": "docs/assets/destinations/summerside-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 49382,
+        "sha256": "2b52bc7c2ae0661b1cd72587d7b49d51c7b96ae8d9e68b7a4101c958b2964f89"
+      }
+    ]
+  },
+  {
+    "destination": "Gander & the Aviation Crossroads",
+    "title": "Landing in Gander.jpg",
+    "photographer": "Quintin Soloviev",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Landing_in_Gander.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Landing_in_Gander.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of the town of Gander and the airport surrounded by forest on approach",
+    "files": [
+      {
+        "path": "docs/assets/destinations/gander-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 174380,
+        "sha256": "bc5c15c0d01203a58ac155ce0436d0f95455e896df50eb30144fd5b71811256b"
+      },
+      {
+        "path": "docs/assets/destinations/gander-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 176658,
+        "sha256": "ff2f657aaa7ccce54a62ecf8940a8c2be170def256f0d56f25ae4b0c6879d01d"
+      },
+      {
+        "path": "docs/assets/destinations/gander-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 40084,
+        "sha256": "1c443b9acdf8d023475799a2e8846d1dfab2968552c7d7c4bc1eaee83a5384fd"
+      },
+      {
+        "path": "docs/assets/destinations/gander-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 41678,
+        "sha256": "463edfcc46e298fa540c0bca93952671923be79dad3990720eeb931714298b25"
+      }
+    ]
   }
 ]
