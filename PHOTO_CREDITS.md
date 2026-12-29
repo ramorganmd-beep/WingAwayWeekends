@@ -3249,3 +3249,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Kahului & Maui
+
+- Title: Iao Valley Maui (24250403).jpeg
+- Photographer: Stefan Ernst
+- Source: https://commons.wikimedia.org/wiki/File:Iao_Valley_Maui_(24250403).jpeg
+- License: CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Sitka & Baranof Island
+
+- Title: Sitka town view.jpg
+- Photographer: VermontPowderKing
+- Source: https://commons.wikimedia.org/wiki/File:Sitka_town_view.jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Skagway & the Klondike Trail
+
+- Title: Skagway aerial view.jpg
+- Photographer: Christopher Michel
+- Source: https://commons.wikimedia.org/wiki/File:Skagway_aerial_view.jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

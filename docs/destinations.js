@@ -8732,5 +8732,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "IL",
  "region": "Midwest",
  "photo": {"slug": "rockford", "alt": "The entry building of the Anderson Japanese Gardens in Rockford with a sculpted pine and flowers", "pos": "50% 50%"}
+},
+{
+ "name": "Kahului & Maui",
+ "state": "Hawaii",
+ "airport": "PHOG",
+ "rwy": 6998,
+ "lat": 20.8986,
+ "lon": -156.4305,
+ "desc": "Maui’s main airport, with Haleakala, Iao Valley and old Wailuku close by.",
+ "tags": ["Outdoors", "Scenic views", "Dining"],
+ "guide": "kahului/",
+ "stateCode": "HI",
+ "region": "Hawaii",
+ "photo": {"slug": "kahului", "alt": "The green ridge and Iao Needle rising above Iao Valley on Maui", "pos": "50% 50%"}
+},
+{
+ "name": "Sitka & Baranof Island",
+ "state": "Alaska",
+ "airport": "PASI",
+ "rwy": 7200,
+ "lat": 57.0471,
+ "lon": -135.3616,
+ "desc": "A Russian-colonial and Tlingit town on the outer coast, with a national historical park.",
+ "tags": ["History", "Outdoors", "Scenic views"],
+ "guide": "sitka/",
+ "stateCode": "AK",
+ "region": "Alaska",
+ "photo": {"slug": "sitka", "alt": "The Sitka harbor and waterfront with snowy mountains behind", "pos": "50% 50%"}
+},
+{
+ "name": "Skagway & the Klondike Trail",
+ "state": "Alaska",
+ "airport": "PAGY",
+ "rwy": 3550,
+ "lat": 59.4561,
+ "lon": -135.3156,
+ "desc": "A preserved gold-rush town at the head of the Inside Passage.",
+ "tags": ["History", "Scenic views", "Outdoors"],
+ "guide": "skagway/",
+ "stateCode": "AK",
+ "region": "Alaska",
+ "photo": {"slug": "skagway", "alt": "An aerial view of Skagway with the airstrip, harbor and mountains in a narrow valley", "pos": "50% 50%"}
 }
 ];

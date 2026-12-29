@@ -14110,5 +14110,137 @@
         "sha256": "ac404b6127a4b13b2faed8aaa1c1221a834c569b72a8521331be7086e1afea7c"
       }
     ]
+  },
+  {
+    "destination": "Kahului & Maui",
+    "title": "Iao Valley Maui (24250403).jpeg",
+    "photographer": "Stefan Ernst",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Iao_Valley_Maui_(24250403).jpeg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Iao_Valley_Maui_(24250403).jpeg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The green ridge and Iao Needle rising above Iao Valley on Maui",
+    "files": [
+      {
+        "path": "docs/assets/destinations/kahului-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 231590,
+        "sha256": "c1944306227cb43d23e78e0051b8bc8558b4fb0d60845d25023406d924857305"
+      },
+      {
+        "path": "docs/assets/destinations/kahului-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 226224,
+        "sha256": "17f31e9a87c6ee606945e68c32c9e0de1473af25028151e62c1474c1e24c6df3"
+      },
+      {
+        "path": "docs/assets/destinations/kahului-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 54980,
+        "sha256": "dbf5961bb9f95cbab88263407ad8ea6c13f1b9b805e6ae26cb9bd4af50140ddc"
+      },
+      {
+        "path": "docs/assets/destinations/kahului-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 53139,
+        "sha256": "45a73a75f543481b4bf4b5707240ef241c89209d0e8449e49dc3fadd80b5bf6d"
+      }
+    ]
+  },
+  {
+    "destination": "Sitka & Baranof Island",
+    "title": "Sitka town view.jpg",
+    "photographer": "VermontPowderKing",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Sitka_town_view.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Sitka_town_view.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Sitka harbor and waterfront with snowy mountains behind",
+    "files": [
+      {
+        "path": "docs/assets/destinations/sitka-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 133844,
+        "sha256": "dba3e1dbda92ecd3b786c041c55a2326877392513ce3b0ba636e8ab08edc2fba"
+      },
+      {
+        "path": "docs/assets/destinations/sitka-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 146862,
+        "sha256": "ae27b3dc8ed141032fcd6035acf405ebc6dd256ce6e33c24bf25706e8900c913"
+      },
+      {
+        "path": "docs/assets/destinations/sitka-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 34774,
+        "sha256": "9d949d843d3996f8c47f392b88e91ed1ca00be164cf51dc304b8ce02ea7e3ab0"
+      },
+      {
+        "path": "docs/assets/destinations/sitka-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 37736,
+        "sha256": "74af5a7b6e3d0a0de8ab993f80c5919800175347bf8a8fd955029f410608c505"
+      }
+    ]
+  },
+  {
+    "destination": "Skagway & the Klondike Trail",
+    "title": "Skagway aerial view.jpg",
+    "photographer": "Christopher Michel",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Skagway_aerial_view.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Skagway_aerial_view.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of Skagway with the airstrip, harbor and mountains in a narrow valley",
+    "files": [
+      {
+        "path": "docs/assets/destinations/skagway-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 113610,
+        "sha256": "18f589677badfc4862b14916adebe52ea2969e3a8c60a3d495597b22a9e1ba69"
+      },
+      {
+        "path": "docs/assets/destinations/skagway-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 125031,
+        "sha256": "016bcd136585b5d2780bcf5a6ebcad37129b2a488bddf32aa4838b7a26da592a"
+      },
+      {
+        "path": "docs/assets/destinations/skagway-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 30422,
+        "sha256": "9dbd5aba9a4cdf97d045a19ab14bf4069edf71489302d0e697165d2496f0836e"
+      },
+      {
+        "path": "docs/assets/destinations/skagway-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 32936,
+        "sha256": "a01687b6c93f013f33b6856327888cc5d76c51bf162952d6d7b807fd2ef50fda"
+      }
+    ]
   }
 ]

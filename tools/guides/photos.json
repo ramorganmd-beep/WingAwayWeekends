@@ -5563,5 +5563,41 @@
     "h": 640,
     "caption": "The entry to the Anderson Japanese Gardens in Rockford.",
     "credit_html": "Entryway to the Anderson Japanese Gardens in Rockford Illinois, M. Readey, via <a href=\"https://commons.wikimedia.org/wiki/File:Entryway_to_the_Anderson_Japanese_Gardens_in_Rockford_Illinois.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "kahului": {
+    "slug": "kahului",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The green ridge and Iao Needle rising above Iao Valley on Maui",
+    "w": 960,
+    "h": 640,
+    "caption": "Iao Valley and the Iao Needle on Maui.",
+    "credit_html": "Iao Valley Maui (24250403), Stefan Ernst, via <a href=\"https://commons.wikimedia.org/wiki/File:Iao_Valley_Maui_(24250403).jpeg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>. Cropped and resized for display."
+  },
+  "sitka": {
+    "slug": "sitka",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Sitka harbor and waterfront with snowy mountains behind",
+    "w": 960,
+    "h": 640,
+    "caption": "The Sitka waterfront and harbor.",
+    "credit_html": "Sitka town view, VermontPowderKing, via <a href=\"https://commons.wikimedia.org/wiki/File:Sitka_town_view.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "skagway": {
+    "slug": "skagway",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of Skagway with the airstrip, harbor and mountains in a narrow valley",
+    "w": 960,
+    "h": 640,
+    "caption": "An aerial view of Skagway and its narrow valley.",
+    "credit_html": "Skagway aerial view, Christopher Michel, via <a href=\"https://commons.wikimedia.org/wiki/File:Skagway_aerial_view.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
   }
 }
