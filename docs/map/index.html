@@ -40,7 +40,7 @@ const preview=/[?&]preview=1/.test(location.search);
 const D=(window.WINGAWAY_DESTINATIONS||[]).filter(d=>d.guide&&(preview||!d.draft)&&isFinite(d.lat)&&isFinite(d.lon));
 const sel=document.getElementById('region'),svg=d3.select('#m'),tip=document.getElementById('tip'),box=document.getElementById('box');
 const W=975,H=610;
-{const o=document.createElement('option');o.value='North America';o.textContent='All of North America ('+D.filter(d=>d.region!=='Hawaii').length+')';sel.appendChild(o);}
+{const o=document.createElement('option');o.value='North America';o.textContent='North America: U.S., Canada and Mexico ('+D.filter(d=>d.region!=='Hawaii').length+')';sel.appendChild(o);}
 REGIONS.forEach(([n])=>{const k=D.filter(d=>d.region===n).length;if(!k)return;const o=document.createElement('option');o.value=n;o.textContent=n+' ('+k+')';sel.appendChild(o);});
 const leg=document.getElementById('legend');
 [...new Map(REGIONS.map(([n,c])=>[n.includes('California')?'California':n,c]))].forEach(([n,c])=>{const s=document.createElement('span');s.innerHTML='<i style="background:'+c+'"></i>'+n;s.onclick=()=>{sel.value=n==='California'?'Central California':n;draw();};leg.appendChild(s);});
