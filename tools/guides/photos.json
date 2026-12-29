@@ -5683,5 +5683,41 @@
     "h": 640,
     "caption": "The historic Kansas City Southern depot in Mena.",
     "credit_html": "Mena November 2016 28 (Mena Kansas City Southern Depot), Michael Barera, via <a href=\"https://commons.wikimedia.org/wiki/File:Mena_November_2016_28_(Mena_Kansas_City_Southern_Depot).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "cancun": {
+    "slug": "cancun",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Turquoise Caribbean water and the beach and hotels of the Cancún Hotel Zone stretching north",
+    "w": 960,
+    "h": 640,
+    "caption": "The Cancún Hotel Zone coast looking north.",
+    "credit_html": "Cancún Hotel Zone coast looking north, Matt01273, via <a href=\"https://commons.wikimedia.org/wiki/File:Cancún_Hotel_Zone_coast_looking_north.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "cozumel": {
+    "slug": "cozumel",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of the waterfront town of Cozumel with boats in the harbor",
+    "w": 960,
+    "h": 640,
+    "caption": "Cozumel’s waterfront seen from above.",
+    "credit_html": "Cozumel Aerial View, AMAPO, via <a href=\"https://commons.wikimedia.org/wiki/File:Cozumel_Aerial_View.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "merida": {
+    "slug": "merida",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The stone bell tower and facade of the Cathedral of San Ildefonso in Mérida against a blue sky",
+    "w": 960,
+    "h": 640,
+    "caption": "The Cathedral of San Ildefonso in Mérida.",
+    "credit_html": "Catedral de San Ildefonso Mérida, Yucatán, Karssi.mtv, via <a href=\"https://commons.wikimedia.org/wiki/File:Catedral_de_San_Ildefonso_Mérida,_Yucatán.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
   }
 }

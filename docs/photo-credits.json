@@ -14550,5 +14550,137 @@
         "sha256": "9791a23554b3020920918038a6a78d845b6c414b9dd4f51bedbc514a2fca1ca6"
       }
     ]
+  },
+  {
+    "destination": "Cancún & the Riviera Maya",
+    "title": "Cancún Hotel Zone coast looking north.jpg",
+    "photographer": "Matt01273",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Cancún_Hotel_Zone_coast_looking_north.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Cancún_Hotel_Zone_coast_looking_north.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Turquoise Caribbean water and the beach and hotels of the Cancún Hotel Zone stretching north",
+    "files": [
+      {
+        "path": "docs/assets/destinations/cancun-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 45080,
+        "sha256": "01928952b0010099e7e3dee9cffb70dd6e717a020a3961c2de4687bd6efaaa48"
+      },
+      {
+        "path": "docs/assets/destinations/cancun-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 71012,
+        "sha256": "a6c64c722645d1d33dc8d1878d56f933dc347cbed1b228c3895558f0b8172728"
+      },
+      {
+        "path": "docs/assets/destinations/cancun-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 12588,
+        "sha256": "ba23ed3030f2b670cb7b83c653a616a882a8fb595c3ea43ec078176d195ce39e"
+      },
+      {
+        "path": "docs/assets/destinations/cancun-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 18793,
+        "sha256": "d931b180c1da46ad2fa741bffbb9ae36d55d7b1344f797b94ae567618c8aa00a"
+      }
+    ]
+  },
+  {
+    "destination": "Cozumel & the Palancar Reef",
+    "title": "Cozumel Aerial View.jpg",
+    "photographer": "AMAPO",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Cozumel_Aerial_View.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Cozumel_Aerial_View.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of the waterfront town of Cozumel with boats in the harbor",
+    "files": [
+      {
+        "path": "docs/assets/destinations/cozumel-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 110396,
+        "sha256": "d7f23b6a8281593bf6077e75e42dfd06189a99da565f43af6c2d4a55c8603cdb"
+      },
+      {
+        "path": "docs/assets/destinations/cozumel-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 124363,
+        "sha256": "53dc54d7fabdc52935b61b9e80d06c1deda36b0c51920da81891c83cc7325f52"
+      },
+      {
+        "path": "docs/assets/destinations/cozumel-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 25940,
+        "sha256": "6e22fa4194b6354521be659a26ffa5c81f1ab93d90c4cd0bfe38f891f3f26fe5"
+      },
+      {
+        "path": "docs/assets/destinations/cozumel-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 29953,
+        "sha256": "8fc4154c4c6e658ca11c4628220746d5457d387c656cb46de33233a5bde59b3f"
+      }
+    ]
+  },
+  {
+    "destination": "Mérida & the Yucatán Heartland",
+    "title": "Catedral de San Ildefonso Mérida, Yucatán.jpg",
+    "photographer": "Karssi.mtv",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Ildefonso_Mérida,_Yucatán.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Ildefonso_Mérida,_Yucatán.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The stone bell tower and facade of the Cathedral of San Ildefonso in Mérida against a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/merida-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 86850,
+        "sha256": "0cd2b574dbeddfe9cd3a576ce8eaeaef2656fff49054b7a2fb9a9e71a852d276"
+      },
+      {
+        "path": "docs/assets/destinations/merida-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 101697,
+        "sha256": "af13e4c32b08cd13d8f84889f56d08791dfd5ecc12028f33e7f8093f1b27f9dd"
+      },
+      {
+        "path": "docs/assets/destinations/merida-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 20332,
+        "sha256": "80785736a1163dd89e4f121c2203d02038e755f94c65b981e52e1623af407bd0"
+      },
+      {
+        "path": "docs/assets/destinations/merida-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 24551,
+        "sha256": "572b7bb4eda89e1f59865190d72ee50abd5b4aee3be237424f7400a38cb360b9"
+      }
+    ]
   }
 ]

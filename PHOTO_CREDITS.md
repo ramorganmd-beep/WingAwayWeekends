@@ -3339,3 +3339,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Cancún & the Riviera Maya
+
+- Title: Cancún Hotel Zone coast looking north.jpg
+- Photographer: Matt01273
+- Source: https://commons.wikimedia.org/wiki/File:Cancún_Hotel_Zone_coast_looking_north.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Cozumel & the Palancar Reef
+
+- Title: Cozumel Aerial View.jpg
+- Photographer: AMAPO
+- Source: https://commons.wikimedia.org/wiki/File:Cozumel_Aerial_View.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Mérida & the Yucatán Heartland
+
+- Title: Catedral de San Ildefonso Mérida, Yucatán.jpg
+- Photographer: Karssi.mtv
+- Source: https://commons.wikimedia.org/wiki/File:Catedral_de_San_Ildefonso_Mérida,_Yucatán.jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

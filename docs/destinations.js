@@ -8872,5 +8872,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "AR",
  "region": "Heartland",
  "photo": {"slug": "mena", "alt": "The historic Kansas City Southern depot in Mena, Arkansas, with its red tile roof", "pos": "50% 50%"}
+},
+{
+ "name": "Cancún & the Riviera Maya",
+ "state": "Mexico",
+ "airport": "MMUN",
+ "rwy": 0,
+ "lat": 21.0365,
+ "lon": -86.8771,
+ "desc": "Caribbean beaches, the Isla Mujeres ferries and the Maya ruins of the Riviera Maya.",
+ "tags": ["Beach", "Dining", "Scenic views", "Stays"],
+ "guide": "cancun/",
+ "stateCode": "MX",
+ "region": "Mexico",
+ "photo": {"slug": "cancun", "alt": "Turquoise Caribbean water and the beach and hotels of the Cancún Hotel Zone stretching north", "pos": "50% 50%"}
+},
+{
+ "name": "Cozumel & the Palancar Reef",
+ "state": "Mexico",
+ "airport": "MMCZ",
+ "rwy": 0,
+ "lat": 20.5224,
+ "lon": -86.9256,
+ "desc": "A Caribbean dive island with warm water, reefs and a small international airport.",
+ "tags": ["Beach", "Outdoors", "Dining", "Stays"],
+ "guide": "cozumel/",
+ "stateCode": "MX",
+ "region": "Mexico",
+ "photo": {"slug": "cozumel", "alt": "An aerial view of the waterfront town of Cozumel with boats in the harbor", "pos": "50% 50%"}
+},
+{
+ "name": "Mérida & the Yucatán Heartland",
+ "state": "Mexico",
+ "airport": "MMMD",
+ "rwy": 0,
+ "lat": 20.937,
+ "lon": -89.6577,
+ "desc": "A colonial city of mansions and Yucatecan food, and a base for Maya ruins and cenotes.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "merida/",
+ "stateCode": "MX",
+ "region": "Mexico",
+ "photo": {"slug": "merida", "alt": "The stone bell tower and facade of the Cathedral of San Ildefonso in Mérida against a blue sky", "pos": "50% 50%"}
 }
 ];
