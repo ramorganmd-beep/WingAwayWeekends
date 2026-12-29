@@ -3141,3 +3141,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Bartlesville & Price Tower
+
+- Title: Dewey Avenue, Bartlesville, OK.jpg
+- Photographer: w_lemay
+- Source: https://commons.wikimedia.org/wiki/File:Dewey_Avenue,_Bartlesville,_OK.jpg
+- License: CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Pawhuska & the Pioneer Woman
+
+- Title: Welcome Sign Pawhuska Oklahoma 2024.jpg
+- Photographer: Larry D. Moore
+- Source: https://commons.wikimedia.org/wiki/File:Welcome_Sign_Pawhuska_Oklahoma_2024.jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Ponca City & the Marland Mansion
+
+- Title: Marland Mansion Ponca City OK.jpg
+- Photographer: Jamiendoug
+- Source: https://commons.wikimedia.org/wiki/File:Marland_Mansion_Ponca_City_OK.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

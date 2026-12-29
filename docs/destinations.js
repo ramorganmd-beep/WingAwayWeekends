@@ -8564,5 +8564,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "OH",
  "region": "Midwest",
  "photo": {"slug": "holmes-county", "alt": "A red barn and white farmhouse on green hills with plowed fields in the foreground in Holmes County, Ohio", "pos": "50% 50%"}
+},
+{
+ "name": "Bartlesville & Price Tower",
+ "state": "Oklahoma",
+ "airport": "KBVO",
+ "rwy": 6850,
+ "lat": 36.8294,
+ "lon": -95.9025,
+ "desc": "A former oil town with a Frank Lloyd Wright skyscraper and a ranch museum.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "bartlesville/",
+ "stateCode": "OK",
+ "region": "Great Plains",
+ "photo": {"slug": "bartlesville", "alt": "Dewey Avenue in downtown Bartlesville, Oklahoma, with the tall Price Tower in the distance", "pos": "50% 50%"}
+},
+{
+ "name": "Pawhuska & the Pioneer Woman",
+ "state": "Oklahoma",
+ "airport": "H76",
+ "rwy": 3200,
+ "lat": 36.6921,
+ "lon": -96.3326,
+ "desc": "A cowboy-town Main Street on the edge of the tallgrass prairie.",
+ "tags": ["Dining","Stays"],
+ "guide": "pawhuska/",
+ "stateCode": "OK",
+ "region": "Great Plains",
+ "photo": {"slug": "pawhuska", "alt": "The Welcome to Pawhuska arch, Gateway to the Tallgrass Prairie, over Main Street", "pos": "50% 50%"}
+},
+{
+ "name": "Ponca City & the Marland Mansion",
+ "state": "Oklahoma",
+ "airport": "KPNC",
+ "rwy": 7201,
+ "lat": 36.732,
+ "lon": -97.0997,
+ "desc": "An oil baron’s mansion and a pioneer museum in northern Oklahoma.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "ponca-city/",
+ "stateCode": "OK",
+ "region": "Great Plains",
+ "photo": {"slug": "ponca-city", "alt": "The stone Marland Mansion with a red tile roof, balconies and flower beds under a blue sky", "pos": "50% 50%"}
 }
 ];

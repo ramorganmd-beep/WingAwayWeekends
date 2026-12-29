@@ -13582,5 +13582,137 @@
         "sha256": "8941f40fff240ee0dbcb092750cc2d2fb87ec0756a674a66c47d399b4686aca3"
       }
     ]
+  },
+  {
+    "destination": "Bartlesville & Price Tower",
+    "title": "Dewey Avenue, Bartlesville, OK.jpg",
+    "photographer": "w_lemay",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Dewey_Avenue,_Bartlesville,_OK.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Dewey_Avenue,_Bartlesville,_OK.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Dewey Avenue in downtown Bartlesville, Oklahoma, with the tall Price Tower in the distance",
+    "files": [
+      {
+        "path": "docs/assets/destinations/bartlesville-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 117028,
+        "sha256": "bf4e6e69215e06373ec3cc22b8f8281ee25c7e7fe46f3d0d03ead7a07de1aae8"
+      },
+      {
+        "path": "docs/assets/destinations/bartlesville-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 133065,
+        "sha256": "551ad4df8d5d7e7d3db2178d69039a9fda61041f2b0101d58ebb5e96889424ca"
+      },
+      {
+        "path": "docs/assets/destinations/bartlesville-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 28608,
+        "sha256": "fb49c143267b36ce5a818a916e476deb2d039dc5bbbd599133a38d94073c8b33"
+      },
+      {
+        "path": "docs/assets/destinations/bartlesville-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 33643,
+        "sha256": "7f67c8af1fa1424df03d7a9bc145d010aa5e0761eeb9060a0dece63cfc77fcd6"
+      }
+    ]
+  },
+  {
+    "destination": "Pawhuska & the Pioneer Woman",
+    "title": "Welcome Sign Pawhuska Oklahoma 2024.jpg",
+    "photographer": "Larry D. Moore",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Welcome_Sign_Pawhuska_Oklahoma_2024.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Welcome_Sign_Pawhuska_Oklahoma_2024.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Welcome to Pawhuska arch, Gateway to the Tallgrass Prairie, over Main Street",
+    "files": [
+      {
+        "path": "docs/assets/destinations/pawhuska-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 120668,
+        "sha256": "2e15e560dd5729a4eede3fc4b095baa17e5c5d5599061f1e231224f8df32a0c7"
+      },
+      {
+        "path": "docs/assets/destinations/pawhuska-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 134868,
+        "sha256": "9a2122df06701ae51c3aa3d7f2b37d4625da177010df99aafd707b9743c6fd0c"
+      },
+      {
+        "path": "docs/assets/destinations/pawhuska-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 27586,
+        "sha256": "aff265e78ab3225175ef74ed861b7892f339ce1ecaeea39feb78c63b74d379a8"
+      },
+      {
+        "path": "docs/assets/destinations/pawhuska-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 33266,
+        "sha256": "1889887b8053104f0948c8da569b6dd49e6a99d33c3ea5fdb7e304161d6cc880"
+      }
+    ]
+  },
+  {
+    "destination": "Ponca City & the Marland Mansion",
+    "title": "Marland Mansion Ponca City OK.jpg",
+    "photographer": "Jamiendoug",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Marland_Mansion_Ponca_City_OK.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Marland_Mansion_Ponca_City_OK.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The stone Marland Mansion with a red tile roof, balconies and flower beds under a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/ponca-city-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 144400,
+        "sha256": "09ede41c0c5cda25f6ef3e273d89f554d374f973a49a554cfeb4048a42d76c3c"
+      },
+      {
+        "path": "docs/assets/destinations/ponca-city-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 160382,
+        "sha256": "a6e7cd9e7f2f89d28b466cdd5f784f901256c61eb1959e8d3b781e3c475da285"
+      },
+      {
+        "path": "docs/assets/destinations/ponca-city-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 36806,
+        "sha256": "bcb649e07ef454217a45608ed30fe9548f29f09ce1a23f6f74fcc710a75fd813"
+      },
+      {
+        "path": "docs/assets/destinations/ponca-city-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 40880,
+        "sha256": "0225332f697cb13993571b9db6d2927f1cd410fd6da657e6e49033208c4a0995"
+      }
+    ]
   }
 ]

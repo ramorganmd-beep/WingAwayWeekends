@@ -5419,5 +5419,41 @@
     "h": 640,
     "caption": "A farm in Holmes County, Ohio.",
     "credit_html": "Amish farm, Holmes County Ohio, Valereee, via <a href=\"https://commons.wikimedia.org/wiki/File:Amish_farm,_Holmes_County_Ohio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a>. Cropped and resized for display."
+  },
+  "bartlesville": {
+    "slug": "bartlesville",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Dewey Avenue in downtown Bartlesville, Oklahoma, with the tall Price Tower in the distance",
+    "w": 960,
+    "h": 640,
+    "caption": "Dewey Avenue in Bartlesville, with Price Tower in the distance.",
+    "credit_html": "Dewey Avenue, Bartlesville, OK, w_lemay, via <a href=\"https://commons.wikimedia.org/wiki/File:Dewey_Avenue,_Bartlesville,_OK.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>. Cropped and resized for display."
+  },
+  "pawhuska": {
+    "slug": "pawhuska",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Welcome to Pawhuska arch, Gateway to the Tallgrass Prairie, over Main Street",
+    "w": 960,
+    "h": 640,
+    "caption": "The welcome arch over Main Street in Pawhuska.",
+    "credit_html": "Welcome Sign Pawhuska Oklahoma 2024, Larry D. Moore, via <a href=\"https://commons.wikimedia.org/wiki/File:Welcome_Sign_Pawhuska_Oklahoma_2024.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "ponca-city": {
+    "slug": "ponca-city",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The stone Marland Mansion with a red tile roof, balconies and flower beds under a blue sky",
+    "w": 960,
+    "h": 640,
+    "caption": "The Marland Mansion in Ponca City.",
+    "credit_html": "Marland Mansion Ponca City OK, Jamiendoug, via <a href=\"https://commons.wikimedia.org/wiki/File:Marland_Mansion_Ponca_City_OK.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
   }
 }
