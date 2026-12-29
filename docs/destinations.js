@@ -8914,5 +8914,50 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MX",
  "region": "Mexico",
  "photo": {"slug": "merida", "alt": "The stone bell tower and facade of the Cathedral of San Ildefonso in Mérida against a blue sky", "pos": "50% 50%"}
+},
+{
+ "name": "Waterton Lakes National Park",
+ "state": "Alberta",
+ "airport": "CZPC",
+ "rwy": 6600,
+ "lat": 49.5206,
+ "lon": -113.9953,
+ "desc": "Mountains rising from the prairie at Waterton Lake, the Prince of Wales Hotel and the Red Rock Parkway.",
+ "tags": ["Outdoors", "Scenic views", "Lake", "Hiking", "Stays"],
+ "guide": "waterton/",
+ "noaoe": true,
+ "stateCode": "AB",
+ "region": "Canada",
+ "photo": {"slug": "waterton", "alt": "The turquoise water of Waterton Lake below green mountains, with the small townsite on the shore", "pos": "50% 50%"}
+},
+{
+ "name": "Medicine Hat & the Clay District",
+ "state": "Alberta",
+ "airport": "CYXH",
+ "rwy": 5000,
+ "lat": 50.0189,
+ "lon": -110.721,
+ "desc": "A prairie river city with the Saamis Teepee, Medalta pottery district and the Esplanade.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "medicine-hat/",
+ "noaoe": true,
+ "stateCode": "AB",
+ "region": "Canada",
+ "photo": {"slug": "medicine-hat", "alt": "An aerial view of downtown Medicine Hat beside the South Saskatchewan River and its bridge", "pos": "50% 50%"}
+},
+{
+ "name": "Red Deer & the Waskasoo Parks",
+ "state": "Alberta",
+ "airport": "CYQF",
+ "rwy": 0,
+ "lat": 52.1822,
+ "lon": -113.8944,
+ "desc": "A river-valley city midway between Calgary and Edmonton, with parks, restaurants and a sports hall of fame.",
+ "tags": ["Outdoors", "Dining", "Stays"],
+ "guide": "red-deer/",
+ "noaoe": true,
+ "stateCode": "AB",
+ "region": "Canada",
+ "photo": {"slug": "red-deer", "alt": "An aerial view of downtown Red Deer along the Red Deer River in autumn colors, with bridges crossing it", "pos": "50% 50%"}
 }
 ];

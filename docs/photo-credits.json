@@ -14682,5 +14682,137 @@
         "sha256": "572b7bb4eda89e1f59865190d72ee50abd5b4aee3be237424f7400a38cb360b9"
       }
     ]
+  },
+  {
+    "destination": "Waterton Lakes National Park",
+    "title": "Waterton Park - Alberta CA.jpg",
+    "photographer": "Kenneth Hynek",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Waterton_Park_-_Alberta_CA.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Waterton_Park_-_Alberta_CA.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The turquoise water of Waterton Lake below green mountains, with the small townsite on the shore",
+    "files": [
+      {
+        "path": "docs/assets/destinations/waterton-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 192956,
+        "sha256": "497ef4e23bc7a9bf3dcbf546d8804bd177f6754b036d95d5be7cb694b5e37b41"
+      },
+      {
+        "path": "docs/assets/destinations/waterton-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 187242,
+        "sha256": "75e7be2cf2b6eb4ea0de1425224a883fbd5b128675d0e1c7740850b67d5bdfb9"
+      },
+      {
+        "path": "docs/assets/destinations/waterton-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 47522,
+        "sha256": "28de924e8821044babdc6f3da79796ee145446b0c643ebda5a63d559032d42ba"
+      },
+      {
+        "path": "docs/assets/destinations/waterton-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 45672,
+        "sha256": "0557e837a2e7372c4cc071c37ae7c5aafa051001bc912bb19dae6f03444ec8d3"
+      }
+    ]
+  },
+  {
+    "destination": "Medicine Hat & the Clay District",
+    "title": "Medicine Hat, Alberta.jpg",
+    "photographer": "Quintin Soloviev",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Medicine_Hat,_Alberta.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Medicine_Hat,_Alberta.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of downtown Medicine Hat beside the South Saskatchewan River and its bridge",
+    "files": [
+      {
+        "path": "docs/assets/destinations/medicine-hat-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 137600,
+        "sha256": "cfe0bb4e7b26b016e685e9499ceb3573d19cc38c196f96444812bbc7876c31b8"
+      },
+      {
+        "path": "docs/assets/destinations/medicine-hat-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 151204,
+        "sha256": "ecc142a07e8ee7fe600e6a831cbe50593b3b2308f50a972a6abd78438b0b7c6b"
+      },
+      {
+        "path": "docs/assets/destinations/medicine-hat-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 35630,
+        "sha256": "c129f063636472ba068daa96a0d00ed47a5d30527cad88689baf04dab732c704"
+      },
+      {
+        "path": "docs/assets/destinations/medicine-hat-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 39069,
+        "sha256": "a69c1cb6ff240d040c64786450e01ba549ba7d57b73451c14cc555714591206b"
+      }
+    ]
+  },
+  {
+    "destination": "Red Deer & the Waskasoo Parks",
+    "title": "Red Deer - Aerial - downtown bridges.jpg",
+    "photographer": "Waynercook",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Red_Deer_-_Aerial_-_downtown_bridges.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Red_Deer_-_Aerial_-_downtown_bridges.jpg",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Red_Deer_-_Aerial_-_downtown_bridges.jpg",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of downtown Red Deer along the Red Deer River in autumn colors, with bridges crossing it",
+    "files": [
+      {
+        "path": "docs/assets/destinations/red-deer-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 267462,
+        "sha256": "fb76355c162cbea1c376fb0965f9b7547cbe30d917ea222964b185c85c0f5256"
+      },
+      {
+        "path": "docs/assets/destinations/red-deer-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 252660,
+        "sha256": "bff8561f085594e5ce12d0f0552c84318ea87df2d023881781925b3e126983d5"
+      },
+      {
+        "path": "docs/assets/destinations/red-deer-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 70318,
+        "sha256": "3e7abc524f4c218709af18978e6deaee314675aa5698c2b129cdf27fcf64a3ba"
+      },
+      {
+        "path": "docs/assets/destinations/red-deer-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 65875,
+        "sha256": "22b7b6203de2119d71298798dc0cc525efbec0b871ca73f2350e9696f9c5e4c6"
+      }
+    ]
   }
 ]

@@ -5719,5 +5719,41 @@
     "h": 640,
     "caption": "The Cathedral of San Ildefonso in Mérida.",
     "credit_html": "Catedral de San Ildefonso Mérida, Yucatán, Karssi.mtv, via <a href=\"https://commons.wikimedia.org/wiki/File:Catedral_de_San_Ildefonso_Mérida,_Yucatán.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "waterton": {
+    "slug": "waterton",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The turquoise water of Waterton Lake below green mountains, with the small townsite on the shore",
+    "w": 960,
+    "h": 640,
+    "caption": "Waterton Lake and the townsite.",
+    "credit_html": "Waterton Park - Alberta CA, Kenneth Hynek, via <a href=\"https://commons.wikimedia.org/wiki/File:Waterton_Park_-_Alberta_CA.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "medicine-hat": {
+    "slug": "medicine-hat",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of downtown Medicine Hat beside the South Saskatchewan River and its bridge",
+    "w": 960,
+    "h": 640,
+    "caption": "Downtown Medicine Hat and the river.",
+    "credit_html": "Medicine Hat, Alberta, Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Medicine_Hat,_Alberta.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "red-deer": {
+    "slug": "red-deer",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of downtown Red Deer along the Red Deer River in autumn colors, with bridges crossing it",
+    "w": 960,
+    "h": 640,
+    "caption": "Downtown Red Deer and the river in autumn.",
+    "credit_html": "Red Deer - Aerial - downtown bridges, Waynercook, via <a href=\"https://commons.wikimedia.org/wiki/File:Red_Deer_-_Aerial_-_downtown_bridges.jpg\">Wikimedia Commons</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Red_Deer_-_Aerial_-_downtown_bridges.jpg\">Public domain</a>. Cropped and resized for display."
   }
 }

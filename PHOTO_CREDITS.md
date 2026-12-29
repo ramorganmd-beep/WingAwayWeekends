@@ -3366,3 +3366,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Waterton Lakes National Park
+
+- Title: Waterton Park - Alberta CA.jpg
+- Photographer: Kenneth Hynek
+- Source: https://commons.wikimedia.org/wiki/File:Waterton_Park_-_Alberta_CA.jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Medicine Hat & the Clay District
+
+- Title: Medicine Hat, Alberta.jpg
+- Photographer: Quintin Soloviev
+- Source: https://commons.wikimedia.org/wiki/File:Medicine_Hat,_Alberta.jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Red Deer & the Waskasoo Parks
+
+- Title: Red Deer - Aerial - downtown bridges.jpg
+- Photographer: Waynercook
+- Source: https://commons.wikimedia.org/wiki/File:Red_Deer_-_Aerial_-_downtown_bridges.jpg
+- License: Public domain — https://commons.wikimedia.org/wiki/File:Red_Deer_-_Aerial_-_downtown_bridges.jpg
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
