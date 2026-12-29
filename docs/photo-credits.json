@@ -14946,5 +14946,137 @@
         "sha256": "8e5c026617224c0bdc198f46021dbe805b958e193110b375cfa00ca57e9319a9"
       }
     ]
+  },
+  {
+    "destination": "Winnipeg & The Forks",
+    "title": "The Forks at dusk, Winnipeg, Manitoba, Canada.jpg",
+    "photographer": "Ethan Sahagun",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Forks_at_dusk,_Winnipeg,_Manitoba,_Canada.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:The_Forks_at_dusk,_Winnipeg,_Manitoba,_Canada.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The riverfront at The Forks in Winnipeg at dusk, with a lighted tower and a footbridge in the distance",
+    "files": [
+      {
+        "path": "docs/assets/destinations/winnipeg-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 73864,
+        "sha256": "4db034744841b1ea5955e06ca612778df733f8883d964a433f229c76dcfaa294"
+      },
+      {
+        "path": "docs/assets/destinations/winnipeg-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 94574,
+        "sha256": "64241ceb4ea1eeb3e5c079dce3bbaf3977a7309e99d13523c0979a508396c31d"
+      },
+      {
+        "path": "docs/assets/destinations/winnipeg-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 20000,
+        "sha256": "c9e837b819581faaf8d4fbdde2c9d64a1759543606a4cf913c625b5ccddb3363"
+      },
+      {
+        "path": "docs/assets/destinations/winnipeg-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 25654,
+        "sha256": "67796ec636a03258e9efd6b8d715336fe0a3d099ffd08fc62e5b4fd1d9609a66"
+      }
+    ]
+  },
+  {
+    "destination": "Flin Flon & the Northern Lakes",
+    "title": "Flin Flon in the Fall.JPG",
+    "photographer": "Theoffice89",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Flin_Flon_in_the_Fall.JPG",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Flin_Flon_in_the_Fall.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Autumn trees and rock outcrops beside a small lake in Flin Flon",
+    "files": [
+      {
+        "path": "docs/assets/destinations/flin-flon-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 122462,
+        "sha256": "956df66a012810fa1589552b2cdc335425d2ec8039558d395c5106e629a413d4"
+      },
+      {
+        "path": "docs/assets/destinations/flin-flon-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 132135,
+        "sha256": "8d9a04ba1280e34e14c4bc51010e5cb1b886f004d7f418b406cf506652bc8883"
+      },
+      {
+        "path": "docs/assets/destinations/flin-flon-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 27786,
+        "sha256": "76033d222a8dbf318adde2db7db6fd32a1a6404222e31a7805067596ec4dcf6b"
+      },
+      {
+        "path": "docs/assets/destinations/flin-flon-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 30594,
+        "sha256": "825e29c02e975a55d178ef2b2c599f3d96583b1b395d0cf48e82643afd87a88c"
+      }
+    ]
+  },
+  {
+    "destination": "Dauphin & Riding Mountain",
+    "title": "Main Street P5270038.jpg",
+    "photographer": "Intermedichbo",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Main_Street_P5270038.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Main_Street_P5270038.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Main Street in Dauphin, Manitoba, with a railway crossing, trees and a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/dauphin-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 89738,
+        "sha256": "60dc7a35d0b0738460c7091b22706aaa3437093181b5b5787397239a66b4ce78"
+      },
+      {
+        "path": "docs/assets/destinations/dauphin-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 111133,
+        "sha256": "6d77fddd2251770f185bf8f417ef9e98d58d67e6ebc95e843bda7cb764a4b065"
+      },
+      {
+        "path": "docs/assets/destinations/dauphin-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 23938,
+        "sha256": "24d6f77e47df8293c618323996cb523dc62cafad5d19c247024c812d08054943"
+      },
+      {
+        "path": "docs/assets/destinations/dauphin-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 28965,
+        "sha256": "d465640ea698b2d900f978a0a11640dcdba6cdfb66c56d72a6169b4ba75565dc"
+      }
+    ]
   }
 ]

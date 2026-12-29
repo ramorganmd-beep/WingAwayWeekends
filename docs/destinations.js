@@ -9003,5 +9003,49 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "SK",
  "region": "Canada",
  "photo": {"slug": "yorkton", "alt": "A historic brick bank building at a downtown Yorkton intersection under a cloudy sky", "pos": "50% 50%"}
+},
+{
+ "name": "Winnipeg & The Forks",
+ "state": "Manitoba",
+ "airport": "CYWG",
+ "rwy": 0,
+ "lat": 49.91,
+ "lon": -97.2399,
+ "desc": "A river-city capital: The Forks, the Museum for Human Rights, the Exchange District and Assiniboine Park.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "winnipeg/",
+ "stateCode": "MB",
+ "region": "Canada",
+ "photo": {"slug": "winnipeg", "alt": "The riverfront at The Forks in Winnipeg at dusk, with a lighted tower and a footbridge in the distance", "pos": "50% 50%"}
+},
+{
+ "name": "Flin Flon & the Northern Lakes",
+ "state": "Manitoba",
+ "airport": "CYFO",
+ "rwy": 5000,
+ "lat": 54.6781,
+ "lon": -101.682,
+ "desc": "A northern mining town on the Shield, with a giant statue, lake fishing and a lodge on the water.",
+ "tags": ["Outdoors", "Lake", "Stays"],
+ "guide": "flin-flon/",
+ "noaoe": true,
+ "stateCode": "MB",
+ "region": "Canada",
+ "photo": {"slug": "flin-flon", "alt": "Autumn trees and rock outcrops beside a small lake in Flin Flon", "pos": "50% 50%"}
+},
+{
+ "name": "Dauphin & Riding Mountain",
+ "state": "Manitoba",
+ "airport": "CYDN",
+ "rwy": 5000,
+ "lat": 51.1008,
+ "lon": -100.0522,
+ "desc": "A farm-country town near Riding Mountain National Park, home of the National Ukrainian Festival.",
+ "tags": ["Outdoors", "History", "Stays"],
+ "guide": "dauphin/",
+ "noaoe": true,
+ "stateCode": "MB",
+ "region": "Canada",
+ "photo": {"slug": "dauphin", "alt": "Main Street in Dauphin, Manitoba, with a railway crossing, trees and a blue sky", "pos": "50% 50%"}
 }
 ];

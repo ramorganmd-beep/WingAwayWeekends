@@ -3420,3 +3420,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Winnipeg & The Forks
+
+- Title: The Forks at dusk, Winnipeg, Manitoba, Canada.jpg
+- Photographer: Ethan Sahagun
+- Source: https://commons.wikimedia.org/wiki/File:The_Forks_at_dusk,_Winnipeg,_Manitoba,_Canada.jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Flin Flon & the Northern Lakes
+
+- Title: Flin Flon in the Fall.JPG
+- Photographer: Theoffice89
+- Source: https://commons.wikimedia.org/wiki/File:Flin_Flon_in_the_Fall.JPG
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Dauphin & Riding Mountain
+
+- Title: Main Street P5270038.jpg
+- Photographer: Intermedichbo
+- Source: https://commons.wikimedia.org/wiki/File:Main_Street_P5270038.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

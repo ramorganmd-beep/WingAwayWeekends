@@ -5791,5 +5791,41 @@
     "h": 640,
     "caption": "A historic corner in downtown Yorkton.",
     "credit_html": "YorktonDownTownStreet, SriMesh, via <a href=\"https://commons.wikimedia.org/wiki/File:YorktonDownTownStreet.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "winnipeg": {
+    "slug": "winnipeg",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The riverfront at The Forks in Winnipeg at dusk, with a lighted tower and a footbridge in the distance",
+    "w": 960,
+    "h": 640,
+    "caption": "The Forks at dusk, Winnipeg.",
+    "credit_html": "The Forks at dusk, Winnipeg, Manitoba, Canada, Ethan Sahagun, via <a href=\"https://commons.wikimedia.org/wiki/File:The_Forks_at_dusk,_Winnipeg,_Manitoba,_Canada.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "flin-flon": {
+    "slug": "flin-flon",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Autumn trees and rock outcrops beside a small lake in Flin Flon",
+    "w": 960,
+    "h": 640,
+    "caption": "Flin Flon in the fall.",
+    "credit_html": "Flin Flon in the Fall, Theoffice89, via <a href=\"https://commons.wikimedia.org/wiki/File:Flin_Flon_in_the_Fall.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "dauphin": {
+    "slug": "dauphin",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Main Street in Dauphin, Manitoba, with a railway crossing, trees and a blue sky",
+    "w": 960,
+    "h": 640,
+    "caption": "Main Street in Dauphin.",
+    "credit_html": "Main Street P5270038, Intermedichbo, via <a href=\"https://commons.wikimedia.org/wiki/File:Main_Street_P5270038.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
   }
 }
