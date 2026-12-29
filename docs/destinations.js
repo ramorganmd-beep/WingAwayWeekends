@@ -8690,5 +8690,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MT",
  "region": "Mountain West",
  "photo": {"slug": "livingston-mt", "alt": "An aerial view of downtown Livingston, Montana, with brick buildings and mountains in the distance", "pos": "50% 50%"}
+},
+{
+ "name": "Helena & Last Chance Gulch",
+ "state": "Montana",
+ "airport": "KHLN",
+ "rwy": 9000,
+ "lat": 46.6068,
+ "lon": -111.9828,
+ "desc": "Montana’s capital, a gold-rush city with a domed capitol and a historic main street.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "helena/",
+ "stateCode": "MT",
+ "region": "Mountain West",
+ "photo": {"slug": "helena", "alt": "The domed Montana State Capitol in Helena behind a flower bed", "pos": "50% 50%"}
+},
+{
+ "name": "Great Falls & the Missouri River",
+ "state": "Montana",
+ "airport": "KGTF",
+ "rwy": 10502,
+ "lat": 47.482,
+ "lon": -111.3707,
+ "desc": "A Missouri River city with Lewis and Clark history, a cowboy-artist museum and a big spring.",
+ "tags": ["History", "Outdoors", "Dining"],
+ "guide": "great-falls/",
+ "stateCode": "MT",
+ "region": "Mountain West",
+ "photo": {"slug": "great-falls", "alt": "Autumn trees reflected in the still blue water at Giant Springs State Park near Great Falls", "pos": "50% 50%"}
+},
+{
+ "name": "Rockford & the Anderson Gardens",
+ "state": "Illinois",
+ "airport": "KRFD",
+ "rwy": 10002,
+ "lat": 42.1954,
+ "lon": -89.0972,
+ "desc": "A Rock River city with a famous Japanese garden and a growing riverfront.",
+ "tags": ["Outdoors", "Dining", "History"],
+ "guide": "rockford/",
+ "stateCode": "IL",
+ "region": "Midwest",
+ "photo": {"slug": "rockford", "alt": "The entry building of the Anderson Japanese Gardens in Rockford with a sculpted pine and flowers", "pos": "50% 50%"}
 }
 ];

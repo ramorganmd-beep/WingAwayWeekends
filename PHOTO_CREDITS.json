@@ -13978,5 +13978,137 @@
         "sha256": "fec6208948317909947adf64eb990b962a227306b172c982a146ffc1ab56bc82"
       }
     ]
+  },
+  {
+    "destination": "Helena & Last Chance Gulch",
+    "title": "MK01799 Montana State Capitol.jpg",
+    "photographer": "Martin Kraft",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:MK01799_Montana_State_Capitol.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:MK01799_Montana_State_Capitol.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The domed Montana State Capitol in Helena behind a flower bed",
+    "files": [
+      {
+        "path": "docs/assets/destinations/helena-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 123152,
+        "sha256": "360829a4e9e4c2891becd028f1c932fe5a038900e1cd7ac90296d6afea501e94"
+      },
+      {
+        "path": "docs/assets/destinations/helena-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 136399,
+        "sha256": "c62fcec0d4a47c040fa1e2a3dd3688a0021ed6c4ace3da90ea9fcb47fa36b0e1"
+      },
+      {
+        "path": "docs/assets/destinations/helena-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 31122,
+        "sha256": "e42cae3a30ae13b141ae5677b3476397061289d28796f99b39975f2b44322700"
+      },
+      {
+        "path": "docs/assets/destinations/helena-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 34782,
+        "sha256": "e28c10cbc3354666dd60a57d231908c5a7e8e0875efbff16928a9b6f055b4e64"
+      }
+    ]
+  },
+  {
+    "destination": "Great Falls & the Missouri River",
+    "title": "Mirror Image - Giant Springs SP.jpg",
+    "photographer": "Ckesselheim",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Mirror_Image_-_Giant_Springs_SP.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Mirror_Image_-_Giant_Springs_SP.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Autumn trees reflected in the still blue water at Giant Springs State Park near Great Falls",
+    "files": [
+      {
+        "path": "docs/assets/destinations/great-falls-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 128054,
+        "sha256": "c24d8296dd15904948bd386d5f2ac3138e3ec67738762ef0cea9c454a5a71914"
+      },
+      {
+        "path": "docs/assets/destinations/great-falls-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 134735,
+        "sha256": "6f21141f9686364854b1111dc1764fbeb414375e3d4bd2376ee6572b8910b36b"
+      },
+      {
+        "path": "docs/assets/destinations/great-falls-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 29742,
+        "sha256": "60b41f3d50a25351c7869708e1bcd395c2aec9bd38cc6b67a4fbe063f082480c"
+      },
+      {
+        "path": "docs/assets/destinations/great-falls-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 31433,
+        "sha256": "82f20711253b37500d90a724cea2d574950dc74931b7f15bc88353ef85080940"
+      }
+    ]
+  },
+  {
+    "destination": "Rockford & the Anderson Gardens",
+    "title": "Entryway to the Anderson Japanese Gardens in Rockford Illinois.jpg",
+    "photographer": "M. Readey",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Entryway_to_the_Anderson_Japanese_Gardens_in_Rockford_Illinois.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Entryway_to_the_Anderson_Japanese_Gardens_in_Rockford_Illinois.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The entry building of the Anderson Japanese Gardens in Rockford with a sculpted pine and flowers",
+    "files": [
+      {
+        "path": "docs/assets/destinations/rockford-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 136390,
+        "sha256": "cbc2f56b1a43ad8c3876574c84c3ecaf31d2668352052f3cba10c6d3837cdc50"
+      },
+      {
+        "path": "docs/assets/destinations/rockford-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 147404,
+        "sha256": "70451b3e3ff9bcf396a4bd8dba57a907bda6a5750c839a240d8f2bd030594e50"
+      },
+      {
+        "path": "docs/assets/destinations/rockford-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 36128,
+        "sha256": "e8bd1764084f7570cf25e125858ec374c573c2ecf5eab4803e527cf4607f9404"
+      },
+      {
+        "path": "docs/assets/destinations/rockford-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 38765,
+        "sha256": "ac404b6127a4b13b2faed8aaa1c1221a834c569b72a8521331be7086e1afea7c"
+      }
+    ]
   }
 ]

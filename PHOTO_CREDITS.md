@@ -3222,3 +3222,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Helena & Last Chance Gulch
+
+- Title: MK01799 Montana State Capitol.jpg
+- Photographer: Martin Kraft
+- Source: https://commons.wikimedia.org/wiki/File:MK01799_Montana_State_Capitol.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Great Falls & the Missouri River
+
+- Title: Mirror Image - Giant Springs SP.jpg
+- Photographer: Ckesselheim
+- Source: https://commons.wikimedia.org/wiki/File:Mirror_Image_-_Giant_Springs_SP.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Rockford & the Anderson Gardens
+
+- Title: Entryway to the Anderson Japanese Gardens in Rockford Illinois.jpg
+- Photographer: M. Readey
+- Source: https://commons.wikimedia.org/wiki/File:Entryway_to_the_Anderson_Japanese_Gardens_in_Rockford_Illinois.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

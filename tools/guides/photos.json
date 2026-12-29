@@ -5527,5 +5527,41 @@
     "h": 640,
     "caption": "An aerial view of downtown Livingston.",
     "credit_html": "Livingston, Montana aerial view of town, Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Livingston,_Montana_aerial_view_of_town.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "helena": {
+    "slug": "helena",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The domed Montana State Capitol in Helena behind a flower bed",
+    "w": 960,
+    "h": 640,
+    "caption": "The Montana State Capitol in Helena.",
+    "credit_html": "MK01799 Montana State Capitol, Martin Kraft, via <a href=\"https://commons.wikimedia.org/wiki/File:MK01799_Montana_State_Capitol.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "great-falls": {
+    "slug": "great-falls",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Autumn trees reflected in the still blue water at Giant Springs State Park near Great Falls",
+    "w": 960,
+    "h": 640,
+    "caption": "Autumn reflections at Giant Springs State Park.",
+    "credit_html": "Mirror Image - Giant Springs SP, Ckesselheim, via <a href=\"https://commons.wikimedia.org/wiki/File:Mirror_Image_-_Giant_Springs_SP.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "rockford": {
+    "slug": "rockford",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The entry building of the Anderson Japanese Gardens in Rockford with a sculpted pine and flowers",
+    "w": 960,
+    "h": 640,
+    "caption": "The entry to the Anderson Japanese Gardens in Rockford.",
+    "credit_html": "Entryway to the Anderson Japanese Gardens in Rockford Illinois, M. Readey, via <a href=\"https://commons.wikimedia.org/wiki/File:Entryway_to_the_Anderson_Japanese_Gardens_in_Rockford_Illinois.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
   }
 }
