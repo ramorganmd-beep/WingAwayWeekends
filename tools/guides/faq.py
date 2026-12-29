@@ -146,7 +146,7 @@ def block(d, items):
             '.wa-faq-q p{margin:10px 0 4px;color:#41535f;font-size:16px;max-width:760px}</style>'
             '<section id="faq"><div class="section-head"><div><span class="eyebrow">Pilot Q&amp;A</span>'
             f'<h2>Flying to {e(d["name"])}: pilot questions</h2></div>'
-            '<p>Quick answers from this guide. Airport details change: check the Chart Supplement and NOTAMs, and call the FBO before you go.</p></div>'
+            f'<p>Quick answers from this guide. Airport details change: check {"Mexico’s AIP and NOTAMs" if d.get("region") == "Mexico" else "the Chart Supplement and NOTAMs"}, and call the FBO before you go.</p></div>'
             f'{qs}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script></section><!--/wa-faq-->')
 
 

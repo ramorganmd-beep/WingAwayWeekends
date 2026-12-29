@@ -1107,7 +1107,7 @@ GROUND = {
         'rental': 'Not confirmed; ask the FBO',
         'ride': 'Not confirmed',
         'town': 'Cabo San Lucas is about 30 to 50 minutes by road from the airport per travel guides; arrange a transfer ahead',
-        'norental': 'No: plan on a rental car',
+        'norental': 'Possibly: transfers and taxis are common in the resort area, but we did not verify; arrange a transfer ahead',
         'checked': 'Dec 2026',
     },
     'staniel-cay': {
