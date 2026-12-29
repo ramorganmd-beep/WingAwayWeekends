@@ -3195,3 +3195,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Boise & the Greenbelt
+
+- Title: Table Rock Boise View.jpg
+- Photographer: Rickmouser45
+- Source: https://commons.wikimedia.org/wiki/File:Table_Rock_Boise_View.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Idaho Falls & the Snake River
+
+- Title: Idaho Falls (36354200860).jpg
+- Photographer: Greg Schechter
+- Source: https://commons.wikimedia.org/wiki/File:Idaho_Falls_(36354200860).jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Livingston & the Yellowstone Gateway
+
+- Title: Livingston, Montana aerial view of town.jpg
+- Photographer: Quintin Soloviev
+- Source: https://commons.wikimedia.org/wiki/File:Livingston,_Montana_aerial_view_of_town.jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

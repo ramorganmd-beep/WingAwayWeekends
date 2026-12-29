@@ -8648,5 +8648,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NM",
  "region": "Mountain West",
  "photo": {"slug": "las-cruces", "alt": "The twin white-capped towers of San Albino Church on the plaza in Mesilla, New Mexico", "pos": "50% 50%"}
+},
+{
+ "name": "Boise & the Greenbelt",
+ "state": "Idaho",
+ "airport": "KBOI",
+ "rwy": 10000,
+ "lat": 43.5644,
+ "lon": -116.2228,
+ "desc": "Idaho’s capital, with a walkable downtown, a Basque quarter and a river greenbelt.",
+ "tags": ["Dining", "History", "Outdoors"],
+ "guide": "boise/",
+ "stateCode": "ID",
+ "region": "Mountain West",
+ "photo": {"slug": "boise", "alt": "A view over downtown Boise and its tree-lined neighborhoods from the foothills of Table Rock", "pos": "50% 50%"}
+},
+{
+ "name": "Idaho Falls & the Snake River",
+ "state": "Idaho",
+ "airport": "KIDA",
+ "rwy": 9002,
+ "lat": 43.5146,
+ "lon": -112.0707,
+ "desc": "A Snake River city on the road to Yellowstone and the Tetons.",
+ "tags": ["Dining", "Outdoors", "Scenic views"],
+ "guide": "idaho-falls/",
+ "stateCode": "ID",
+ "region": "Mountain West",
+ "photo": {"slug": "idaho-falls", "alt": "The Snake River spilling over the falls in Idaho Falls, with trees along the banks", "pos": "50% 50%"}
+},
+{
+ "name": "Livingston & the Yellowstone Gateway",
+ "state": "Montana",
+ "airport": "KLVM",
+ "rwy": 5701,
+ "lat": 45.6994,
+ "lon": -110.4483,
+ "desc": "A historic railroad town on the Yellowstone River, with the road to Yellowstone.",
+ "tags": ["Dining", "History", "Outdoors"],
+ "guide": "livingston-mt/",
+ "stateCode": "MT",
+ "region": "Mountain West",
+ "photo": {"slug": "livingston-mt", "alt": "An aerial view of downtown Livingston, Montana, with brick buildings and mountains in the distance", "pos": "50% 50%"}
 }
 ];

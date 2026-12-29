@@ -13846,5 +13846,137 @@
         "sha256": "1dff531a7704724a9b94529175d173cf2406eacf1d28633752e2b07df94fb307"
       }
     ]
+  },
+  {
+    "destination": "Boise & the Greenbelt",
+    "title": "Table Rock Boise View.jpg",
+    "photographer": "Rickmouser45",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Table_Rock_Boise_View.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Table_Rock_Boise_View.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A view over downtown Boise and its tree-lined neighborhoods from the foothills of Table Rock",
+    "files": [
+      {
+        "path": "docs/assets/destinations/boise-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 128520,
+        "sha256": "5c633d1251a2152c88b036d294fadbc3d0fb9f6c0b6d2373fbb7b6f5567119de"
+      },
+      {
+        "path": "docs/assets/destinations/boise-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 137837,
+        "sha256": "65a815e3afcd60129fc38093cbc94f1cc249db4e01843dd7e65dd2ba73846f60"
+      },
+      {
+        "path": "docs/assets/destinations/boise-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 31614,
+        "sha256": "b9efbbacc30ae95b96681833425bf7ba8e08ea6d408462074cadcff1be283b10"
+      },
+      {
+        "path": "docs/assets/destinations/boise-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 33947,
+        "sha256": "fa061dd60a184cf2afb54ce8ce397a201382e1f7de922a00f40a2ab0b796341f"
+      }
+    ]
+  },
+  {
+    "destination": "Idaho Falls & the Snake River",
+    "title": "Idaho Falls (36354200860).jpg",
+    "photographer": "Greg Schechter",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Idaho_Falls_(36354200860).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Idaho_Falls_(36354200860).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Snake River spilling over the falls in Idaho Falls, with trees along the banks",
+    "files": [
+      {
+        "path": "docs/assets/destinations/idaho-falls-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 177286,
+        "sha256": "856d9d93add011a9b379b924c16043d0d4aea00cd433ebaea6242c13a81688d0"
+      },
+      {
+        "path": "docs/assets/destinations/idaho-falls-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 183747,
+        "sha256": "e7e6e03234669099588ef153a6f5f42d9b5bbcf27a189ea9ef8e163417567508"
+      },
+      {
+        "path": "docs/assets/destinations/idaho-falls-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 43214,
+        "sha256": "55ad2225d7bd2eb462bdb42ea96a49deb49791944e3201db0439bb31f3460df1"
+      },
+      {
+        "path": "docs/assets/destinations/idaho-falls-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 45093,
+        "sha256": "3e1d5d2d1da5a75eea89fbad7c644071fff20166715ed96039953e99c7eab744"
+      }
+    ]
+  },
+  {
+    "destination": "Livingston & the Yellowstone Gateway",
+    "title": "Livingston, Montana aerial view of town.jpg",
+    "photographer": "Quintin Soloviev",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Livingston,_Montana_aerial_view_of_town.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Livingston,_Montana_aerial_view_of_town.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of downtown Livingston, Montana, with brick buildings and mountains in the distance",
+    "files": [
+      {
+        "path": "docs/assets/destinations/livingston-mt-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 177810,
+        "sha256": "20b58c3be3907d782f3b190c8f7d5070d77ea391b0dbba9bb4a35403335ffe2d"
+      },
+      {
+        "path": "docs/assets/destinations/livingston-mt-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 193237,
+        "sha256": "d6bfcad079b7000912e62c8fa00b3aa472b8c9b5de1a54d5bc11fe8f0a115568"
+      },
+      {
+        "path": "docs/assets/destinations/livingston-mt-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 46532,
+        "sha256": "43dde5d6a61a589a3f7bdb5c7304d5e5c310868e22776d8b88467ffde371b515"
+      },
+      {
+        "path": "docs/assets/destinations/livingston-mt-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 49542,
+        "sha256": "fec6208948317909947adf64eb990b962a227306b172c982a146ffc1ab56bc82"
+      }
+    ]
   }
 ]

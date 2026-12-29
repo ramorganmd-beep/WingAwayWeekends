@@ -5491,5 +5491,41 @@
     "h": 640,
     "caption": "San Albino Church on the plaza in Mesilla.",
     "credit_html": "San Albino Church Mesilla, Camerafiend, via <a href=\"https://commons.wikimedia.org/wiki/File:San_Albino_Church_Mesilla.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "boise": {
+    "slug": "boise",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A view over downtown Boise and its tree-lined neighborhoods from the foothills of Table Rock",
+    "w": 960,
+    "h": 640,
+    "caption": "Downtown Boise seen from the Table Rock foothills.",
+    "credit_html": "Table Rock Boise View, Rickmouser45, via <a href=\"https://commons.wikimedia.org/wiki/File:Table_Rock_Boise_View.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "idaho-falls": {
+    "slug": "idaho-falls",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Snake River spilling over the falls in Idaho Falls, with trees along the banks",
+    "w": 960,
+    "h": 640,
+    "caption": "The Snake River falls in Idaho Falls.",
+    "credit_html": "Idaho Falls (36354200860), Greg Schechter, via <a href=\"https://commons.wikimedia.org/wiki/File:Idaho_Falls_(36354200860).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "livingston-mt": {
+    "slug": "livingston-mt",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of downtown Livingston, Montana, with brick buildings and mountains in the distance",
+    "w": 960,
+    "h": 640,
+    "caption": "An aerial view of downtown Livingston.",
+    "credit_html": "Livingston, Montana aerial view of town, Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Livingston,_Montana_aerial_view_of_town.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
   }
 }
