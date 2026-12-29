@@ -3168,3 +3168,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Carlsbad & the Caverns
+
+- Title: Carlsbad Interior Formations.jpg
+- Photographer: Eric Guinther (User:Marshman)
+- Source: https://commons.wikimedia.org/wiki/File:Carlsbad_Interior_Formations.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Silver City & the Gila
+
+- Title: Overlooking downtown Silver City from Boston Hill.jpg
+- Photographer: Matthew.kowal
+- Source: https://commons.wikimedia.org/wiki/File:Overlooking_downtown_Silver_City_from_Boston_Hill.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Las Cruces & Mesilla
+
+- Title: San Albino Church Mesilla.jpg
+- Photographer: Camerafiend
+- Source: https://commons.wikimedia.org/wiki/File:San_Albino_Church_Mesilla.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

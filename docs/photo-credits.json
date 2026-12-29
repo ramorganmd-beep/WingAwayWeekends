@@ -13714,5 +13714,137 @@
         "sha256": "0225332f697cb13993571b9db6d2927f1cd410fd6da657e6e49033208c4a0995"
       }
     ]
+  },
+  {
+    "destination": "Carlsbad & the Caverns",
+    "title": "Carlsbad Interior Formations.jpg",
+    "photographer": "Eric Guinther (User:Marshman)",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Carlsbad_Interior_Formations.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Carlsbad_Interior_Formations.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Pale stalactites hanging from the ceiling of a cavern in Carlsbad Caverns National Park",
+    "files": [
+      {
+        "path": "docs/assets/destinations/carlsbad-nm-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 155622,
+        "sha256": "f44cff22f39e9b56ff87f9ab4fac1849993f9c0bc613e94d2d6ef69089e4a22a"
+      },
+      {
+        "path": "docs/assets/destinations/carlsbad-nm-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 160490,
+        "sha256": "a7a019f420cfba963dddfbf46dbb8ab7c28d9428711cdf071d863116dc79bca0"
+      },
+      {
+        "path": "docs/assets/destinations/carlsbad-nm-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 56128,
+        "sha256": "64b89e3c2446f35a7f6ad6f193dda10df3b75e8a58a948fed33f22fe89549e22"
+      },
+      {
+        "path": "docs/assets/destinations/carlsbad-nm-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 51341,
+        "sha256": "5aaadc30984aceafdfa5e5432d6c3e5df27adb9e7128f2cbffd233a20ef590fc"
+      }
+    ]
+  },
+  {
+    "destination": "Silver City & the Gila",
+    "title": "Overlooking downtown Silver City from Boston Hill.jpg",
+    "photographer": "Matthew.kowal",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Overlooking_downtown_Silver_City_from_Boston_Hill.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Overlooking_downtown_Silver_City_from_Boston_Hill.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A view over downtown Silver City, New Mexico, with mountains in the distance",
+    "files": [
+      {
+        "path": "docs/assets/destinations/silver-city-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 152032,
+        "sha256": "46a5501758d5832d00c398449394bc76ba79546bc62085e2aebca76c1c6aa98f"
+      },
+      {
+        "path": "docs/assets/destinations/silver-city-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 165021,
+        "sha256": "4e0202b0b2b0b379232886b80827a56a45e4fef5bc5b02b5a63dfd31ab84b67d"
+      },
+      {
+        "path": "docs/assets/destinations/silver-city-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 35978,
+        "sha256": "c644d774ae9bde02a63d2a702cb33cf94c6c55f66abd24405d1cebbfad61c7c1"
+      },
+      {
+        "path": "docs/assets/destinations/silver-city-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 39397,
+        "sha256": "62261461a236eaad1acac8ba34805ab6c55b17bac6d0c3b28e94c5a069b95250"
+      }
+    ]
+  },
+  {
+    "destination": "Las Cruces & Mesilla",
+    "title": "San Albino Church Mesilla.jpg",
+    "photographer": "Camerafiend",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:San_Albino_Church_Mesilla.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:San_Albino_Church_Mesilla.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The twin white-capped towers of San Albino Church on the plaza in Mesilla, New Mexico",
+    "files": [
+      {
+        "path": "docs/assets/destinations/las-cruces-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 87028,
+        "sha256": "a6b0f7012fb293f5f26c8104ccd821b21055ee1cf9ef3f2bb16072ea72e77ace"
+      },
+      {
+        "path": "docs/assets/destinations/las-cruces-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 115693,
+        "sha256": "265af5e091efab3074424e0d4118a2eaea0ffb0e0f7a08d2ca504a126103bc80"
+      },
+      {
+        "path": "docs/assets/destinations/las-cruces-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 33106,
+        "sha256": "9de265adb38834d3752f5885263bbc0811bada490ebffd1b2b057082541546c0"
+      },
+      {
+        "path": "docs/assets/destinations/las-cruces-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 37901,
+        "sha256": "1dff531a7704724a9b94529175d173cf2406eacf1d28633752e2b07df94fb307"
+      }
+    ]
   }
 ]

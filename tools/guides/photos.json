@@ -5455,5 +5455,41 @@
     "h": 640,
     "caption": "The Marland Mansion in Ponca City.",
     "credit_html": "Marland Mansion Ponca City OK, Jamiendoug, via <a href=\"https://commons.wikimedia.org/wiki/File:Marland_Mansion_Ponca_City_OK.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "carlsbad-nm": {
+    "slug": "carlsbad-nm",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Pale stalactites hanging from the ceiling of a cavern in Carlsbad Caverns National Park",
+    "w": 960,
+    "h": 640,
+    "caption": "Cave formations inside Carlsbad Caverns National Park.",
+    "credit_html": "Carlsbad Interior Formations, Eric Guinther (User:Marshman), via <a href=\"https://commons.wikimedia.org/wiki/File:Carlsbad_Interior_Formations.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "silver-city": {
+    "slug": "silver-city",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A view over downtown Silver City, New Mexico, with mountains in the distance",
+    "w": 960,
+    "h": 640,
+    "caption": "Silver City seen from Boston Hill.",
+    "credit_html": "Overlooking downtown Silver City from Boston Hill, Matthew.kowal, via <a href=\"https://commons.wikimedia.org/wiki/File:Overlooking_downtown_Silver_City_from_Boston_Hill.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "las-cruces": {
+    "slug": "las-cruces",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The twin white-capped towers of San Albino Church on the plaza in Mesilla, New Mexico",
+    "w": 960,
+    "h": 640,
+    "caption": "San Albino Church on the plaza in Mesilla.",
+    "credit_html": "San Albino Church Mesilla, Camerafiend, via <a href=\"https://commons.wikimedia.org/wiki/File:San_Albino_Church_Mesilla.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
   }
 }

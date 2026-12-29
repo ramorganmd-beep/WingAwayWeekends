@@ -8606,5 +8606,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "OK",
  "region": "Great Plains",
  "photo": {"slug": "ponca-city", "alt": "The stone Marland Mansion with a red tile roof, balconies and flower beds under a blue sky", "pos": "50% 50%"}
+},
+{
+ "name": "Carlsbad & the Caverns",
+ "state": "New Mexico",
+ "airport": "KCNM",
+ "rwy": 7854,
+ "lat": 32.3375,
+ "lon": -104.2633,
+ "desc": "The gateway to Carlsbad Caverns National Park and its famous bat flights.",
+ "tags": ["Outdoors", "Scenic views", "Dining"],
+ "guide": "carlsbad-nm/",
+ "stateCode": "NM",
+ "region": "Mountain West",
+ "photo": {"slug": "carlsbad-nm", "alt": "Pale stalactites hanging from the ceiling of a cavern in Carlsbad Caverns National Park", "pos": "50% 50%"}
+},
+{
+ "name": "Silver City & the Gila",
+ "state": "New Mexico",
+ "airport": "KSVC",
+ "rwy": 6803,
+ "lat": 32.6365,
+ "lon": -108.156,
+ "desc": "A historic mining town near the gateway to the Gila Wilderness and the Gila Cliff Dwellings.",
+ "tags": ["History", "Outdoors", "Dining"],
+ "guide": "silver-city/",
+ "stateCode": "NM",
+ "region": "Mountain West",
+ "photo": {"slug": "silver-city", "alt": "A view over downtown Silver City, New Mexico, with mountains in the distance", "pos": "50% 50%"}
+},
+{
+ "name": "Las Cruces & Mesilla",
+ "state": "New Mexico",
+ "airport": "KLRU",
+ "rwy": 7506,
+ "lat": 32.2894,
+ "lon": -106.922,
+ "desc": "A Rio Grande valley city with a historic plaza village, wineries and the Organ Mountains.",
+ "tags": ["Dining", "Wine", "Scenic views"],
+ "guide": "las-cruces/",
+ "stateCode": "NM",
+ "region": "Mountain West",
+ "photo": {"slug": "las-cruces", "alt": "The twin white-capped towers of San Albino Church on the plaza in Mesilla, New Mexico", "pos": "50% 50%"}
 }
 ];
