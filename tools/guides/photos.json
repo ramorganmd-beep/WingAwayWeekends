@@ -5647,5 +5647,41 @@
     "h": 640,
     "caption": "Cabo San Lucas bay and the rocks at Land’s End.",
     "credit_html": "Cabo San Lucas bay, Stan Shebs, via <a href=\"https://commons.wikimedia.org/wiki/File:Cabo_San_Lucas_bay.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "bristol-tn": {
+    "slug": "bristol-tn",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The lit Bristol Virginia-Tennessee sign arching over State Street",
+    "w": 960,
+    "h": 640,
+    "caption": "The Bristol Virginia-Tennessee sign on State Street.",
+    "credit_html": "Bristol VA TN sign, Springfulutopia, via <a href=\"https://commons.wikimedia.org/wiki/File:Bristol_VA_TN_sign.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "frankfort-ky": {
+    "slug": "frankfort-ky",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The roofs and trees of downtown Frankfort, Kentucky, seen from a hilltop above the river valley",
+    "w": 960,
+    "h": 640,
+    "caption": "Downtown Frankfort seen from Fort Boone.",
+    "credit_html": "View from Fort Boone, CapCityMuseum, via <a href=\"https://commons.wikimedia.org/wiki/File:View_from_Fort_Boone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "mena": {
+    "slug": "mena",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The historic Kansas City Southern depot in Mena, Arkansas, with its red tile roof",
+    "w": 960,
+    "h": 640,
+    "caption": "The historic Kansas City Southern depot in Mena.",
+    "credit_html": "Mena November 2016 28 (Mena Kansas City Southern Depot), Michael Barera, via <a href=\"https://commons.wikimedia.org/wiki/File:Mena_November_2016_28_(Mena_Kansas_City_Southern_Depot).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
   }
 }

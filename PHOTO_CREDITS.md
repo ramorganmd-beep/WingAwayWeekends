@@ -3312,3 +3312,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Bristol & the Birthplace of Country Music
+
+- Title: Bristol VA TN sign.jpg
+- Photographer: Springfulutopia
+- Source: https://commons.wikimedia.org/wiki/File:Bristol_VA_TN_sign.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Frankfort & the Bourbon Trail
+
+- Title: View from Fort Boone.jpg
+- Photographer: CapCityMuseum
+- Source: https://commons.wikimedia.org/wiki/File:View_from_Fort_Boone.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Mena & the Ouachita Mountains
+
+- Title: Mena November 2016 28 (Mena Kansas City Southern Depot).jpg
+- Photographer: Michael Barera
+- Source: https://commons.wikimedia.org/wiki/File:Mena_November_2016_28_(Mena_Kansas_City_Southern_Depot).jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

@@ -14418,5 +14418,137 @@
         "sha256": "08fb47276608dd26933a2b46bbb99c366db9f3198c7d64675052b93a32da47cd"
       }
     ]
+  },
+  {
+    "destination": "Bristol & the Birthplace of Country Music",
+    "title": "Bristol VA TN sign.jpg",
+    "photographer": "Springfulutopia",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Bristol_VA_TN_sign.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Bristol_VA_TN_sign.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The lit Bristol Virginia-Tennessee sign arching over State Street",
+    "files": [
+      {
+        "path": "docs/assets/destinations/bristol-tn-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 126058,
+        "sha256": "fe80d7724a31272fc6fa91d323d87b2b22b1bd1e0028fb2d7d73e47a27f1562f"
+      },
+      {
+        "path": "docs/assets/destinations/bristol-tn-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 148094,
+        "sha256": "61468f79c53221abf30362c10650dc1c6f0022f36a292b763c4d43486fb33f5a"
+      },
+      {
+        "path": "docs/assets/destinations/bristol-tn-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 34840,
+        "sha256": "f28d6c54f3fedf7541b6095810edae15c0ff088b0662b42ab61e2c57223a6437"
+      },
+      {
+        "path": "docs/assets/destinations/bristol-tn-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 40348,
+        "sha256": "b48102da34f2a2f5960a25e459162c12a50f7cc1f0eb69920d01aebc34467b4e"
+      }
+    ]
+  },
+  {
+    "destination": "Frankfort & the Bourbon Trail",
+    "title": "View from Fort Boone.jpg",
+    "photographer": "CapCityMuseum",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:View_from_Fort_Boone.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:View_from_Fort_Boone.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The roofs and trees of downtown Frankfort, Kentucky, seen from a hilltop above the river valley",
+    "files": [
+      {
+        "path": "docs/assets/destinations/frankfort-ky-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 162540,
+        "sha256": "fd0c578d96c1c61ea8541c67b464142e456a07752f214a4007fbe7bf22e6d5a4"
+      },
+      {
+        "path": "docs/assets/destinations/frankfort-ky-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 170593,
+        "sha256": "e43e7caf9fefe8ab176ee110611a84600fbd71c86060ed00ec3722fd81bdfeb1"
+      },
+      {
+        "path": "docs/assets/destinations/frankfort-ky-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 39536,
+        "sha256": "09af4f0baaadba86af1179fd381f1e897e1eaabbdff0fb90f422344fd854cef7"
+      },
+      {
+        "path": "docs/assets/destinations/frankfort-ky-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 42175,
+        "sha256": "7cfd4c0ec5140ea0bc8eeeba550810250ffa7a4508047e40b772f7c82c12b178"
+      }
+    ]
+  },
+  {
+    "destination": "Mena & the Ouachita Mountains",
+    "title": "Mena November 2016 28 (Mena Kansas City Southern Depot).jpg",
+    "photographer": "Michael Barera",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Mena_November_2016_28_(Mena_Kansas_City_Southern_Depot).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Mena_November_2016_28_(Mena_Kansas_City_Southern_Depot).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The historic Kansas City Southern depot in Mena, Arkansas, with its red tile roof",
+    "files": [
+      {
+        "path": "docs/assets/destinations/mena-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 108066,
+        "sha256": "ae5422e48b670a3d10ed2c115a7fb04fdbc5b88acef019787499e4882d5de297"
+      },
+      {
+        "path": "docs/assets/destinations/mena-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 120998,
+        "sha256": "125eeb58dac5f18b9a65e187cea3731c9459c625387841e440a55e5ea331a7ac"
+      },
+      {
+        "path": "docs/assets/destinations/mena-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 24292,
+        "sha256": "ce01bcfffdafda302685823f90890aab3d79c7fa16e228f77573e7fb4b1f3960"
+      },
+      {
+        "path": "docs/assets/destinations/mena-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 29706,
+        "sha256": "9791a23554b3020920918038a6a78d845b6c414b9dd4f51bedbc514a2fca1ca6"
+      }
+    ]
   }
 ]

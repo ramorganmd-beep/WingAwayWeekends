@@ -8830,5 +8830,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "MX",
  "region": "Mexico",
  "photo": {"slug": "cabo-san-lucas", "alt": "Boats on the blue water of Cabo San Lucas bay below rocky headlands and hillside hotels", "pos": "50% 50%"}
+},
+{
+ "name": "Bristol & the Birthplace of Country Music",
+ "state": "Tennessee",
+ "airport": "KTRI",
+ "rwy": 8000,
+ "lat": 36.4752,
+ "lon": -82.4074,
+ "desc": "A state-line town where country music was first recorded, with a big speedway and a revived State Street.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "bristol-tn/",
+ "stateCode": "TN",
+ "region": "Southeast",
+ "photo": {"slug": "bristol-tn", "alt": "The lit Bristol Virginia-Tennessee sign arching over State Street", "pos": "50% 50%"}
+},
+{
+ "name": "Frankfort & the Bourbon Trail",
+ "state": "Kentucky",
+ "airport": "KFFT",
+ "rwy": 5506,
+ "lat": 38.1817,
+ "lon": -84.9068,
+ "desc": "Kentucky’s small river capital, with an old state capitol and a famous bourbon distillery.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "frankfort-ky/",
+ "stateCode": "KY",
+ "region": "Midwest",
+ "photo": {"slug": "frankfort-ky", "alt": "The roofs and trees of downtown Frankfort, Kentucky, seen from a hilltop above the river valley", "pos": "50% 50%"}
+},
+{
+ "name": "Mena & the Ouachita Mountains",
+ "state": "Arkansas",
+ "airport": "KMEZ",
+ "rwy": 5485,
+ "lat": 34.5455,
+ "lon": -94.2025,
+ "desc": "A mountain town on the Talimena Scenic Drive, with a state park lodge and national forest trails.",
+ "tags": ["Outdoors", "Scenic views", "Hiking"],
+ "guide": "mena/",
+ "stateCode": "AR",
+ "region": "Heartland",
+ "photo": {"slug": "mena", "alt": "The historic Kansas City Southern depot in Mena, Arkansas, with its red tile roof", "pos": "50% 50%"}
 }
 ];
