@@ -8959,5 +8959,49 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "AB",
  "region": "Canada",
  "photo": {"slug": "red-deer", "alt": "An aerial view of downtown Red Deer along the Red Deer River in autumn colors, with bridges crossing it", "pos": "50% 50%"}
+},
+{
+ "name": "Regina & Wascana Centre",
+ "state": "Saskatchewan",
+ "airport": "CYQR",
+ "rwy": 0,
+ "lat": 50.4319,
+ "lon": -104.6658,
+ "desc": "Saskatchewan’s capital: Wascana Centre, the Legislative Building and the RCMP Heritage Centre.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "regina/",
+ "stateCode": "SK",
+ "region": "Canada",
+ "photo": {"slug": "regina", "alt": "The Regina skyline glowing in sunrise light across the frozen Wascana Lake", "pos": "50% 50%"}
+},
+{
+ "name": "Swift Current & Cypress Hills",
+ "state": "Saskatchewan",
+ "airport": "CYYN",
+ "rwy": 4250,
+ "lat": 50.2919,
+ "lon": -107.6906,
+ "desc": "A prairie city near Cypress Hills Interprovincial Park and the Great Sand Hills.",
+ "tags": ["Outdoors", "Stays"],
+ "guide": "swift-current/",
+ "noaoe": true,
+ "stateCode": "SK",
+ "region": "Canada",
+ "photo": {"slug": "swift-current", "alt": "An aerial view of Swift Current along the railway and highway, with prairie fields beyond", "pos": "50% 50%"}
+},
+{
+ "name": "Yorkton & the Parkland",
+ "state": "Saskatchewan",
+ "airport": "CYQV",
+ "rwy": 4800,
+ "lat": 51.2647,
+ "lon": -102.4619,
+ "desc": "A parkland city with Ukrainian heritage, a Western Development Museum and a film festival.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "yorkton/",
+ "noaoe": true,
+ "stateCode": "SK",
+ "region": "Canada",
+ "photo": {"slug": "yorkton", "alt": "A historic brick bank building at a downtown Yorkton intersection under a cloudy sky", "pos": "50% 50%"}
 }
 ];

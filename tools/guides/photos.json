@@ -5755,5 +5755,41 @@
     "h": 640,
     "caption": "Downtown Red Deer and the river in autumn.",
     "credit_html": "Red Deer - Aerial - downtown bridges, Waynercook, via <a href=\"https://commons.wikimedia.org/wiki/File:Red_Deer_-_Aerial_-_downtown_bridges.jpg\">Wikimedia Commons</a>, <a href=\"https://commons.wikimedia.org/wiki/File:Red_Deer_-_Aerial_-_downtown_bridges.jpg\">Public domain</a>. Cropped and resized for display."
+  },
+  "regina": {
+    "slug": "regina",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Regina skyline glowing in sunrise light across the frozen Wascana Lake",
+    "w": 960,
+    "h": 640,
+    "caption": "Regina seen from Wascana Hill.",
+    "credit_html": "Regina seen from wascana hill, Daniel Paquet, via <a href=\"https://commons.wikimedia.org/wiki/File:Regina_seen_from_wascana_hill.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>. Cropped and resized for display."
+  },
+  "swift-current": {
+    "slug": "swift-current",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of Swift Current along the railway and highway, with prairie fields beyond",
+    "w": 960,
+    "h": 640,
+    "caption": "Swift Current from above.",
+    "credit_html": "Swift Current, Saskatchewan, Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Swift_Current,_Saskatchewan.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "yorkton": {
+    "slug": "yorkton",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A historic brick bank building at a downtown Yorkton intersection under a cloudy sky",
+    "w": 960,
+    "h": 640,
+    "caption": "A historic corner in downtown Yorkton.",
+    "credit_html": "YorktonDownTownStreet, SriMesh, via <a href=\"https://commons.wikimedia.org/wiki/File:YorktonDownTownStreet.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
   }
 }

@@ -3393,3 +3393,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: Public domain — https://commons.wikimedia.org/wiki/File:Red_Deer_-_Aerial_-_downtown_bridges.jpg
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Regina & Wascana Centre
+
+- Title: Regina seen from wascana hill.jpg
+- Photographer: Daniel Paquet
+- Source: https://commons.wikimedia.org/wiki/File:Regina_seen_from_wascana_hill.jpg
+- License: CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Swift Current & Cypress Hills
+
+- Title: Swift Current, Saskatchewan.jpg
+- Photographer: Quintin Soloviev
+- Source: https://commons.wikimedia.org/wiki/File:Swift_Current,_Saskatchewan.jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Yorkton & the Parkland
+
+- Title: YorktonDownTownStreet.JPG
+- Photographer: SriMesh
+- Source: https://commons.wikimedia.org/wiki/File:YorktonDownTownStreet.JPG
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

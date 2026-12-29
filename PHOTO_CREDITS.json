@@ -14814,5 +14814,137 @@
         "sha256": "22b7b6203de2119d71298798dc0cc525efbec0b871ca73f2350e9696f9c5e4c6"
       }
     ]
+  },
+  {
+    "destination": "Regina & Wascana Centre",
+    "title": "Regina seen from wascana hill.jpg",
+    "photographer": "Daniel Paquet",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Regina_seen_from_wascana_hill.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Regina_seen_from_wascana_hill.jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Regina skyline glowing in sunrise light across the frozen Wascana Lake",
+    "files": [
+      {
+        "path": "docs/assets/destinations/regina-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 69688,
+        "sha256": "c3efec32ef3d54133478a8a506997c346a9f21bc4779c264e39c937aa97ec27e"
+      },
+      {
+        "path": "docs/assets/destinations/regina-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 97144,
+        "sha256": "ac2b7f93177dc338831afacab8d8046cd390a4f9a61c24cf5fc31d04b0fd096a"
+      },
+      {
+        "path": "docs/assets/destinations/regina-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 19906,
+        "sha256": "0f2fb68225d24a9b0ca0f3ee6f0b5dbca375769b67ff8a96940d047eb35e613d"
+      },
+      {
+        "path": "docs/assets/destinations/regina-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 25758,
+        "sha256": "c785fe7fc35256aa7e86f4155b64d90125a29178426bfeed73f69a85a91765a3"
+      }
+    ]
+  },
+  {
+    "destination": "Swift Current & Cypress Hills",
+    "title": "Swift Current, Saskatchewan.jpg",
+    "photographer": "Quintin Soloviev",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Swift_Current,_Saskatchewan.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Swift_Current,_Saskatchewan.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of Swift Current along the railway and highway, with prairie fields beyond",
+    "files": [
+      {
+        "path": "docs/assets/destinations/swift-current-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 203842,
+        "sha256": "5a9b8ace0ef58a350cc950a38566f5685e312e965157ce50337d1ce9e3ab4cde"
+      },
+      {
+        "path": "docs/assets/destinations/swift-current-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 210079,
+        "sha256": "5026b828c931843013233f0d3ba9c3a1760a54e5a2e1face6a0f417179d5559f"
+      },
+      {
+        "path": "docs/assets/destinations/swift-current-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 48888,
+        "sha256": "eb2aae348e70fa759edab76cfd97ecd75759049cb859ead1c1737721d456befb"
+      },
+      {
+        "path": "docs/assets/destinations/swift-current-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 50275,
+        "sha256": "034bfc61e32f22a5e51f7255430aafd41a40306f78fe702ebd43618999d90e1e"
+      }
+    ]
+  },
+  {
+    "destination": "Yorkton & the Parkland",
+    "title": "YorktonDownTownStreet.JPG",
+    "photographer": "SriMesh",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:YorktonDownTownStreet.JPG",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:YorktonDownTownStreet.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A historic brick bank building at a downtown Yorkton intersection under a cloudy sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/yorkton-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 49738,
+        "sha256": "19406028d940d851054f795fc5baf05efaf8975c615c3ba20076e3e1df6282fa"
+      },
+      {
+        "path": "docs/assets/destinations/yorkton-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 82127,
+        "sha256": "0bd8ce3854abb45ae0c02fccbf068372b6343ea4e13d99e535f8b115e0e2208f"
+      },
+      {
+        "path": "docs/assets/destinations/yorkton-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 19126,
+        "sha256": "415b2de2da5fae2666f0b8c5090e634b9806c766e51f4002a593c9b049a14af5"
+      },
+      {
+        "path": "docs/assets/destinations/yorkton-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 27509,
+        "sha256": "8e5c026617224c0bdc198f46021dbe805b958e193110b375cfa00ca57e9319a9"
+      }
+    ]
   }
 ]
