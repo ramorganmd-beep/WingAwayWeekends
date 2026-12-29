@@ -100,6 +100,34 @@ def bahamas_block(d):
             '<p class="wa-bx-ca" hidden style="margin:10px 0 0;font-size:14px;color:#8a3b12;font-weight:600">Flying from Canada? This checklist is written for U.S.-based pilots. Canadian pilots and aircraft have different steps, including returning to Canada through CBSA (CANPASS) and any U.S. stops on the way; confirm with Transport Canada, CBSA and NAV CANADA before you go.</p>'
             f'<p style="margin:12px 0 0;font-size:14px;color:#526471">Checked {BAHAMAS_CHECKED}. Rules and fees change, so confirm before every trip: ' + BS_LINKS + '</p></div></section>' + HOMEJS + END)
 
+
+# ---- Mexico (our overview /flying-to-mexico/, checked Dec 21, 2026 against AOPA's June 2026 Mexico entry update and AOPA's Mexico page) ----
+MEXICO_CHECKED = 'December 21, 2026'
+MX_BEFORE = ['<b>Read our <a href="../flying-to-mexico/">Mexico overview</a> first.</b> AOPA reports Mexico’s private-aircraft rules have changed several times since 2024, are applied differently from airport to airport, and are still changing. Many pilots use a Mexico handling company while the rules settle.',
+    '<b>Documents on board, matching exactly:</b> airworthiness and registration certificates, radio station licence, pilot certificate and medical, and passports for everyone aboard. The registered owner’s name should match your insurance.',
+    '<b>Insurance:</b> a policy that covers Mexico and shows the registration number. AOPA still recommends a Mexican liability policy, because some officials may not accept a U.S. one.',
+    '<b>Equipment:</b> a 406 MHz ELT, a Mode C transponder and ADS-B Out (1090 ES) for controlled airspace. U.S.-registered experimental (amateur-built) aircraft are currently prohibited, per AOPA.',
+    '<b>Safety:</b> the State Department rates each Mexican state separately. As reported for its May 2026 update, Baja California Sur was Level 2; check the current advisory for every state you land in or overfly.']
+MX_GOING = ['AOPA reports that since mid-2026 Mexico’s civil aviation agency (AFAC) has asked U.S. aircraft to email a document package and get approval before each flight: the entry, every leg inside Mexico and the departure. Ask your handler what applies on your dates.',
+    'File an ICAO flight plan and stay on a flight plan the whole time you are in Mexico. Night VFR is prohibited, with limited exceptions near the border.',
+    'File U.S. departure eAPIS at least 60 minutes before takeoff and wait for CBP departure clearance, as set out in your Notification of Receipt email, before you leave the U.S.',
+    'Make your <b>first landing at a Mexican airport of entry</b>; no stops before it. Tourist entry forms are handled there. Mexico also has its own electronic passenger and crew list, in two steps (before departure, and again after the doors close), separate from U.S. eAPIS.',
+    'AOPA reports a per-flight fee of about US$160 for private flights in and out, plus airport charges that vary. Mexico’s military now operates the civil airports and pilots have reported ramp checks.']
+MX_HOME = [CBP_RETURN,
+    'Land first at a U.S. airport of entry and stay with the aircraft until CBP clears you.',
+    'Foreign aircraft may not use airstrips classed as private use, so plan on airports in Mexico’s AIP.']
+MX_LINKS = ('<a href="https://www.aopa.org/travel/international-travel/mexico" target="_blank" rel="noopener">AOPA Mexico page</a> · '
+            '<a href="https://eapis.cbp.dhs.gov/" target="_blank" rel="noopener">CBP eAPIS</a> · ' + CBP_LINK + ' · '
+            '<a href="https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories.html/" target="_blank" rel="noopener">State Department advisories</a>')
+def mexico_block(d):
+    return (START + '<section id="border" style="padding-top:0"><div style="background:#fbf1ea;border:1px solid #ecd0bd;border-radius:3px;padding:20px 22px">'
+            '<span class="eyebrow">International flight</span><h2 style="margin:6px 0 8px">Flying to Mexico</h2>'
+            f'<p style="margin:0 0 10px"><b>Read this first.</b> {d["airport"]} is in Mexico, and the rules for private aircraft are in flux. Treat this as an overview, not a checklist, and use a handler if you can. Our <a href="../flying-to-mexico/">Mexico overview</a> has more.</p>'
+            '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Before you go</summary><ul style="line-height:1.6">' + li(MX_BEFORE) + '</ul></details>'
+            '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Flying into Mexico</summary><ul style="line-height:1.6">' + li(MX_GOING) + '</ul></details>'
+            '<details style="margin:6px 0"><summary style="cursor:pointer;font-weight:700">Coming home to the U.S.</summary><ul style="line-height:1.6">' + li(MX_HOME) + '</ul></details>'
+            f'<p style="margin:12px 0 0;font-size:14px;color:#526471">Checked {MEXICO_CHECKED}. Rules and fees change, so confirm before every trip: ' + MX_LINKS + '</p></div></section>' + HOMEJS + END)
+
 # ---- Canada -> U.S. (checked Dec 2, 2026 against Transport Canada ASL 3/2026, CBSA CANPASS "Report your entry", CBP GA FAQ and DTOPS) ----
 CA2US_CHECKED = 'December 2, 2026'
 CA2US_BEFORE = ['<b>Passports</b> (or NEXUS cards) for everyone aboard.',
@@ -136,6 +164,6 @@ if __name__ == '__main__':
     if d:
         i = s.find('<section id="flight"'); j = s.find('</section>', i) + len('</section>')
         if i >= 0:
-            blk = block(slug, d) if d.get('region') == 'Canada' else bahamas_block(d) if d.get('region') == 'Bahamas' else us_from_canada_block(d)
+            blk = block(slug, d) if d.get('region') == 'Canada' else bahamas_block(d) if d.get('region') == 'Bahamas' else mexico_block(d) if d.get('region') == 'Mexico' else us_from_canada_block(d)
             s = s[:j] + '\n' + blk + s[j:]
     path.write_text(s)

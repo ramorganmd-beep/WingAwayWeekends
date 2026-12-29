@@ -14374,5 +14374,49 @@
         "sha256": "47b5ccb7aa4c00e757ae2cdb35e63f680c5b4877868d1d835f3445d470d2579c"
       }
     ]
+  },
+  {
+    "destination": "Cabo San Lucas & Los Cabos",
+    "title": "Cabo San Lucas bay.jpg",
+    "photographer": "Stan Shebs",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Cabo_San_Lucas_bay.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Cabo_San_Lucas_bay.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Boats on the blue water of Cabo San Lucas bay below rocky headlands and hillside hotels",
+    "files": [
+      {
+        "path": "docs/assets/destinations/cabo-san-lucas-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 171104,
+        "sha256": "3e88f60bb9985d8e17f8de124f1e5d455645398e8b57be4e8601dad5a5e16f04"
+      },
+      {
+        "path": "docs/assets/destinations/cabo-san-lucas-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 170033,
+        "sha256": "b76b9be2397a9be5f279d7f9d583782dfb382fc89647d5814be9fd4c55d45c06"
+      },
+      {
+        "path": "docs/assets/destinations/cabo-san-lucas-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 44166,
+        "sha256": "61accfe3fb8abee25c358d49262a40f1c84fa3a2058b0420ea9e1850845a29b2"
+      },
+      {
+        "path": "docs/assets/destinations/cabo-san-lucas-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 43923,
+        "sha256": "08fb47276608dd26933a2b46bbb99c366db9f3198c7d64675052b93a32da47cd"
+      }
+    ]
   }
 ]

@@ -72,7 +72,7 @@ def main():
             'As reported for its May 2026 update, Yucatán was Level 1, and Baja California Sur and Quintana Roo, home to Los Cabos, La Paz, Loreto and Cancún, were Level 2. '
             f'Several states were Level 4. Check the <a href="{STATE}" target="_blank" rel="noopener">current advisory</a> for every state you will land in or overfly.</p></section>\n'
             '<section class="ds-group"><h2>Mexico weekend guides</h2>'
-            '<p style="max-width:820px">We are holding our Mexico guides, for places such as Mérida, Loreto and La Paz, until the entry rules settle. '
+            '<p style="max-width:820px">Our first Mexico weekend guide is <a href="../cabo-san-lucas/">Cabo San Lucas</a>. We are holding other Mexico guides, for places such as Mérida, Loreto and La Paz, until the entry rules settle. '
             'Meanwhile, the <a href="../flying-to-the-bahamas/">Bahamas</a> and <a href="../flying-to-the-us-from-canada/">Canada</a> checklists cover '
             'the other international weekends, and the <a href="../fly-in-events/">2027 fly-in calendar</a> lists the big U.S. events, where Mexico forums are common. '
             'Flown to Mexico recently? <a href="mailto:hello@wingawayweekends.com?subject=Flying%20to%20Mexico%20report">Tell us what happened</a>; we will update this page.</p></section>\n'

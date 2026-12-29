@@ -1101,6 +1101,15 @@ GROUND = {
         'norental': 'No: plan on a rental car',
         'checked': 'Dec 2026',
     },
+    'cabo-san-lucas': {
+        'fbo': 'PrimeSky · +52 624 146 5111 (per directories; confirm)',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO',
+        'ride': 'Not confirmed',
+        'town': 'Cabo San Lucas is about 30 to 50 minutes by road from the airport per travel guides; arrange a transfer ahead',
+        'norental': 'No: plan on a rental car',
+        'checked': 'Dec 2026',
+    },
     'staniel-cay': {
         'fbo': 'No FBO, no fuel and no customs; call the Staniel Cay Yacht Club ahead (242-355-2024)',
         'crew': 'None',

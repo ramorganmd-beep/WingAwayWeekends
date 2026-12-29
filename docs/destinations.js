@@ -8816,5 +8816,19 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "WY",
  "region": "Mountain West",
  "photo": {"slug": "casper", "alt": "The city of Casper and the plains beyond seen from a pine-lined turnout on Casper Mountain", "pos": "50% 50%"}
+},
+{
+ "name": "Cabo San Lucas & Los Cabos",
+ "state": "Mexico",
+ "airport": "MMSD",
+ "rwy": 9843,
+ "lat": 23.1518,
+ "lon": -109.7211,
+ "desc": "The tip of Baja: the Arch at Land’s End, whale watching in winter and beach resorts.",
+ "tags": ["Beach", "Scenic views", "Dining", "Stays"],
+ "guide": "cabo-san-lucas/",
+ "stateCode": "MX",
+ "region": "Mexico",
+ "photo": {"slug": "cabo-san-lucas", "alt": "Boats on the blue water of Cabo San Lucas bay below rocky headlands and hillside hotels", "pos": "50% 50%"}
 }
 ];

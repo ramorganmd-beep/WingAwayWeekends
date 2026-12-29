@@ -23,7 +23,7 @@ MIN_GUIDES = 4
 GROUPS = {'ATL': ('Atlantic Canada', ('NS', 'NB', 'PE', 'NL')), 'PRA': ('Canadian Prairies', ('SK', 'MB'))}
 ORDER = ['Northeast', 'Mid-Atlantic', 'Southeast', 'Florida', 'Midwest', 'Heartland', 'Texas', 'Great Plains',
          'Mountain West', 'Southern California', 'Central California', 'Northern California', 'Pacific Northwest',
-         'Alaska', 'Hawaii', 'Canada', 'Bahamas']
+         'Alaska', 'Hawaii', 'Canada', 'Bahamas', 'Mexico']
 e = lambda x: html.escape(str(x), quote=True)
 
 

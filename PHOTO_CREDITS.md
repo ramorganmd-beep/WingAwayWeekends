@@ -3303,3 +3303,12 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Cabo San Lucas & Los Cabos
+
+- Title: Cabo San Lucas bay.jpg
+- Photographer: Stan Shebs
+- Source: https://commons.wikimedia.org/wiki/File:Cabo_San_Lucas_bay.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

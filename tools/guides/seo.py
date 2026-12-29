@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE = 'https://wingawayweekends.com'
-COUNTRY = {'Canada': 'CA', 'Bahamas': 'BS'}
+COUNTRY = {'Canada': 'CA', 'Bahamas': 'BS', 'Mexico': 'MX'}
 
 
 def load_dests():

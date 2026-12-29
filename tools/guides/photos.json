@@ -5635,5 +5635,17 @@
     "h": 640,
     "caption": "Casper seen from Casper Mountain.",
     "credit_html": "Casper from Casper Mountain, Milonica, via <a href=\"https://commons.wikimedia.org/wiki/File:Casper_from_Casper_Mountain.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "cabo-san-lucas": {
+    "slug": "cabo-san-lucas",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Boats on the blue water of Cabo San Lucas bay below rocky headlands and hillside hotels",
+    "w": 960,
+    "h": 640,
+    "caption": "Cabo San Lucas bay and the rocks at Land’s End.",
+    "credit_html": "Cabo San Lucas bay, Stan Shebs, via <a href=\"https://commons.wikimedia.org/wiki/File:Cabo_San_Lucas_bay.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
   }
 }
