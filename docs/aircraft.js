@@ -20,6 +20,7 @@
     ['sf50', 'Cirrus Vision Jet SF50 (Jet A)', 300, 60, 20, 15, 296, 45, 'land'],
     ['a36', 'Beechcraft Bonanza A36', 165, 15, 15, 3, 74, 45, 'land'],
     ['m20j', 'Mooney M20J 201', 150, 9.5, 15, 2, 64, 45, 'land'],
+    ['m20r', 'Mooney M20R Ovation', 165, 15, 15, 3, 89, 45, 'land'],
     ['tbm960', 'Daher TBM 960 (Jet A)', 300, 55, 20, 15, 291, 45, 'land'],
     ['pa18f', 'Piper PA-18 Super Cub on floats', 85, 9, 15, 2, 36, 45, 'float'],
     ['c170f', 'Cessna 170B on floats', 90, 8, 15, 2, 37, 45, 'float'],
