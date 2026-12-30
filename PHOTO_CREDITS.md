@@ -3528,3 +3528,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Gaspé & Forillon National Park
+
+- Title: Forillon National Park of Canada 1.jpg
+- Photographer: Dlanglois
+- Source: https://commons.wikimedia.org/wiki/File:Forillon_National_Park_of_Canada_1.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Sherbrooke, Magog & Lake Memphrémagog
+
+- Title: Magog, Quebec - marina.jpg
+- Photographer: Cantons-de-l'Est
+- Source: https://commons.wikimedia.org/wiki/File:Magog,_Quebec_-_marina.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Georgetown, Milton & Delaware’s Inland Sussex
+
+- Title: Milton Delaware.jpg
+- Photographer: Tim Kiser (Malepheasant)
+- Source: https://commons.wikimedia.org/wiki/File:Milton_Delaware.jpg
+- License: CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

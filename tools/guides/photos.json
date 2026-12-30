@@ -5935,5 +5935,41 @@
     "h": 640,
     "caption": "North Christian Church at dusk.",
     "credit_html": "North Christian Church, Bartholomew county, Columbus, IN, Siddharth Banerjee, via <a href=\"https://commons.wikimedia.org/wiki/File:North_Christian_Church,_Bartholomew_county,_Columbus,_IN.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "gaspe": {
+    "slug": "gaspe",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Sea cliffs and a rocky headland on the coast of Forillon National Park in Québec",
+    "w": 960,
+    "h": 640,
+    "caption": "The coast of Forillon National Park.",
+    "credit_html": "Forillon National Park of Canada 1, Dlanglois, via <a href=\"https://commons.wikimedia.org/wiki/File:Forillon_National_Park_of_Canada_1.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "sherbrooke": {
+    "slug": "sherbrooke",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The marina and waterfront at Magog on Lake Memphrémagog",
+    "w": 960,
+    "h": 640,
+    "caption": "The marina at Magog on Lake Memphrémagog.",
+    "credit_html": "Magog, Quebec - marina, Cantons-de-l'Est, via <a href=\"https://commons.wikimedia.org/wiki/File:Magog,_Quebec_-_marina.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "georgetown-de": {
+    "slug": "georgetown-de",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Main Street in Milton, Delaware, lined with brick shops",
+    "w": 960,
+    "h": 640,
+    "caption": "Main Street in Milton, Delaware.",
+    "credit_html": "Milton Delaware, Tim Kiser (Malepheasant), via <a href=\"https://commons.wikimedia.org/wiki/File:Milton_Delaware.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\">CC BY-SA 2.5</a>. Cropped and resized for display."
   }
 }

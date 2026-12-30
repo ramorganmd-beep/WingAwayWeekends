@@ -15474,5 +15474,137 @@
         "sha256": "5fca495c1b2905697f21b3623c206c6ce9e70a8a91c97df6012d5c893504089b"
       }
     ]
+  },
+  {
+    "destination": "Gaspé & Forillon National Park",
+    "title": "Forillon National Park of Canada 1.jpg",
+    "photographer": "Dlanglois",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Forillon_National_Park_of_Canada_1.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Forillon_National_Park_of_Canada_1.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Sea cliffs and a rocky headland on the coast of Forillon National Park in Québec",
+    "files": [
+      {
+        "path": "docs/assets/destinations/gaspe-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 109734,
+        "sha256": "e13d2506e39dbb588a202b1f112ef1d09e26489924c1e0cb3c0d9cb899653088"
+      },
+      {
+        "path": "docs/assets/destinations/gaspe-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 119814,
+        "sha256": "ea4c2cc26793b2018b3a62c4188b2be04d0ad558b0d8a25315dde1e7963e32c1"
+      },
+      {
+        "path": "docs/assets/destinations/gaspe-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 28004,
+        "sha256": "47c72297563a1792b152a9738b5e92f54f8e8f5f2b21b3765d1ef9c117b5c704"
+      },
+      {
+        "path": "docs/assets/destinations/gaspe-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 30944,
+        "sha256": "71b6dfbb7d091e3b227e58b3743e601f93a2639278fe22ec714e3173fe7e41ba"
+      }
+    ]
+  },
+  {
+    "destination": "Sherbrooke, Magog & Lake Memphrémagog",
+    "title": "Magog, Quebec - marina.jpg",
+    "photographer": "Cantons-de-l'Est",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Magog,_Quebec_-_marina.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Magog,_Quebec_-_marina.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The marina and waterfront at Magog on Lake Memphrémagog",
+    "files": [
+      {
+        "path": "docs/assets/destinations/sherbrooke-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 160308,
+        "sha256": "7752465bf5ab31d4a82376ff2cf230c4e1b2da21767bacbe1568d1064b0376eb"
+      },
+      {
+        "path": "docs/assets/destinations/sherbrooke-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 166112,
+        "sha256": "aa1e05aa6a0d7d0c38f181f6c8b261002834c77a8789d56e2b608dca0010e9ec"
+      },
+      {
+        "path": "docs/assets/destinations/sherbrooke-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 37818,
+        "sha256": "ba28f9534c75ac7f69048da297e866eb3e2916dd68c46a5afbe25e610abf923d"
+      },
+      {
+        "path": "docs/assets/destinations/sherbrooke-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 39753,
+        "sha256": "c3efd9d364df5d561d0772e96ef47e7798e5a720d5d59e1285ca9f85e6ca05f3"
+      }
+    ]
+  },
+  {
+    "destination": "Georgetown, Milton & Delaware’s Inland Sussex",
+    "title": "Milton Delaware.jpg",
+    "photographer": "Tim Kiser (Malepheasant)",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Milton_Delaware.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Milton_Delaware.jpg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Main Street in Milton, Delaware, lined with brick shops",
+    "files": [
+      {
+        "path": "docs/assets/destinations/georgetown-de-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 152736,
+        "sha256": "584faa705dcbc205c02be9e97c99db1c63afbb7db2f6cd6e857a19c41ca13fee"
+      },
+      {
+        "path": "docs/assets/destinations/georgetown-de-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 161490,
+        "sha256": "b5361e073c74dcd87e62c5cfa2a8678121b3738861cfe54eee492a0959759caf"
+      },
+      {
+        "path": "docs/assets/destinations/georgetown-de-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 38610,
+        "sha256": "34ab8eb3dc8d71cea3433d034aa43413fb05b8a55636d899c157ff62bc8ce141"
+      },
+      {
+        "path": "docs/assets/destinations/georgetown-de-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 43044,
+        "sha256": "59d65d4d961136f42cc09e44ff7340da56374e3c443b2fc6d7e712e8b84919ce"
+      }
+    ]
   }
 ]

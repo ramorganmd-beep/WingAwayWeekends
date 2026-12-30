@@ -9176,5 +9176,48 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "IN",
  "region": "Midwest",
  "photo": {"slug": "columbus-in", "alt": "North Christian Church in Columbus, Indiana, its tall spire against a purple twilight sky", "pos": "50% 50%"}
+},
+{
+ "name": "Gaspé & Forillon National Park",
+ "state": "Québec",
+ "airport": "CYGP",
+ "rwy": 5488,
+ "lat": 48.7753,
+ "lon": -64.4786,
+ "desc": "The tip of the Gaspé Peninsula: Forillon National Park’s sea cliffs, lighthouses and seafood, and a drive to Percé Rock.",
+ "tags": ["Scenic views", "Hiking", "Dining"],
+ "guide": "gaspe/",
+ "noaoe": true,
+ "stateCode": "QC",
+ "region": "Canada",
+ "photo": {"slug": "gaspe", "alt": "Sea cliffs and a rocky headland on the coast of Forillon National Park in Québec", "pos": "50% 50%"}
+},
+{
+ "name": "Sherbrooke & Magog on the Lake",
+ "state": "Québec",
+ "airport": "CYSC",
+ "rwy": 6000,
+ "lat": 45.4386,
+ "lon": -71.6914,
+ "desc": "Quebec’s Eastern Townships: a university city with strong restaurants, the lakeside town of Magog and Mont-Orford.",
+ "tags": ["Lake", "Dining", "Outdoors"],
+ "guide": "sherbrooke/",
+ "stateCode": "QC",
+ "region": "Canada",
+ "photo": {"slug": "sherbrooke", "alt": "The marina and waterfront at Magog on Lake Memphrémagog", "pos": "50% 50%"}
+},
+{
+ "name": "Georgetown, Milton & Delaware’s Inland Sussex",
+ "state": "Delaware",
+ "airport": "KGED",
+ "rwy": 5500,
+ "lat": 38.6876,
+ "lon": -75.3593,
+ "desc": "Delaware’s quieter side: a walkable Milton Main Street, the Dogfish Head tree house and Prime Hook wildlife refuge.",
+ "tags": ["Outdoors", "History", "Dining"],
+ "guide": "georgetown-de/",
+ "stateCode": "DE",
+ "region": "Mid-Atlantic",
+ "photo": {"slug": "georgetown-de", "alt": "Main Street in Milton, Delaware, lined with brick shops", "pos": "50% 50%"}
 }
 ];
