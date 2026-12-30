@@ -3555,3 +3555,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Trois-Rivières & the Old Town on the St. Lawrence
+
+- Title: Centre-ville de Trois-Rivières.jpg
+- Photographer: Quintin Soloviev
+- Source: https://commons.wikimedia.org/wiki/File:Centre-ville_de_Trois-Rivières.jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Saguenay & the Fjord Country
+
+- Title: 2016-09 Saguenay river 01.jpg
+- Photographer: 0x010C
+- Source: https://commons.wikimedia.org/wiki/File:2016-09_Saguenay_river_01.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Rivière-du-Loup & the St. Lawrence Estuary
+
+- Title: RdL parc de la pointe.jpg
+- Photographer: IrksomeBuccaneer2635
+- Source: https://commons.wikimedia.org/wiki/File:RdL_parc_de_la_pointe.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

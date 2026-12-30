@@ -5971,5 +5971,41 @@
     "h": 640,
     "caption": "Main Street in Milton, Delaware.",
     "credit_html": "Milton Delaware, Tim Kiser (Malepheasant), via <a href=\"https://commons.wikimedia.org/wiki/File:Milton_Delaware.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\">CC BY-SA 2.5</a>. Cropped and resized for display."
+  },
+  "trois-rivieres": {
+    "slug": "trois-rivieres",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of the streets and rooftops of downtown Trois-Rivières in winter",
+    "w": 960,
+    "h": 640,
+    "caption": "Downtown Trois-Rivières from above.",
+    "credit_html": "Centre-ville de Trois-Rivières, Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Centre-ville_de_Trois-Rivières.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "saguenay": {
+    "slug": "saguenay",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A green bridge crossing the Saguenay River at Chicoutimi with wooded hills behind",
+    "w": 960,
+    "h": 640,
+    "caption": "The Saguenay River at Chicoutimi.",
+    "credit_html": "2016-09 Saguenay river 01, 0x010C, via <a href=\"https://commons.wikimedia.org/wiki/File:2016-09_Saguenay_river_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "riviere-du-loup": {
+    "slug": "riviere-du-loup",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Large letters spelling RdL on a grassy point above the St. Lawrence estuary",
+    "w": 960,
+    "h": 640,
+    "caption": "The RdL sign at the Pointe park above the St. Lawrence.",
+    "credit_html": "RdL parc de la pointe, IrksomeBuccaneer2635, via <a href=\"https://commons.wikimedia.org/wiki/File:RdL_parc_de_la_pointe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
   }
 }

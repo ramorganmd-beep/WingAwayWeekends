@@ -9219,5 +9219,48 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "DE",
  "region": "Mid-Atlantic",
  "photo": {"slug": "georgetown-de", "alt": "Main Street in Milton, Delaware, lined with brick shops", "pos": "50% 50%"}
+},
+{
+ "name": "Trois-Rivières & the Old Town on the St. Lawrence",
+ "state": "Québec",
+ "airport": "CYRQ",
+ "rwy": 9006,
+ "lat": 46.3528,
+ "lon": -72.6794,
+ "desc": "One of Canada’s oldest cities: an old town on the St. Lawrence, a pilgrimage basilica and strong restaurants, from a 9,006-ft runway.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "trois-rivieres/",
+ "stateCode": "QC",
+ "region": "Canada",
+ "photo": {"slug": "trois-rivieres", "alt": "An aerial view of the streets and rooftops of downtown Trois-Rivières in winter", "pos": "50% 50%"}
+},
+{
+ "name": "Saguenay & the Fjord Country",
+ "state": "Québec",
+ "airport": "CYBG",
+ "rwy": 10000,
+ "lat": 48.3306,
+ "lon": -70.9964,
+ "desc": "The Saguenay fjord and Chicoutimi’s riverfront, a pulp-mill museum and a serious restaurant scene.",
+ "tags": ["Scenic views", "Outdoors", "Dining"],
+ "guide": "saguenay/",
+ "stateCode": "QC",
+ "region": "Canada",
+ "photo": {"slug": "saguenay", "alt": "A green bridge crossing the Saguenay River at Chicoutimi with wooded hills behind", "pos": "50% 50%"}
+},
+{
+ "name": "Rivière-du-Loup & the St. Lawrence Estuary",
+ "state": "Québec",
+ "airport": "CYRI",
+ "rwy": 6000,
+ "lat": 47.7644,
+ "lon": -69.5847,
+ "desc": "A St. Lawrence waterfront town with a falls park, a lighthouse island and a ferry across the estuary.",
+ "tags": ["Scenic views", "Stays", "Dining"],
+ "guide": "riviere-du-loup/",
+ "noaoe": true,
+ "stateCode": "QC",
+ "region": "Canada",
+ "photo": {"slug": "riviere-du-loup", "alt": "Large letters spelling RdL on a grassy point above the St. Lawrence estuary", "pos": "50% 50%"}
 }
 ];

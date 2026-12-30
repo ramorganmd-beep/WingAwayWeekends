@@ -15606,5 +15606,137 @@
         "sha256": "59d65d4d961136f42cc09e44ff7340da56374e3c443b2fc6d7e712e8b84919ce"
       }
     ]
+  },
+  {
+    "destination": "Trois-Rivières & the Old Town on the St. Lawrence",
+    "title": "Centre-ville de Trois-Rivières.jpg",
+    "photographer": "Quintin Soloviev",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Centre-ville_de_Trois-Rivières.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Centre-ville_de_Trois-Rivières.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of the streets and rooftops of downtown Trois-Rivières in winter",
+    "files": [
+      {
+        "path": "docs/assets/destinations/trois-rivieres-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 171316,
+        "sha256": "f90693e986b0fa43713592282a0d98498ba319f59ae338cc90fdc2a93e7e7070"
+      },
+      {
+        "path": "docs/assets/destinations/trois-rivieres-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 188337,
+        "sha256": "b170a674df0a36ec710f3165eeb22f0211bf5e36e4307dfbe8bdbf194360af1a"
+      },
+      {
+        "path": "docs/assets/destinations/trois-rivieres-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 47194,
+        "sha256": "f5fecbd9d6970b7682e57b62371ad4bffc7cbc81bd837bfae7648e802f82d7ef"
+      },
+      {
+        "path": "docs/assets/destinations/trois-rivieres-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 50764,
+        "sha256": "a934843c2e9313be3c2d913104f4262fe5a52af5a128a067412477b811d469b0"
+      }
+    ]
+  },
+  {
+    "destination": "Saguenay & the Fjord Country",
+    "title": "2016-09 Saguenay river 01.jpg",
+    "photographer": "0x010C",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:2016-09_Saguenay_river_01.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:2016-09_Saguenay_river_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A green bridge crossing the Saguenay River at Chicoutimi with wooded hills behind",
+    "files": [
+      {
+        "path": "docs/assets/destinations/saguenay-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 90574,
+        "sha256": "e9691e4f199a6ea20f1c72fd10a78ce1488c361dc30685f29821e1b55328bda0"
+      },
+      {
+        "path": "docs/assets/destinations/saguenay-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 108006,
+        "sha256": "acf16b7aa845b9e8b9d863c9670637483bf6ecd26229129a08809e213bd16925"
+      },
+      {
+        "path": "docs/assets/destinations/saguenay-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 24868,
+        "sha256": "6cd6cb38d9b731c88f266716587ee4ec16080e8ae4cabbe9b2bb22cd290795dc"
+      },
+      {
+        "path": "docs/assets/destinations/saguenay-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 29199,
+        "sha256": "e6078048f1d4fa8d943b47bc7b94987b632008494096ef37170dee5813000970"
+      }
+    ]
+  },
+  {
+    "destination": "Rivière-du-Loup & the St. Lawrence Estuary",
+    "title": "RdL parc de la pointe.jpg",
+    "photographer": "IrksomeBuccaneer2635",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:RdL_parc_de_la_pointe.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:RdL_parc_de_la_pointe.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Large letters spelling RdL on a grassy point above the St. Lawrence estuary",
+    "files": [
+      {
+        "path": "docs/assets/destinations/riviere-du-loup-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 142214,
+        "sha256": "0650c700dcfe8be536682bd5cac5b3317c0cfcb79dd1c2c8a9c1d369973c5e1b"
+      },
+      {
+        "path": "docs/assets/destinations/riviere-du-loup-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 150821,
+        "sha256": "fb676e70a955ae6533461830fafddbefe7c7c6abdb99791382399d8aa501d3e4"
+      },
+      {
+        "path": "docs/assets/destinations/riviere-du-loup-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 34350,
+        "sha256": "4a9e478df86dbd312e4a7b50aacd3e8da19a76a43ca6bf34e7ad2f204e20defe"
+      },
+      {
+        "path": "docs/assets/destinations/riviere-du-loup-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 37147,
+        "sha256": "2de103d95381f59a0baac7906193feca2395038f83ed57d996d17bc93c145da0"
+      }
+    ]
   }
 ]
