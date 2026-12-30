@@ -11,6 +11,7 @@
   var PRESETS = [
     ['c170', 'Cessna 170B', 105, 8, 15, 2, 37, 45, 'land'],
     ['c172', 'Cessna 172S Skyhawk', 122, 8.5, 15, 2, 53, 45, 'land'],
+    ['c182', 'Cessna 182 Skylane', 140, 13, 15, 3, 87, 45, 'land'],
     ['pa28', 'Piper PA-28-181 Archer', 125, 10, 15, 2, 48, 45, 'land'],
     ['pa32', 'Piper PA-32 Cherokee Six', 140, 15, 15, 3, 84, 45, 'land'],
     ['pa32r', 'Piper PA-32R Saratoga (retractable)', 150, 16, 15, 3, 98, 45, 'land'],
