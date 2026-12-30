@@ -21,6 +21,7 @@
     ['sr22t', 'Cirrus SR22T', 190, 18, 15, 3, 92, 45, 'land'],
     ['sf50', 'Cirrus Vision Jet SF50 (Jet A)', 300, 60, 20, 15, 296, 45, 'land'],
     ['a36', 'Beechcraft Bonanza A36', 165, 15, 15, 3, 74, 45, 'land'],
+    ['g36', 'Beechcraft Bonanza G36', 170, 16, 15, 3, 74, 45, 'land'],
     ['m20j', 'Mooney M20J 201', 150, 9.5, 15, 2, 64, 45, 'land'],
     ['m20r', 'Mooney M20R Ovation', 165, 15, 15, 3, 89, 45, 'land'],
     ['tbm960', 'Daher TBM 960 (Jet A)', 300, 55, 20, 15, 291, 45, 'land'],
