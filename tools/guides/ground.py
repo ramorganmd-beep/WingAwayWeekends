@@ -1336,8 +1336,8 @@ GROUND = {
         'checked': 'Dec 2026',
     },
     'sherbrooke': {
-        'fbo': 'Sherbrooke Airport · phone not verified',
-        'crew': 'Not confirmed; ask the FBO',
+        'fbo': 'CDAS Sherbrooke · 819-832-4314',
+        'crew': 'Crew cars listed; ask the FBO',
         'rental': 'Not confirmed; ask the FBO',
         'ride': 'Not confirmed',
         'town': 'A car is needed; arrange ahead',

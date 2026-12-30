@@ -26,19 +26,16 @@ GUIDE = {'slug': 'sherbrooke',
           'about 6,000 ft. Canada is an international flight, so read the border box first. Most signs and menus are in French.',
  'pills': ['Lake', 'Dining', 'Outdoors'],
  'flight': {'title': 'One 6,000-ft asphalt runway, no tower.',
-            'intro': 'CYSC is at about 792 ft, with one asphalt runway, about 6,000 x 150 ft (14/32 per AirNav, 13/31 per another directory, with '
-                     'lengths ranging from 5,900 to 6,000 ft). There is no control tower, so use CTAF. One directory lists 100LL and another lists '
+            'intro': 'CYSC is at about 792 ft, with one asphalt runway, about 6,000 x 150 ft (runway 13/31; lengths in directories range '
+                     'from 5,900 to 6,000 ft). There is no control tower, so use CTAF. One directory lists 100LL and another lists '
                      'Jet A and avgas. The airport is run by a local development corporation. Confirm runway data, frequencies and hours in the '
                      'Canada Flight Supplement and NOTAMs; directory data for Canadian fields is not always complete or correct. We did not verify '
-                     'fuel prices or an FBO.',
-            'fbo': ['Sherbrooke Airport', 'Run by a local development corporation; we did not verify a phone number', '', ''],
-            'notes': ['One directory lists CYSC as an airport of entry for small aircraft with customs on weekdays, roughly 8 a.m. to 4:30 p.m.; '
-                      'hours and eligibility are unverified, so confirm with CBSA before you plan to clear here.',
-                      'No tower; use CTAF and check NOTAMs.',
-                      'We did not verify fuel prices, parking or fees; ask ahead.'],
+                     'fuel prices.',
+            'fbo': ['CDAS Sherbrooke', '900 chemin de l’Aéroport, Cookshire-Eaton, per ForeFlight; UNICOM 123.5', '819-832-4314', 'https://www.airnav.com/airport/CYSC'],
+            'notes': ['The FBO lists customs service available through CBSA at 888-226-7277. Confirm hours and your CANPASS call before you arrive.', 'FBO hours per ForeFlight: 0700 to 1900 May through September and 0700 to 1700 October through April, with 24/7 on-call service. Outside normal hours, give at least one hour’s notice.', 'The FBO lists de-ice and anti-ice services, WiFi and crew cars; ask about availability.', 'No tower; use CTAF/UNICOM 123.5 and check NOTAMs.'],
             'around_title': 'You will want a car.',
-            'around': 'The airport is about nine miles from the city. We did not find a rental desk or taxi we could confirm; arrange a car or a '
-                      'ride ahead.'},
+            'around': 'The airport is about nine miles from the city. The FBO lists crew cars; ask whether one is available, and plan on a rental car or a '
+                      'ride for the rest of the weekend.'},
  'stay': {'title': 'Where to stay near Sherbrooke.',
           'intro': 'Ratings and addresses are from Google listings in December 2026; confirm rates and availability.',
           'cards': [('Our pick · 4.7 stars',
