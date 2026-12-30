@@ -12,6 +12,7 @@
     ['c170', 'Cessna 170B', 105, 8, 15, 2, 37, 45, 'land'],
     ['c172', 'Cessna 172S Skyhawk', 122, 8.5, 15, 2, 53, 45, 'land'],
     ['pa28', 'Piper PA-28-181 Archer', 125, 10, 15, 2, 48, 45, 'land'],
+    ['pa32', 'Piper PA-32 Cherokee Six', 140, 15, 15, 3, 84, 45, 'land'],
     ['sr20', 'Cirrus SR20', 155, 11, 15, 2, 56, 45, 'land'],
     ['sr22', 'Cirrus SR22', 175, 16.5, 15, 3, 92, 45, 'land'],
     ['sr22t', 'Cirrus SR22T', 190, 18, 15, 3, 92, 45, 'land'],
