@@ -3474,3 +3474,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Yarmouth & Cape Forchu
+
+- Title: YarmouthHarbour.jpg
+- Photographer: David P Orman
+- Source: https://commons.wikimedia.org/wiki/File:YarmouthHarbour.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## St. Anthony & L’Anse aux Meadows
+
+- Title: 2022-08-27 05 View of L'Anse aux Meadows, NFL CAN.jpg
+- Photographer: Gordon Leggett
+- Source: https://commons.wikimedia.org/wiki/File:2022-08-27_05_View_of_L'Anse_aux_Meadows,_NFL_CAN.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Watson Lake & the Sign Post Forest
+
+- Title: Signpost Forest - Watson Lake - Yukon - Canada - 01.jpg
+- Photographer: Adam Jones, Ph.D.
+- Source: https://commons.wikimedia.org/wiki/File:Signpost_Forest_-_Watson_Lake_-_Yukon_-_Canada_-_01.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

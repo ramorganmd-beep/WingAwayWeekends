@@ -5863,5 +5863,41 @@
     "h": 640,
     "caption": "Gander and its airport on approach.",
     "credit_html": "Landing in Gander, Quintin Soloviev, via <a href=\"https://commons.wikimedia.org/wiki/File:Landing_in_Gander.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+  },
+  "yarmouth": {
+    "slug": "yarmouth",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Sailboats and boats moored in a marina at Yarmouth harbour",
+    "w": 960,
+    "h": 640,
+    "caption": "The marina at Yarmouth harbour.",
+    "credit_html": "YarmouthHarbour, David P Orman, via <a href=\"https://commons.wikimedia.org/wiki/File:YarmouthHarbour.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "st-anthony": {
+    "slug": "st-anthony",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Green headland and rocky shore at L’Anse aux Meadows on the northern tip of Newfoundland",
+    "w": 960,
+    "h": 640,
+    "caption": "The shore at L’Anse aux Meadows.",
+    "credit_html": "2022-08-27 05 View of L'Anse aux Meadows, NFL CAN, Gordon Leggett, via <a href=\"https://commons.wikimedia.org/wiki/File:2022-08-27_05_View_of_L'Anse_aux_Meadows,_NFL_CAN.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "watson-lake": {
+    "slug": "watson-lake",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Thousands of signs posted by travelers in the Sign Post Forest at Watson Lake, Yukon",
+    "w": 960,
+    "h": 640,
+    "caption": "The Sign Post Forest at Watson Lake.",
+    "credit_html": "Signpost Forest - Watson Lake - Yukon - Canada - 01, Adam Jones, Ph.D., via <a href=\"https://commons.wikimedia.org/wiki/File:Signpost_Forest_-_Watson_Lake_-_Yukon_-_Canada_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
   }
 }

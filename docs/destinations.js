@@ -9090,5 +9090,49 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NL",
  "region": "Canada",
  "photo": {"slug": "gander", "alt": "An aerial view of the town of Gander and the airport surrounded by forest on approach", "pos": "50% 50%"}
+},
+{
+ "name": "Yarmouth & Cape Forchu",
+ "state": "Nova Scotia",
+ "airport": "CYQI",
+ "rwy": 6000,
+ "lat": 43.8269,
+ "lon": -66.0881,
+ "desc": "A harbour town at the southwest tip of Nova Scotia, with a lighthouse, a county museum and Main Street cafés.",
+ "tags": ["History", "Dining", "Stays"],
+ "guide": "yarmouth/",
+ "stateCode": "NS",
+ "region": "Canada",
+ "photo": {"slug": "yarmouth", "alt": "Sailboats and boats moored in a marina at Yarmouth harbour", "pos": "50% 50%"}
+},
+{
+ "name": "St. Anthony & L’Anse aux Meadows",
+ "state": "Newfoundland and Labrador",
+ "airport": "CYAY",
+ "rwy": 4003,
+ "lat": 51.3919,
+ "lon": -56.0831,
+ "desc": "The northern tip of Newfoundland: the Viking site at L’Anse aux Meadows, icebergs and whales in season.",
+ "tags": ["History", "Scenic views", "Stays"],
+ "guide": "st-anthony/",
+ "noaoe": true,
+ "stateCode": "NL",
+ "region": "Canada",
+ "photo": {"slug": "st-anthony", "alt": "Green headland and rocky shore at L’Anse aux Meadows on the northern tip of Newfoundland", "pos": "50% 50%"}
+},
+{
+ "name": "Watson Lake & the Sign Post Forest",
+ "state": "Yukon",
+ "airport": "CYQH",
+ "rwy": 5500,
+ "lat": 60.1164,
+ "lon": -128.8228,
+ "desc": "A Yukon stop on the Alaska Highway, famous for the Sign Post Forest, with a paved runway five miles west of town.",
+ "tags": ["History", "Outdoors", "Stays"],
+ "guide": "watson-lake/",
+ "noaoe": true,
+ "stateCode": "YT",
+ "region": "Canada",
+ "photo": {"slug": "watson-lake", "alt": "Thousands of signs posted by travelers in the Sign Post Forest at Watson Lake, Yukon", "pos": "50% 50%"}
 }
 ];

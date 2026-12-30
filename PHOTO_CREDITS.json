@@ -15210,5 +15210,137 @@
         "sha256": "463edfcc46e298fa540c0bca93952671923be79dad3990720eeb931714298b25"
       }
     ]
+  },
+  {
+    "destination": "Yarmouth & Cape Forchu",
+    "title": "YarmouthHarbour.jpg",
+    "photographer": "David P Orman",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:YarmouthHarbour.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:YarmouthHarbour.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Sailboats and boats moored in a marina at Yarmouth harbour",
+    "files": [
+      {
+        "path": "docs/assets/destinations/yarmouth-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 143374,
+        "sha256": "99e731454185bb3ee4a979c566155e81436edbdf3cbc55889dabaf535f680b29"
+      },
+      {
+        "path": "docs/assets/destinations/yarmouth-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 162090,
+        "sha256": "aec116f87aff8f46297730b4ed3b98835fd4d228cda0693c818613f284ddcd02"
+      },
+      {
+        "path": "docs/assets/destinations/yarmouth-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 38986,
+        "sha256": "f2843281002d9251c20900f48ff124bbccff1f325e3a2b27179988edc0f62f9f"
+      },
+      {
+        "path": "docs/assets/destinations/yarmouth-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 42802,
+        "sha256": "562d593b96320781b39c83af0c0633e6f99cefb5b553e7a32c40f8ec7e1e05df"
+      }
+    ]
+  },
+  {
+    "destination": "St. Anthony & L’Anse aux Meadows",
+    "title": "2022-08-27 05 View of L'Anse aux Meadows, NFL CAN.jpg",
+    "photographer": "Gordon Leggett",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:2022-08-27_05_View_of_L'Anse_aux_Meadows,_NFL_CAN.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:2022-08-27_05_View_of_L'Anse_aux_Meadows,_NFL_CAN.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Green headland and rocky shore at L’Anse aux Meadows on the northern tip of Newfoundland",
+    "files": [
+      {
+        "path": "docs/assets/destinations/st-anthony-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 146594,
+        "sha256": "ac2c29b309aea2c9398f3fb2ec9d2fa572c4e0404cc2d7520f084a5cea1921d2"
+      },
+      {
+        "path": "docs/assets/destinations/st-anthony-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 154720,
+        "sha256": "090651a74bb77fdaa2c74ce6d97ec7dc582665f899bb63b37a49d2ee662c3594"
+      },
+      {
+        "path": "docs/assets/destinations/st-anthony-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 38762,
+        "sha256": "872a45f51ba0e79d0d9dd54fa1e90439e47aaaf9676ae9779ed3aaba36463e36"
+      },
+      {
+        "path": "docs/assets/destinations/st-anthony-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 41141,
+        "sha256": "84cf089d7d6e8cc74d23c214f23becb7575955376bf9dc95cbb3b3134e082aad"
+      }
+    ]
+  },
+  {
+    "destination": "Watson Lake & the Sign Post Forest",
+    "title": "Signpost Forest - Watson Lake - Yukon - Canada - 01.jpg",
+    "photographer": "Adam Jones, Ph.D.",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Signpost_Forest_-_Watson_Lake_-_Yukon_-_Canada_-_01.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Signpost_Forest_-_Watson_Lake_-_Yukon_-_Canada_-_01.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Thousands of signs posted by travelers in the Sign Post Forest at Watson Lake, Yukon",
+    "files": [
+      {
+        "path": "docs/assets/destinations/watson-lake-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 197098,
+        "sha256": "260a98d1316835b62bba3cf41d1857d40e91653ec5d8d7a0865f4b733f624e2f"
+      },
+      {
+        "path": "docs/assets/destinations/watson-lake-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 206415,
+        "sha256": "efe5678d44f5d7eff5f3dee621ba9efa473d00dccdfbb028644035fc1f3f18cd"
+      },
+      {
+        "path": "docs/assets/destinations/watson-lake-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 54984,
+        "sha256": "10b033e08e5529b45109e816aac0f494892155137d7dae49c3cd132ccf0f0453"
+      },
+      {
+        "path": "docs/assets/destinations/watson-lake-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 55874,
+        "sha256": "e6ee1b087727cade21a1c80ea521f6807b6476594301e3f660ac52b86cb10539"
+      }
+    ]
   }
 ]
