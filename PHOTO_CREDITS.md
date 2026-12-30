@@ -3582,3 +3582,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Hilo, Volcanoes & Rainbow Falls
+
+- Title: Hilo Bay from Liliu'okalani Park.JPG
+- Photographer: AlaskaDave
+- Source: https://commons.wikimedia.org/wiki/File:Hilo_Bay_from_Liliu'okalani_Park.JPG
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Digby & the Annapolis Valley
+
+- Title: DSC00157 - Digby Pier Lighthouse (41345855024).jpg
+- Photographer: Dennis G. Jarvis
+- Source: https://commons.wikimedia.org/wiki/File:DSC00157_-_Digby_Pier_Lighthouse_(41345855024).jpg
+- License: CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Miramichi & the Salmon River
+
+- Title: Miramichi NB Ritchie Wharf 1993.jpg
+- Photographer: Lesfreck
+- Source: https://commons.wikimedia.org/wiki/File:Miramichi_NB_Ritchie_Wharf_1993.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

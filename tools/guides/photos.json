@@ -6007,5 +6007,41 @@
     "h": 640,
     "caption": "The RdL sign at the Pointe park above the St. Lawrence.",
     "credit_html": "RdL parc de la pointe, IrksomeBuccaneer2635, via <a href=\"https://commons.wikimedia.org/wiki/File:RdL_parc_de_la_pointe.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "hilo": {
+    "slug": "hilo",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A seaside path lined with palm trees along Hilo Bay at Liliʻuokalani Park",
+    "w": 960,
+    "h": 640,
+    "caption": "Hilo Bay from Liliʻuokalani Park.",
+    "credit_html": "Hilo Bay from Liliu'okalani Park, AlaskaDave, via <a href=\"https://commons.wikimedia.org/wiki/File:Hilo_Bay_from_Liliu'okalani_Park.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "digby": {
+    "slug": "digby",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The white and red Digby Pier Lighthouse behind an old cannon on the waterfront",
+    "w": 960,
+    "h": 640,
+    "caption": "The Digby Pier Lighthouse.",
+    "credit_html": "DSC00157 - Digby Pier Lighthouse (41345855024), Dennis G. Jarvis, via <a href=\"https://commons.wikimedia.org/wiki/File:DSC00157_-_Digby_Pier_Lighthouse_(41345855024).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a>. Cropped and resized for display."
+  },
+  "miramichi": {
+    "slug": "miramichi",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Riverside houses and a small lighthouse at Ritchie Wharf on the Miramichi River",
+    "w": 960,
+    "h": 640,
+    "caption": "Ritchie Wharf on the Miramichi River.",
+    "credit_html": "Miramichi NB Ritchie Wharf 1993, Lesfreck, via <a href=\"https://commons.wikimedia.org/wiki/File:Miramichi_NB_Ritchie_Wharf_1993.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
   }
 }

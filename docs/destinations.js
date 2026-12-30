@@ -9262,5 +9262,48 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "QC",
  "region": "Canada",
  "photo": {"slug": "riviere-du-loup", "alt": "Large letters spelling RdL on a grassy point above the St. Lawrence estuary", "pos": "50% 50%"}
+},
+{
+ "name": "Hilo, Volcanoes & Rainbow Falls",
+ "state": "Hawaii",
+ "airport": "PHTO",
+ "rwy": 9803,
+ "lat": 19.7203,
+ "lon": -155.0485,
+ "desc": "The wet side of the Big Island: Rainbow Falls, Liliʻuokalani Gardens, a farmers market and the road to the volcano.",
+ "tags": ["Outdoors", "Scenic views", "Hiking"],
+ "guide": "hilo/",
+ "stateCode": "HI",
+ "region": "Hawaii",
+ "photo": {"slug": "hilo", "alt": "A seaside path lined with palm trees along Hilo Bay at Liliʻuokalani Park", "pos": "50% 50%"}
+},
+{
+ "name": "Digby & the Annapolis Valley",
+ "state": "Nova Scotia",
+ "airport": "CYID",
+ "rwy": 3950,
+ "lat": 44.5453,
+ "lon": -65.7857,
+ "desc": "A scallop-fishing town on the Bay of Fundy, with a pier lighthouse, waterfront seafood and historic Annapolis Royal nearby.",
+ "tags": ["History", "Dining", "Scenic views"],
+ "guide": "digby/",
+ "stateCode": "NS",
+ "region": "Canada",
+ "photo": {"slug": "digby", "alt": "The white and red Digby Pier Lighthouse behind an old cannon on the waterfront", "pos": "50% 50%"}
+},
+{
+ "name": "Miramichi & the Salmon River",
+ "state": "New Brunswick",
+ "airport": "CYCH",
+ "rwy": 10006,
+ "lat": 47.0078,
+ "lon": -65.4489,
+ "desc": "A river city known for Atlantic salmon fishing, a national historic island and a Mi’kmaq heritage park.",
+ "tags": ["History", "Outdoors", "Dining"],
+ "guide": "miramichi/",
+ "noaoe": true,
+ "stateCode": "NB",
+ "region": "Canada",
+ "photo": {"slug": "miramichi", "alt": "Riverside houses and a small lighthouse at Ritchie Wharf on the Miramichi River", "pos": "50% 50%"}
 }
 ];

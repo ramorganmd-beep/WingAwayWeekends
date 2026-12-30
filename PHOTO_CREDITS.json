@@ -15738,5 +15738,137 @@
         "sha256": "2de103d95381f59a0baac7906193feca2395038f83ed57d996d17bc93c145da0"
       }
     ]
+  },
+  {
+    "destination": "Hilo, Volcanoes & Rainbow Falls",
+    "title": "Hilo Bay from Liliu'okalani Park.JPG",
+    "photographer": "AlaskaDave",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Hilo_Bay_from_Liliu'okalani_Park.JPG",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Hilo_Bay_from_Liliu'okalani_Park.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A seaside path lined with palm trees along Hilo Bay at Liliʻuokalani Park",
+    "files": [
+      {
+        "path": "docs/assets/destinations/hilo-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 108816,
+        "sha256": "c45f1a9def0195e5778a7025d8ffb5c6521f25629d23dd0cb1b86e06d5480152"
+      },
+      {
+        "path": "docs/assets/destinations/hilo-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 123289,
+        "sha256": "5b90e7e51059f83a2e36bf0b3ce69794f34931989832c666c66a00cd5e32e9f9"
+      },
+      {
+        "path": "docs/assets/destinations/hilo-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 30564,
+        "sha256": "92ef787a29d219b5231e94bbe52a2f10216bed5b385bfb636c228414a2651b7d"
+      },
+      {
+        "path": "docs/assets/destinations/hilo-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 33763,
+        "sha256": "e2cdfa334cec39dde8a14f3788ef7a37576f6240afc03204af4609fce8ca9a15"
+      }
+    ]
+  },
+  {
+    "destination": "Digby & the Annapolis Valley",
+    "title": "DSC00157 - Digby Pier Lighthouse (41345855024).jpg",
+    "photographer": "Dennis G. Jarvis",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:DSC00157_-_Digby_Pier_Lighthouse_(41345855024).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:DSC00157_-_Digby_Pier_Lighthouse_(41345855024).jpg",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The white and red Digby Pier Lighthouse behind an old cannon on the waterfront",
+    "files": [
+      {
+        "path": "docs/assets/destinations/digby-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 34538,
+        "sha256": "e2b6ef1688a210534f36610470fb29f051dc6c033818c15492406db52b54d423"
+      },
+      {
+        "path": "docs/assets/destinations/digby-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 54365,
+        "sha256": "0adc3ff0ab1ae9998f28c06716bc6efb7345da2116d8cabedf62619e6fced753"
+      },
+      {
+        "path": "docs/assets/destinations/digby-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 9382,
+        "sha256": "9b90a59c4ff254bab1a4832f8f74c4c85e80c34f55a600ef405bbc0b14963b78"
+      },
+      {
+        "path": "docs/assets/destinations/digby-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 14702,
+        "sha256": "9ebbf0b252726c645ae65b0e71a0adde0f307500093963ce9854fb160a5d0d99"
+      }
+    ]
+  },
+  {
+    "destination": "Miramichi & the Salmon River",
+    "title": "Miramichi NB Ritchie Wharf 1993.jpg",
+    "photographer": "Lesfreck",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Miramichi_NB_Ritchie_Wharf_1993.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Miramichi_NB_Ritchie_Wharf_1993.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Riverside houses and a small lighthouse at Ritchie Wharf on the Miramichi River",
+    "files": [
+      {
+        "path": "docs/assets/destinations/miramichi-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 114126,
+        "sha256": "c956bdb32127374814e4f046e818f50bb355aa8c7bb564d30fe9cee091db9a5b"
+      },
+      {
+        "path": "docs/assets/destinations/miramichi-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 129114,
+        "sha256": "540fc78c88711ca5f99ca12b8a38b270c9e1822fa31ed42e538c76961edfb2c5"
+      },
+      {
+        "path": "docs/assets/destinations/miramichi-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 30402,
+        "sha256": "7fd7f98da512cc7d91eda64d9ffef3bd3f951a5d82a259ccda1c3de94313decf"
+      },
+      {
+        "path": "docs/assets/destinations/miramichi-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 34009,
+        "sha256": "ffb4ae888c74e63c364273418af438f0e6515ef110222f22619d3298d06a836b"
+      }
+    ]
   }
 ]
