@@ -6074,6 +6074,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Romance"
  ],
  "guide": "niagara-on-the-lake/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "ON",
  "region": "Canada",
  "family": true,
@@ -6094,6 +6096,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Scenic views"
  ],
  "guide": "quebec-city/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "QC",
  "region": "Canada",
  "family": true,
@@ -6114,6 +6118,8 @@ window.WINGAWAY_DESTINATIONS=[
   "History"
  ],
  "guide": "victoria-bc/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "BC",
  "region": "Canada",
  "family": true,
@@ -6490,6 +6496,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "bimini/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "nofuel": true,
  "stateCode": "BS",
  "region": "Bahamas",
@@ -6510,6 +6518,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Scenic views"
  ],
  "guide": "marsh-harbour/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "marsh-harbour", "remote": "https://images.unsplash.com/photo-1695465076282-8c91dc4fe01c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY0ODczfA&ixlib=rb-4.1.0", "alt": "Sailboats and docks in a calm marina in Marsh Harbour, Abaco, under a blue sky", "pos": "50% 55%"}
@@ -6530,6 +6540,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "harbour-island/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "harbour-island", "remote": "https://images.unsplash.com/photo-1581807809103-e10fab52de83?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY1MzA1fA&ixlib=rb-4.1.0", "alt": "A lone bare tree standing in clear, shallow turquoise water off Harbour Island under a blue sky", "pos": "50% 50%"}
@@ -6549,6 +6561,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Dining"
  ],
  "guide": "exumas/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "exumas", "remote": "https://images.unsplash.com/photo-1561385025-99b621d73ced?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY3NTg2fA&ixlib=rb-4.1.0", "alt": "Aerial view of a wide white sandbar in shallow turquoise water in the Exumas, with two people walking on the sand", "pos": "50% 50%"}
@@ -6567,6 +6581,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Dining"
  ],
  "guide": "grand-bahama/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "grand-bahama-approach", "alt": "The white and red nose and spinning propeller of a Cirrus over turquoise water and sandy cays on the approach to Grand Bahama", "pos": "60% 50%"}
@@ -6586,6 +6602,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "staniel-cay/",
+ "entry": "Not an airport of entry: clear customs first at Exuma International (MYEF) or Nassau (MYNN)",
+ "entryKind": "first",
  "nofuel": true,
  "noaoe": true,
  "stateCode": "BS",
@@ -6607,6 +6625,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "treasure-cay/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "treasure-cay", "remote": "https://images.unsplash.com/photo-1697200270394-29caea0b9845?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MDY0ODczfA&ixlib=rb-4.1.0", "alt": "Calm, clear harbor water and dock pilings in the Abacos, The Bahamas", "pos": "50% 50%"}
@@ -6626,6 +6646,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "andros/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "nofuel": true,
  "stateCode": "BS",
  "region": "Bahamas",
@@ -6647,6 +6669,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Romance"
  ],
  "guide": "tofino/",
+ "entry": "Not an airport of entry: clear customs first at Victoria (CYYJ)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "BC",
  "region": "Canada",
@@ -6669,6 +6693,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "mont-tremblant/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "QC",
  "region": "Canada",
  "photo": {"slug": "mont-tremblant", "remote": "https://images.unsplash.com/photo-1698389213366-0734cf5ea8b9?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0MDc3fA&ixlib=rb-4.1.0", "alt": "The colourful buildings of the Mont-Tremblant village above Lac Tremblant, with forested hills beyond", "pos": "50% 50%"}
@@ -6689,6 +6715,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Romance"
  ],
  "guide": "charlevoix/",
+ "entry": "Not an airport of entry: clear customs first at Québec City (CYQB)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "QC",
  "region": "Canada",
@@ -6709,6 +6737,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Outdoors"
  ],
  "guide": "muskoka/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "ON",
  "region": "Canada",
  "photo": {"slug": "muskoka", "remote": "https://images.unsplash.com/photo-1562806379-1168baa6fcbe?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0MDgwfA&ixlib=rb-4.1.0", "alt": "Five black Muskoka chairs on a lakeshore in Gravenhurst, facing a sunset over the water", "pos": "50% 60%"}
@@ -6728,6 +6758,8 @@ window.WINGAWAY_DESTINATIONS=[
   "History"
  ],
  "guide": "pei/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "PE",
  "region": "Canada",
  "photo": {"slug": "pei", "remote": "https://images.unsplash.com/photo-1692233339289-52c49ed093e0?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODkxfA&ixlib=rb-4.1.0", "alt": "Red sandstone cliffs and green grass along the shore of Prince Edward Island", "pos": "50% 50%"}
@@ -6748,6 +6780,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Outdoors"
  ],
  "guide": "cape-breton/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "NS",
  "region": "Canada",
  "photo": {"slug": "cape-breton", "remote": "https://images.unsplash.com/photo-1768683990778-71f8290d36d6?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODkyfA&ixlib=rb-4.1.0", "alt": "The Skyline Trail boardwalk on a headland above the Gulf of St. Lawrence at sunset, Cape Breton", "pos": "50% 50%"}
@@ -6767,6 +6801,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "lunenburg/",
+ "entry": "Not an airport of entry: clear customs first at Halifax (CYHZ)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "NS",
  "region": "Canada",
@@ -6786,6 +6822,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Dining"
  ],
  "guide": "bay-of-fundy/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "NB",
  "region": "Canada",
  "photo": {"slug": "bay-of-fundy", "remote": "https://images.unsplash.com/photo-1548164927-47eb3eef711c?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI0ODk1fA&ixlib=rb-4.1.0", "alt": "The flowerpot rock formations at Hopewell Rocks, topped with trees, standing in the Bay of Fundy", "pos": "50% 50%"}
@@ -6805,6 +6843,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Hiking"
  ],
  "guide": "canmore-banff/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "AB",
  "region": "Canada",
  "photo": {"slug": "canmore-banff", "remote": "https://images.unsplash.com/photo-1617922828322-c2f1865fb482?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDc2fA&ixlib=rb-4.1.0", "alt": "The turquoise Bow River in Canmore, with a footbridge and the peaks of the Rockies behind", "pos": "50% 50%"}
@@ -6823,6 +6863,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Scenic views"
  ],
  "guide": "drumheller/",
+ "entry": "Not an airport of entry: clear customs first at Calgary International (CYYC)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "AB",
  "region": "Canada",
@@ -6844,6 +6886,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "st-johns/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "NL",
  "region": "Canada",
  "photo": {"slug": "st-johns", "remote": "https://images.unsplash.com/photo-1571573399484-b354d2a9e3be?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDc5fA&ixlib=rb-4.1.0", "alt": "The city of St. John's rising from its harbour, with boats at the waterfront", "pos": "50% 50%"}
@@ -6862,6 +6906,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Scenic views"
  ],
  "guide": "gros-morne/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "NL",
  "region": "Canada",
  "photo": {"slug": "gros-morne", "remote": "https://images.unsplash.com/photo-1595357577444-80db55f76b18?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTI2NDgwfA&ixlib=rb-4.1.0", "alt": "Steep cliffs rising on both sides of Western Brook Pond, seen from the wake of the tour boat", "pos": "50% 50%"}
@@ -6881,6 +6927,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Hiking"
  ],
  "guide": "waskesiu/",
+ "entry": "Not an airport of entry: clear customs first at Saskatoon (CYXE)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "SK",
  "region": "Canada",
@@ -6900,6 +6948,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Aviation museums"
  ],
  "guide": "moose-jaw/",
+ "entry": "Not an airport of entry: clear customs first at Regina (CYQR)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "SK",
  "region": "Canada",
@@ -6919,6 +6969,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "churchill/",
+ "entry": "Not an airport of entry: clear customs first at Winnipeg (CYWG)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "MB",
  "region": "Canada",
@@ -6940,6 +6992,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "gimli/",
+ "entry": "Not an airport of entry: clear customs first at Winnipeg (CYWG)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "MB",
  "region": "Canada",
@@ -6960,6 +7014,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Dining"
  ],
  "guide": "okanagan/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "BC",
  "region": "Canada",
  "photo": {"slug": "okanagan", "remote": "https://images.unsplash.com/photo-1662434598784-638453518843?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk2MTQ2OTk4fA&ixlib=rb-4.1.0", "alt": "Rows of vines at Pentâge Winery above Penticton, with the town and the mountains beyond", "pos": "50% 60%"}
@@ -6979,6 +7035,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "prince-edward-county/",
+ "entry": "Not an airport of entry: clear customs first at Kingston (CYGK)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "ON",
  "region": "Canada",
@@ -7161,6 +7219,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "vancouver/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "BC",
  "region": "Canada",
  "family": true,
@@ -7180,6 +7240,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Scenic views"
  ],
  "guide": "kenora/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "ON",
  "region": "Canada",
  "family": true,
@@ -7292,6 +7354,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "montreal/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "QC",
  "region": "Canada",
  "family": true,
@@ -7312,6 +7376,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "ottawa/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "ON",
  "region": "Canada",
  "family": true,
@@ -7331,6 +7397,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "toronto/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "ON",
  "region": "Canada",
  "family": true,
@@ -7351,6 +7419,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "stratford/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "ON",
  "region": "Canada",
  "family": true,
@@ -7371,6 +7441,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Spa"
  ],
  "guide": "maniwaki/",
+ "entry": "Not an airport of entry: clear customs first at Ottawa (CYOW)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "QC",
  "region": "Canada",
@@ -7390,6 +7462,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Dining"
  ],
  "guide": "pembroke/",
+ "entry": "Not an airport of entry: clear customs first at Ottawa (CYOW)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "ON",
  "region": "Canada",
@@ -7411,6 +7485,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Dining"
  ],
  "guide": "calgary-kananaskis/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "AB",
  "region": "Canada",
  "family": true,
@@ -7430,6 +7506,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "jasper/",
+ "entry": "Not an airport of entry: clear customs first at Calgary/Springbank (CYBW)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "AB",
  "region": "Canada",
@@ -7450,6 +7528,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Dining"
  ],
  "guide": "revelstoke/",
+ "entry": "Not an airport of entry: clear customs first at Kelowna (CYLW)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "BC",
  "region": "Canada",
@@ -7471,6 +7551,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Dining"
  ],
  "guide": "kelowna/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "BC",
  "region": "Canada",
  "family": true,
@@ -7491,6 +7573,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "radium-hot-springs/",
+ "entry": "Not an airport of entry: clear customs first at Calgary/Springbank (CYBW) or Kelowna (CYLW)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "BC",
  "region": "Canada",
@@ -7512,6 +7596,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "saint-john/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "NB",
  "region": "Canada",
  "family": true,
@@ -7533,6 +7619,8 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "nofuel": "avgas",
  "guide": "magdalen-islands/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "QC",
  "region": "Canada",
  "family": true,
@@ -7595,6 +7683,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "halifax/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "NS",
  "region": "Canada",
  "family": true,
@@ -7615,6 +7705,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Scenic views"
  ],
  "guide": "riding-mountain/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "MB",
  "region": "Canada",
  "family": true,
@@ -7636,6 +7728,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "saskatoon/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "SK",
  "region": "Canada",
  "family": true,
@@ -7656,6 +7750,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Aviation museums"
  ],
  "guide": "whitehorse-dawson/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "YT",
  "region": "Canada",
  "family": false,
@@ -7691,6 +7787,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A long, quiet Out Island: Stella Maris' pink sand and reef diving, Cape Santa Maria's four-mile beach, Hamilton's Cave and Dean's Blue Hole, from a 4,000-ft strip with fuel.",
  "tags": ["Beach", "Outdoors", "Scenic views", "Dining"],
  "guide": "long-island/",
+ "entry": "Customs listed but unconfirmed: ask before you plan to clear here",
+ "entryKind": "ask",
  "stateCode": "BS",
  "region": "Bahamas",
  "photo": {"slug": "long-island-deans-blue-hole", "alt": "Turquoise water of Dean’s Blue Hole beside a rocky headland and a curving white beach on Long Island, Bahamas", "pos": "50% 50%"}
@@ -8827,6 +8925,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "The tip of Baja: the Arch at Land’s End, whale watching in winter and beach resorts.",
  "tags": ["Beach", "Scenic views", "Dining", "Stays"],
  "guide": "cabo-san-lucas/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "MX",
  "region": "Mexico",
  "photo": {"slug": "cabo-san-lucas", "alt": "Boats on the blue water of Cabo San Lucas bay below rocky headlands and hillside hotels", "pos": "50% 50%"}
@@ -8883,6 +8983,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "Caribbean beaches, the Isla Mujeres ferries and the Maya ruins of the Riviera Maya.",
  "tags": ["Beach", "Dining", "Scenic views", "Stays"],
  "guide": "cancun/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "MX",
  "region": "Mexico",
  "photo": {"slug": "cancun", "alt": "Turquoise Caribbean water and the beach and hotels of the Cancún Hotel Zone stretching north", "pos": "50% 50%"}
@@ -8897,6 +8999,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A Caribbean dive island with warm water, reefs and a small international airport.",
  "tags": ["Beach", "Outdoors", "Dining", "Stays"],
  "guide": "cozumel/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "MX",
  "region": "Mexico",
  "photo": {"slug": "cozumel", "alt": "An aerial view of the waterfront town of Cozumel with boats in the harbor", "pos": "50% 50%"}
@@ -8911,6 +9015,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A colonial city of mansions and Yucatecan food, and a base for Maya ruins and cenotes.",
  "tags": ["History", "Dining", "Stays"],
  "guide": "merida/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "MX",
  "region": "Mexico",
  "photo": {"slug": "merida", "alt": "The stone bell tower and facade of the Cathedral of San Ildefonso in Mérida against a blue sky", "pos": "50% 50%"}
@@ -8925,6 +9031,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "Mountains rising from the prairie at Waterton Lake, the Prince of Wales Hotel and the Red Rock Parkway.",
  "tags": ["Outdoors", "Scenic views", "Lake", "Hiking", "Stays"],
  "guide": "waterton/",
+ "entry": "Not an airport of entry: clear customs first at Calgary/Springbank (CYBW)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "AB",
  "region": "Canada",
@@ -8940,6 +9048,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A prairie river city with the Saamis Teepee, Medalta pottery district and the Esplanade.",
  "tags": ["History", "Dining", "Stays"],
  "guide": "medicine-hat/",
+ "entry": "Not an airport of entry: clear customs first at Calgary/Springbank (CYBW)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "AB",
  "region": "Canada",
@@ -8955,6 +9065,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A river-valley city midway between Calgary and Edmonton, with parks, restaurants and a sports hall of fame.",
  "tags": ["Outdoors", "Dining", "Stays"],
  "guide": "red-deer/",
+ "entry": "Not an airport of entry: clear customs first at Calgary/Springbank (CYBW)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "AB",
  "region": "Canada",
@@ -8970,6 +9082,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "Saskatchewan’s capital: Wascana Centre, the Legislative Building and the RCMP Heritage Centre.",
  "tags": ["History", "Dining", "Stays"],
  "guide": "regina/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "SK",
  "region": "Canada",
  "photo": {"slug": "regina", "alt": "The Regina skyline glowing in sunrise light across the frozen Wascana Lake", "pos": "50% 50%"}
@@ -8984,6 +9098,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A prairie city near Cypress Hills Interprovincial Park and the Great Sand Hills.",
  "tags": ["Outdoors", "Stays"],
  "guide": "swift-current/",
+ "entry": "Not an airport of entry: clear customs first at Regina (CYQR)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "SK",
  "region": "Canada",
@@ -8999,6 +9115,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A parkland city with Ukrainian heritage, a Western Development Museum and a film festival.",
  "tags": ["History", "Dining", "Stays"],
  "guide": "yorkton/",
+ "entry": "Not an airport of entry: clear customs first at Regina (CYQR)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "SK",
  "region": "Canada",
@@ -9014,6 +9132,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A river-city capital: The Forks, the Museum for Human Rights, the Exchange District and Assiniboine Park.",
  "tags": ["History", "Dining", "Stays"],
  "guide": "winnipeg/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "MB",
  "region": "Canada",
  "photo": {"slug": "winnipeg", "alt": "The riverfront at The Forks in Winnipeg at dusk, with a lighted tower and a footbridge in the distance", "pos": "50% 50%"}
@@ -9028,6 +9148,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A northern mining town on the Shield, with a giant statue, lake fishing and a lodge on the water.",
  "tags": ["Outdoors", "Lake", "Stays"],
  "guide": "flin-flon/",
+ "entry": "Not an airport of entry: clear customs first at Winnipeg (CYWG)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "MB",
  "region": "Canada",
@@ -9043,6 +9165,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A farm-country town near Riding Mountain National Park, home of the National Ukrainian Festival.",
  "tags": ["Outdoors", "History", "Stays"],
  "guide": "dauphin/",
+ "entry": "Not an airport of entry: clear customs first at Winnipeg (CYWG)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "MB",
  "region": "Canada",
@@ -9058,6 +9182,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A riverside capital with the Beaverbrook Art Gallery, the Garrison District and a Saturday market.",
  "tags": ["History", "Dining", "Stays"],
  "guide": "fredericton/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "NB",
  "region": "Canada",
  "photo": {"slug": "fredericton", "alt": "An aerial view of downtown Fredericton on the Saint John River with a long bridge crossing the water", "pos": "50% 50%"}
@@ -9072,6 +9198,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A harbour city with a restored waterfront, a brewery and diner dining, and an 8,000-ft runway.",
  "tags": ["Beach", "Dining", "Stays"],
  "guide": "summerside/",
+ "entry": "Not an airport of entry: clear customs first at Charlottetown (CYYG)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "PE",
  "region": "Canada",
@@ -9087,6 +9215,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A town built around a North Atlantic airport, with an aviation museum and the Come From Away story.",
  "tags": ["History", "Aviation museums", "Lake"],
  "guide": "gander/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "NL",
  "region": "Canada",
  "photo": {"slug": "gander", "alt": "An aerial view of the town of Gander and the airport surrounded by forest on approach", "pos": "50% 50%"}
@@ -9101,6 +9231,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A harbour town at the southwest tip of Nova Scotia, with a lighthouse, a county museum and Main Street cafés.",
  "tags": ["History", "Dining", "Stays"],
  "guide": "yarmouth/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "NS",
  "region": "Canada",
  "photo": {"slug": "yarmouth", "alt": "Sailboats and boats moored in a marina at Yarmouth harbour", "pos": "50% 50%"}
@@ -9115,6 +9247,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "The northern tip of Newfoundland: the Viking site at L’Anse aux Meadows, icebergs and whales in season.",
  "tags": ["History", "Scenic views", "Stays"],
  "guide": "st-anthony/",
+ "entry": "Not an airport of entry: clear customs first at Gander (CYQX)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "NL",
  "region": "Canada",
@@ -9130,6 +9264,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A Yukon stop on the Alaska Highway, famous for the Sign Post Forest, with a paved runway five miles west of town.",
  "tags": ["History", "Outdoors", "Stays"],
  "guide": "watson-lake/",
+ "entry": "Not an airport of entry: clear customs first at Whitehorse (CYXY)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "YT",
  "region": "Canada",
@@ -9187,6 +9323,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "The tip of the Gaspé Peninsula: Forillon National Park’s sea cliffs, lighthouses and seafood, and a drive to Percé Rock.",
  "tags": ["Scenic views", "Hiking", "Dining"],
  "guide": "gaspe/",
+ "entry": "Not an airport of entry: clear customs first at Québec City (CYQB)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "QC",
  "region": "Canada",
@@ -9202,6 +9340,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "Quebec’s Eastern Townships: a university city with strong restaurants, the lakeside town of Magog and Mont-Orford.",
  "tags": ["Lake", "Dining", "Outdoors"],
  "guide": "sherbrooke/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "QC",
  "region": "Canada",
  "photo": {"slug": "sherbrooke", "alt": "The marina and waterfront at Magog on Lake Memphrémagog", "pos": "50% 50%"}
@@ -9230,6 +9370,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "One of Canada’s oldest cities: an old town on the St. Lawrence, a pilgrimage basilica and strong restaurants, from a 9,006-ft runway.",
  "tags": ["History", "Dining", "Stays"],
  "guide": "trois-rivieres/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "QC",
  "region": "Canada",
  "photo": {"slug": "trois-rivieres", "alt": "An aerial view of the streets and rooftops of downtown Trois-Rivières in winter", "pos": "50% 50%"}
@@ -9244,6 +9386,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "The Saguenay fjord and Chicoutimi’s riverfront, a pulp-mill museum and a serious restaurant scene.",
  "tags": ["Scenic views", "Outdoors", "Dining"],
  "guide": "saguenay/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "QC",
  "region": "Canada",
  "photo": {"slug": "saguenay", "alt": "A green bridge crossing the Saguenay River at Chicoutimi with wooded hills behind", "pos": "50% 50%"}
@@ -9258,6 +9402,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A St. Lawrence waterfront town with a falls park, a lighthouse island and a ferry across the estuary.",
  "tags": ["Scenic views", "Stays", "Dining"],
  "guide": "riviere-du-loup/",
+ "entry": "Not an airport of entry: clear customs first at Québec City (CYQB)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "QC",
  "region": "Canada",
@@ -9287,6 +9433,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A scallop-fishing town on the Bay of Fundy, with a pier lighthouse, waterfront seafood and historic Annapolis Royal nearby.",
  "tags": ["History", "Dining", "Scenic views"],
  "guide": "digby/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
  "stateCode": "NS",
  "region": "Canada",
  "photo": {"slug": "digby", "alt": "The white and red Digby Pier Lighthouse behind an old cannon on the waterfront", "pos": "50% 50%"}
@@ -9301,6 +9449,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A river city known for Atlantic salmon fishing, a national historic island and a Mi’kmaq heritage park.",
  "tags": ["History", "Outdoors", "Dining"],
  "guide": "miramichi/",
+ "entry": "Not an airport of entry: clear customs first at Fredericton (CYFC)",
+ "entryKind": "first",
  "noaoe": true,
  "stateCode": "NB",
  "region": "Canada",
