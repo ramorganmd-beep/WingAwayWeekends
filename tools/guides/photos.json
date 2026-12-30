@@ -6043,5 +6043,41 @@
     "h": 640,
     "caption": "Ritchie Wharf on the Miramichi River.",
     "credit_html": "Miramichi NB Ritchie Wharf 1993, Lesfreck, via <a href=\"https://commons.wikimedia.org/wiki/File:Miramichi_NB_Ritchie_Wharf_1993.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "shipshewana": {
+    "slug": "shipshewana",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A brick commercial building on a street corner in downtown Shipshewana, Indiana",
+    "w": 960,
+    "h": 640,
+    "caption": "Downtown Shipshewana.",
+    "credit_html": "Shipshewana, Indiana, Chris Flook, via <a href=\"https://commons.wikimedia.org/wiki/File:Shipshewana,_Indiana.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "oahu": {
+    "slug": "oahu",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "An aerial view of the USS Arizona Memorial over the sunken ship in Pearl Harbor",
+    "w": 960,
+    "h": 640,
+    "caption": "The USS Arizona Memorial at Pearl Harbor.",
+    "credit_html": "USS Arizona Memorial (aerial view), U.S. Navy, via <a href=\"https://commons.wikimedia.org/wiki/File:USS_Arizona_Memorial_(aerial_view).jpg\">Wikimedia Commons</a>, <a href=\"https://commons.wikimedia.org/wiki/File:USS_Arizona_Memorial_(aerial_view).jpg\">Public domain</a>. Cropped and resized for display."
+  },
+  "lincoln-ri": {
+    "slug": "lincoln-ri",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Slater Mill and the stone-walled mill race with a small waterfall in Pawtucket, Rhode Island",
+    "w": 960,
+    "h": 640,
+    "caption": "Slater Mill and its mill race in Pawtucket.",
+    "credit_html": "Slater and Wilkinson Mills - exterior & water power systems, Bestbudbrian, via <a href=\"https://commons.wikimedia.org/wiki/File:Slater_and_Wilkinson_Mills_-_exterior_&_water_power_systems.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
   }
 }

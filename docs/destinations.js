@@ -9455,5 +9455,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "NB",
  "region": "Canada",
  "photo": {"slug": "miramichi", "alt": "Riverside houses and a small lighthouse at Ritchie Wharf on the Miramichi River", "pos": "50% 50%"}
+},
+{
+ "name": "Shipshewana & Amish Country",
+ "state": "Indiana",
+ "airport": "KGSH",
+ "rwy": 6008,
+ "lat": 41.5261,
+ "lon": -85.7943,
+ "desc": "Northern Indiana’s Amish country: a flea market town, buggy-lined roads, big family restaurants and the Menno-Hof museum.",
+ "tags": ["Dining","History"],
+ "guide": "shipshewana/",
+ "stateCode": "IN",
+ "region": "Midwest",
+ "photo": {"slug": "shipshewana", "alt": "A brick commercial building on a street corner in downtown Shipshewana, Indiana", "pos": "50% 50%"}
+},
+{
+ "name": "Oahu: Pearl Harbor & Waikiki",
+ "state": "Hawaii",
+ "airport": "PHJR",
+ "rwy": 8365,
+ "lat": 21.3071,
+ "lon": -158.0704,
+ "desc": "Pearl Harbor National Memorial, Waikiki Beach and Honolulu’s restaurants, from the Kalaeloa general aviation field.",
+ "tags": ["History", "Beach", "Scenic views"],
+ "guide": "oahu/",
+ "stateCode": "HI",
+ "region": "Hawaii",
+ "photo": {"slug": "oahu", "alt": "An aerial view of the USS Arizona Memorial over the sunken ship in Pearl Harbor", "pos": "50% 50%"}
+},
+{
+ "name": "Lincoln, Pawtucket & Slater Mill",
+ "state": "Rhode Island",
+ "airport": "KSFZ",
+ "rwy": 5000,
+ "lat": 41.9208,
+ "lon": -71.4914,
+ "desc": "The birthplace of American industry: Slater Mill, the Blackstone River Valley and Lincoln Woods, just north of Providence.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "lincoln-ri/",
+ "stateCode": "RI",
+ "region": "Northeast",
+ "photo": {"slug": "lincoln-ri", "alt": "The Slater Mill and the stone-walled mill race with a small waterfall in Pawtucket, Rhode Island", "pos": "50% 50%"}
 }
 ];

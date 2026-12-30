@@ -3609,3 +3609,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Shipshewana & Amish Country
+
+- Title: Shipshewana, Indiana.jpg
+- Photographer: Chris Flook
+- Source: https://commons.wikimedia.org/wiki/File:Shipshewana,_Indiana.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Oahu: Pearl Harbor & Waikiki
+
+- Title: USS Arizona Memorial (aerial view).jpg
+- Photographer: U.S. Navy
+- Source: https://commons.wikimedia.org/wiki/File:USS_Arizona_Memorial_(aerial_view).jpg
+- License: Public domain — https://commons.wikimedia.org/wiki/File:USS_Arizona_Memorial_(aerial_view).jpg
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Lincoln, Pawtucket & Slater Mill
+
+- Title: Slater and Wilkinson Mills - exterior & water power systems.jpg
+- Photographer: Bestbudbrian
+- Source: https://commons.wikimedia.org/wiki/File:Slater_and_Wilkinson_Mills_-_exterior_&_water_power_systems.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

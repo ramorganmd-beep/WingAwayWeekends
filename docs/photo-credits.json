@@ -15870,5 +15870,137 @@
         "sha256": "ffb4ae888c74e63c364273418af438f0e6515ef110222f22619d3298d06a836b"
       }
     ]
+  },
+  {
+    "destination": "Shipshewana & Amish Country",
+    "title": "Shipshewana, Indiana.jpg",
+    "photographer": "Chris Flook",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Shipshewana,_Indiana.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Shipshewana,_Indiana.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A brick commercial building on a street corner in downtown Shipshewana, Indiana",
+    "files": [
+      {
+        "path": "docs/assets/destinations/shipshewana-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 91460,
+        "sha256": "622eee17a034bb8d88ecb4fe09e2b46f75a5a115441692ea2ad0be54a4d99de1"
+      },
+      {
+        "path": "docs/assets/destinations/shipshewana-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 103387,
+        "sha256": "d5ed4e2a64e61a24ca784289eca0a145b022f5796815249415a8c4325891acdc"
+      },
+      {
+        "path": "docs/assets/destinations/shipshewana-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 19694,
+        "sha256": "2e6e52fb255ab25244041efe5d35c9f5d637bc3bf019b4b4161cd850b1fbaca7"
+      },
+      {
+        "path": "docs/assets/destinations/shipshewana-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 24628,
+        "sha256": "1448c00cdcdc29e3a33a043f0077187e62bcb30797ea085f977ad1299c61820d"
+      }
+    ]
+  },
+  {
+    "destination": "Oahu: Pearl Harbor & Waikiki",
+    "title": "USS Arizona Memorial (aerial view).jpg",
+    "photographer": "U.S. Navy",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:USS_Arizona_Memorial_(aerial_view).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:USS_Arizona_Memorial_(aerial_view).jpg",
+    "license": "Public domain",
+    "license_url": "https://commons.wikimedia.org/wiki/File:USS_Arizona_Memorial_(aerial_view).jpg",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of the USS Arizona Memorial over the sunken ship in Pearl Harbor",
+    "files": [
+      {
+        "path": "docs/assets/destinations/oahu-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 75362,
+        "sha256": "de7b48fef2787526d1a1d7e4c1608765176e56fc3ba85e1edb2cca48cd6aa7d7"
+      },
+      {
+        "path": "docs/assets/destinations/oahu-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 91961,
+        "sha256": "f9805960d930b2d1fd7703221320369f6aea3d65ebb10b58b31682c2f8d6d071"
+      },
+      {
+        "path": "docs/assets/destinations/oahu-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 14798,
+        "sha256": "b0d925e57924af40f9999ce053115d6c423ec4c29b1c645ff6d650137c0db6fa"
+      },
+      {
+        "path": "docs/assets/destinations/oahu-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 19880,
+        "sha256": "78bb5ab979feef26c0fbaaf21b5b7222245996024b3e9e13675e32067bd98418"
+      }
+    ]
+  },
+  {
+    "destination": "Lincoln, Pawtucket & Slater Mill",
+    "title": "Slater and Wilkinson Mills - exterior & water power systems.jpg",
+    "photographer": "Bestbudbrian",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Slater_and_Wilkinson_Mills_-_exterior_&_water_power_systems.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Slater_and_Wilkinson_Mills_-_exterior_&_water_power_systems.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Slater Mill and the stone-walled mill race with a small waterfall in Pawtucket, Rhode Island",
+    "files": [
+      {
+        "path": "docs/assets/destinations/lincoln-ri-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 209566,
+        "sha256": "3820af28cdd59755edb20e1ab2b429fbff2537e7c59d59293af0a76adcee0d15"
+      },
+      {
+        "path": "docs/assets/destinations/lincoln-ri-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 204236,
+        "sha256": "e7d6a28e6eda5c9652cef5fec651c3df110bc2feeb133df98b83e7744251622b"
+      },
+      {
+        "path": "docs/assets/destinations/lincoln-ri-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 52202,
+        "sha256": "f754f913afaed52cb86cae3d9ab14ca9862e4a63947c8958b5d6794b474536db"
+      },
+      {
+        "path": "docs/assets/destinations/lincoln-ri-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 51225,
+        "sha256": "95d63db1f5a35251c791cf395585e1129dd6ceab567962a4f4ad0cae697f29fe"
+      }
+    ]
   }
 ]
