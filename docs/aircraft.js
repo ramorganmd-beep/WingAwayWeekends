@@ -16,6 +16,8 @@
     ['pa32r', 'Piper PA-32R Saratoga (retractable)', 150, 16, 15, 3, 98, 45, 'land'],
     ['sr20', 'Cirrus SR20', 155, 11, 15, 2, 56, 45, 'land'],
     ['sr22', 'Cirrus SR22', 175, 16.5, 15, 3, 92, 45, 'land'],
+    ['sr22g6', 'Cirrus SR22 G6', 180, 16.5, 15, 3, 92, 45, 'land'],
+    ['sr22g7', 'Cirrus SR22 G7', 180, 16.5, 15, 3, 92, 45, 'land'],
     ['sr22t', 'Cirrus SR22T', 190, 18, 15, 3, 92, 45, 'land'],
     ['sf50', 'Cirrus Vision Jet SF50 (Jet A)', 300, 60, 20, 15, 296, 45, 'land'],
     ['a36', 'Beechcraft Bonanza A36', 165, 15, 15, 3, 74, 45, 'land'],
