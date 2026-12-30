@@ -15342,5 +15342,137 @@
         "sha256": "e6ee1b087727cade21a1c80ea521f6807b6476594301e3f660ac52b86cb10539"
       }
     ]
+  },
+  {
+    "destination": "Springfield & the Wonders of Wildlife",
+    "title": "Sequiota Park Waterfall - panoramio.jpg",
+    "photographer": "Semipaw",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Sequiota_Park_Waterfall_-_panoramio.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Sequiota_Park_Waterfall_-_panoramio.jpg",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A small waterfall and footbridge among autumn trees at Sequiota Park in Springfield, Missouri",
+    "files": [
+      {
+        "path": "docs/assets/destinations/springfield-mo-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 255080,
+        "sha256": "bbd1a93f05d99aa5997a25ac140052bf27b896f6bdc24ed24ef6331136cfc9c6"
+      },
+      {
+        "path": "docs/assets/destinations/springfield-mo-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 238808,
+        "sha256": "a01a3ff18a223929c33765237552a3afc64bb8b684a59c8d26066e6b5752a6d4"
+      },
+      {
+        "path": "docs/assets/destinations/springfield-mo-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 63324,
+        "sha256": "cefffdea44a02fc4e0d4a935ade6815b1591cdf10596eaf2a9983ff0c57ade88"
+      },
+      {
+        "path": "docs/assets/destinations/springfield-mo-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 59152,
+        "sha256": "f2df9645198106b36cc9842fc9cb5604965cec9af8a3e41c256ac00bfc5cd5c6"
+      }
+    ]
+  },
+  {
+    "destination": "Millville & the WWII Air Field Museum",
+    "title": "Maurice River from the Bluffs.jpg",
+    "photographer": "FossilDS",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Maurice_River_from_the_Bluffs.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Maurice_River_from_the_Bluffs.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Maurice River and a sandy shore near Millville, New Jersey",
+    "files": [
+      {
+        "path": "docs/assets/destinations/millville-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 114752,
+        "sha256": "3b2de8c99c4bc6785cef9f6dd1d203db3de8da39dca4f2fa1de6fafdbba29149"
+      },
+      {
+        "path": "docs/assets/destinations/millville-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 123730,
+        "sha256": "8f20c85ef9d0e260e45f4a0a45dba52a26ecb7055c394f664499678c216ef2aa"
+      },
+      {
+        "path": "docs/assets/destinations/millville-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 23226,
+        "sha256": "2fb346849c4695fe146cdb352f7e512ed5e4d67da5105a80bcfbc0464dc34299"
+      },
+      {
+        "path": "docs/assets/destinations/millville-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 27251,
+        "sha256": "4f3d766f022653bcf5d4b2830c7c90c89102adfe51741056275c9b98205dd0f9"
+      }
+    ]
+  },
+  {
+    "destination": "Columbus & the Modern Architecture Town",
+    "title": "North Christian Church, Bartholomew county, Columbus, IN.jpg",
+    "photographer": "Siddharth Banerjee",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:North_Christian_Church,_Bartholomew_county,_Columbus,_IN.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:North_Christian_Church,_Bartholomew_county,_Columbus,_IN.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "North Christian Church in Columbus, Indiana, its tall spire against a purple twilight sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/columbus-in-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 44206,
+        "sha256": "213efb76a7fff9f8d6d8a15ace8ff0c0e66a6d12ac78055a706c0251d4baeb18"
+      },
+      {
+        "path": "docs/assets/destinations/columbus-in-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 73422,
+        "sha256": "f4a469e7a3807c6265c442e6f32ed29350fe5b4e3305bc713676b9b97e8f7e67"
+      },
+      {
+        "path": "docs/assets/destinations/columbus-in-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 13304,
+        "sha256": "6d310bb3fef6dbf7b35be9853aaca585ce45ab758b5fbd964835931e5747eaab"
+      },
+      {
+        "path": "docs/assets/destinations/columbus-in-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 20750,
+        "sha256": "5fca495c1b2905697f21b3623c206c6ce9e70a8a91c97df6012d5c893504089b"
+      }
+    ]
   }
 ]

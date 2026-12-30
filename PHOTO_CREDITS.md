@@ -3501,3 +3501,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Springfield & the Wonders of Wildlife
+
+- Title: Sequiota Park Waterfall - panoramio.jpg
+- Photographer: Semipaw
+- Source: https://commons.wikimedia.org/wiki/File:Sequiota_Park_Waterfall_-_panoramio.jpg
+- License: CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Millville & the WWII Air Field Museum
+
+- Title: Maurice River from the Bluffs.jpg
+- Photographer: FossilDS
+- Source: https://commons.wikimedia.org/wiki/File:Maurice_River_from_the_Bluffs.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Columbus & the Modern Architecture Town
+
+- Title: North Christian Church, Bartholomew county, Columbus, IN.jpg
+- Photographer: Siddharth Banerjee
+- Source: https://commons.wikimedia.org/wiki/File:North_Christian_Church,_Bartholomew_county,_Columbus,_IN.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

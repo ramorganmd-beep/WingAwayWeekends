@@ -9134,5 +9134,47 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "YT",
  "region": "Canada",
  "photo": {"slug": "watson-lake", "alt": "Thousands of signs posted by travelers in the Sign Post Forest at Watson Lake, Yukon", "pos": "50% 50%"}
+},
+{
+ "name": "Springfield & the Wonders of Wildlife",
+ "state": "Missouri",
+ "airport": "KSGF",
+ "rwy": 8000,
+ "lat": 37.2457,
+ "lon": -93.3886,
+ "desc": "The Ozarks’ biggest city, with a large wildlife museum, Route 66 history and a good restaurant scene, from a towered airport.",
+ "tags": ["History", "Dining", "Outdoors"],
+ "guide": "springfield-mo/",
+ "stateCode": "MO",
+ "region": "Heartland",
+ "photo": {"slug": "springfield-mo", "alt": "A small waterfall and footbridge among autumn trees at Sequiota Park in Springfield, Missouri", "pos": "50% 50%"}
+},
+{
+ "name": "Millville & the WWII Air Field Museum",
+ "state": "New Jersey",
+ "airport": "KMIV",
+ "rwy": 6003,
+ "lat": 39.3678,
+ "lon": -75.0722,
+ "desc": "A restored World War II airfield museum on the field, a glassmaking arts center and a diner at the airport.",
+ "tags": ["Aviation museums", "History", "Dining"],
+ "guide": "millville/",
+ "stateCode": "NJ",
+ "region": "Northeast",
+ "photo": {"slug": "millville", "alt": "The Maurice River and a sandy shore near Millville, New Jersey", "pos": "50% 50%"}
+},
+{
+ "name": "Columbus & the Modern Architecture Town",
+ "state": "Indiana",
+ "airport": "KBAK",
+ "rwy": 6401,
+ "lat": 39.2619,
+ "lon": -85.8963,
+ "desc": "A small Indiana city known for modern architecture, churches, a Henry Moore sculpture and an inn beside a garden.",
+ "tags": ["History", "Stays", "Dining"],
+ "guide": "columbus-in/",
+ "stateCode": "IN",
+ "region": "Midwest",
+ "photo": {"slug": "columbus-in", "alt": "North Christian Church in Columbus, Indiana, its tall spire against a purple twilight sky", "pos": "50% 50%"}
 }
 ];

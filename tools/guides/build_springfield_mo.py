@@ -10,7 +10,7 @@ from simple_guide import build  # noqa: E402
 GUIDE = {'slug': 'springfield-mo',
  'name': 'Springfield & the Wonders of Wildlife',
  'state': 'Missouri',
- 'number': 443,
+ 'number': 483,
  'reviewed': 'December 29, 2026',
  'researched': 'December 29, 2026',
  'airport': 'KSGF',

@@ -5899,5 +5899,41 @@
     "h": 640,
     "caption": "The Sign Post Forest at Watson Lake.",
     "credit_html": "Signpost Forest - Watson Lake - Yukon - Canada - 01, Adam Jones, Ph.D., via <a href=\"https://commons.wikimedia.org/wiki/File:Signpost_Forest_-_Watson_Lake_-_Yukon_-_Canada_-_01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "springfield-mo": {
+    "slug": "springfield-mo",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A small waterfall and footbridge among autumn trees at Sequiota Park in Springfield, Missouri",
+    "w": 960,
+    "h": 640,
+    "caption": "Sequiota Park in Springfield.",
+    "credit_html": "Sequiota Park Waterfall - panoramio, Semipaw, via <a href=\"https://commons.wikimedia.org/wiki/File:Sequiota_Park_Waterfall_-_panoramio.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a>. Cropped and resized for display."
+  },
+  "millville": {
+    "slug": "millville",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "The Maurice River and a sandy shore near Millville, New Jersey",
+    "w": 960,
+    "h": 640,
+    "caption": "The Maurice River near Millville.",
+    "credit_html": "Maurice River from the Bluffs, FossilDS, via <a href=\"https://commons.wikimedia.org/wiki/File:Maurice_River_from_the_Bluffs.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "columbus-in": {
+    "slug": "columbus-in",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "North Christian Church in Columbus, Indiana, its tall spire against a purple twilight sky",
+    "w": 960,
+    "h": 640,
+    "caption": "North Christian Church at dusk.",
+    "credit_html": "North Christian Church, Bartholomew county, Columbus, IN, Siddharth Banerjee, via <a href=\"https://commons.wikimedia.org/wiki/File:North_Christian_Church,_Bartholomew_county,_Columbus,_IN.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
   }
 }
