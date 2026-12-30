@@ -16002,5 +16002,137 @@
         "sha256": "95d63db1f5a35251c791cf395585e1129dd6ceab567962a4f4ad0cae697f29fe"
       }
     ]
+  },
+  {
+    "destination": "Maui: Haleakalā & Road to Hana",
+    "title": "Cinder cones, Haleakalā, Maui, Hawaii (36331486180).jpg",
+    "photographer": "tsaiproject",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Cinder_cones,_Haleakalā,_Maui,_Hawaii_(36331486180).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Cinder_cones,_Haleakalā,_Maui,_Hawaii_(36331486180).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Cinder cones in the crater of Haleakalā on Maui, seen in black and white tones",
+    "files": [
+      {
+        "path": "docs/assets/destinations/maui-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 174446,
+        "sha256": "ef1b2a7466f7f407f8b4a07be754912f18970d940defd19af8884ae2e2aa3256"
+      },
+      {
+        "path": "docs/assets/destinations/maui-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 174475,
+        "sha256": "3ea6c0d8c596f4331895dea1dc6fb584128e015f9a53788f32545d54dfbafc19"
+      },
+      {
+        "path": "docs/assets/destinations/maui-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 36664,
+        "sha256": "8e0bdc6db7c2c67720043b2d9837dc00a0a7a34be64c4c0a3f8d933cb14f9fec"
+      },
+      {
+        "path": "docs/assets/destinations/maui-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 38543,
+        "sha256": "4b8f2f0c87006dcccf3f0bac08d1403bf1fddd07a5fd7b91fcc88443d99cbd1e"
+      }
+    ]
+  },
+  {
+    "destination": "Anchorage & the Chugach Mountains",
+    "title": "Chugach Mountains from Anchorage (1).jpg",
+    "photographer": "Wonderlane",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Chugach_Mountains_from_Anchorage_(1).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Chugach_Mountains_from_Anchorage_(1).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Snow-covered Chugach Mountains in pink light above rooftops and spruce trees in Anchorage",
+    "files": [
+      {
+        "path": "docs/assets/destinations/anchorage-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 157268,
+        "sha256": "2eaa493c43ee1e00df51a8558fdd18a996e7c7c3814b3643b032184ce577035a"
+      },
+      {
+        "path": "docs/assets/destinations/anchorage-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 141563,
+        "sha256": "df2c9f2b3b1806ffec0ff1a8a67f87af4e5099068be90788fbdf14d37de48b03"
+      },
+      {
+        "path": "docs/assets/destinations/anchorage-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 27406,
+        "sha256": "84cda4425f73590c9952c11b4f4bb6b5806f1fd186df8f87b6a0104ab8fc9072"
+      },
+      {
+        "path": "docs/assets/destinations/anchorage-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 31359,
+        "sha256": "fa7631c3187cca88735e343f835f187628134cb7ad2859b1f8715b5696206c51"
+      }
+    ]
+  },
+  {
+    "destination": "Moncton & Hopewell Rocks",
+    "title": "Bay of Fundy - Hopewell Rocks.jpg",
+    "photographer": "Siderd",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Hopewell_Rocks.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Hopewell_Rocks.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Flowerpot sea stacks standing on the sea floor at low tide at Hopewell Rocks, New Brunswick",
+    "files": [
+      {
+        "path": "docs/assets/destinations/moncton-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 146264,
+        "sha256": "7f3648fc1656543c7e10cc59701adff980bc7bf05a7a284f63f13282e1cb1dfa"
+      },
+      {
+        "path": "docs/assets/destinations/moncton-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 148696,
+        "sha256": "181af5211099213e16993b904fc7ac4b80ad4ef5760045a040cfb56ea1f9b121"
+      },
+      {
+        "path": "docs/assets/destinations/moncton-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 32058,
+        "sha256": "913de2ea2e759ca6a7bfbf5b8028fbfd568ae5cc5d13c8d3f02b06cf8de7daa2"
+      },
+      {
+        "path": "docs/assets/destinations/moncton-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 34059,
+        "sha256": "8c312dfb898f2337d0aef817ef9d163993337322c2ade3654ec3feaf160022af"
+      }
+    ]
   }
 ]

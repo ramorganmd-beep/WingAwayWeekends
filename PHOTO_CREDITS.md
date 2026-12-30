@@ -3636,3 +3636,30 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Maui: Haleakalā & Road to Hana
+
+- Title: Cinder cones, Haleakalā, Maui, Hawaii (36331486180).jpg
+- Photographer: tsaiproject
+- Source: https://commons.wikimedia.org/wiki/File:Cinder_cones,_Haleakalā,_Maui,_Hawaii_(36331486180).jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Anchorage & the Chugach Mountains
+
+- Title: Chugach Mountains from Anchorage (1).jpg
+- Photographer: Wonderlane
+- Source: https://commons.wikimedia.org/wiki/File:Chugach_Mountains_from_Anchorage_(1).jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Moncton & Hopewell Rocks
+
+- Title: Bay of Fundy - Hopewell Rocks.jpg
+- Photographer: Siderd
+- Source: https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Hopewell_Rocks.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

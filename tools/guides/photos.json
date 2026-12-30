@@ -6079,5 +6079,41 @@
     "h": 640,
     "caption": "Slater Mill and its mill race in Pawtucket.",
     "credit_html": "Slater and Wilkinson Mills - exterior & water power systems, Bestbudbrian, via <a href=\"https://commons.wikimedia.org/wiki/File:Slater_and_Wilkinson_Mills_-_exterior_&_water_power_systems.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display."
+  },
+  "maui": {
+    "slug": "maui",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Cinder cones in the crater of Haleakalā on Maui, seen in black and white tones",
+    "w": 960,
+    "h": 640,
+    "caption": "Cinder cones in Haleakalā crater.",
+    "credit_html": "Cinder cones, Haleakalā, Maui, Hawaii (36331486180), tsaiproject, via <a href=\"https://commons.wikimedia.org/wiki/File:Cinder_cones,_Haleakalā,_Maui,_Hawaii_(36331486180).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "anchorage": {
+    "slug": "anchorage",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Snow-covered Chugach Mountains in pink light above rooftops and spruce trees in Anchorage",
+    "w": 960,
+    "h": 640,
+    "caption": "The Chugach Mountains above Anchorage.",
+    "credit_html": "Chugach Mountains from Anchorage (1), Wonderlane, via <a href=\"https://commons.wikimedia.org/wiki/File:Chugach_Mountains_from_Anchorage_(1).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "moncton": {
+    "slug": "moncton",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Flowerpot sea stacks standing on the sea floor at low tide at Hopewell Rocks, New Brunswick",
+    "w": 960,
+    "h": 640,
+    "caption": "The flowerpot rocks at Hopewell Rocks at low tide.",
+    "credit_html": "Bay of Fundy - Hopewell Rocks, Siderd, via <a href=\"https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Hopewell_Rocks.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
   }
 }

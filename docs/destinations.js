@@ -9497,5 +9497,49 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "RI",
  "region": "Northeast",
  "photo": {"slug": "lincoln-ri", "alt": "The Slater Mill and the stone-walled mill race with a small waterfall in Pawtucket, Rhode Island", "pos": "50% 50%"}
+},
+{
+ "name": "Maui: Haleakalā & Road to Hana",
+ "state": "Hawaii",
+ "airport": "PHOG",
+ "rwy": 6998,
+ "lat": 20.8986,
+ "lon": -156.4305,
+ "desc": "Haleakalā National Park above the clouds, the Road to Hana and ʻĪao Valley, from Kahului’s towered airport.",
+ "tags": ["Scenic views", "Hiking", "Beach"],
+ "guide": "maui/",
+ "stateCode": "HI",
+ "region": "Hawaii",
+ "photo": {"slug": "maui", "alt": "Cinder cones in the crater of Haleakalā on Maui, seen in black and white tones", "pos": "50% 50%"}
+},
+{
+ "name": "Anchorage & the Chugach Mountains",
+ "state": "Alaska",
+ "airport": "PAMR",
+ "rwy": 4000,
+ "lat": 61.2135,
+ "lon": -149.8447,
+ "desc": "Alaska’s largest city under the Chugach Mountains: museums, a coastal trail and brewpubs, from a field two miles from downtown.",
+ "tags": ["Scenic views", "Dining", "Outdoors"],
+ "guide": "anchorage/",
+ "stateCode": "AK",
+ "region": "Alaska",
+ "photo": {"slug": "anchorage", "alt": "Snow-covered Chugach Mountains in pink light above rooftops and spruce trees in Anchorage", "pos": "50% 50%"}
+},
+{
+ "name": "Moncton & Hopewell Rocks",
+ "state": "New Brunswick",
+ "airport": "CYQM",
+ "rwy": 10001,
+ "lat": 46.1122,
+ "lon": -64.6786,
+ "desc": "The flowerpot rocks of Hopewell Rocks at low tide, the Bay of Fundy tides and Acadian restaurants.",
+ "tags": ["Scenic views", "Outdoors", "Dining"],
+ "guide": "moncton/",
+ "entry": "Airport of entry: customs available (confirm hours)",
+ "entryKind": "aoe",
+ "stateCode": "NB",
+ "region": "Canada",
+ "photo": {"slug": "moncton", "alt": "Flowerpot sea stacks standing on the sea floor at low tide at Hopewell Rocks, New Brunswick", "pos": "50% 50%"}
 }
 ];
