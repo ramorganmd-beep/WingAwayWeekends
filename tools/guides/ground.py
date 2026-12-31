@@ -1479,6 +1479,15 @@ GROUND = {
         'norental': 'No: plan on a car or a ride',
         'checked': 'Dec 2026',
     },
+    'urbana-oh': {
+        'fbo': 'City of Urbana (airport owner) · 937-652-4304 · self-service fuel',
+        'crew': 'Not confirmed; ask the city',
+        'rental': 'Not confirmed',
+        'ride': 'Not confirmed',
+        'town': 'Downtown Urbana is about a mile south of the field',
+        'norental': 'The museum and cafe are on the airport road; a car helps for downtown and Ohio Caverns',
+        'checked': 'Dec 2026',
+    },
     'springfield-oh': {
         'fbo': 'Springfield-Beckley Municipal Airport · 937-323-5804',
         'crew': 'Not confirmed; ask the airport office',

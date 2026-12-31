@@ -9597,5 +9597,20 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "CA",
  "region": "Southern California",
  "photo": {"slug": "ramona", "alt": "A dirt track between wooden fences through the dry grasslands near Ramona, California", "pos": "50% 50%"}
+},
+{
+ "name": "Urbana & the Champaign Aviation Museum",
+ "state": "Ohio",
+ "airport": "I74",
+ "rwy": 4400,
+ "lat": 40.1324,
+ "lon": -83.7541,
+ "desc": "A B-17 restoration at the airport itself: the Champaign Aviation Museum, the Airport Cafe and downtown Urbana.",
+ "tags": ["Aviation museums", "History", "Dining"],
+ "guide": "urbana-oh/",
+ "stateCode": "OH",
+ "region": "Midwest",
+ "draft": true,
+ "photo": {"slug": "urbana-oh", "alt": "A twin-engine B-25 Mitchell bomber in flight over a large airfield with museum hangars below", "pos": "50% 50%"}
 }
 ];

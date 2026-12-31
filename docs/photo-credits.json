@@ -16242,5 +16242,32 @@
         "path": "docs/assets/destinations/ramona-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Urbana & the Champaign Aviation Museum",
+    "title": "B-25J Champaign Gal.jpg",
+    "photographer": "Tech. Sgt. Bennie J. Davis III, U.S. Air Force",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:B-25J_Champaign_Gal.jpg",
+    "license": "Public domain (work of the U.S. federal government)",
+    "license_url": "https://commons.wikimedia.org/wiki/File:B-25J_Champaign_Gal.jpg",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "No attribution required; credited as a courtesy.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A twin-engine B-25 Mitchell bomber in flight over a large airfield with museum hangars below",
+    "files": [
+      {
+        "path": "docs/assets/destinations/urbana-oh-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/urbana-oh-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/urbana-oh-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/urbana-oh-480.jpg"
+      }
+    ]
   }
 ]
