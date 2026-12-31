@@ -37,7 +37,7 @@ Search has a new "browse by state" menu too.
 ![Peggy's Cove lighthouse, Nova Scotia](https://images.unsplash.com/photo-1669589749736-b83e8b6add35?w=960&q=80)
 *Photo by [Robert Langlois](https://unsplash.com/@langlops?utm_source=wingaway_weekends&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=wingaway_weekends&utm_medium=referral)*
 
-Nine new guides for summer planning, bringing the total at the time to 434. We have since passed 500, and now have 504 (see below):
+Nine new guides for summer planning, bringing the total at the time to 434. We have since passed 500, and now have 505 (see below):
 
 - **[Oshkosh & the EAA Aviation Museum](https://wingawayweekends.com/oshkosh/)** (KOSH). A quiet summer weekend at the museum and vintage rides at Pioneer Airport, or come back for AirVenture, July 26 to August 1, 2027.
 - **[Lakeland & SUN 'n FUN](https://wingawayweekends.com/lakeland/)** (KLAL). The Florida Air Museum, Lake Morton's swans and Frank Lloyd Wright. SUN 'n FUN runs April 6 to 11, 2027.
@@ -111,18 +111,18 @@ Leaving the U.S. is a separate step: file departure eAPIS, then wait for CBP dep
 [Read the Flying to the Bahamas checklist →](https://wingawayweekends.com/flying-to-the-bahamas/)
 [Flying to the U.S. from Canada →](https://wingawayweekends.com/flying-to-the-us-from-canada/)
 
-## Now 504 guides, and two new tools
+## Now 505 guides, and two new tools
 
-The site has grown to **504 getaways** across the U.S., Canada, Mexico and the Bahamas, including Hilo, Oahu and Maui in Hawaii, Anchorage, and in Atlantic Canada Fredericton, Gander, Yarmouth and Moncton with the tidal flowerpot rocks of Hopewell Rocks.
+The site has grown to **505 getaways** across the U.S., Canada, Mexico and the Bahamas, including Hilo, Oahu and Maui in Hawaii, Anchorage, and in Atlantic Canada Fredericton, Gander, Yarmouth and Moncton with the tidal flowerpot rocks of Hopewell Rocks.
 
-The newest four came from pilot suggestions: **Troy, Ohio** (the WACO Air Museum and its September fly-in, with a note that Waco Field is a short grass strip), **Springfield, Ohio** (a 9,010-ft runway and the Dawn Patrol WWI fly-in), **Ramona, California** (backcountry wine country and a towered airport) and **Mountain Empire, Virginia** (Appalachian Trail country, Mount Rogers and the Grayson Highlands ponies).
+The newest five came from pilot suggestions: **Troy, Ohio** (the WACO Air Museum and its September fly-in, with a note that Waco Field is a short grass strip), **Springfield, Ohio** (a 9,010-ft runway and the Dawn Patrol WWI fly-in), **Ramona, California** (backcountry wine country and a towered airport) **Mountain Empire, Virginia** (Appalachian Trail country, Mount Rogers and the Grayson Highlands ponies) and **Urbana, Ohio** (a B-17 restoration at the airport itself, at the Champaign Aviation Museum).
 
 - **Customs badge.** Result cards for Canada, Mexico and the Bahamas now show whether the airport is an airport of entry, or which airport to clear customs at first. Confirm hours with the authorities before you go.
 - **[How it works](https://wingawayweekends.com/how-it-works/).** A 10-step guide, with a one-page PDF, to set up your airplane and minimums, choose a trip and check the weather.
 
 ## A pilot Q&A on every guide
 
-All 504 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
+All 505 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
 
 ## Send us a pilot report
 
