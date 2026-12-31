@@ -16134,5 +16134,269 @@
         "sha256": "8c312dfb898f2337d0aef817ef9d163993337322c2ade3654ec3feaf160022af"
       }
     ]
+  },
+  {
+    "destination": "Sherbrooke & Magog on the Lake",
+    "title": "Magog, Quebec - marina.jpg",
+    "photographer": "Cantons-de-l'Est",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Magog,_Quebec_-_marina.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Magog,_Quebec_-_marina.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-29",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The marina and waterfront at Magog on Lake Memphrémagog",
+    "files": [
+      {
+        "path": "docs/assets/destinations/sherbrooke-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 160308,
+        "sha256": "7752465bf5ab31d4a82376ff2cf230c4e1b2da21767bacbe1568d1064b0376eb"
+      },
+      {
+        "path": "docs/assets/destinations/sherbrooke-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 166112,
+        "sha256": "aa1e05aa6a0d7d0c38f181f6c8b261002834c77a8789d56e2b608dca0010e9ec"
+      },
+      {
+        "path": "docs/assets/destinations/sherbrooke-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 37818,
+        "sha256": "ba28f9534c75ac7f69048da297e866eb3e2916dd68c46a5afbe25e610abf923d"
+      },
+      {
+        "path": "docs/assets/destinations/sherbrooke-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 39753,
+        "sha256": "c3efd9d364df5d561d0772e96ef47e7798e5a720d5d59e1285ca9f85e6ca05f3"
+      }
+    ]
+  },
+  {
+    "destination": "Troy & the WACO Air Museum",
+    "title": "WACO UBF-2 front.jpg",
+    "photographer": "TimVickers",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:WACO_UBF-2_front.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:WACO_UBF-2_front.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "No attribution required; credited as a courtesy.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A cream-colored WACO UBF-2 biplane with its radial engine, seen in a hangar",
+    "files": [
+      {
+        "path": "docs/assets/destinations/troy-oh-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 61490,
+        "sha256": "4c8b2d8217594f0dc8546989f2510d90af9a7e09f3b54967f4b1b17948ab71b0"
+      },
+      {
+        "path": "docs/assets/destinations/troy-oh-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 99109,
+        "sha256": "42c4b24a194d2a9ab60c6a869eea975c21224281087a5830c115c82750377209"
+      },
+      {
+        "path": "docs/assets/destinations/troy-oh-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 21268,
+        "sha256": "aafda1e18d5e59438f17012ea75ff88a62558a4128882b789e7f1a7f7af798c2"
+      },
+      {
+        "path": "docs/assets/destinations/troy-oh-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 30571,
+        "sha256": "120bfb1574be251a4bae89cca68a3d46b419ab87df6d4a11f723994e7c4e5b2b"
+      }
+    ]
+  },
+  {
+    "destination": "Springfield, Ohio",
+    "title": "Downtown Springfield, Ohio 2021.jpg",
+    "photographer": "David Wilson",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Downtown_Springfield,_Ohio_2021.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Downtown_Springfield,_Ohio_2021.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Brick commercial buildings and trees on a downtown street in Springfield, Ohio",
+    "files": [
+      {
+        "path": "docs/assets/destinations/springfield-oh-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 98664,
+        "sha256": "ae6763092e91a95ccf39d2a66587a38d50f449be62bdce7c381784899da522fb"
+      },
+      {
+        "path": "docs/assets/destinations/springfield-oh-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 124179,
+        "sha256": "6539049f07179e05af37ab73cd556d1740e00b84326f2b6153d1bfb7b2fd682b"
+      },
+      {
+        "path": "docs/assets/destinations/springfield-oh-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 27788,
+        "sha256": "d7eda19c11c37b7da27b8b940242b7363f0e1f8eec59a610a5f7707b45722e1a"
+      },
+      {
+        "path": "docs/assets/destinations/springfield-oh-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 34500,
+        "sha256": "73e708d937c5366da828f9b3d0e0b251f5bf7aaf57f1626a6a2d2455f0941387"
+      }
+    ]
+  },
+  {
+    "destination": "Mountain Empire & the Appalachian Trail",
+    "title": "Autumn Colors Grayson Highlands SP VA 4406.jpg",
+    "photographer": "bobistraveling",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Autumn_Colors_Grayson_Highlands_SP_VA_4406.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Autumn_Colors_Grayson_Highlands_SP_VA_4406.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Autumn color on rocky ridges at Grayson Highlands State Park in Virginia, with blue mountains beyond",
+    "files": [
+      {
+        "path": "docs/assets/destinations/mountain-empire-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 165012,
+        "sha256": "a1fa48db565a1841a9956e9657de8e702e72f03473e1680e8d9efeba726385a8"
+      },
+      {
+        "path": "docs/assets/destinations/mountain-empire-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 177792,
+        "sha256": "234c30434f1853bbdfd20ce645441183faf02ce8b71d85625ab824dff610f8d9"
+      },
+      {
+        "path": "docs/assets/destinations/mountain-empire-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 41962,
+        "sha256": "0bf941a94bf01331f263951a280f340c5b1a44f907cd5b687029720a38b18dee"
+      },
+      {
+        "path": "docs/assets/destinations/mountain-empire-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 45265,
+        "sha256": "b451ffe2d2b149e05bee32b41d3b02dff06613cf9a9f846cf1614613db20b8c3"
+      }
+    ]
+  },
+  {
+    "destination": "Ramona & the Ramona Valley",
+    "title": "Ramona Grasslands - San Diego County, California (30609869511).jpg",
+    "photographer": "Pacific Southwest Region USFWS",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Ramona_Grasslands_-_San_Diego_County,_California_(30609869511).jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Ramona_Grasslands_-_San_Diego_County,_California_(30609869511).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A dirt track between wooden fences through the dry grasslands near Ramona, California",
+    "files": [
+      {
+        "path": "docs/assets/destinations/ramona-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 54856,
+        "sha256": "8bf9b19bed4760d076b6c63cb92d3749f9ca8fda990fcd30d967e151ae182a25"
+      },
+      {
+        "path": "docs/assets/destinations/ramona-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 89034,
+        "sha256": "f70e629985744b067668dc3e5e3694ebd19a64d1e48fe8d9d3bd0e46c49b641b"
+      },
+      {
+        "path": "docs/assets/destinations/ramona-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 17640,
+        "sha256": "9a21f15b48b9002702c60bde7e7f4a817228016eb15b2dcd1dcda74c7992ae67"
+      },
+      {
+        "path": "docs/assets/destinations/ramona-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 25066,
+        "sha256": "06c5afd2f8978fa5832da9de16e53b992aff0479f0a4f29dfa3e118c314c74f5"
+      }
+    ]
+  },
+  {
+    "destination": "Urbana & the Champaign Aviation Museum",
+    "title": "B-25J Champaign Gal.jpg",
+    "photographer": "Tech. Sgt. Bennie J. Davis III, U.S. Air Force",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:B-25J_Champaign_Gal.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:B-25J_Champaign_Gal.jpg",
+    "license": "Public domain (work of the U.S. federal government)",
+    "license_url": "https://commons.wikimedia.org/wiki/File:B-25J_Champaign_Gal.jpg",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "No attribution required; credited as a courtesy.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A twin-engine B-25 Mitchell bomber in flight over a large airfield with museum hangars below",
+    "files": [
+      {
+        "path": "docs/assets/destinations/urbana-oh-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 103142,
+        "sha256": "db7dfb22fd58162bf89a289e12b7793d293796afc42ea49620497f04846437cc"
+      },
+      {
+        "path": "docs/assets/destinations/urbana-oh-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 139951,
+        "sha256": "a4ed4c34b9b5c1dfbe520d1df2b204c1fda3449c50727efd293c7fa5ba167641"
+      },
+      {
+        "path": "docs/assets/destinations/urbana-oh-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 34446,
+        "sha256": "d2ac48dbd75dac15e3a5c7628842be8b82fb54da1251e047a55c6e805a0cf1b0"
+      },
+      {
+        "path": "docs/assets/destinations/urbana-oh-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 41545,
+        "sha256": "843b1f429ec345e7c95c37d688b69bfdbef43bc354e9ef42bb61a229b09d4f9b"
+      }
+    ]
   }
 ]

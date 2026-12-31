@@ -9610,7 +9610,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "urbana-oh/",
  "stateCode": "OH",
  "region": "Midwest",
- "draft": true,
  "photo": {"slug": "urbana-oh", "alt": "A twin-engine B-25 Mitchell bomber in flight over a large airfield with museum hangars below", "pos": "50% 50%"}
 }
 ];

@@ -3663,3 +3663,57 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Sherbrooke & Magog on the Lake
+
+- Title: Magog, Quebec - marina.jpg
+- Photographer: Cantons-de-l'Est
+- Source: https://commons.wikimedia.org/wiki/File:Magog,_Quebec_-_marina.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Troy & the WACO Air Museum
+
+- Title: WACO UBF-2 front.jpg
+- Photographer: TimVickers
+- Source: https://commons.wikimedia.org/wiki/File:WACO_UBF-2_front.jpg
+- License: Public domain — https://creativecommons.org/publicdomain/zero/1.0/
+- Requirements: No attribution required; credited as a courtesy.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Springfield, Ohio
+
+- Title: Downtown Springfield, Ohio 2021.jpg
+- Photographer: David Wilson
+- Source: https://commons.wikimedia.org/wiki/File:Downtown_Springfield,_Ohio_2021.jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Mountain Empire & the Appalachian Trail
+
+- Title: Autumn Colors Grayson Highlands SP VA 4406.jpg
+- Photographer: bobistraveling
+- Source: https://commons.wikimedia.org/wiki/File:Autumn_Colors_Grayson_Highlands_SP_VA_4406.jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Ramona & the Ramona Valley
+
+- Title: Ramona Grasslands - San Diego County, California (30609869511).jpg
+- Photographer: Pacific Southwest Region USFWS
+- Source: https://commons.wikimedia.org/wiki/File:Ramona_Grasslands_-_San_Diego_County,_California_(30609869511).jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Urbana & the Champaign Aviation Museum
+
+- Title: B-25J Champaign Gal.jpg
+- Photographer: Tech. Sgt. Bennie J. Davis III, U.S. Air Force
+- Source: https://commons.wikimedia.org/wiki/File:B-25J_Champaign_Gal.jpg
+- License: Public domain (work of the U.S. federal government) — https://commons.wikimedia.org/wiki/File:B-25J_Champaign_Gal.jpg
+- Requirements: No attribution required; credited as a courtesy.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
