@@ -16269,5 +16269,32 @@
         "path": "docs/assets/destinations/urbana-oh-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Sault Ste. Marie, Ontario",
+    "title": "Sault Ste Marie Boardwalk.JPG",
+    "photographer": "Fungus Guy",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Sault_Ste_Marie_Boardwalk.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A wooden boardwalk viewing platform on the St. Marys River with lamp posts and the International Bridge in the distance",
+    "files": [
+      {
+        "path": "docs/assets/destinations/sault-ste-marie-on-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/sault-ste-marie-on-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/sault-ste-marie-on-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/sault-ste-marie-on-480.jpg"
+      }
+    ]
   }
 ]

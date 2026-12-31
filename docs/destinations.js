@@ -9611,5 +9611,22 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "OH",
  "region": "Midwest",
  "photo": {"slug": "urbana-oh", "alt": "A twin-engine B-25 Mitchell bomber in flight over a large airfield with museum hangars below", "pos": "50% 50%"}
+},
+{
+ "name": "Sault Ste. Marie, Ontario",
+ "state": "Ontario",
+ "airport": "CYAM",
+ "rwy": 6000,
+ "lat": 46.485,
+ "lon": -84.5094,
+ "desc": "The Canadian Soo: a river boardwalk, lock boat tours, the Agawa Canyon train and good restaurants.",
+ "tags": ["Scenic views", "History", "Dining"],
+ "guide": "sault-ste-marie-on/",
+ "entry": "Airport of entry listed by directories: confirm CBSA call-out",
+ "entryKind": "aoe",
+ "stateCode": "ON",
+ "region": "Canada",
+ "draft": true,
+ "photo": {"slug": "sault-ste-marie-on", "alt": "A wooden boardwalk viewing platform on the St. Marys River with lamp posts and the International Bridge in the distance", "pos": "50% 50%"}
 }
 ];

@@ -1452,6 +1452,15 @@ GROUND = {
         'norental': 'No: plan on a rental car',
         'checked': 'Dec 2026',
     },
+    'sault-ste-marie-on': {
+        'fbo': 'Executive Aviation and JD Aero (Avjet) · phones not verified',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO',
+        'ride': 'Not confirmed',
+        'town': 'The airport is about eight miles from the city',
+        'norental': 'No: plan on a taxi or rental car',
+        'checked': 'Dec 2026',
+    },
     'moncton': {
         'fbo': 'Airport Terminal Services · phone not verified',
         'crew': 'Not confirmed; ask the FBO',

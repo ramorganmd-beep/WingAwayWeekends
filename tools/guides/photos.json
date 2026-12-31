@@ -6175,5 +6175,17 @@
   "h": 640,
   "caption": "The Champaign Aviation Museum’s B-25J “Champaign Gal” over the National Museum of the U.S. Air Force in Dayton.",
   "credit_html": "B-25J Champaign Gal, U.S. Air Force photo by Tech. Sgt. Bennie J. Davis III, via <a href=\"https://commons.wikimedia.org/wiki/File:B-25J_Champaign_Gal.jpg\">Wikimedia Commons</a>, public domain as a work of the U.S. federal government. Cropped and resized for display."
+ },
+ "sault-ste-marie-on": {
+  "slug": "sault-ste-marie-on",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "A wooden boardwalk viewing platform on the St. Marys River with lamp posts and the International Bridge in the distance",
+  "w": 960,
+  "h": 640,
+  "caption": "The boardwalk on the St. Marys River in Sault Ste. Marie, Ontario.",
+  "credit_html": "Sault Ste Marie Boardwalk, Fungus Guy, via <a href=\"https://commons.wikimedia.org/wiki/File:Sault_Ste_Marie_Boardwalk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display; share-alike applies."
  }
 }
