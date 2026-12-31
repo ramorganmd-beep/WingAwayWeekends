@@ -14,9 +14,9 @@ GUIDE = {
     'pills': ['Family', 'LEGOLAND', 'Beach'],
     'flight': {
         'title': 'Land a few minutes from the park.',
-        'intro': 'KCRQ, McClellan-Palomar, is a towered airport with one runway, 6/24, 4,897 ft long. Atlantic Aviation, Carlsbad Jet Center and Western Flight serve general aviation. AirNav lists a landing fee, but a pilot who flies here told us there is none, so ask when you call.',
+        'intro': 'KCRQ, McClellan-Palomar, is a towered airport with one runway, 6/24, 4,897 ft long. Atlantic Aviation, Carlsbad Jet Center and Western Aviation (also listed as Western Flight) serve general aviation. AirNav lists a landing fee. The county notice about its billing service says landing fees apply to aircraft operated as part of a commercial venture, and a pilot who flies here told us private flights pay none. Confirm with the FBO or the county when you call.',
         'fbo': ['Atlantic Aviation CRQ', 'McClellan-Palomar Airport, Carlsbad, CA', '760-930-0123', 'https://www.airnav.com/airport/KCRQ'],
-        'notes': ['Confirm FBO fees, the landing fee, parking and rental cars. Western Flight (760-438-6800) is another FBO on the field. No live fuel price is shown.',
+        'notes': ['Confirm FBO fees, the landing fee, parking and rental cars. Western Aviation (also listed as Western Flight, 760-438-6800) is another FBO on the field. No live fuel price is shown.',
                   'Carlsbad Jet Center (760-891-2800) also sells 100LL and Jet A, per its AirNav page, with fueling hours listed as 6 a.m. to 10 p.m. daily and overnight fee discounts with a fuel purchase. A pilot who flies here says its prices for small general aviation are comparable to Atlantic’s; compare the prices each FBO posts on AirNav before you land.',
                   'The same pilot says transient parking away from an FBO is extremely limited, so call ahead for a spot.',
                   'Busy Southern California airspace and noise-sensitive neighborhoods: review the noise procedures. A morning marine layer is common, especially May through July; it usually burns off by late morning.'],
