@@ -16134,5 +16134,113 @@
         "sha256": "8c312dfb898f2337d0aef817ef9d163993337322c2ade3654ec3feaf160022af"
       }
     ]
+  },
+  {
+    "destination": "Troy & the WACO Air Museum",
+    "title": "WACO UBF-2 front.jpg",
+    "photographer": "TimVickers",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:WACO_UBF-2_front.jpg",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "No attribution required; credited as a courtesy.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A cream-colored WACO UBF-2 biplane with its radial engine, seen in a hangar",
+    "files": [
+      {
+        "path": "docs/assets/destinations/troy-oh-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/troy-oh-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/troy-oh-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/troy-oh-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Springfield, Ohio",
+    "title": "Downtown Springfield, Ohio 2021.jpg",
+    "photographer": "David Wilson",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Downtown_Springfield,_Ohio_2021.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Brick commercial buildings and trees on a downtown street in Springfield, Ohio",
+    "files": [
+      {
+        "path": "docs/assets/destinations/springfield-oh-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/springfield-oh-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/springfield-oh-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/springfield-oh-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Mountain Empire & the Appalachian Trail",
+    "title": "Autumn Colors Grayson Highlands SP VA 4406.jpg",
+    "photographer": "bobistraveling",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Autumn_Colors_Grayson_Highlands_SP_VA_4406.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Autumn color on rocky ridges at Grayson Highlands State Park in Virginia, with blue mountains beyond",
+    "files": [
+      {
+        "path": "docs/assets/destinations/mountain-empire-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/mountain-empire-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/mountain-empire-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/mountain-empire-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Ramona & the Ramona Valley",
+    "title": "Ramona Grasslands - San Diego County, California (30609869511).jpg",
+    "photographer": "Pacific Southwest Region USFWS",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Ramona_Grasslands_-_San_Diego_County,_California_(30609869511).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A dirt track between wooden fences through the dry grasslands near Ramona, California",
+    "files": [
+      {
+        "path": "docs/assets/destinations/ramona-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/ramona-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/ramona-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/ramona-480.jpg"
+      }
+    ]
   }
 ]

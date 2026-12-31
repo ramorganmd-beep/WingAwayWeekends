@@ -6115,5 +6115,53 @@
     "h": 640,
     "caption": "The flowerpot rocks at Hopewell Rocks at low tide.",
     "credit_html": "Bay of Fundy - Hopewell Rocks, Siderd, via <a href=\"https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Hopewell_Rocks.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+  },
+  "troy-oh": {
+    "slug": "troy-oh",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A cream-colored WACO UBF-2 biplane with its radial engine, seen in a hangar",
+    "w": 960,
+    "h": 640,
+    "caption": "A WACO UBF-2 biplane, the kind built in Troy, Ohio.",
+    "credit_html": "WACO UBF-2 front, TimVickers, via <a href=\"https://commons.wikimedia.org/wiki/File:WACO_UBF-2_front.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">Public domain</a>. Cropped and resized for display."
+  },
+  "springfield-oh": {
+    "slug": "springfield-oh",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Brick commercial buildings and trees on a downtown street in Springfield, Ohio",
+    "w": 960,
+    "h": 640,
+    "caption": "Downtown Springfield, Ohio.",
+    "credit_html": "Downtown Springfield, Ohio 2021, David Wilson, via <a href=\"https://commons.wikimedia.org/wiki/File:Downtown_Springfield,_Ohio_2021.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "mountain-empire": {
+    "slug": "mountain-empire",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "Autumn color on rocky ridges at Grayson Highlands State Park in Virginia, with blue mountains beyond",
+    "w": 960,
+    "h": 640,
+    "caption": "Fall color at Grayson Highlands State Park.",
+    "credit_html": "Autumn Colors Grayson Highlands SP VA 4406, bobistraveling, via <a href=\"https://commons.wikimedia.org/wiki/File:Autumn_Colors_Grayson_Highlands_SP_VA_4406.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+  },
+  "ramona": {
+    "slug": "ramona",
+    "widths": [
+      480,
+      960
+    ],
+    "alt": "A dirt track between wooden fences through the dry grasslands near Ramona, California",
+    "w": 960,
+    "h": 640,
+    "caption": "A track through the Ramona Grasslands.",
+    "credit_html": "Ramona Grasslands - San Diego County, California, Pacific Southwest Region USFWS, via <a href=\"https://commons.wikimedia.org/wiki/File:Ramona_Grasslands_-_San_Diego_County,_California_(30609869511).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Also a U.S. government work (public domain). Cropped and resized for display."
   }
 }
