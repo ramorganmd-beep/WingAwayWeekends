@@ -35,6 +35,8 @@ EVENTS = [
 ]
 PENDING = [
     ('Valdez May Day Fly-In & Air Show', 'Valdez, Alaska', 'STOL competition and bush flying at Valdez Pioneer Field.', 'https://valdezflyin.com/'),
+    ('WACO Fly-In', 'Troy, Ohio', 'The WACO Air Museum’s big fundraiser, held in mid-to-late September (September 19–21 in 2025). Waco Field is a short turf strip; see our Troy guide.', 'https://www.aviationtrailinc.org/post/annual-waco-fly-in-event'),
+    ('Dawn Patrol Rendezvous', 'Springfield, Ohio', 'A World War I fly-in at Springfield-Beckley Municipal (KSGH), held in September (September 25–27 in 2026); see our Springfield guide.', 'https://dawnpatrolww1.com/'),
     ('COPA Migration', 'Location varies', 'The Cirrus Owners and Pilots Association’s annual gathering.', 'https://cirruspilots.org/'),
 ]
 CSS = '''<style>.ev{list-style:none;margin:20px 0 0;padding:0}.ev>li{border-top:1px solid #dbe3e9;padding:22px 0}
