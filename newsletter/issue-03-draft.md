@@ -115,7 +115,7 @@ Leaving the U.S. is a separate step: file departure eAPIS, then wait for CBP dep
 
 The site has grown to **505 getaways** across the U.S., Canada, Mexico and the Bahamas, including Hilo, Oahu and Maui in Hawaii, Anchorage, and in Atlantic Canada Fredericton, Gander, Yarmouth and Moncton with the tidal flowerpot rocks of Hopewell Rocks.
 
-The newest five came from pilot suggestions: **Troy, Ohio** (the WACO Air Museum and its September fly-in, with a note that Waco Field is a short grass strip), **Springfield, Ohio** (a 9,010-ft runway and the Dawn Patrol WWI fly-in), **Ramona, California** (backcountry wine country and a towered airport) **Mountain Empire, Virginia** (Appalachian Trail country, Mount Rogers and the Grayson Highlands ponies) and **Urbana, Ohio** (a B-17 restoration at the airport itself, at the Champaign Aviation Museum).
+The newest five came from pilot suggestions: **Troy, Ohio** (the WACO Air Museum and its September fly-in, with a note that Waco Field is a short grass strip), **Springfield, Ohio** (a 9,010-ft runway and the Dawn Patrol WWI fly-in), **Ramona, California** (backcountry wine country and a towered airport), **Mountain Empire, Virginia** (Appalachian Trail country, Mount Rogers and the Grayson Highlands ponies) and **Urbana, Ohio** (a B-17 restoration at the airport itself, at the Champaign Aviation Museum).
 
 - **Customs badge.** Result cards for Canada, Mexico and the Bahamas now show whether the airport is an airport of entry, or which airport to clear customs at first. Confirm hours with the authorities before you go.
 - **[How it works](https://wingawayweekends.com/how-it-works/).** A 10-step guide, with a one-page PDF, to set up your airplane and minimums, choose a trip and check the weather.
