@@ -13,6 +13,7 @@
     ['c172', 'Cessna 172S Skyhawk', 122, 8.5, 15, 2, 53, 45, 'land'],
     ['c182', 'Cessna 182 Skylane', 140, 13, 15, 3, 87, 45, 'land'],
     ['c206', 'Cessna 206 Stationair', 145, 15, 15, 3, 87, 45, 'land'],
+    ['c210', 'Cessna 210 Centurion', 160, 15, 15, 3, 89, 45, 'land'],
     ['pa28', 'Piper PA-28-181 Archer', 125, 10, 15, 2, 48, 45, 'land'],
     ['pa32', 'Piper PA-32 Cherokee Six', 140, 15, 15, 3, 84, 45, 'land'],
     ['pa32r', 'Piper PA-32R Saratoga (retractable)', 150, 16, 15, 3, 98, 45, 'land'],
