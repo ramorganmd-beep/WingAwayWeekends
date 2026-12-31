@@ -27,8 +27,8 @@ GUIDE = {'slug': 'moncton',
           'large airport that is listed as an airport of entry. Check tide times for Hopewell Rocks before you plan the day.',
  'pills': ['Scenic views', 'Outdoors', 'Dining'],
  'flight': {'title': 'Two long runways and an airport of entry.',
-            'intro': 'CYQM has two runways: 06/24 is listed at about 10,000 ft (one FBO page says 9,000; check the Canada Flight Supplement) and '
-                     '11/29 at about 8,000 ft. The airport is towered and handles airline traffic. Directories list Shell Aviation, run by Airport '
+            'intro': 'CYQM has two runways: 06/24 is 10,001 x 200 ft and '
+                     '11/29 is 8,000 x 200 ft, both asphalt (per ForeFlight; confirm in the Canada Flight Supplement). The airport is towered and handles airline traffic. Directories list Shell Aviation, run by Airport '
                      'Terminal Services, as the FBO, with AVGAS and Jet fuel and listed hours of about 0700 to 1900. Directories list the airport as '
                      'an airport of entry; confirm CBSA hours and the CANPASS call before you go. We did not verify fuel prices or fees.',
             'fbo': ['Airport Terminal Services',
