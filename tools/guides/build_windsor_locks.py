@@ -34,7 +34,7 @@ GUIDE = {'slug': 'windsor-locks',
                     'https://www.airnav.com/airport/KBDL'],
             'notes': ['AirNav notes birds frequently on or near the airport and an Air National Guard presence on the field.',
                       'Fuel prices on AirNav were posted on December 28, 2026 for Atlantic; call to confirm.',
-                      'Call the FBOs about ramp fees, hours and courtesy cars; we did not verify them.'],
+                      'Call the FBOs about ramp fees, hours and courtesy cars; we did not verify them. Other airports nearby, per AirNav: Hartford-Brainard (KHFD, towered, 4,417 ft, 100LL and Jet A) and Oxford (KOXC, towered, 5,801 ft). Which is easiest depends on where you are staying.'],
             'around_title': 'You will want a car.',
             'around': 'The museum is on the airport side, and the hotels and restaurants in Windsor Locks are a short drive. Ask the FBO about '
                       'transportation.'},
