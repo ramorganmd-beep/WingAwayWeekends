@@ -9554,7 +9554,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "mountain-empire/",
  "stateCode": "VA",
  "region": "Mid-Atlantic",
- "draft": true,
  "photo": {"slug": "mountain-empire", "alt": "Autumn color on rocky ridges at Grayson Highlands State Park in Virginia, with blue mountains beyond", "pos": "50% 50%"}
 },
 {
@@ -9569,7 +9568,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "troy-oh/",
  "stateCode": "OH",
  "region": "Midwest",
- "draft": true,
  "photo": {"slug": "troy-oh", "alt": "A cream-colored WACO UBF-2 biplane with its radial engine, seen in a hangar", "pos": "50% 50%"}
 },
 {
@@ -9584,7 +9582,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "springfield-oh/",
  "stateCode": "OH",
  "region": "Midwest",
- "draft": true,
  "photo": {"slug": "springfield-oh", "alt": "Brick commercial buildings and trees on a downtown street in Springfield, Ohio", "pos": "50% 50%"}
 },
 {
@@ -9599,7 +9596,6 @@ window.WINGAWAY_DESTINATIONS=[
  "guide": "ramona/",
  "stateCode": "CA",
  "region": "Southern California",
- "draft": true,
  "photo": {"slug": "ramona", "alt": "A dirt track between wooden fences through the dry grasslands near Ramona, California", "pos": "50% 50%"}
 }
 ];
