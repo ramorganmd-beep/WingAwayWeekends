@@ -26,7 +26,7 @@ GUIDE = dict(
     eat=dict(title='Two dinners. One lobster lunch.', intro='Reserve weekend dinners in summer.',
         cards=[('Friday dinner · Farm & sea', 'Oyster Club', 'Local oysters, seafood and farm cooking in downtown Mystic, with a treehouse deck in summer.', 'https://www.oysterclubct.com/'),
                ('Saturday dinner · Stonington', 'Noah’s', 'A Stonington Borough favorite since 1979, on Water Street about 10 minutes east, known for its seafood. Reservations strongly suggested.', 'https://www.noahsfinefood.com/'),
-               ('Lunch · Noank', 'Ford’s Lobster', 'A casual waterfront spot in the fishing village of Noank, famous for its hot buttered lobster roll. Seasonal.', 'https://www.fordslobster.com/')]),
+               ('Lunch · Noank', 'Ford’s Lobster', 'A casual waterfront spot in the fishing village of Noank, famous for its hot buttered lobster roll. Seasonal.', None)]),
     explore=dict(title='Ships, submarines and old villages.', intro='One big outing a day, and time on the water.',
         items=[('Mystic Seaport Museum', 'A re-created 19th-century seafaring village with historic ships, including the Charles W. Morgan, the last wooden whaling ship. Allow half a day.', 'https://www.mysticseaport.org/', 'Museum information'),
                ('Submarine Force Museum & USS Nautilus', 'Go aboard the world’s first nuclear-powered submarine in Groton, minutes from the airport. Free.'),

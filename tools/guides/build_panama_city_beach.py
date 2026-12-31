@@ -25,7 +25,7 @@ GUIDE = {
         'title': 'On the sand.',
         'intro': 'Rates and availability need travel dates. Spring break and summer fill early.',
         'cards': [
-            ('Beachfront · Resort & golf', 'Edgewater Beach & Golf Resort', 'A large beachfront resort with pools and its own golf course.', 'https://www.resortcollection.com/edgewater-beach-resort/'),
+            ('Beachfront · Resort & golf', 'Edgewater Beach & Golf Resort', 'A large beachfront resort with pools and its own golf course.', None),
             ('Pier Park area · Resort', 'Laketown Wharf Resort', 'A resort with condos and pools near Pier Park, across from the beach.', 'https://laketownwharfresort.com/'),
             ('Beachfront · Condo resort', 'Shores of Panama', 'Beachfront condos with pools, right on the sand.', 'https://www.shoresofpanama.com/'),
         ],

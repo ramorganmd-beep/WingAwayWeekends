@@ -83,7 +83,7 @@ GUIDE = {'slug': 'montgomery',
              'items': [('Legacy Museum and National Memorial for Peace and Justice',
                         'Two sites run by the Equal Justice Initiative that address slavery, lynching and racial justice; check the EJI site for '
                         'hours and tickets.',
-                        'https://eji.org/legacy-sites/',
+                        'https://museumandmemorial.eji.org/',
                         'Equal Justice Initiative'),
                        ('Rosa Parks Museum',
                         'A museum at Troy University Montgomery on the site of Rosa Parks’s 1955 arrest; check its hours.',

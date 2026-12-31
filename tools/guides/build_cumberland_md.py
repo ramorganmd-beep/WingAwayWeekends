@@ -55,7 +55,7 @@ GUIDE = {'slug': 'cumberland-md',
                     ('Historic hotel · 4.4 stars',
                      'Gunter Hotel',
                      '11 W Main St, Frostburg, 240-657-0500. Google lists it at 4.4 stars from about 305 reviews.',
-                     'https://hotelgunter.com/')]},
+                     None)]},
  'eat': {'title': 'Italian, a pub and a grill downtown.',
          'intro': 'These have the best Google ratings among Cumberland restaurants with a large number of reviews (December 2026). We did not verify '
                   'hours, so check before you go.',

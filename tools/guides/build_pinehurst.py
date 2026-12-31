@@ -68,7 +68,7 @@ P.append('<div id="spa" class="couples"><span class="eyebrow">Optional / Spa & r
     '<p>Pinehurst Resort’s full-service spa, next to The Carolina, with couples massages and relaxation areas. A natural plan for the non-golfer while the other plays No. 2, or a shared treatment after golf.</p>'
     '<p><strong>Booking:</strong> Ask about couples treatments, spa access for non-resort guests, current pricing, gratuity and the cancellation policy. Weekend appointments fill early. No prices are shown here because they change, and no appointment has been booked.</p>'
     '<p>Optional Saturday morning during the golf round, or Sunday before flying home.</p>'
-    '<a href="https://www.pinehurst.com/spa/east-wing-treatments/" target="_blank" rel="noopener">Spa treatments at Pinehurst Resort</a></div></section>')
+    '<a href="https://www.pinehurst.com/spa/" target="_blank" rel="noopener">Spa treatments at Pinehurst Resort</a></div></section>')
 
 P.append('<section id="shopping">' + head('05', 'Shopping & boutiques', 'Bring home something with a story.',
     'Two compact, walkable areas: the Village of Pinehurst and downtown Southern Pines.') +

@@ -47,7 +47,7 @@ GUIDE = {
         'cards': [
             ('Cajun · 4.5 stars', 'Boudreau & Thibodeau’s Cajun Cookin’', '5602 W Main St, 985-872-4711. Google lists it at 4.5 stars from about 2,620 reviews.', 'http://www.bntcajuncookin.com/'),
             ('Seafood · 4.5 stars', 'Off The Hook', '1236 St Charles St, 985-868-4438. Google lists it at 4.5 stars from about 1,030 reviews.', 'https://www.othook.com/'),
-            ('Cajun · 4.5 stars', 'Bayou Delight Restaurant', '4038 Bayou Black Dr, 985-876-4879. Google lists it as Cajun, rated 4.5 stars from about 490 reviews.', 'https://bayoudelight1.wixsite.com/bayou-delight-re'),
+            ('Cajun · 4.5 stars', 'Bayou Delight Restaurant', '4038 Bayou Black Dr, 985-876-4879. Google lists it as Cajun, rated 4.5 stars from about 490 reviews.', None),
             ('Barbecue · 4.5 stars', 'Big Mike’s BBQ Smokehouse', '3034 Barrow St, 985-876-4477. Google lists it at 4.5 stars from about 1,400 reviews.', 'http://www.bigmikesbbqsh.com/'),
         ],
     },

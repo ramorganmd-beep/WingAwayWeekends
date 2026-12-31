@@ -48,7 +48,7 @@ P.append('<section id="eat">' + head('03', 'Where to eat', 'Lakeside and relaxed
     '<div class="grid three">' +
     card('Friday dinner · Lake views', 'The Lighthouse Restaurant',
          'Lake Keowee’s best-known restaurant, with a second-floor dining room and panoramic lake and mountain views. Go for sunset.',
-         'https://lighthousekeowee.com/menus/') +
+         None) +
     card('Lunch · By the marina', 'Tiki Hut Lakeside Grill',
          'An island-style bar and grill beside Keowee Marina. Arrive by car or by boat.',
          'https://www.clubtikihut.com/index.htm') +

@@ -29,7 +29,7 @@ GUIDE = {
         'intro': 'Stay in Old Montreal for cobblestones and the river; downtown for shopping and the museums. Rates need travel dates.',
         'cards': [
             ('Our pick · Old Port', 'Auberge du Vieux-Port', 'A boutique hotel in an old stone warehouse facing the Old Port, with a rooftop terrace in summer.', 'https://aubergeduvieuxport.com/'),
-            ('Old Montreal · Boutique', 'Hotel Nelligan', 'A stylish hotel in 19th-century buildings on Rue St-Paul, steps from the basilica.', 'https://hotelnelligan.com/'),
+            ('Old Montreal · Boutique', 'Hotel Nelligan', 'A stylish hotel in 19th-century buildings on Rue St-Paul, steps from the basilica.', None),
             ('Downtown · Classic', 'The Ritz-Carlton Montreal', 'The grand 1912 hotel on Sherbrooke Street, near the Museum of Fine Arts.', 'https://www.ritzcarlton.com/en/hotels/yulrm-the-ritz-carlton-montreal/'),
         ],
     },

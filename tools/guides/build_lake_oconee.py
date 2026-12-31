@@ -36,7 +36,7 @@ GUIDE = {
         'cards': [
             ('Saturday dinner · Lakefront Italian', 'Italian Chophouse on Lake Oconee', 'Italian dinners in a lakefront setting, right next door to The Lodge on Lake Oconee.', 'https://italianchophouseonlakeoconee.com/'),
             ('Friday dinner · Italian', 'Santoro’s Italian Kitchen', 'A popular Italian kitchen in Lake Oconee Village, a short drive from the lake hotels.', 'https://santoroskitchen.com/'),
-            ('Lunch · Madison', 'Madison Chophouse Grille', 'A busy downtown Madison grill on Main Street, a good lunch on a historic-homes morning.', 'https://madisonchophousegrille.com/'),
+            ('Lunch · Madison', 'Madison Chophouse Grille', 'A busy downtown Madison grill on Main Street, a good lunch on a historic-homes morning.', None),
         ],
     },
     'explore': {

@@ -15,7 +15,7 @@ GUIDE = {
     'flight': {
         'title': 'Land minutes from the harbor.',
         'intro': 'KDTS, Destin Executive, has a 5,001 ft runway (14/32) and sits in town between the harbor and the beach. Atlantic Aviation is the FBO. Eglin Air Force Base is next door.',
-        'fbo': ['Atlantic Aviation DTS', 'Destin Executive Airport, Destin, FL', '850-424-6890', 'https://www.atlanticaviation.com/location/DTS'],
+        'fbo': ['Atlantic Aviation DTS', 'Destin Executive Airport, Destin, FL', '850-424-6890', 'https://www.airnav.com/airport/KDTS'],
         'notes': ['Confirm FBO fees, parking and ground transportation. No live fuel price is shown.',
                   'Busy military airspace (Eglin) surrounds the field: check the chart supplement, restricted areas and NOTAMs before you go. Summer afternoons bring thunderstorms.'],
         'around_title': 'Rental car or Uber.',

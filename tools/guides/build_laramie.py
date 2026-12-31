@@ -45,7 +45,7 @@ GUIDE = {
             ('Cafe · 4.8 stars', 'Sweet Melissa', '213 S 1st St, 307-742-9607. Google lists it at 4.8 stars from about 1,255 reviews.', 'http://www.sweetmelissacafe.com/'),
             ('Indian · 4.8 stars', 'Buffalo Indian Restaurant', '1502 S 3rd St, 307-460-2788. Google lists it at 4.8 stars from about 824 reviews.', 'https://buffaloindian.com/'),
             ('Cafe · 4.7 stars', 'J’s Prairie Rose Cafe', '410 S 2nd St, 307-745-8140. Google lists it at 4.7 stars from about 1,900 reviews.', 'https://jsprairierose.com/'),
-            ('Sushi and ramen · 4.7 stars', 'Bejo Dua Sushi & Ramen', '213 Grand Ave, 307-460-3539. Google lists it at 4.7 stars from about 594 reviews.', 'https://www.bejodua.com/'),
+            ('Sushi and ramen · 4.7 stars', 'Bejo Dua Sushi & Ramen', '213 Grand Ave, 307-460-3539. Google lists it at 4.7 stars from about 594 reviews.', None),
         ],
     },
     'explore': {

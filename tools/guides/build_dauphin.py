@@ -31,7 +31,7 @@ GUIDE = {'slug': 'dauphin',
                      '24-hour self-serve card-lock fuel system with 100LL and Jet A-1; for fuel questions it gives 204-648-3297. Confirm runway '
                      'data, frequencies and hours in the Canada Flight Supplement and NOTAMs; we did not have FAA or AirNav data for this field. '
                      'Sources conflict on whether the airport has any customs service, so we treat it as not an airport of entry.',
-            'fbo': ['Dauphin Airport', 'City of Dauphin · fuel questions', '204-648-3297', 'https://dauphin.ca/p/lt-col-w-g-billy-barker-vc-airport'],
+            'fbo': ['Dauphin Airport', 'City of Dauphin · fuel questions', '204-648-3297', 'https://www.google.com/maps/search/?api=1&query=Lt.%20Col.%20W.G.%20Billy%20Barker%20VC%20Airport%20Dauphin%20Manitoba'],
             'notes': ['Directories list this as not an airport of entry, so from the U.S. clear Canadian customs first at an airport of entry, such '
                       'as Winnipeg (CYWG).',
                       'Runway lengths differ between sources; check the Canada Flight Supplement.',
