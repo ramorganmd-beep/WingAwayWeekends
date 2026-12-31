@@ -7,7 +7,7 @@ Ratings are from Google Places, Dec 31, 2026.
 - Sault Ste. Marie Airport, 8 mi WSW of the city, 630 ft (estimated), no tower. Two runways, listed 6,000 x 200 ft (AirNav, estimated). 46.485, -84.509.
 - Customs: most sources (Acukwik, GlobalAir, Business Air News) list CYAM as a Canadian airport of entry, CBSA on a call-out basis, aircraft of up to 30 passengers; one directory (airplanemanager.com) says no. Business Air News lists customs phone 705-779-2075. Treat as "listed by directories; confirm with CBSA".
 - FBOs listed: Executive Aviation and JD Aero (Avjet). Fuel reporting is inconsistent between directories; call ahead.
-- nm from KMYR: about 1,170; confirm when building.
+- nm from KMYR: about 810, 5 hr 31 min at 147 kt. Georgian Bay (CYEE, about 44.68, -79.92) is about 662 nm, 4 hr 30 min; recompute with exact coordinates when building.
 - Pairs with the existing Michigan guide, Sault Ste. Marie & the Soo Locks (a short drive across the International Bridge, which needs passports and customs at the crossing; do not promise details).
 - Hotels (Google): Microtel Inn & Suites 4.5 (853) 705-910-0180; Ambassador Motel 4.5 (360) 705-759-6199; Fairfield by Marriott 4.4 (617) 705-253-7378; Quattro Hotel & Conf Centre 4.4 (1,680) 705-942-2500; Holiday Inn Express 4.3 (1,044) 705-759-8200.
 - Eat: Around the Corner Cantina 4.9 (118) 705-702-0160; Blaster Power House 4.8 (140); Arturo Ristorante 4.8 (352) 705-253-0002; The Whisky Barrel 4.7 (748) 705-450-6518; Antico Ristorante 4.7 (292); Holy Shakes 4.7 (455).
