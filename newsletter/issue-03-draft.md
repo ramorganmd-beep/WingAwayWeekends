@@ -21,7 +21,7 @@ Stay creekside at **L'Auberge de Sedona** or out in Boynton Canyon at **Enchantm
 
 ## New: a page for every state
 
-Every state, province and the Bahamas with four or more guides now has its own page, and the smaller provinces share pages for Atlantic Canada and the Canadian Prairies: 57 in all. Each one has:
+Every state, province, the Bahamas and Mexico with four or more guides now has its own page, and the smaller provinces share pages for Atlantic Canada and the Canadian Prairies: 63 in all. Each one has:
 
 - **Every fly-in getaway in the state**, with a map, grouped by interest: beaches, lakes, hiking, wine, golf, history, aviation museums and more.
 - **Flying in the state: what to know.** The things that catch visiting pilots out: Class B airspace and the easier reliever fields, mountain flying and density altitude, military airspace, seasonal weather, the Grand Canyon and Washington, D.C., special rules, and the national parks where the FAA asks you to stay 2,000 feet up.
