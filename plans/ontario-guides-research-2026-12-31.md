@@ -23,3 +23,9 @@ Ratings are from Google Places, Dec 31, 2026.
 
 ## Photos
 Need two Commons photos (or from the user): Sault Ste. Marie (the Roberta Bondar Boardwalk, Agawa Canyon train) and Georgian Bay (Midland murals, 30,000 Islands). CC BY/CC BY-SA or public domain, no NonCommercial, no watermark, no identifiable people as the subject.
+
+## Update (Dec 31): Midland chosen; Huronia Airport facts from huroniaairport.com
+- Huronia Airport (CYEE), 20 Ed Connelly Dr, Tiny, ON; 44 41' 00" N, 79 55' 45" W. UNICOM 122.85. 4,000-ft runway. Office hours 8:00 am to 5:00 pm daily. Phone 705-526-8086.
+- Fuel shown on the site (tax included, per litre): 100LL $2.98, Jet A1 $2.55 with prist; $0.04/L discount for on-field customers. Canadian dollars; prices change.
+- The airport offers a courtesy vehicle to reserve by phone, and says it is a short cab ride to attractions. No customs service is mentioned.
+- Things to do (Google): Martyrs' Shrine 4.8 (1,844), 705-526-3788; Wye Marsh Wildlife Centre 4.8 (981), 705-526-7809; Midland Harbour 4.7 (159) and 30,000 Islands cruises (Landmark Cruises, Penetanguishene, 4.5, 104 reviews). Sainte-Marie among the Hurons and Discovery Harbour did not return Places results; verify before use.
