@@ -17146,5 +17146,137 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_(22944807230).jpg"
+  },
+  {
+    "destination": "Phoenix: Downtown, the Biltmore & Camelback",
+    "title": "23-04-05 DesertBotanicalGarden-5081.jpg",
+    "photographer": "mbaylor",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:23-04-05_DesertBotanicalGarden-5081.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Tall saguaro-type cacti and a red-flowering desert shrub beside a brick path in the Desert Botanical Garden in Phoenix",
+    "files": [
+      {
+        "path": "docs/assets/destinations/phoenix-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 197110,
+        "sha256": "de7ede6b993b3ef6b73511e5583c6e1678e53084cc6a232cec4b3b638ae46f2d"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 207194,
+        "sha256": "762e97a432529f8ad6837f8690588a5f66d85be5099d84741f43252b53a8c148"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 51052,
+        "sha256": "01e7de80b0f3dbe3366fa57b4b7e288eee1cf29dfb07a7d226f73fa092fc3d86"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 52418,
+        "sha256": "c7faba9d073892308446af417f68b837aa81782ef7232dd629e17f8791812919"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:23-04-05_DesertBotanicalGarden-5081.jpg"
+  },
+  {
+    "destination": "Tempe, Mesa & Chandler",
+    "title": "Mesa-Arizona Commemorative Air Force Museum-Nieuport 28.jpg",
+    "photographer": "Marine 69-71",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Mesa-Arizona_Commemorative_Air_Force_Museum-Nieuport_28.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A World War I Nieuport 28 biplane on display in the Arizona Commemorative Air Force Museum hangar in Mesa",
+    "files": [
+      {
+        "path": "docs/assets/destinations/tempe-mesa-chandler-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 56108,
+        "sha256": "52273b722f796e97cb127c2af245faceadabfbebbde102b13e37c9817ed0a29e"
+      },
+      {
+        "path": "docs/assets/destinations/tempe-mesa-chandler-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 97323,
+        "sha256": "f1bec5a3f39d569c9e6cb3c03cdd0e529392f5b0a1b2fff553b0077567e3c620"
+      },
+      {
+        "path": "docs/assets/destinations/tempe-mesa-chandler-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 21958,
+        "sha256": "b79150ccb18100633b757a2fe210229cd663da591f4e3dc5b6bcced05be34e6a"
+      },
+      {
+        "path": "docs/assets/destinations/tempe-mesa-chandler-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 31426,
+        "sha256": "d76c1f661a5f5247f9fdf7c9b71ed302eec245fd27b1c2817d8e0ed2e56e6239"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Mesa-Arizona_Commemorative_Air_Force_Museum-Nieuport_28.jpg"
+  },
+  {
+    "destination": "Glendale, Goodyear & the West Valley",
+    "title": "G-Sahuaro Ranch Dairy Barn-1927.jpg",
+    "photographer": "Tony the Marine",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:G-Sahuaro_Ranch_Dairy_Barn-1927.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "White historic farm buildings and a dairy barn at Sahuaro Ranch Park in Glendale, Arizona, with palm trees behind and an old plow in the foreground",
+    "files": [
+      {
+        "path": "docs/assets/destinations/phoenix-west-valley-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 43976,
+        "sha256": "5f2714d3cbd9c438daef342215b0b5f8bfa3ba0a916b795e8e277fe9717bd7e8"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-west-valley-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 77317,
+        "sha256": "ca95c608cef77ed3f1df41f58efeccbfae8124ed18a1d174ae51ca44ff37c423"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-west-valley-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 13190,
+        "sha256": "00f63c869dcc615dcf891c97b78a0a92cc5eda8a51859c431d6df6c49ef426aa"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-west-valley-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 21961,
+        "sha256": "deeb59e90203b78e0693b781d6cdbe880e29f0269d3ade3d80fd20687887816f"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:G-Sahuaro_Ranch_Dairy_Barn-1927.jpg"
   }
 ]

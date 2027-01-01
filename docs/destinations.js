@@ -9941,7 +9941,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KSDL", "name": "Scottsdale Airport", "dist": "9 miles north of Scottsdale", "rwy": 8249, "fbo": "Jet Aviation Scottsdale 480-866-8270", "note": "Tower listed 0600-2100. AirNav lists customs service with the user fee prepaid online, and a voluntary noise curfew 2200-0600. See our Scottsdale guide.", "lat": 33.6229, "lon": -111.9105}, {"code": "KFFZ", "name": "Falcon Field Airport", "dist": "5 miles northeast of Mesa", "rwy": 5100, "fbo": "Cunningham Aviation 602-488-3878", "note": "For Tempe, Mesa and Chandler, with the Arizona CAF Museum on the field. See our Tempe, Mesa & Chandler guide.", "lat": 33.4608, "lon": -111.7283}, {"code": "KGYR", "name": "Phoenix Goodyear Airport", "dist": "1 mile southwest of Goodyear", "rwy": 8500, "fbo": "Lux Air Jet Centers 623-932-1200", "note": "For Glendale, the stadium district and Litchfield Park. See our Glendale, Goodyear & the West Valley guide.", "lat": 33.4233, "lon": -112.3754}, {"code": "KPHX", "name": "Phoenix Sky Harbor International Airport", "dist": "3 miles east of Phoenix", "rwy": 11489, "fbo": "Cutter Aviation 602-273-1237", "note": "The big airline airport, close to downtown. AirNav lists a landing fee and an overnight parking fee, and it sits under busy Class B airspace. Not covered by its own guide.", "lat": 33.4343, "lon": -112.0116}],
  "stateCode": "AZ",
  "region": "Mountain West",
- "draft": true,
  "photo": {"slug": "phoenix", "alt": "Tall saguaro-type cacti and a red-flowering desert shrub beside a brick path in the Desert Botanical Garden in Phoenix", "pos": "50% 50%"}
 }
 ,
@@ -9959,7 +9958,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KDVT", "name": "Deer Valley Airport", "dist": "15 miles north of Phoenix", "rwy": 8196, "fbo": "Cutter Aviation 623-581-1444", "note": "For the Musical Instrument Museum, Camelback and downtown. See our Phoenix guide.", "lat": 33.6883, "lon": -112.0826}, {"code": "KSDL", "name": "Scottsdale Airport", "dist": "9 miles north of Scottsdale", "rwy": 8249, "fbo": "Jet Aviation Scottsdale 480-866-8270", "note": "Tower listed 0600-2100. AirNav lists customs service with the user fee prepaid online, and a voluntary noise curfew 2200-0600. See our Scottsdale guide.", "lat": 33.6229, "lon": -111.9105}, {"code": "KCHD", "name": "Chandler Municipal Airport", "dist": "3 miles southeast of Chandler", "rwy": 4870, "fbo": "Chandler Air Service 480-963-6420", "note": "Tower listed 0600-2100. A shorter runway option for Chandler and Tempe.", "lat": 33.2691, "lon": -111.8111}, {"code": "KIWA", "name": "Phoenix-Mesa Gateway Airport", "dist": "20 miles southeast of Phoenix", "rwy": 10401, "fbo": "Gateway Aviation Services 480-988-7700", "note": "Runways over 9,000 ft; tower listed 0500-2400. AirNav lists a landing fee.", "lat": 33.3078, "lon": -111.6555}],
  "stateCode": "AZ",
  "region": "Mountain West",
- "draft": true,
  "photo": {"slug": "tempe-mesa-chandler", "alt": "A World War I Nieuport 28 biplane on display in the Arizona Commemorative Air Force Museum hangar in Mesa", "pos": "50% 50%"}
 }
 ,
@@ -9977,7 +9975,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KDVT", "name": "Deer Valley Airport", "dist": "15 miles north of Phoenix", "rwy": 8196, "fbo": "Cutter Aviation 623-581-1444", "note": "For the Musical Instrument Museum, Camelback and downtown. See our Phoenix guide.", "lat": 33.6883, "lon": -112.0826}, {"code": "KPHX", "name": "Phoenix Sky Harbor International Airport", "dist": "3 miles east of Phoenix", "rwy": 11489, "fbo": "Cutter Aviation 602-273-1237", "note": "The big airline airport, close to downtown. AirNav lists a landing fee and an overnight parking fee, and it sits under busy Class B airspace. Not covered by its own guide.", "lat": 33.4343, "lon": -112.0116}],
  "stateCode": "AZ",
  "region": "Mountain West",
- "draft": true,
  "photo": {"slug": "phoenix-west-valley", "alt": "White historic farm buildings and a dairy barn at Sahuaro Ranch Park in Glendale, Arizona, with palm trees behind and an old plow in the foreground", "pos": "50% 50%"}
 }
 ];

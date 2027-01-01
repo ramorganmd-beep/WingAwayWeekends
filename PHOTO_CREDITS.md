@@ -1,28 +1,28 @@
 
 
-## Los Angeles: Hollywood, Downtown & the Valley
+## Phoenix: Downtown, the Biltmore & Camelback
 
-- Title: Griffith observatory 2006.jpg
-- Photographer: Matthew Field
-- Source: https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg
-- License: CC BY 2.5 — https://creativecommons.org/licenses/by/2.5/
-- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
-- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
-
-## Long Beach & the South Bay
-
-- Title: RMS Queen Mary Long Beach January 2011 view.jpg
-- Photographer: David Jones
-- Source: https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_Long_Beach_January_2011_view.jpg
+- Title: 23-04-05 DesertBotanicalGarden-5081.jpg
+- Photographer: mbaylor
+- Source: https://commons.wikimedia.org/wiki/File:23-04-05_DesertBotanicalGarden-5081.jpg
 - License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
 
-## Santa Monica, Venice & the Westside
+## Tempe, Mesa & Chandler
 
-- Title: Santa Monica Pier (22944807230).jpg
-- Photographer: CucombreLibre
-- Source: https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_(22944807230).jpg
-- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
-- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Title: Mesa-Arizona Commemorative Air Force Museum-Nieuport 28.jpg
+- Photographer: Marine 69-71
+- Source: https://commons.wikimedia.org/wiki/File:Mesa-Arizona_Commemorative_Air_Force_Museum-Nieuport_28.jpg
+- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Glendale, Goodyear & the West Valley
+
+- Title: G-Sahuaro Ranch Dairy Barn-1927.jpg
+- Photographer: Tony the Marine
+- Source: https://commons.wikimedia.org/wiki/File:G-Sahuaro_Ranch_Dairy_Barn-1927.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
