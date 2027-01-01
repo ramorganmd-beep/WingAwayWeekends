@@ -16323,5 +16323,86 @@
         "path": "docs/assets/destinations/midland-georgian-bay-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Atlanta: Buckhead & Midtown",
+    "title": "Atlanta Skyline - Piedmont Park.png",
+    "photographer": "seanpinto (Flickr); uploaded to Commons by Californian",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Atlanta_Skyline_-_Piedmont_Park.png",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Midtown Atlanta skyline lit at dusk, reflected in a lake in Piedmont Park",
+    "files": [
+      {
+        "path": "docs/assets/destinations/atlanta-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Atlanta: Downtown & Westside",
+    "title": "Centennial Olympic Park, Atlanta, GA (47474205731).jpg",
+    "photographer": "Warren LeMay",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Centennial_Olympic_Park,_Atlanta,_GA_(47474205731).jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "None (CC0 public domain dedication); credited as a courtesy.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A sunny lawn in Centennial Olympic Park with cherry blossoms, a Ferris wheel and tall downtown buildings beyond",
+    "files": [
+      {
+        "path": "docs/assets/destinations/atlanta-downtown-westside-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-downtown-westside-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-downtown-westside-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-downtown-westside-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Gwinnett: Suwanee & Lawrenceville",
+    "title": "Elevated pedestrian bridge in Town Center on Main, Suwanee GA.jpg",
+    "photographer": "John Phelan",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Elevated_pedestrian_bridge_in_Town_Center_on_Main,_Suwanee_GA.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A curved white elevated pedestrian bridge on V-shaped supports crossing a pond under a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/gwinnett-suwanee-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/gwinnett-suwanee-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/gwinnett-suwanee-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/gwinnett-suwanee-480.jpg"
+      }
+    ]
   }
 ]

@@ -9678,5 +9678,57 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "ON",
  "region": "Canada",
  "photo": {"slug": "midland-georgian-bay", "alt": "A polished steel sculpture of a trumpeter swan in flight with a gull perched on its beak, in front of industrial buildings", "pos": "50% 50%"}
+},
+{
+ "name": "Atlanta: Buckhead & Midtown",
+ "state": "Georgia",
+ "airport": "KPDK",
+ "rwy": 6001,
+ "lat": 33.876,
+ "lon": -84.302,
+ "desc": "Atlanta from DeKalb-Peachtree: Buckhead, Midtown, Piedmont Park, the High Museum and the Botanical Garden, plus which airport to use for the rest of the metro area.",
+ "tags": ["Museums", "Parks", "Dining"],
+ "guide": "atlanta/",
+ "mainDist": "8 miles northeast of Atlanta",
+ "alts": [{"code": "KFTY", "name": "Fulton County Airport–Brown Field", "dist": "6 miles west of Atlanta", "rwy": 5797, "fbo": "Hill Aircraft & Leasing 404-691-3330; Signature Aviation 404-443-0231", "note": "Closer to downtown, the Georgia Aquarium and the Westside than KPDK. See our Downtown & Westside guide.", "lat": 33.7801, "lon": -84.5207}, {"code": "KRYY", "name": "Cobb County–McCollum Field", "dist": "21 miles northwest of Atlanta", "rwy": 6295, "fbo": "Ascension FBO 770-422-4300; Aero Atlanta Flight Center 770-422-2376", "note": "For Marietta, Kennesaw Mountain and the Battery. AirNav lists a landing fee for transient aircraft over 6,000 lb and for any transient aircraft between 2100 and 0600 local. See our Marietta & Kennesaw guide.", "lat": 34.0132, "lon": -84.597}, {"code": "KLZU", "name": "Gwinnett County–Briscoe Field", "dist": "2 miles northeast of Lawrenceville", "rwy": 6001, "fbo": "Aircraft Specialists Jet Center 770-277-9000; Equinoxx Aviation Services 770-962-9092", "note": "For Suwanee, Duluth and the northeast suburbs. See our Gwinnett guide.", "lat": 33.9781, "lon": -83.9624}],
+ "stateCode": "GA",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {"slug": "atlanta", "alt": "The Atlanta Midtown skyline lit at dusk, reflected in a lake in Piedmont Park", "pos": "50% 50%"}
+},
+{
+ "name": "Atlanta: Downtown & Westside",
+ "state": "Georgia",
+ "airport": "KFTY",
+ "rwy": 5797,
+ "lat": 33.7801,
+ "lon": -84.5207,
+ "desc": "Downtown Atlanta from Fulton County Airport\u2013Brown Field: the Georgia Aquarium, Centennial Olympic Park, civil rights sites and Westside restaurants.",
+ "tags": ["History", "Family", "Dining"],
+ "guide": "atlanta-downtown-westside/",
+ "mainDist": "6 miles west of Atlanta",
+ "alts": [{"code": "KPDK", "name": "DeKalb-Peachtree Airport", "dist": "8 miles northeast of Atlanta", "rwy": 6001, "fbo": "Atlantic Aviation 770-454-5000; Signature Aviation 770-452-0010; Aero Center Atlanta 770-458-9851", "note": "Our main Atlanta airport, for Buckhead, Midtown and Piedmont Park. It has a tower, a 6,001 ft runway and a landing fee (see pdkairport.org).", "lat": 33.876, "lon": -84.302}],
+ "stateCode": "GA",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {"slug": "atlanta-downtown-westside", "alt": "A sunny lawn in Centennial Olympic Park with cherry blossoms, a Ferris wheel and tall downtown buildings beyond", "pos": "50% 50%"}
+}
+,
+{
+ "name": "Gwinnett: Suwanee & Lawrenceville",
+ "state": "Georgia",
+ "airport": "KLZU",
+ "rwy": 6001,
+ "lat": 33.9781,
+ "lon": -83.9624,
+ "desc": "Suwanee, Duluth and Lawrenceville from Gwinnett County\u2013Briscoe Field: parks, a walkable town center and big restaurants.",
+ "tags": ["Parks", "Dining", "Family"],
+ "guide": "gwinnett-suwanee/",
+ "mainDist": "2 miles northeast of Lawrenceville",
+ "alts": [{"code": "KPDK", "name": "DeKalb-Peachtree Airport", "dist": "8 miles northeast of Atlanta", "rwy": 6001, "fbo": "Atlantic Aviation 770-454-5000; Signature Aviation 770-452-0010; Aero Center Atlanta 770-458-9851", "note": "Our main Atlanta airport, for Buckhead, Midtown and Piedmont Park. It has a tower, a 6,001 ft runway and a landing fee (see pdkairport.org).", "lat": 33.876, "lon": -84.302}],
+ "stateCode": "GA",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {"slug": "gwinnett-suwanee", "alt": "A curved white elevated pedestrian bridge on V-shaped supports crossing a pond under a blue sky", "pos": "50% 50%"}
 }
 ];

@@ -6199,5 +6199,41 @@
   "h": 640,
   "caption": "The trumpeter swan sculpture in Midland, Ontario.",
   "credit_html": "Midland trumpeter swan, Dabbler at English Wikipedia, via <a href=\"https://commons.wikimedia.org/wiki/File:Midland-trumpeter-swan.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display; share-alike applies."
+ },
+ "atlanta": {
+  "slug": "atlanta",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "Midtown Atlanta skyline lit at dusk, reflected in a lake in Piedmont Park",
+  "w": 960,
+  "h": 640,
+  "caption": "Midtown Atlanta's skyline from Piedmont Park.",
+  "credit_html": "Atlanta Skyline - Piedmont Park, seanpinto, via <a href=\"https://commons.wikimedia.org/wiki/File:Atlanta_Skyline_-_Piedmont_Park.png\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+ },
+ "atlanta-downtown-westside": {
+  "slug": "atlanta-downtown-westside",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "A sunny lawn in Centennial Olympic Park with cherry blossoms, a Ferris wheel and tall downtown buildings beyond",
+  "w": 960,
+  "h": 640,
+  "caption": "Centennial Olympic Park in downtown Atlanta.",
+  "credit_html": "Centennial Olympic Park, Atlanta, GA, Warren LeMay, via <a href=\"https://commons.wikimedia.org/wiki/File:Centennial_Olympic_Park,_Atlanta,_GA_(47474205731).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>. Cropped and resized for display."
+ },
+ "gwinnett-suwanee": {
+  "slug": "gwinnett-suwanee",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "A curved white elevated pedestrian bridge on V-shaped supports crossing a pond under a blue sky",
+  "w": 960,
+  "h": 640,
+  "caption": "The elevated pedestrian bridge at Town Center on Main in Suwanee.",
+  "credit_html": "Elevated pedestrian bridge in Town Center on Main, Suwanee GA, John Phelan, via <a href=\"https://commons.wikimedia.org/wiki/File:Elevated_pedestrian_bridge_in_Town_Center_on_Main,_Suwanee_GA.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
  }
 }
