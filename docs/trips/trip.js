@@ -6,6 +6,7 @@ const SEASON=T.season||{};const DEF=T.defaultSeason||[5,6,7,8,9,10];
 const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
 const PREVIEW=/[?&]preview=1/.test(location.search);const ALL=(window.WINGAWAY_DESTINATIONS||[]).filter(d=>d.guide&&(PREVIEW||!d.draft)&&isFinite(d.lat));
 const BY={};ALL.forEach(d=>BY[d.guide.replace(/\/$/,'')]=d);
+function SD(s){const d=BY[s.slug];if(!s.ap||!d||!d.alts)return d;const a=d.alts.find(x=>x.code===s.ap);return a?Object.assign({},d,{airport:a.code,lat:a.lat,lon:a.lon,rwy:a.rwy,altOf:d.airport}):d;}
 const CUSTOM=!!T.custom;const NE=CUSTOM?ALL:ALL.filter(d=>T.regions.includes(d.region));
 function labelOf(d){return d.name+(d.stateCode?', '+d.stateCode:'')+' ('+d.airport+')';}
 const SLUG=d=>d.guide.replace(/\/$/,'');
@@ -45,11 +46,11 @@ function fuelText(r){const f=r.f;return esc(f[0])+' ('+esc(f[1])+', '+esc(f[2])+
 function startHome(){return $('mode').value!=='stop';}
 // State in the URL so a trip can be shared.
 function fromURL(){const q=new URLSearchParams(location.search);const s=q.get('stops');
-  if(s){const out=[];s.split(',').forEach(t=>{const [slug,n]=t.split(':');const r=ROUTE.find(x=>x[0]===slug||x[2].includes(slug));if(BY[slug])out.push({slug,nights:Math.min(4,Math.max(1,+n||1)),alts:r?[r[0],...r[2]].filter(x=>x!==slug):(CUSTOM?nearAlts(slug):[])});});if(out.length)stops=out;}
+  if(s){const out=[];s.split(',').forEach(t=>{const [slug,n,ap]=t.split(':');const r=ROUTE.find(x=>x[0]===slug||x[2].includes(slug));if(BY[slug])out.push({slug,ap:(BY[slug]&&(BY[slug].alts||[]).some(x=>x.code===ap))?ap:null,nights:Math.min(4,Math.max(1,+n||1)),alts:r?[r[0],...r[2]].filter(x=>x!==slug):(CUSTOM?nearAlts(slug):[])});});if(out.length)stops=out;}
   if(q.get('home'))$('home').value=q.get('home');if(q.get('start'))$('start').value=q.get('start');if(q.get('ac')&&[...$('ac').options].some(o=>o.value===q.get('ac')))$('ac').value=q.get('ac');if(q.get('pace'))$('pace').value=q.get('pace');if(q.get('from')==='stop')$('mode').value='stop';}
-function toURL(){const q=new URLSearchParams();q.set('stops',stops.map(s=>s.slug+':'+s.nights).join(','));if(home)q.set('home',home.code);if($('start').value)q.set('start',$('start').value);q.set('ac',$('ac').value);q.set('pace',$('pace').value);if(!startHome())q.set('from','stop');if(PREVIEW)q.set('preview','1');history.replaceState(null,'','?'+q.toString());return location.href;}
+function toURL(){const q=new URLSearchParams();q.set('stops',stops.map(s=>s.slug+':'+s.nights+(s.ap?':'+s.ap:'')).join(','));if(home)q.set('home',home.code);if($('start').value)q.set('start',$('start').value);q.set('ac',$('ac').value);q.set('pace',$('pace').value);if(!startHome())q.set('from','stop');if(PREVIEW)q.set('preview','1');history.replaceState(null,'','?'+q.toString());return location.href;}
 function defaults(){if(CUSTOM){stops=[];return;}stops=ROUTE.filter(([slug])=>BY[slug]).map(([slug,n,alts])=>({slug,nights:n,alts:alts.filter(a=>BY[a])}));}
-function legs(){if(!stops.length)return [];const S=stops.map(s=>BY[s.slug]);const pts=startHome()?[home,...S,home]:S;const p=profile(),pace=+$('pace').value;const out=[];
+function legs(){if(!stops.length)return [];const S=stops.map(s=>SD(s));const pts=startHome()?[home,...S,home]:S;const p=profile(),pace=+$('pace').value;const out=[];
   for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1];const d=nm(a,b);const e=A.estimate(d,p);out.push({d,e,long:e.hours>pace,a,b});}
   // No fuel at a stop: the next leg has to be flown on what you landed with, so check both legs together.
   for(let i=1;i<out.length;i++){const l=out[i];if(l.a&&l.a.nofuel&&!(l.a.nofuel==='avgas'&&p&&/jet a|tbm|turbine/i.test(p.label))){let t=l.d,j=i;while(j>0&&out[j].a.nofuel){t+=out[j-1].d;j--;}l.nofuel={d:t,e:A.estimate(t,p),from:out[j].a};}}
@@ -62,19 +63,20 @@ function draw(){
   if(!stops.length){$('sum').innerHTML='<span>Start by choosing your first stop below.</span><span>'+esc(A.summary(profile()))+'</span>';
     $('days').innerHTML='<li class="tp-home">Day 1 · '+fmtDate(start)+': depart '+esc(home.code)+' ('+esc(home.city)+')</li><li class="tp-add tp-first">'+pickHTML('first',0,home,'Choose your first stop:')+'<p>Closest first, from '+esc(home.code)+'. Then add more stops, set nights and see each leg.</p>'+regionHTML(home,'first')+'</li>';
     drawMap([]);toURL();return;}
-  const H=startHome();let day=start,html=H?'<li class="tp-home">Day 1 · '+fmtDate(day)+': depart '+esc(home.code)+' ('+esc(home.city)+')</li>':'<li class="tp-home">Day 1 · '+fmtDate(day)+': trip starts at '+esc(BY[stops[0].slug].name)+' ('+esc(BY[stops[0].slug].airport)+')</li>';
-  stops.forEach((s,i)=>{const d=BY[s.slug],l=H?L[i]:L[i-1];
+  const H=startHome();let day=start,html=H?'<li class="tp-home">Day 1 · '+fmtDate(day)+': depart '+esc(home.code)+' ('+esc(home.city)+')</li>':'<li class="tp-home">Day 1 · '+fmtDate(day)+': trip starts at '+esc(SD(stops[0]).name)+' ('+esc(SD(stops[0]).airport)+')</li>';
+  stops.forEach((s,i)=>{const d=SD(s),l=H?L[i]:L[i-1];
     if(l)html+=legHTML(l,day);
     const arrive=day,leave=addDays(day,s.nights),m=arrive.getMonth()+1,ok=season(s.slug).includes(m);
     const img=d.photo&&d.photo.remote?d.photo.remote+'&w=400&h=300&fit=crop&q=75':d.photo?'../../assets/destinations/'+d.photo.slug+'-480.jpg':'';
+    const dm=BY[s.slug],apo=dm.alts&&dm.alts.length?'<label>Fly into <select data-ap="'+i+'"><option value="">'+esc(dm.airport)+' (main)</option>'+dm.alts.map(x=>'<option value="'+x.code+'"'+(x.code===s.ap?' selected':'')+'>'+esc(x.code)+' · '+esc(x.name)+'</option>').join('')+'</select></label>':'';
     const opts=[s.slug,...s.alts].map(x=>'<option value="'+x+'"'+(x===s.slug?' selected':'')+'>'+esc(BY[x].name)+' ('+esc(BY[x].airport)+')</option>').join('');
     html+='<li class="tp-stop"><img src="'+img+'" alt="'+esc(d.photo?d.photo.alt:'')+'" loading="lazy"><div><span class="when">Stop '+(i+1)+' · '+fmtDate(arrive)+' – '+fmtDate(leave)+'</span><h3><a href="../../'+d.guide+'">'+esc(d.name)+'</a></h3><p>'+esc(d.desc||'')+'</p>'+
       (ok?'':'<p class="tp-warn">Heads up: '+MON[m-1]+' is outside the usual season here. Check what’s open.</p>')+
-      '<div class="tp-ctl"><label>Stop <select data-swap="'+i+'">'+opts+'</select></label><label>Nights <select data-n="'+i+'">'+[1,2,3,4].map(n=>'<option'+(n===s.nights?' selected':'')+'>'+n+'</option>').join('')+'</select></label>'+(stops.length>(CUSTOM?0:2)?'<button data-rm="'+i+'">Remove stop</button>':'')+'<a href="../../'+d.guide+'">Open the guide</a><a href="'+s22(d,arrive,leave)+'" target="_blank" rel="sponsored noopener">Compare hotels for these dates →</a></div></div></li>';
+      '<div class="tp-ctl"><label>Stop <select data-swap="'+i+'">'+opts+'</select></label>'+apo+'<label>Nights <select data-n="'+i+'">'+[1,2,3,4].map(n=>'<option'+(n===s.nights?' selected':'')+'>'+n+'</option>').join('')+'</select></label>'+(stops.length>(CUSTOM?0:2)?'<button data-rm="'+i+'">Remove stop</button>':'')+'<a href="../../'+d.guide+'">Open the guide</a><a href="'+s22(d,arrive,leave)+'" target="_blank" rel="sponsored noopener">Compare hotels for these dates →</a></div></div></li>';
     html+=addHTML(i);
     day=leave;});
   if(H){html+=legHTML(L[L.length-1],day);html+='<li class="tp-home">Day '+(nights+1)+' · '+fmtDate(day)+': home to '+esc(home.code)+'</li>';}
-  else html+='<li class="tp-home">Day '+(nights+1)+' · '+fmtDate(day)+': trip ends at '+esc(BY[stops[stops.length-1].slug].name)+'</li>';
+  else html+='<li class="tp-home">Day '+(nights+1)+' · '+fmtDate(day)+': trip ends at '+esc(SD(stops[stops.length-1]).name)+'</li>';
   $('days').innerHTML=html;
   drawMap(L);toURL();
 }
@@ -116,15 +118,15 @@ const short=d=>d.name.replace(/ & .*|,.*/,'');
 function sugBtn(d,attrs,from){return '<button type="button" class="tp-q" '+attrs+' data-addslug="'+SLUG(d)+'">+ '+esc(short(d))+' <small>'+Math.round(nm(from,d))+' nm</small></button>';}
 function regionHTML(from,ctx){const used=new Set(stops.map(x=>x.slug));const regs=[...new Set(NE.map(d=>d.region))].map(r=>[r,Math.min(...NE.filter(d=>d.region===r&&!used.has(SLUG(d))).map(d=>nm(from,d)))]).filter(x=>isFinite(x[1])).sort((a,b)=>a[1]-b[1]);
   return '<div class="tp-reg"><b>'+(ctx==='first'?'Not sure where to start? Pick a region:':'Or head to another region:')+'</b><div>'+regs.map(([r])=>'<button type="button" class="tp-q" data-reg="'+esc(r)+'" data-ctx="'+ctx+'">'+esc(r)+'</button>').join('')+'</div><div id="tp-sugg-'+ctx+'"></div></div>';}
-function showRegion(r,ctx){const first=ctx==='first',from=first?(lookup($('home').value)||lookup(T.home||'KMYR')):BY[stops[insertAt!=null&&insertAt<stops.length?insertAt:+ctx].slug],used=new Set(stops.map(x=>x.slug));
+function showRegion(r,ctx){const first=ctx==='first',from=first?(lookup($('home').value)||lookup(T.home||'KMYR')):SD(stops[insertAt!=null&&insertAt<stops.length?insertAt:+ctx]),used=new Set(stops.map(x=>x.slug));
   const all=NE.filter(d=>d.region===r&&!used.has(SLUG(d))&&nm(home,d)>=40).map(d=>[d,nm(from,d)]).sort((a,b)=>a[1]-b[1]),list=all.slice(0,10);
   $('tp-sugg-'+ctx).innerHTML='<p>'+esc(r)+', closest first from '+esc(first?from.code:short(from))+'. Tap one to '+(first?'make it your first stop':'add it next')+' (or tap a gold circle on the map):</p><div>'+list.map(([d])=>sugBtn(d,first?'data-first="1"':'data-after="'+ctx+'"',from)).join('')+'</div>'+(all.length>list.length?'<p>All '+all.length+' '+esc(r)+' destinations are on the map below.</p>':'');
   document.querySelectorAll('[data-reg][data-ctx="'+ctx+'"]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.reg===r));
   curReg=r;cand=all.map(x=>x[0]);candFirst=first;candRegion=!first;drawMap(lastL);}
 function quickHTML(i,from,used){const near=NE.filter(d=>!used.has(SLUG(d))&&nm(home,d)>=40).map(d=>[d,nm(from,d)]).sort((a,b)=>a[1]-b[1]).slice(0,4);
   return near.length?'<div class="tp-near"><span>Nearby:</span> '+near.map(([d])=>sugBtn(d,'data-after="'+i+'"',from)).join('')+'</div>':'';}
-function addHTML(i){const from=BY[stops[i].slug],used=new Set(stops.map(s=>s.slug));if(CUSTOM){if(i!==stops.length-1)return '<li class="tp-add tp-between"><button type="button" class="tp-q" data-insert="'+i+'">+ Add a stop between '+esc(short(from))+' and '+esc(short(BY[stops[i+1].slug]))+'</button></li>';
-  const ins=insertAt!=null&&insertAt<stops.length-1,f=ins?BY[stops[insertAt].slug]:from,lab=ins?'Add a stop between '+esc(short(f))+' and '+esc(short(BY[stops[insertAt+1].slug]))+':':'Add a stop:';
+function addHTML(i){const from=SD(stops[i]),used=new Set(stops.map(s=>s.slug));if(CUSTOM){if(i!==stops.length-1)return '<li class="tp-add tp-between"><button type="button" class="tp-q" data-insert="'+i+'">+ Add a stop between '+esc(short(from))+' and '+esc(short(SD(stops[i+1])))+'</button></li>';
+  const ins=insertAt!=null&&insertAt<stops.length-1,f=ins?SD(stops[insertAt]):from,lab=ins?'Add a stop between '+esc(short(f))+' and '+esc(short(SD(stops[insertAt+1])))+':':'Add a stop:';
   return '<li class="tp-add tp-addlast'+(ins?' tp-inserting':'')+'">'+pickHTML('add',i,f,lab)+(ins?' <button type="button" class="tp-q" data-cancel="1">Cancel</button>':'')+quickHTML(i,f,used)+regionHTML(f,i)+'</li>';}
   const near=NE.filter(d=>!used.has(d.guide.replace(/\/$/,''))).map(d=>[d,nm(from,d)]).sort((a,b)=>a[1]-b[1]).slice(0,CUSTOM?20:10);
   return '<li class="tp-add"><label>Add a stop after '+esc(from.name)+': <select data-add="'+i+'"><option value="">Choose…</option>'+near.map(([d,n])=>'<option value="'+d.guide.replace(/\/$/,'')+'">'+esc(d.name)+' · '+Math.round(n)+' nm</option>').join('')+'</select></label></li>';}
@@ -132,8 +134,8 @@ let states=null;
 let cand=[],candFirst=false,candRegion=false,lastL=[],curReg='',insertAt=null;
 function target(def){if(insertAt!=null){const t=insertAt;insertAt=null;return t;}return def;}
 function drawMap(L){lastL=L;if(!states)return;const svg=d3.select('#m');svg.selectAll('*').remove();
-  if(CUSTOM&&!candFirst&&!candRegion){const last=stops.length?BY[stops[insertAt!=null&&insertAt<stops.length?insertAt:stops.length-1].slug]:null,used=new Set(stops.map(x=>x.slug));cand=last?NE.filter(d=>!used.has(SLUG(d))&&nm(home,d)>=40).map(d=>[d,nm(last,d)]).sort((a,b)=>a[1]-b[1]).slice(0,6).map(x=>x[0]):[];}
-  const H=startHome()||!stops.length;const pts0=H?[home,...stops.map(s=>BY[s.slug])]:stops.map(s=>BY[s.slug]);const pts=pts0.concat(cand);if(!pts.length)return;
+  if(CUSTOM&&!candFirst&&!candRegion){const last=stops.length?SD(stops[insertAt!=null&&insertAt<stops.length?insertAt:stops.length-1]):null,used=new Set(stops.map(x=>x.slug));cand=last?NE.filter(d=>!used.has(SLUG(d))&&nm(home,d)>=40).map(d=>[d,nm(last,d)]).sort((a,b)=>a[1]-b[1]).slice(0,6).map(x=>x[0]):[];}
+  const H=startHome()||!stops.length;const pts0=H?[home,...stops.map(s=>SD(s))]:stops.map(s=>SD(s));const pts=pts0.concat(cand);if(!pts.length)return;
   const box=pts.length>1?pts:[{lon:pts[0].lon-6,lat:pts[0].lat-4},{lon:pts[0].lon+6,lat:pts[0].lat+4}];
   const fc={type:'FeatureCollection',features:box.map(p=>({type:'Feature',geometry:{type:'Point',coordinates:[p.lon,p.lat]}}))};
   const lo=d3.extent(box,p=>p.lon),la=d3.extent(box,p=>p.lat);const proj=d3.geoConicConformal().parallels([la[0],la[1]+0.01]).rotate([-(lo[0]+lo[1])/2,0]).fitExtent([[40,40],[860,580]],fc);const path=d3.geoPath(proj);
@@ -141,11 +143,11 @@ function drawMap(L){lastL=L;if(!states)return;const svg=d3.select('#m');svg.sele
   const g=svg.append('g');
   L.forEach(l=>g.append('path').attr('class','leg').attr('d',path({type:'LineString',coordinates:[[l.a.lon,l.a.lat],[l.b.lon,l.b.lat]]})));
   if(H){const hp=proj([home.lon,home.lat]);g.append('circle').attr('class','home').attr('cx',hp[0]).attr('cy',hp[1]).attr('r',9);g.append('text').attr('x',hp[0]).attr('y',hp[1]+4).attr('text-anchor','middle').text('H');}
-  stops.forEach((s,i)=>{const d=BY[s.slug],p=proj([d.lon,d.lat]);g.append('circle').attr('class','stop').attr('cx',p[0]).attr('cy',p[1]).attr('r',10);
+  stops.forEach((s,i)=>{const d=SD(s),p=proj([d.lon,d.lat]);g.append('circle').attr('class','stop').attr('cx',p[0]).attr('cy',p[1]).attr('r',10);
     g.append('text').attr('x',p[0]).attr('y',p[1]+4).attr('text-anchor','middle').text(i+1);
-    const crowd=stops.some((o,j)=>{if(j===i)return false;const q=proj([BY[o.slug].lon,BY[o.slug].lat]);return q[0]>p[0]&&q[0]-p[0]<120&&Math.abs(q[1]-p[1])<16;});
+    const crowd=stops.some((o,j)=>{if(j===i)return false;const q=proj([SD(o).lon,SD(o).lat]);return q[0]>p[0]&&q[0]-p[0]<120&&Math.abs(q[1]-p[1])<16;});
     g.append('text').attr('class','nm').attr('x',crowd?p[0]-14:p[0]+14).attr('y',p[1]+4).attr('text-anchor',crowd?'end':'start').text(d.name.replace(/ & .*|,.*/,''));});
-  const cr=cand.length>15?5.5:8,placed=cand.map(d=>proj([d.lon,d.lat])).filter(Boolean).map(p=>[p[0]-cr,p[1]-cr,p[0]+cr,p[1]+cr]);stops.forEach(x=>{const d=BY[x.slug],q=proj([d.lon,d.lat]);if(q)placed.push([q[0]-12,q[1]-12,q[0]+16+short(d).length*7.4,q[1]+12]);});cand.forEach(d=>{const p=proj([d.lon,d.lat]);if(!p)return;const a=g.append('g').attr('class','cand').attr('tabindex',0).attr('role','button').attr('aria-label','Add '+short(d)).style('cursor','pointer')
+  const cr=cand.length>15?5.5:8,placed=cand.map(d=>proj([d.lon,d.lat])).filter(Boolean).map(p=>[p[0]-cr,p[1]-cr,p[0]+cr,p[1]+cr]);stops.forEach(x=>{const d=SD(x),q=proj([d.lon,d.lat]);if(q)placed.push([q[0]-12,q[1]-12,q[0]+16+short(d).length*7.4,q[1]+12]);});cand.forEach(d=>{const p=proj([d.lon,d.lat]);if(!p)return;const a=g.append('g').attr('class','cand').attr('tabindex',0).attr('role','button').attr('aria-label','Add '+short(d)).style('cursor','pointer')
     .on('click',()=>addCand(SLUG(d))).on('keydown',e=>{if(e.key==='Enter')addCand(SLUG(d))});
     a.append('title').text('Add '+short(d));a.append('circle').attr('cx',p[0]).attr('cy',p[1]).attr('r',cr);const lab='+ '+short(d),w=lab.length*7.2;for(const [x,y,an] of [[p[0]+cr+4,p[1]+4,'start'],[p[0]-cr-4,p[1]+4,'end'],[p[0],p[1]-cr-5,'middle'],[p[0],p[1]+cr+14,'middle']]){const x0=an==='start'?x:an==='end'?x-w:x-w/2,bx=[x0,y-12,x0+w,y+3];if(placed.some(q=>!(bx[2]<q[0]||bx[0]>q[2]||bx[3]<q[1]||bx[1]>q[3])))continue;placed.push(bx);a.append('text').attr('class','nm cn').attr('x',x).attr('y',y).attr('text-anchor',an).text(lab);break}});
 }
@@ -164,10 +166,11 @@ if(CUSTOM){const _d=draw;draw=function(){{const m0=document.querySelector('.tp-m
 defaults();fromURL();
 ['home','start','ac','pace','mode'].forEach(id=>$(id).addEventListener('change',draw));
 $('days').addEventListener('change',e=>{const t=e.target;
-  if(t.dataset.swap!=null){const i=+t.dataset.swap,old=stops[i].slug;stops[i].alts=[old,...stops[i].alts].filter(x=>x!==t.value);stops[i].slug=t.value;}
+  if(t.dataset.ap!=null){stops[+t.dataset.ap].ap=t.value||null;}
+  else if(t.dataset.swap!=null){const i=+t.dataset.swap,old=stops[i].slug;stops[i].ap=null;stops[i].alts=[old,...stops[i].alts].filter(x=>x!==t.value);stops[i].slug=t.value;}
   else if(t.dataset.n!=null)stops[+t.dataset.n].nights=+t.value;
   else if(t.tagName==='INPUT'&&(t.dataset.first!=null||t.dataset.add!=null)){pick(t);return;}
-  else if(t.dataset.add!=null&&t.value){const i=+t.dataset.add,from=BY[stops[i].slug];const alts=NE.filter(d=>d.guide!==t.value+'/').map(d=>[d.guide.replace(/\/$/,''),nm(BY[t.value],d)]).sort((a,b)=>a[1]-b[1]).slice(1,5).map(x=>x[0]);stops.splice(i+1,0,{slug:t.value,nights:1,alts});}
+  else if(t.dataset.add!=null&&t.value){const i=+t.dataset.add,from=SD(stops[i]);const alts=NE.filter(d=>d.guide!==t.value+'/').map(d=>[d.guide.replace(/\/$/,''),nm(BY[t.value],d)]).sort((a,b)=>a[1]-b[1]).slice(1,5).map(x=>x[0]);stops.splice(i+1,0,{slug:t.value,nights:1,alts});}
   draw();});
 let resolveNote='';
 function pick(inp){resolveNote='';const d=resolve(inp.value);if(!d){if(inp.value.trim())say('No destination matches “'+inp.value.trim()+'”. Try a town, state or airport code.');return;}
@@ -179,12 +182,12 @@ if(q.dataset.cancel){insertAt=null;draw();return;}}const t=e.target;if(t.dataset
 function say(m,ms){$('msg').textContent=m;setTimeout(()=>{if($('msg').textContent===m)$('msg').textContent='';},ms||4000);}
 function copy(t,m){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>say(m),()=>{prompt('Copy this:',t);});}
 $('share').onclick=()=>copy(toURL(),'Trip link copied.');
-$('ff').onclick=()=>stops.length?copy((startHome()?[home.code,...stops.map(s=>BY[s.slug].airport),home.code]:stops.map(s=>BY[s.slug].airport)).join(' '),'Route copied. Paste it into ForeFlight’s route field.'):say('Add a stop first.');
+$('ff').onclick=()=>stops.length?copy((startHome()?[home.code,...stops.map(s=>SD(s).airport),home.code]:stops.map(s=>SD(s).airport)).join(' '),'Route copied. Paste it into ForeFlight’s route field.'):say('Add a stop first.');
 $('print').onclick=()=>window.print();
 $('reset').onclick=()=>{defaults();draw();};
 $('ics').onclick=()=>{if(!stops.length){say('Add a stop first.');return;}const start=new Date($('start').value+'T12:00:00');let day=start;const ev=[],stamp=new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
   const f=d=>ymd(d).replace(/-/g,'');
-  stops.forEach((s,i)=>{const d=BY[s.slug],out=addDays(day,s.nights);
+  stops.forEach((s,i)=>{const d=SD(s),out=addDays(day,s.nights);
     ev.push('BEGIN:VEVENT\r\nUID:wingaway-'+f(day)+'-'+s.slug+'@wingawayweekends.com\r\nDTSTAMP:'+stamp+'\r\nDTSTART;VALUE=DATE:'+f(day)+'\r\nDTEND;VALUE=DATE:'+f(out)+'\r\nSUMMARY:'+d.name.replace(/[,;]/g,' ')+' ('+d.airport+')\r\nDESCRIPTION:WingAway Weekends guide: https://wingawayweekends.com/'+d.guide+'\r\nEND:VEVENT');day=out;});
   const blob=new Blob(['BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//WingAway Weekends//Trip//EN\r\n'+ev.join('\r\n')+'\r\nEND:VCALENDAR\r\n'],{type:'text/calendar'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='wingaway-'+T.id+'-trip.ics';document.body.appendChild(a);a.click();a.remove();say('Calendar file downloaded.');};
