@@ -6355,5 +6355,17 @@
   "h": 640,
   "caption": "Griffith Observatory above Hollywood, Los Angeles.",
   "credit_html": "Griffith observatory 2006, Matthew Field, via <a href=\"https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5/\">CC BY 2.5</a>. Cropped from a four-image stitch and resized for display."
+ },
+ "long-beach-south-bay": {
+  "slug": "long-beach-south-bay",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The ocean liner RMS Queen Mary, with three orange and black funnels, moored in Long Beach harbor beside a white geodesic dome",
+  "w": 960,
+  "h": 640,
+  "caption": "The Queen Mary in Long Beach harbor.",
+  "credit_html": "RMS Queen Mary Long Beach January 2011 view, David Jones, via <a href=\"https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_Long_Beach_January_2011_view.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
  }
 }

@@ -16674,5 +16674,32 @@
         "path": "docs/assets/destinations/los-angeles-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Long Beach & the South Bay",
+    "title": "RMS Queen Mary Long Beach January 2011 view.jpg",
+    "photographer": "David Jones",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_Long_Beach_January_2011_view.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The ocean liner RMS Queen Mary, with three orange and black funnels, moored in Long Beach harbor beside a white geodesic dome",
+    "files": [
+      {
+        "path": "docs/assets/destinations/long-beach-south-bay-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/long-beach-south-bay-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/long-beach-south-bay-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/long-beach-south-bay-480.jpg"
+      }
+    ]
   }
 ]
