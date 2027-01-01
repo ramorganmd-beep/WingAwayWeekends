@@ -27,23 +27,26 @@ GUIDE = {'slug': 'atlanta',
           'Marietta & Kennesaw, and Gwinnett cover the rest.',
  'pills': ['Museums', 'Parks', 'Dining'],
  'flight': {'title': 'Three FBOs and a tower on a busy field.',
-            'intro': 'DeKalb-Peachtree (KPDK) has a 6,001 x 100 ft runway and two shorter ones (3,968 and 3,746 ft). It is towered, with ATIS 128.4, '
-                     'CTAF 120.9 and UNICOM 122.95, and the tower is closed at night, so check the tower hours in the Chart Supplement. AirNav lists '
-                     'a landing fee (see pdkairport.org for fees and exemptions). FBOs listed: Atlantic Aviation, Signature Aviation and Aero Center '
-                     'Atlanta. We did not verify fuel prices, crew cars or hours: call ahead.',
+            'intro': 'DeKalb-Peachtree (KPDK) has a 6,001 x 100 ft runway and two shorter ones (3,968 and 3,746 ft). Peachtree Tower is 120.9 '
+                     '(127.2 secondary), Ground 121.6 and ATIS 128.4. An electronic flight bag app lists the tower as open 0630-2300 Monday to '
+                     'Friday and 0700-2300 Saturday and Sunday, and Peachtree Clearance Delivery on 125.2 while the tower is open; when it is '
+                     'closed, clearance is on 120.9. Confirm the hours and the time zone in the Chart Supplement before you go. AirNav lists a '
+                     'landing fee (see pdkairport.org for fees and exemptions). Atlantic Aviation, Signature Aviation and Aero Center Atlanta are all '
+                     'listed as open 24 hours. Aero Center Atlanta lists crew cars, rental cars, catering and Wi-Fi, and Signature lists crew cars '
+                     'and Wi-Fi; call ahead to confirm availability. Origin Aviation lists self-serve avgas. We did not verify fuel prices.',
             'fbo': ['Atlantic Aviation',
                     '770-454-5000 · UNICOM 122.95',
-                    'Also listed: Signature 770-452-0010, Aero Center Atlanta 770-458-9851',
+                    'Also listed: Signature 770-452-0010, Aero Center Atlanta 770-458-9851 (crew cars and rental cars listed)',
                     'https://www.airnav.com/airport/KPDK'],
             'notes': ['Which airport? Buckhead, Midtown, Piedmont Park, Perimeter and the Botanical Garden: KPDK. Downtown, the Aquarium and '
                       'Mercedes-Benz Stadium: KFTY (Downtown & Westside guide). Marietta, Kennesaw Mountain and Truist Park: KRYY. Suwanee, Duluth '
                       'and Lawrenceville: KLZU.',
                       'Atlanta Class B and the airline corridors are close: brief the airspace and the tower procedures before you launch.',
-                      'The tower is not open around the clock: confirm hours and the CTAF procedures.'],
+                      'The tower is not open around the clock (listed 0630-2300 weekdays, 0700-2300 weekends): confirm hours and the CTAF procedures.'],
             'around_title': 'Plan on a car or rideshare.',
             'around': 'AirNav lists the airport about eight miles northeast of Atlanta. Buckhead and Midtown are a short drive; MARTA rail is also '
-                      'an option for some trips, but we did not verify a station close to the airport. Ask the FBO about a courtesy car or a '
-                      'rental.'},
+                      'an option for some trips, but we did not verify a station close to the airport. Aero Center Atlanta lists crew cars and rental cars; ask the '
+                      'FBO about either.'},
  'stay': {'title': 'Where to stay in Buckhead and Midtown.',
           'intro': 'Buckhead is closest to the airport; Midtown is next to the museums and Piedmont Park. Ratings and addresses are from Google '
                    'listings in December 2026; confirm rates and availability.',

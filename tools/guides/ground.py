@@ -69,8 +69,8 @@ GROUND = {
     },
     'atlanta': {
         'fbo': 'Atlantic Aviation 770-454-5000 · Signature 770-452-0010 · Aero Center Atlanta 770-458-9851',
-        'crew': 'Not confirmed; ask the FBO',
-        'rental': 'Not confirmed; ask the FBO',
+        'crew': 'Listed at Aero Center Atlanta and Signature; confirm',
+        'rental': 'Aero Center Atlanta lists rental cars; confirm',
         'ride': 'Rideshare and taxis available in the metro area',
         'town': 'The airport is about eight miles northeast of Atlanta',
         'norental': 'No: plan on a car or rideshare',
