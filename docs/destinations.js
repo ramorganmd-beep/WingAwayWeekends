@@ -9626,7 +9626,6 @@ window.WINGAWAY_DESTINATIONS=[
  "entryKind": "aoe",
  "stateCode": "ON",
  "region": "Canada",
- "draft": true,
  "photo": {"slug": "sault-ste-marie-on", "alt": "A wooden boardwalk viewing platform on the St. Marys River with lamp posts and the International Bridge in the distance", "pos": "50% 50%"}
 }
 ];

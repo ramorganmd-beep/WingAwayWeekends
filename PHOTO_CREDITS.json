@@ -16398,5 +16398,49 @@
         "sha256": "843b1f429ec345e7c95c37d688b69bfdbef43bc354e9ef42bb61a229b09d4f9b"
       }
     ]
+  },
+  {
+    "destination": "Sault Ste. Marie, Ontario",
+    "title": "Sault Ste Marie Boardwalk.JPG",
+    "photographer": "Fungus Guy",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Sault_Ste_Marie_Boardwalk.JPG",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Sault_Ste_Marie_Boardwalk.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A wooden boardwalk viewing platform on the St. Marys River with lamp posts and the International Bridge in the distance",
+    "files": [
+      {
+        "path": "docs/assets/destinations/sault-ste-marie-on-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 94940,
+        "sha256": "2397afbef90cafcf6f79f7cffe930dbad197f259f5b4d896329f79c132a08ef3"
+      },
+      {
+        "path": "docs/assets/destinations/sault-ste-marie-on-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 127370,
+        "sha256": "59dad0af876d743823d3bc9e66efea62a6c0b18d40561464a61e5711758cb7f8"
+      },
+      {
+        "path": "docs/assets/destinations/sault-ste-marie-on-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 25032,
+        "sha256": "90915e46ce922dc18276f070e175280cfb3a8a20de573b869eb132e06b3e10a7"
+      },
+      {
+        "path": "docs/assets/destinations/sault-ste-marie-on-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 33359,
+        "sha256": "aa246dea92402009bc7d69828219db6104890bb4db2c1c602fd46cf19f9a9b34"
+      }
+    ]
   }
 ]

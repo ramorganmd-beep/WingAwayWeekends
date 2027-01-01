@@ -3717,3 +3717,12 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: Public domain (work of the U.S. federal government) — https://commons.wikimedia.org/wiki/File:B-25J_Champaign_Gal.jpg
 - Requirements: No attribution required; credited as a courtesy.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Sault Ste. Marie, Ontario
+
+- Title: Sault Ste Marie Boardwalk.JPG
+- Photographer: Fungus Guy
+- Source: https://commons.wikimedia.org/wiki/File:Sault_Ste_Marie_Boardwalk.JPG
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
