@@ -16442,5 +16442,49 @@
         "sha256": "aa246dea92402009bc7d69828219db6104890bb4db2c1c602fd46cf19f9a9b34"
       }
     ]
+  },
+  {
+    "destination": "Midland & Georgian Bay, Ontario",
+    "title": "Midland-trumpeter-swan.jpg",
+    "photographer": "Dabbler at English Wikipedia",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Midland-trumpeter-swan.jpg",
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Midland-trumpeter-swan.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2026-12-31",
+    "requirements": "Attribution: credit the author, link the license, and indicate changes. Share-alike applies to derivatives. (Also offered under GFDL 1.2.)",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A polished steel sculpture of a trumpeter swan in flight with a gull perched on its beak, in front of industrial buildings",
+    "files": [
+      {
+        "path": "docs/assets/destinations/midland-georgian-bay-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 49806,
+        "sha256": "a6191e04a590ab1f6e2f6c76f5c0414be5d545896762d2d455db1a086747b964"
+      },
+      {
+        "path": "docs/assets/destinations/midland-georgian-bay-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 81358,
+        "sha256": "1e74048108c200b407d55b7342a3b6004714a2b6c54f5e6027cab7a5bed2258d"
+      },
+      {
+        "path": "docs/assets/destinations/midland-georgian-bay-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 14846,
+        "sha256": "015f57b3ab763e6a6921f1f2e3bc1dea472e3765a92fc4e0cdfcc62959ac9826"
+      },
+      {
+        "path": "docs/assets/destinations/midland-georgian-bay-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 21686,
+        "sha256": "210871fdbef317c0f6e57611384b27e7e43af4aac5e55660933653e4bfbde403"
+      }
+    ]
   }
 ]

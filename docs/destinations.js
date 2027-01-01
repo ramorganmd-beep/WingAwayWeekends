@@ -9643,7 +9643,6 @@ window.WINGAWAY_DESTINATIONS=[
  "noaoe": true,
  "stateCode": "ON",
  "region": "Canada",
- "draft": true,
  "photo": {"slug": "midland-georgian-bay", "alt": "A polished steel sculpture of a trumpeter swan in flight with a gull perched on its beak, in front of industrial buildings", "pos": "50% 50%"}
 }
 ];

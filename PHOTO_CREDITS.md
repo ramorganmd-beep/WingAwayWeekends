@@ -3726,3 +3726,12 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Midland & Georgian Bay, Ontario
+
+- Title: Midland-trumpeter-swan.jpg
+- Photographer: Dabbler at English Wikipedia
+- Source: https://commons.wikimedia.org/wiki/File:Midland-trumpeter-swan.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- Requirements: Attribution: credit the author, link the license, and indicate changes. Share-alike applies to derivatives. (Also offered under GFDL 1.2.)
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
