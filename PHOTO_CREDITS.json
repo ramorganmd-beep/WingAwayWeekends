@@ -16486,5 +16486,181 @@
         "sha256": "210871fdbef317c0f6e57611384b27e7e43af4aac5e55660933653e4bfbde403"
       }
     ]
+  },
+  {
+    "destination": "Atlanta: Buckhead & Midtown",
+    "title": "Atlanta Skyline - Piedmont Park.png",
+    "photographer": "seanpinto (Flickr); uploaded to Commons by Californian",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Atlanta_Skyline_-_Piedmont_Park.png",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Midtown Atlanta skyline lit at dusk, reflected in a lake in Piedmont Park",
+    "files": [
+      {
+        "path": "docs/assets/destinations/atlanta-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 66608,
+        "sha256": "fade675c25a127940d9da7bb2f185bcb5684e5ccba6c1b3f0ae199c56fd4bae9"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 99418,
+        "sha256": "7faa8173049e4c7bb809ee4c8b819099908ad9c2872d051d24dcae74c06d40cf"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 22930,
+        "sha256": "ab3e5bbe50c31117b64ca97efbbe3844b97cc6496411ced26177b6dd1371bd5b"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 31154,
+        "sha256": "a4beac2ae0400bd545919e679a1fdace71748738d1b943930553905948da3239"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Atlanta_Skyline_-_Piedmont_Park.png"
+  },
+  {
+    "destination": "Atlanta: Downtown & Westside",
+    "title": "Centennial Olympic Park, Atlanta, GA (47474205731).jpg",
+    "photographer": "Warren LeMay",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Centennial_Olympic_Park,_Atlanta,_GA_(47474205731).jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "None (CC0 public domain dedication); credited as a courtesy.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A sunny lawn in Centennial Olympic Park with cherry blossoms, a Ferris wheel and tall downtown buildings beyond",
+    "files": [
+      {
+        "path": "docs/assets/destinations/atlanta-downtown-westside-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 113026,
+        "sha256": "2b282f73bf4ea653110e2f7367e7699a275378121bee3324e9b944e53f60b8d6"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-downtown-westside-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 135182,
+        "sha256": "a21cbb97ec2d80f92d52b6c4dfe1d9dab9a972f90d0c2b0b16ca908f129e5b3a"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-downtown-westside-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 28826,
+        "sha256": "a2a7c117e73a8f9d22ee32ab5d312ed2ec2f0cc1e6cada4c823a72e7f4e4a883"
+      },
+      {
+        "path": "docs/assets/destinations/atlanta-downtown-westside-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 34712,
+        "sha256": "624092b6c83284a2073478766b25b81fcb90aea007ce4809f2875101cd3e278d"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Centennial_Olympic_Park,_Atlanta,_GA_(47474205731).jpg"
+  },
+  {
+    "destination": "Gwinnett: Suwanee & Lawrenceville",
+    "title": "Elevated pedestrian bridge in Town Center on Main, Suwanee GA.jpg",
+    "photographer": "John Phelan",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Elevated_pedestrian_bridge_in_Town_Center_on_Main,_Suwanee_GA.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A curved white elevated pedestrian bridge on V-shaped supports crossing a pond under a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/gwinnett-suwanee-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 105092,
+        "sha256": "33868fa3ecd01d44eba203d1654f68e4f95283deca143808ec4119056acce7ee"
+      },
+      {
+        "path": "docs/assets/destinations/gwinnett-suwanee-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 128709,
+        "sha256": "76ae1edca5b1c9a0a697b6c077c658cc24b3581cea15f134b69712c81be18091"
+      },
+      {
+        "path": "docs/assets/destinations/gwinnett-suwanee-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 24258,
+        "sha256": "d91e6063f79eb432ca1f635ec17d3ccae1766058ced1a1ba9a8d61d1723617ed"
+      },
+      {
+        "path": "docs/assets/destinations/gwinnett-suwanee-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 30946,
+        "sha256": "2d9efc24175dca1b14319bb12274b27744a005ec8b98e1fa78506fe0edbec7a4"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Elevated_pedestrian_bridge_in_Town_Center_on_Main,_Suwanee_GA.jpg"
+  },
+  {
+    "destination": "Marietta & Kennesaw Mountain",
+    "title": "Kennesaw mountain cannon01.jpg",
+    "photographer": "Mikereichold",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Kennesaw_mountain_cannon01.jpg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A Civil War cannon behind a split-rail fence at Kennesaw Mountain, Georgia",
+    "files": [
+      {
+        "path": "docs/assets/destinations/marietta-kennesaw-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 165842,
+        "sha256": "04a724032335832acb4d65cb80f5e0c8eca6a5d5dd6c84c3764856e5670b508a"
+      },
+      {
+        "path": "docs/assets/destinations/marietta-kennesaw-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 178649,
+        "sha256": "e0ded14986f9b9bedadfb052104582257568076ad94482fbf27d7d38c3299d86"
+      },
+      {
+        "path": "docs/assets/destinations/marietta-kennesaw-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 46088,
+        "sha256": "715ecfb287fe99d8ac761e62d104a214d4f6e669f1d28e0a33375dc6d7ef0981"
+      },
+      {
+        "path": "docs/assets/destinations/marietta-kennesaw-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 49314,
+        "sha256": "58e754c98a54a72b17db670492ba4463fb156a5a78a893442be4242bc5b26f4b"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Kennesaw_mountain_cannon01.jpg"
   }
 ]

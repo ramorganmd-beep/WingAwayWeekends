@@ -3735,3 +3735,39 @@ The current four replacement records are in `licenses/replacement-imageinfo-evid
 - License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Requirements: Attribution: credit the author, link the license, and indicate changes. Share-alike applies to derivatives. (Also offered under GFDL 1.2.)
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Atlanta: Buckhead & Midtown
+
+- Title: Atlanta Skyline - Piedmont Park.png
+- Photographer: seanpinto (Flickr); uploaded to Commons by Californian
+- Source: https://commons.wikimedia.org/wiki/File:Atlanta_Skyline_-_Piedmont_Park.png
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Atlanta: Downtown & Westside
+
+- Title: Centennial Olympic Park, Atlanta, GA (47474205731).jpg
+- Photographer: Warren LeMay
+- Source: https://commons.wikimedia.org/wiki/File:Centennial_Olympic_Park,_Atlanta,_GA_(47474205731).jpg
+- License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+- Requirements: None (CC0 public domain dedication); credited as a courtesy.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Gwinnett: Suwanee & Lawrenceville
+
+- Title: Elevated pedestrian bridge in Town Center on Main, Suwanee GA.jpg
+- Photographer: John Phelan
+- Source: https://commons.wikimedia.org/wiki/File:Elevated_pedestrian_bridge_in_Town_Center_on_Main,_Suwanee_GA.jpg
+- License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
+
+## Marietta & Kennesaw Mountain
+
+- Title: Kennesaw mountain cannon01.jpg
+- Photographer: Mikereichold
+- Source: https://commons.wikimedia.org/wiki/File:Kennesaw_mountain_cannon01.jpg
+- License: CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
