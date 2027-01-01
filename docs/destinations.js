@@ -9942,7 +9942,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "AZ",
  "region": "Mountain West",
  "draft": true,
- "photo": {"slug": "phoenix", "alt": "PHOTO ALT", "pos": "50% 50%"}
+ "photo": {"slug": "phoenix", "alt": "Tall saguaro-type cacti and a red-flowering desert shrub beside a brick path in the Desert Botanical Garden in Phoenix", "pos": "50% 50%"}
 }
 ,
 {

@@ -6379,5 +6379,17 @@
   "h": 640,
   "caption": "The Santa Monica Pier at sunset.",
   "credit_html": "Santa Monica Pier (22944807230), CucombreLibre, via <a href=\"https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_(22944807230).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+ },
+ "phoenix": {
+  "slug": "phoenix",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "Tall saguaro-type cacti and a red-flowering desert shrub beside a brick path in the Desert Botanical Garden in Phoenix",
+  "w": 960,
+  "h": 640,
+  "caption": "The Desert Botanical Garden in Phoenix.",
+  "credit_html": "23-04-05 DesertBotanicalGarden-5081, mbaylor, via <a href=\"https://commons.wikimedia.org/wiki/File:23-04-05_DesertBotanicalGarden-5081.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
  }
 }

@@ -16728,5 +16728,32 @@
         "path": "docs/assets/destinations/santa-monica-westside-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Phoenix: Downtown, the Biltmore & Camelback",
+    "title": "23-04-05 DesertBotanicalGarden-5081.jpg",
+    "photographer": "mbaylor",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:23-04-05_DesertBotanicalGarden-5081.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Tall saguaro-type cacti and a red-flowering desert shrub beside a brick path in the Desert Botanical Garden in Phoenix",
+    "files": [
+      {
+        "path": "docs/assets/destinations/phoenix-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-480.jpg"
+      }
+    ]
   }
 ]
