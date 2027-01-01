@@ -16782,5 +16782,32 @@
         "path": "docs/assets/destinations/tempe-mesa-chandler-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Glendale, Goodyear & the West Valley",
+    "title": "G-Sahuaro Ranch Dairy Barn-1927.jpg",
+    "photographer": "Tony the Marine",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:G-Sahuaro_Ranch_Dairy_Barn-1927.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "White historic farm buildings and a dairy barn at Sahuaro Ranch Park in Glendale, Arizona, with palm trees behind and an old plow in the foreground",
+    "files": [
+      {
+        "path": "docs/assets/destinations/phoenix-west-valley-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-west-valley-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-west-valley-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/phoenix-west-valley-480.jpg"
+      }
+    ]
   }
 ]

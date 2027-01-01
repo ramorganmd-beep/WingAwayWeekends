@@ -6403,5 +6403,17 @@
   "h": 640,
   "caption": "A Nieuport 28 biplane at the Arizona Commemorative Air Force Museum in Mesa.",
   "credit_html": "Mesa-Arizona Commemorative Air Force Museum-Nieuport 28, Marine 69-71, via <a href=\"https://commons.wikimedia.org/wiki/File:Mesa-Arizona_Commemorative_Air_Force_Museum-Nieuport_28.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display; share-alike applies."
+ },
+ "phoenix-west-valley": {
+  "slug": "phoenix-west-valley",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "White historic farm buildings and a dairy barn at Sahuaro Ranch Park in Glendale, Arizona, with palm trees behind and an old plow in the foreground",
+  "w": 960,
+  "h": 640,
+  "caption": "The historic dairy barn at Sahuaro Ranch Park in Glendale.",
+  "credit_html": "G-Sahuaro Ranch Dairy Barn-1927, Tony the Marine, via <a href=\"https://commons.wikimedia.org/wiki/File:G-Sahuaro_Ranch_Dairy_Barn-1927.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display; share-alike applies."
  }
 }

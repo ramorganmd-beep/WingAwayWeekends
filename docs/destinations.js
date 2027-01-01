@@ -9978,6 +9978,6 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "AZ",
  "region": "Mountain West",
  "draft": true,
- "photo": {"slug": "phoenix-west-valley", "alt": "PHOTO ALT", "pos": "50% 50%"}
+ "photo": {"slug": "phoenix-west-valley", "alt": "White historic farm buildings and a dairy barn at Sahuaro Ranch Park in Glendale, Arizona, with palm trees behind and an old plow in the foreground", "pos": "50% 50%"}
 }
 ];
