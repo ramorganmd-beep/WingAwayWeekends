@@ -16701,5 +16701,32 @@
         "path": "docs/assets/destinations/long-beach-south-bay-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Santa Monica, Venice & the Westside",
+    "title": "Santa Monica Pier (22944807230).jpg",
+    "photographer": "CucombreLibre",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_(22944807230).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of the Santa Monica Pier at sunset, with its Ferris wheel and roller coaster beside the beach and the Pacific",
+    "files": [
+      {
+        "path": "docs/assets/destinations/santa-monica-westside-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/santa-monica-westside-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/santa-monica-westside-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/santa-monica-westside-480.jpg"
+      }
+    ]
   }
 ]

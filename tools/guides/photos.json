@@ -6367,5 +6367,17 @@
   "h": 640,
   "caption": "The Queen Mary in Long Beach harbor.",
   "credit_html": "RMS Queen Mary Long Beach January 2011 view, David Jones, via <a href=\"https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_Long_Beach_January_2011_view.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+ },
+ "santa-monica-westside": {
+  "slug": "santa-monica-westside",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "An aerial view of the Santa Monica Pier at sunset, with its Ferris wheel and roller coaster beside the beach and the Pacific",
+  "w": 960,
+  "h": 640,
+  "caption": "The Santa Monica Pier at sunset.",
+  "credit_html": "Santa Monica Pier (22944807230), CucombreLibre, via <a href=\"https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_(22944807230).jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
  }
 }

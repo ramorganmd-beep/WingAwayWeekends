@@ -9908,7 +9908,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "CA",
  "region": "Southern California",
  "draft": true,
- "photo": {"slug": "santa-monica-westside", "alt": "PHOTO ALT", "pos": "50% 50%"}
+ "photo": {"slug": "santa-monica-westside", "alt": "An aerial view of the Santa Monica Pier at sunset, with its Ferris wheel and roller coaster beside the beach and the Pacific", "pos": "50% 50%"}
 }
 ,
 {
