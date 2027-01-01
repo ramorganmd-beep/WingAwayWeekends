@@ -24,8 +24,10 @@
     if (!t) return null;
     const d = DEST.find(x => destLabel(x).toLowerCase() === t.toLowerCase() || x.guide === t.replace(/\/?$/, '/') || x.name.toLowerCase() === t.toLowerCase());
     const code = (d ? d.airport : (t.match(/\(([A-Z0-9]{3,4})\)\s*$/) || [, t])[1]).toUpperCase();
+    const par = d || DEST.find(x => (x.alts || []).some(y => y.code === code));
+    const isAlt = !!par && par.airport !== code;
     const row = byCode[code] || byCode['K' + code] || (code.length === 4 && code[0] === 'K' ? byCode[code.slice(1)] : null);
-    if (row) return Object.assign(fromRow(row), { guide: d ? d.guide : null, town: d ? d.name : null });
+    if (row) return Object.assign(fromRow(row), { guide: par ? par.guide : null, town: par ? par.name : null, isAlt, par });
     if (d) return { code: d.airport, alt: '', name: d.name, place: d.state, lat: d.lat, lon: d.lon, guide: d.guide, town: d.name };
     return null;
   }
@@ -527,7 +529,7 @@
     const fl = $('flownbox'); fl.hidden = WHO !== 'famnew' || to.code === from.code;
     $('flownlab').textContent = 'I’ve flown into ' + to.code + ' before'; $('flown').checked = flown().includes(to.code);
     const prof = selectedProfile(), win = +$('win').value, dep = toUTC($('dep').value, zoneOf(from)), ret = toUTC($('ret').value, zoneOf(to));
-    const q = new URLSearchParams({ from: from.code, to: to.guide ? to.guide.replace(/\/$/, '') : to.code, dep: $('dep').value, ret: $('ret').value, win, ac: $('ac').value, who: WHO });
+    const q = new URLSearchParams({ from: from.code, to: to.guide && !to.isAlt ? to.guide.replace(/\/$/, '') : to.code, dep: $('dep').value, ret: $('ret').value, win, ac: $('ac').value, who: WHO });
     history.replaceState(null, '', '?' + q);
     out.innerHTML = '<p class="wx-meta">Loading forecast…</p>';
     let h = '';
@@ -537,6 +539,13 @@
     const tb = $('wx-back-trip'); if (tb) { let r = null; try { r = JSON.parse(sessionStorage.getItem('wa-wx-return') || 'null'); } catch (e) {}
       let ok = false; try { const u = new URL(r.u, location.href); ok = u.origin === location.origin && /\/trips\//.test(u.pathname); if (ok) tb.querySelector('a').href = u.href; } catch (e) {}
       tb.hidden = !ok; }
+    const sel = $('toap'); if (sel) {
+      const par = to.par, alts = par && par.alts;
+      if (alts && alts.length) {
+        sel.hidden = false; sel.setAttribute('aria-label', 'Fly into');
+        sel.innerHTML = [[destLabel(par), par.airport + ' · main airport for this guide']].concat(alts.map(a => [a.code, a.code + ' · ' + a.name])).map(o => '<option value="' + esc(o[0]) + '"' + ((o[0] === to.code || (!to.isAlt && o[0] === destLabel(par))) ? ' selected' : '') + '>' + esc(o[1]) + '</option>').join('');
+      } else sel.hidden = true;
+    }
     const bk = $('wx-back'); if (bk) { bk.hidden = !to.guide; if (to.guide) { const ba = $('wx-back-a'); ba.href = '../' + to.guide; ba.textContent = '← Back to the ' + to.town + ' guide'; } }
     out.innerHTML = h;
     // On a phone the chart scrolls sideways: open it with the takeoff marker in view.
@@ -607,6 +616,7 @@
     // "Custom aircraft" with no saved numbers yet: open the homepage aircraft panel to enter them.
     ac.addEventListener('change', () => { if (ac.value === 'custom') location.href = '../#aircraft'; });
     ['from', 'to', 'dep', 'ret', 'win', 'ac'].forEach(id => $(id).addEventListener('change', draw));
+    $('toap').addEventListener('change', e => { $('to').value = e.target.value; draw(); });
     draw();
   }
   init();

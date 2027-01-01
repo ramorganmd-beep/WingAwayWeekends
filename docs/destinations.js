@@ -69,6 +69,8 @@ window.WINGAWAY_DESTINATIONS=[
    "No rental car"
   ],
   "guide": "charleston/",
+ "mainDist": "9 miles northwest of Charleston",
+ "alts": [{"code": "KJZI", "name": "Charleston Executive Airport", "dist": "6 miles southwest of Charleston", "rwy": 5350, "fbo": "Atlantic Aviation 843-559-2401", "note": "On Johns Island, southwest of the city, with a 5,350 ft runway and no airline traffic. KCHS is a joint-use airport with a 9,001 ft runway.", "lat": 32.701, "lon": -80.0032}],
  "pets": true,
   "stateCode": "SC",
   "region": "Southeast",
@@ -1703,6 +1705,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Outdoors"
  ],
  "guide": "huntsville/",
+ "mainDist": "9 miles southwest of Huntsville",
+ "alts": [{"code": "KMDQ", "name": "Huntsville Executive Airport (Tom Sharp Jr. Field)", "dist": "1 mile northeast of Huntsville", "rwy": 6500, "fbo": "FBO on the field 256-828-1403 (UNICOM 123.00)", "note": "A 6,500 x 100 ft runway close to town. The FBO advertises no ramp fees and ILS and GPS approaches; confirm with them.", "lat": 34.8594, "lon": -86.5575}],
  "stateCode": "AL",
  "region": "Southeast",
  "family": true,
@@ -1877,6 +1881,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "st-louis/",
+ "mainDist": "about 1 mile east of downtown",
+ "alts": [{"code": "KSUS", "name": "Spirit of St. Louis Airport", "dist": "17 miles west of St. Louis", "rwy": 7486, "fbo": "Signature Aviation 636-532-8882; Million Air 636-532-0404", "note": "West of the city, in the Chesterfield area. Choose it for the western suburbs; KCPS is closer to downtown and the Arch.", "lat": 38.6621, "lon": -90.652}],
  "stateCode": "MO",
  "region": "Heartland",
  "family": true,
@@ -2694,6 +2700,8 @@ window.WINGAWAY_DESTINATIONS=[
   "History"
  ],
  "guide": "wichita/",
+ "mainDist": "5 miles southwest of Wichita",
+ "alts": [{"code": "KAAO", "name": "Colonel James Jabara Airport", "dist": "9 miles northeast of Wichita", "rwy": 6101, "fbo": "Clemens Aviation 316-636-9700", "note": "A general aviation field with a 6,101 x 100 ft runway on the northeast side. KICT has airline traffic and longer runways.", "lat": 37.7476, "lon": -97.2211}],
  "stateCode": "KS",
  "region": "Great Plains",
  "family": true,
@@ -3986,6 +3994,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Romance"
  ],
  "guide": "palm-springs/",
+ "mainDist": "2 miles east of Palm Springs",
+ "alts": [{"code": "KTRM", "name": "Jacqueline Cochran Regional Airport (Thermal)", "dist": "20 miles southeast of Palm Springs", "rwy": 8500, "fbo": "Desert Jet Center 760-925-5876; Thermal Self Serve 760-399-5961", "note": "An 8,500 ft runway in the eastern Coachella Valley. The field is about 114 ft below sea level. It is much farther from Palm Springs than KPSP.", "lat": 33.6267, "lon": -116.1597}, {"code": "KUDD", "name": "Bermuda Dunes Airport", "dist": "13 miles east of Palm Springs", "rwy": 5002, "fbo": "Airport manager 760-345-2558", "note": "A 5,002 x 70 ft runway. It is closed to turbine aircraft at night; call the manager about procedures.", "lat": 33.7484, "lon": -116.2748}],
  "stateCode": "CA",
  "region": "Southern California",
  "family": true,
@@ -4993,6 +5003,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Aviation museums"
  ],
  "guide": "albuquerque/",
+ "mainDist": "7 miles northwest of Albuquerque",
+ "alts": [{"code": "KABQ", "name": "Albuquerque International Sunport", "dist": "3 miles southeast of Albuquerque", "rwy": 13793, "fbo": "Cutter Aviation 505-842-4184; Atlantic Aviation 505-842-4990", "note": "Closer to the city, with airline traffic and a tower. KAEG (Double Eagle II) is a quieter field with a 7,398 ft runway.", "lat": 35.0389, "lon": -106.6083}],
  "stateCode": "NM",
  "region": "Mountain West",
  "family": true,
@@ -5325,6 +5337,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "seattle/",
+ "mainDist": "4 miles south of Seattle",
+ "alts": [{"code": "KRNT", "name": "Renton Municipal Airport", "dist": "Renton, south of Seattle", "rwy": 5382, "fbo": "Vesper Aviation 425-228-9510; Ace Aviation 425-204-0845", "note": "A general aviation field with a 5,382 x 200 ft runway at the south end of Lake Washington.", "lat": 47.4931, "lon": -122.2157}, {"code": "KPAE", "name": "Paine Field", "dist": "6 miles southwest of Everett", "rwy": 9010, "fbo": "Propeller 425-341-1474", "note": "North of Seattle, near Everett. It has a 9,010 ft runway; KBFI is much closer to downtown.", "lat": 47.9073, "lon": -122.2821}],
  "stateCode": "WA",
  "region": "Pacific Northwest",
  "family": true,
@@ -6162,6 +6176,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "knoxville/",
+ "mainDist": "10 miles south of Knoxville",
+ "alts": [{"code": "KDKX", "name": "Knoxville Downtown Island Airport", "dist": "3 miles east of Knoxville", "rwy": 3499, "fbo": "Metropolitan Knoxville Airport Authority 865-577-4461", "note": "Closer to downtown, but the only runway is 3,499 x 75 ft, so check your takeoff and landing numbers. KTYS has 10,000 and 9,000 ft runways.", "lat": 35.9638, "lon": -83.8737}],
  "pets": true,
  "stateCode": "TN",
  "region": "Southeast",
