@@ -9627,5 +9627,23 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "ON",
  "region": "Canada",
  "photo": {"slug": "sault-ste-marie-on", "alt": "A wooden boardwalk viewing platform on the St. Marys River with lamp posts and the International Bridge in the distance", "pos": "50% 50%"}
+},
+{
+ "name": "Midland & Georgian Bay, Ontario",
+ "state": "Ontario",
+ "airport": "CYEE",
+ "rwy": 4000,
+ "lat": 44.6834,
+ "lon": -79.9292,
+ "desc": "Georgian Bay from Huronia Airport: the Martyrs' Shrine, Wye Marsh, 30,000 Islands cruises and a harbor town.",
+ "tags": ["Boating", "Nature", "Dining"],
+ "guide": "midland-georgian-bay/",
+ "entry": "Not an airport of entry: clear customs first at Muskoka (CYQA)",
+ "entryKind": "first",
+ "noaoe": true,
+ "stateCode": "ON",
+ "region": "Canada",
+ "draft": true,
+ "photo": {"slug": "midland-georgian-bay", "alt": "A polished steel sculpture of a trumpeter swan in flight with a gull perched on its beak, in front of industrial buildings", "pos": "50% 50%"}
 }
 ];

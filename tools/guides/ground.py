@@ -1461,6 +1461,15 @@ GROUND = {
         'norental': 'No: plan on a taxi or rental car',
         'checked': 'Dec 2026',
     },
+    'midland-georgian-bay': {
+        'fbo': 'Huronia Airport office · 705-526-8086 · 8 am to 5 pm daily',
+        'crew': 'Courtesy vehicle, reservable by phone (confirm)',
+        'rental': 'Not confirmed; ask the airport',
+        'ride': 'Not confirmed',
+        'town': 'The airport is a short drive from Midland',
+        'norental': 'No: plan on a car',
+        'checked': 'Dec 2026',
+    },
     'moncton': {
         'fbo': 'Airport Terminal Services · phone not verified',
         'crew': 'Not confirmed; ask the FBO',

@@ -6187,5 +6187,17 @@
   "h": 640,
   "caption": "The boardwalk on the St. Marys River in Sault Ste. Marie, Ontario.",
   "credit_html": "Sault Ste Marie Boardwalk, Fungus Guy, via <a href=\"https://commons.wikimedia.org/wiki/File:Sault_Ste_Marie_Boardwalk.JPG\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display; share-alike applies."
+ },
+ "midland-georgian-bay": {
+  "slug": "midland-georgian-bay",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "A polished steel sculpture of a trumpeter swan in flight with a gull perched on its beak, in front of industrial buildings",
+  "w": 960,
+  "h": 640,
+  "caption": "The trumpeter swan sculpture in Midland, Ontario.",
+  "credit_html": "Midland trumpeter swan, Dabbler at English Wikipedia, via <a href=\"https://commons.wikimedia.org/wiki/File:Midland-trumpeter-swan.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display; share-alike applies."
  }
 }
