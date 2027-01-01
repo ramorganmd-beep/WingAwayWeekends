@@ -16794,5 +16794,137 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:Cowboys_Stadium_2.jpg"
+  },
+  {
+    "destination": "Clear Lake, NASA & Kemah",
+    "title": "2025-05-25 - Space Center Houston - 102.jpg",
+    "photographer": "Oleg Yunakov",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:2025-05-25_-_Space_Center_Houston_-_102.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A Saturn V rocket on display inside a hangar-like building at Space Center Houston, with a few visitors in the distance",
+    "files": [
+      {
+        "path": "docs/assets/destinations/clear-lake-kemah-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 110586,
+        "sha256": "ab4da9ca6af80783592406cefb36800a24a9595b6e530ac85663d6a0232c1fd3"
+      },
+      {
+        "path": "docs/assets/destinations/clear-lake-kemah-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 154654,
+        "sha256": "15affc4c0bac699b0e14d5aa7e1bcd35d2351231070bd20fec04becbaa930260"
+      },
+      {
+        "path": "docs/assets/destinations/clear-lake-kemah-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 38982,
+        "sha256": "bcd497b736232d97cba41ff4fd91426126d92deb216f746ae6947d7df3c7f35b"
+      },
+      {
+        "path": "docs/assets/destinations/clear-lake-kemah-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 48185,
+        "sha256": "f843a010e549ec987403d550d79186a01e3310b281024efa57d421e84d0f2b68"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:2025-05-25_-_Space_Center_Houston_-_102.jpg"
+  },
+  {
+    "destination": "The Woodlands & Conroe",
+    "title": "The Woodlands Towers at The Waterway lower res.jpg",
+    "photographer": "HowardHughesCo",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Woodlands_Towers_at_The_Waterway_lower_res.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the author, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Two glass office towers beside the Waterway in The Woodlands, seen from the air on a clear day",
+    "files": [
+      {
+        "path": "docs/assets/destinations/the-woodlands-conroe-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 103974,
+        "sha256": "4f369d15902a9de6b9306ee4571061b3124f946376da707ca1d9f4a82b5a7ec9"
+      },
+      {
+        "path": "docs/assets/destinations/the-woodlands-conroe-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 139131,
+        "sha256": "1db6cc0a09b590b44093cb28a935ce92fbfc5c7ae0b942aa6b6a3f5bd1742540"
+      },
+      {
+        "path": "docs/assets/destinations/the-woodlands-conroe-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 28748,
+        "sha256": "392d65c70de6948aee260b8e3cdbaefff957e1a0749d90e83d3fa4b6344fcb68"
+      },
+      {
+        "path": "docs/assets/destinations/the-woodlands-conroe-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 37275,
+        "sha256": "598e3e25ed138fb5866ff672079925186a8f7a9248ae8e96216f197b1c1a1879"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:The_Woodlands_Towers_at_The_Waterway_lower_res.jpg"
+  },
+  {
+    "destination": "Houston: Downtown & Museum District",
+    "title": "Buildings-city-houston-skyline-1870617.jpg",
+    "photographer": "Jason Villanueva",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Buildings-city-houston-skyline-1870617.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The downtown Houston skyline under a clear blue sky, with trees and rooftops in the foreground",
+    "files": [
+      {
+        "path": "docs/assets/destinations/houston-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 95662,
+        "sha256": "a8e337b9d1de288256451a6df69750a9fd9bb51c91cd7c1af753ab73ab387af2"
+      },
+      {
+        "path": "docs/assets/destinations/houston-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 127569,
+        "sha256": "0845c32a327e26a3ec2f68f064a9164a2a97ddbc0e9ceb6180ed194da343bed3"
+      },
+      {
+        "path": "docs/assets/destinations/houston-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 26356,
+        "sha256": "e9db967105a4fac79a0a6fe1a441aaf67037287fb9bde83a0d66f2d2adcb8031"
+      },
+      {
+        "path": "docs/assets/destinations/houston-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 34245,
+        "sha256": "7c198d921abacda08b6bcd81faf291d0bf3f2d884df40c9464650b8639724835"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Buildings-city-houston-skyline-1870617.jpg"
   }
 ]

@@ -9806,7 +9806,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KSGR", "name": "Sugar Land Regional Airport", "dist": "17 miles southwest of Houston", "rwy": 8000, "fbo": "GlobalSelect 281-275-2400", "note": "For the Museum District, Montrose and the Galleria. AirNav lists a ramp fee for civil aircraft, waived with a fuel purchase. See our Houston guide.", "lat": 29.6222, "lon": -95.6565}],
  "stateCode": "TX",
  "region": "Texas",
- "draft": true,
  "photo": {"slug": "clear-lake-kemah", "alt": "A Saturn V rocket on display inside a hangar-like building at Space Center Houston, with a few visitors in the distance", "pos": "50% 50%"}
 },
 {
@@ -9823,7 +9822,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KSGR", "name": "Sugar Land Regional Airport", "dist": "17 miles southwest of Houston", "rwy": 8000, "fbo": "GlobalSelect 281-275-2400", "note": "For the Museum District, Montrose and the Galleria. AirNav lists a ramp fee for civil aircraft, waived with a fuel purchase. See our Houston guide.", "lat": 29.6222, "lon": -95.6565}, {"code": "KDWH", "name": "David Wayne Hooks Memorial Airport", "dist": "17 miles northwest of Houston", "rwy": 7009, "fbo": "Gill Aviation 281-376-5436", "note": "On the north side of Houston, about 19 miles south-southwest of Conroe. Tower hours are listed 0700-2200.", "lat": 30.0618, "lon": -95.5528}],
  "stateCode": "TX",
  "region": "Texas",
- "draft": true,
  "photo": {"slug": "the-woodlands-conroe", "alt": "Two glass office towers beside the Waterway in The Woodlands, seen from the air on a clear day", "pos": "50% 50%"}
 },
 {
@@ -9840,7 +9838,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KEFD", "name": "Ellington Airport", "dist": "15 miles southeast of Houston", "rwy": 9001, "fbo": "Signature Aviation 281-484-6551", "note": "For Space Center Houston, Clear Lake and Kemah. AirNav lists noise-sensitive areas south and east of the field. See our Clear Lake, NASA & Kemah guide.", "lat": 29.6073, "lon": -95.1587}, {"code": "KCXO", "name": "Conroe-North Houston Regional Airport", "dist": "37 miles north of Houston", "rwy": 7501, "fbo": "General Aviation Jet Services 936-760-1717; Galaxy FBO 936-494-4252", "note": "For The Woodlands and Conroe. See our The Woodlands & Conroe guide.", "lat": 30.3534, "lon": -95.4151}, {"code": "KDWH", "name": "David Wayne Hooks Memorial Airport", "dist": "17 miles northwest of Houston", "rwy": 7009, "fbo": "Gill Aviation 281-376-5436", "note": "On the north side of Houston. Tower hours are listed 0700-2200; AirNav lists a noise-sensitive area southwest of the field.", "lat": 30.0618, "lon": -95.5528}, {"code": "KTME", "name": "Houston Executive Airport", "dist": "28 miles west of Houston", "rwy": 6610, "fbo": "Henriksen Jet Center 281-945-5000", "note": "West of Houston, near Katy. Tower hours are listed 0700-2100.", "lat": 29.805, "lon": -95.8979}],
  "stateCode": "TX",
  "region": "Texas",
- "draft": true,
  "photo": {"slug": "houston", "alt": "The downtown Houston skyline under a clear blue sky, with trees and rooftops in the foreground", "pos": "50% 50%"}
 }
 ];
