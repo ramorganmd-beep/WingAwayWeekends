@@ -9874,5 +9874,58 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "IL",
  "region": "Midwest",
  "photo": {"slug": "chicago-north-shore", "alt": "The historic Ravinia commuter rail station in Highland Park, Illinois, with a shingled roof and light snow beside the tracks", "pos": "50% 50%"}
+},
+{
+ "name": "Los Angeles: Hollywood, Downtown & the Valley",
+ "state": "California",
+ "airport": "KVNY",
+ "rwy": 8001,
+ "lat": 34.2098,
+ "lon": -118.49,
+ "desc": "Griffith Observatory, The Broad, the Hollywood Bowl and Universal Studios from Van Nuys Airport.",
+ "tags": ["Museums", "Family", "Dining"],
+ "guide": "los-angeles/",
+ "mainDist": "In the San Fernando Valley, north of Hollywood",
+ "alts": [{"code": "KSMO", "name": "Santa Monica Airport", "dist": "3 miles east of Santa Monica", "rwy": 3500, "fbo": "Atlantic Aviation 310-396-6770", "note": "For the pier, Venice and the Getty. Short 3,500-ft runway, night curfew and a landing fee per AirNav. See our Santa Monica, Venice & the Westside guide.", "lat": 34.0158, "lon": -118.4513}, {"code": "KLGB", "name": "Long Beach Airport", "dist": "3 miles northeast of Long Beach", "rwy": 10000, "fbo": "Atlantic Aviation 562-490-6200; Signature Aviation 562-997-0700", "note": "For the Queen Mary, the aquarium and the beach towns. Tower listed 0615-2345. See our Long Beach & the South Bay guide.", "lat": 33.8179, "lon": -118.1519}, {"code": "KBUR", "name": "Hollywood Burbank Airport", "dist": "In Burbank, 10 miles from Hollywood", "rwy": 6886, "fbo": "Hollywood Burbank Jet Center 818-843-8311; Atlantic Aviation 818-841-2966", "note": "An airline airport on the east side of the Valley, close to Universal and Hollywood. Not covered by its own guide.", "lat": 34.2007, "lon": -118.3587}],
+ "stateCode": "CA",
+ "region": "West",
+ "draft": true,
+ "photo": {"slug": "los-angeles", "alt": "PHOTO ALT", "pos": "50% 50%"}
+}
+,
+{
+ "name": "Santa Monica, Venice & the Westside",
+ "state": "California",
+ "airport": "KSMO",
+ "rwy": 3500,
+ "lat": 34.0158,
+ "lon": -118.4513,
+ "desc": "The Santa Monica Pier, Venice Canals and the Getty Center from Santa Monica Airport.",
+ "tags": ["Beaches", "Museums", "Dining"],
+ "guide": "santa-monica-westside/",
+ "mainDist": "3 miles east of Santa Monica",
+ "alts": [{"code": "KVNY", "name": "Van Nuys Airport", "dist": "In the San Fernando Valley, north of Hollywood", "rwy": 8001, "fbo": "Signature Aviation (West) 818-464-9500", "note": "For Hollywood, Griffith Observatory and Universal. AirNav lists a noise ordinance: no loud takeoffs 2200-0700. See our Los Angeles guide.", "lat": 34.2098, "lon": -118.49}, {"code": "KLGB", "name": "Long Beach Airport", "dist": "3 miles northeast of Long Beach", "rwy": 10000, "fbo": "Atlantic Aviation 562-490-6200; Signature Aviation 562-997-0700", "note": "For the Queen Mary, the aquarium and the beach towns. Tower listed 0615-2345. See our Long Beach & the South Bay guide.", "lat": 33.8179, "lon": -118.1519}],
+ "stateCode": "CA",
+ "region": "West",
+ "draft": true,
+ "photo": {"slug": "santa-monica-westside", "alt": "PHOTO ALT", "pos": "50% 50%"}
+}
+,
+{
+ "name": "Long Beach & the South Bay",
+ "state": "California",
+ "airport": "KLGB",
+ "rwy": 10000,
+ "lat": 33.8179,
+ "lon": -118.1519,
+ "desc": "The Queen Mary, the Aquarium of the Pacific, Belmont Shore and the Palos Verdes coast from Long Beach Airport.",
+ "tags": ["Waterfront", "Family", "Dining"],
+ "guide": "long-beach-south-bay/",
+ "mainDist": "3 miles northeast of Long Beach",
+ "alts": [{"code": "KVNY", "name": "Van Nuys Airport", "dist": "In the San Fernando Valley, north of Hollywood", "rwy": 8001, "fbo": "Signature Aviation (West) 818-464-9500", "note": "For Hollywood, Griffith Observatory and Universal. AirNav lists a noise ordinance: no loud takeoffs 2200-0700. See our Los Angeles guide.", "lat": 34.2098, "lon": -118.49}, {"code": "KSMO", "name": "Santa Monica Airport", "dist": "3 miles east of Santa Monica", "rwy": 3500, "fbo": "Atlantic Aviation 310-396-6770", "note": "For the pier, Venice and the Getty. Short 3,500-ft runway, night curfew and a landing fee per AirNav. See our Santa Monica, Venice & the Westside guide.", "lat": 34.0158, "lon": -118.4513}],
+ "stateCode": "CA",
+ "region": "West",
+ "draft": true,
+ "photo": {"slug": "long-beach-south-bay", "alt": "PHOTO ALT", "pos": "50% 50%"}
 }
 ];
