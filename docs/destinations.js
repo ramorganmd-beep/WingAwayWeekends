@@ -9760,5 +9760,39 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Texas",
  "draft": true,
  "photo": {"slug": "frisco-mckinney", "alt": "The Collin County Courthouse in McKinney: a brick and limestone building with a glass dome, seen down its entrance drive under a blue sky", "pos": "50% 50%"}
+},
+{
+ "name": "Dallas: Uptown & Downtown",
+ "state": "Texas",
+ "airport": "KADS",
+ "rwy": 7203,
+ "lat": 32.9686,
+ "lon": -96.8365,
+ "desc": "Dallas from Addison: Uptown, the Arts District, the Sixth Floor Museum, Klyde Warren Park and the Arboretum, plus which airport to use for the rest of the metro area.",
+ "tags": ["Museums", "Parks", "Dining"],
+ "guide": "dallas/",
+ "mainDist": "9 miles north of Dallas",
+ "alts": [{"code": "KTKI", "name": "McKinney National Airport", "dist": "32 miles north of Dallas", "rwy": 7002, "fbo": "McKinney Air Center 972-547-3401", "note": "For Frisco, Plano and McKinney. See our Frisco, Plano & McKinney guide.", "lat": 33.1771, "lon": -96.5888}, {"code": "KGKY", "name": "Arlington Municipal Airport", "dist": "4 miles south of Arlington", "rwy": 6080, "fbo": "Arlington Air Center 817-557-0350", "note": "For AT&T Stadium, Globe Life Field and Six Flags. See our Arlington & Grand Prairie guide.", "lat": 32.6639, "lon": -97.0943}, {"code": "KRBD", "name": "Dallas Executive Airport", "dist": "6 miles southwest of Dallas", "rwy": 7136, "fbo": "Ambassador Jet Center 214-623-8800; Jet Access Dallas 817-532-5080 (courtesy vehicles and rental cars listed)", "note": "On the south side of Dallas. AirNav lists no daily ramp or landing fees (overnight ramp and hangar fees apply).", "lat": 32.6813, "lon": -96.8688}, {"code": "KFTW", "name": "Fort Worth Meacham International Airport", "dist": "5 miles north of Fort Worth", "rwy": 7502, "fbo": "Texas Jet 817-624-8438; Modern Aviation 817-289-8000", "note": "For Fort Worth and the Stockyards. See our Fort Worth guide.", "lat": 32.8198, "lon": -97.3624}],
+ "stateCode": "TX",
+ "region": "Texas",
+ "draft": true,
+ "photo": {"slug": "dallas", "alt": "The Dallas skyline at dusk, with lit towers against an orange and gray sky", "pos": "50% 50%"}
+},
+{
+ "name": "Arlington & Grand Prairie",
+ "state": "Texas",
+ "airport": "KGKY",
+ "rwy": 6080,
+ "lat": 32.6639,
+ "lon": -97.0943,
+ "desc": "AT&T Stadium, Globe Life Field, Texas Live! and Six Flags Over Texas from Arlington Municipal.",
+ "tags": ["Family", "Sports", "Dining"],
+ "guide": "arlington-grand-prairie/",
+ "mainDist": "4 miles south of Arlington",
+ "alts": [{"code": "KADS", "name": "Addison Airport", "dist": "9 miles north of Dallas", "rwy": 7203, "fbo": "Atlantic Aviation 972-713-7000; Million Air Dallas 972-248-1600; Galaxy FBO 972-214-2002", "note": "For Uptown, the Arts District and Turtle Creek. See our Dallas guide.", "lat": 32.9686, "lon": -96.8365}, {"code": "KFTW", "name": "Fort Worth Meacham International Airport", "dist": "5 miles north of Fort Worth", "rwy": 7502, "fbo": "Texas Jet 817-624-8438; Modern Aviation 817-289-8000", "note": "For Fort Worth and the Stockyards. See our Fort Worth guide.", "lat": 32.8198, "lon": -97.3624}],
+ "stateCode": "TX",
+ "region": "Texas",
+ "draft": true,
+ "photo": {"slug": "arlington-grand-prairie", "alt": "AT&T Stadium in Arlington, with its white arched roof and glass end wall, seen across a lake at dusk", "pos": "50% 50%"}
 }
 ];

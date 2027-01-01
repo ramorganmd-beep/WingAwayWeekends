@@ -6259,5 +6259,29 @@
   "h": 640,
   "caption": "The Collin County Courthouse in McKinney, Texas.",
   "credit_html": "Collin county tx courthouse, Larry D. Moore, via <a href=\"https://commons.wikimedia.org/wiki/File:Collin_county_tx_courthouse.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+ },
+ "dallas": {
+  "slug": "dallas",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The Dallas skyline at dusk, with lit towers against an orange and gray sky",
+  "w": 960,
+  "h": 640,
+  "caption": "The Dallas skyline at dusk.",
+  "credit_html": "Dallas Skyline at Dusk, Matthew T Rader (matthewtrader.com), via <a href=\"https://commons.wikimedia.org/wiki/File:Dallas_Skyline_at_Dusk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped from a panorama and resized for display; share-alike applies."
+ },
+ "arlington-grand-prairie": {
+  "slug": "arlington-grand-prairie",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "AT&T Stadium in Arlington, with its white arched roof and glass end wall, seen across a lake at dusk",
+  "w": 960,
+  "h": 640,
+  "caption": "AT&T Stadium in Arlington, photographed in 2009 when it was called Cowboys Stadium.",
+  "credit_html": "Cowboys Stadium 2, bobbyh_80, via <a href=\"https://commons.wikimedia.org/wiki/File:Cowboys_Stadium_2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Resized for display."
  }
 }

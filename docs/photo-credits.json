@@ -16458,5 +16458,59 @@
         "path": "docs/assets/destinations/frisco-mckinney-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Dallas: Uptown & Downtown",
+    "title": "Dallas Skyline at Dusk.jpg",
+    "photographer": "Matthew T Rader",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Dallas_Skyline_at_Dusk.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Dallas skyline at dusk, with lit towers against an orange and gray sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/dallas-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/dallas-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/dallas-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/dallas-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Arlington & Grand Prairie",
+    "title": "Cowboys Stadium 2.jpg",
+    "photographer": "bobbyh_80 (Flickr); uploaded to Commons by Mahanga",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Cowboys_Stadium_2.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "AT&T Stadium in Arlington, with its white arched roof and glass end wall, seen across a lake at dusk",
+    "files": [
+      {
+        "path": "docs/assets/destinations/arlington-grand-prairie-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/arlington-grand-prairie-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/arlington-grand-prairie-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/arlington-grand-prairie-480.jpg"
+      }
+    ]
   }
 ]
