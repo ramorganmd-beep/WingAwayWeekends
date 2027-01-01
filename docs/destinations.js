@@ -4886,6 +4886,8 @@ window.WINGAWAY_DESTINATIONS=[
  "name": "Scottsdale",
  "state": "Arizona",
  "airport": "KSDL", "rwy": 8249,
+ "mainDist": "9 miles north of Scottsdale",
+ "alts": [{"code": "KDVT", "name": "Deer Valley Airport", "dist": "15 miles north of Phoenix", "rwy": 8196, "fbo": "Cutter Aviation 623-581-1444", "note": "For the Musical Instrument Museum and Phoenix. See our Phoenix guide.", "lat": 33.6883, "lon": -112.0826}, {"code": "KFFZ", "name": "Falcon Field Airport", "dist": "5 miles northeast of Mesa", "rwy": 5100, "fbo": "Cunningham Aviation 602-488-3878", "note": "For Tempe, Mesa and Chandler, with the Arizona CAF Museum on the field. See our Tempe, Mesa & Chandler guide.", "lat": 33.4608, "lon": -111.7283}],
  "lat": 33.4942,
  "lon": -111.9261,
  "desc": "Desert resorts below Camelback, Old Town restaurants, Taliesin West, the Desert Botanical Garden and spring training.",
@@ -9924,5 +9926,58 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "CA",
  "region": "Southern California",
  "photo": {"slug": "long-beach-south-bay", "alt": "The ocean liner RMS Queen Mary, with three orange and black funnels, moored in Long Beach harbor beside a white geodesic dome", "pos": "50% 50%"}
+},
+{
+ "name": "Phoenix: Downtown, the Biltmore & Camelback",
+ "state": "Arizona",
+ "airport": "KDVT",
+ "rwy": 8196,
+ "lat": 33.6883,
+ "lon": -112.0826,
+ "desc": "The Desert Botanical Garden, Musical Instrument Museum, Heard Museum and Camelback Mountain from Deer Valley Airport.",
+ "tags": ["Museums", "Outdoors", "Dining"],
+ "guide": "phoenix/",
+ "mainDist": "15 miles north of Phoenix",
+ "alts": [{"code": "KSDL", "name": "Scottsdale Airport", "dist": "9 miles north of Scottsdale", "rwy": 8249, "fbo": "Jet Aviation Scottsdale 480-866-8270", "note": "Tower listed 0600-2100. AirNav lists customs service with the user fee prepaid online, and a voluntary noise curfew 2200-0600. See our Scottsdale guide.", "lat": 33.6229, "lon": -111.9105}, {"code": "KFFZ", "name": "Falcon Field Airport", "dist": "5 miles northeast of Mesa", "rwy": 5100, "fbo": "Cunningham Aviation 602-488-3878", "note": "For Tempe, Mesa and Chandler, with the Arizona CAF Museum on the field. See our Tempe, Mesa & Chandler guide.", "lat": 33.4608, "lon": -111.7283}, {"code": "KGYR", "name": "Phoenix Goodyear Airport", "dist": "1 mile southwest of Goodyear", "rwy": 8500, "fbo": "Lux Air Jet Centers 623-932-1200", "note": "For Glendale, the stadium district and Litchfield Park. See our Glendale, Goodyear & the West Valley guide.", "lat": 33.4233, "lon": -112.3754}, {"code": "KPHX", "name": "Phoenix Sky Harbor International Airport", "dist": "3 miles east of Phoenix", "rwy": 11489, "fbo": "Cutter Aviation 602-273-1237", "note": "The big airline airport, close to downtown. AirNav lists a landing fee and an overnight parking fee, and it sits under busy Class B airspace. Not covered by its own guide.", "lat": 33.4343, "lon": -112.0116}],
+ "stateCode": "AZ",
+ "region": "Mountain West",
+ "draft": true,
+ "photo": {"slug": "phoenix", "alt": "PHOTO ALT", "pos": "50% 50%"}
+}
+,
+{
+ "name": "Tempe, Mesa & Chandler",
+ "state": "Arizona",
+ "airport": "KFFZ",
+ "rwy": 5100,
+ "lat": 33.4608,
+ "lon": -111.7283,
+ "desc": "The Arizona Commemorative Air Force Museum, the Arizona Museum of Natural History and desert parks from Falcon Field.",
+ "tags": ["Aviation museums", "Outdoors", "Family"],
+ "guide": "tempe-mesa-chandler/",
+ "mainDist": "5 miles northeast of Mesa",
+ "alts": [{"code": "KDVT", "name": "Deer Valley Airport", "dist": "15 miles north of Phoenix", "rwy": 8196, "fbo": "Cutter Aviation 623-581-1444", "note": "For the Musical Instrument Museum, Camelback and downtown. See our Phoenix guide.", "lat": 33.6883, "lon": -112.0826}, {"code": "KSDL", "name": "Scottsdale Airport", "dist": "9 miles north of Scottsdale", "rwy": 8249, "fbo": "Jet Aviation Scottsdale 480-866-8270", "note": "Tower listed 0600-2100. AirNav lists customs service with the user fee prepaid online, and a voluntary noise curfew 2200-0600. See our Scottsdale guide.", "lat": 33.6229, "lon": -111.9105}, {"code": "KCHD", "name": "Chandler Municipal Airport", "dist": "3 miles southeast of Chandler", "rwy": 4870, "fbo": "Chandler Air Service 480-963-6420", "note": "Tower listed 0600-2100. A shorter runway option for Chandler and Tempe.", "lat": 33.2691, "lon": -111.8111}, {"code": "KIWA", "name": "Phoenix-Mesa Gateway Airport", "dist": "20 miles southeast of Phoenix", "rwy": 10401, "fbo": "Gateway Aviation Services 480-988-7700", "note": "Runways over 9,000 ft; tower listed 0500-2400. AirNav lists a landing fee.", "lat": 33.3078, "lon": -111.6555}],
+ "stateCode": "AZ",
+ "region": "Mountain West",
+ "draft": true,
+ "photo": {"slug": "tempe-mesa-chandler", "alt": "PHOTO ALT", "pos": "50% 50%"}
+}
+,
+{
+ "name": "Glendale, Goodyear & the West Valley",
+ "state": "Arizona",
+ "airport": "KGYR",
+ "rwy": 8500,
+ "lat": 33.4233,
+ "lon": -112.3754,
+ "desc": "Historic Downtown Glendale, State Farm Stadium, the Wigwam and Wildlife World Zoo from Phoenix Goodyear Airport.",
+ "tags": ["Family", "Sports", "Dining"],
+ "guide": "phoenix-west-valley/",
+ "mainDist": "1 mile southwest of Goodyear",
+ "alts": [{"code": "KDVT", "name": "Deer Valley Airport", "dist": "15 miles north of Phoenix", "rwy": 8196, "fbo": "Cutter Aviation 623-581-1444", "note": "For the Musical Instrument Museum, Camelback and downtown. See our Phoenix guide.", "lat": 33.6883, "lon": -112.0826}, {"code": "KPHX", "name": "Phoenix Sky Harbor International Airport", "dist": "3 miles east of Phoenix", "rwy": 11489, "fbo": "Cutter Aviation 602-273-1237", "note": "The big airline airport, close to downtown. AirNav lists a landing fee and an overnight parking fee, and it sits under busy Class B airspace. Not covered by its own guide.", "lat": 33.4343, "lon": -112.0116}],
+ "stateCode": "AZ",
+ "region": "Mountain West",
+ "draft": true,
+ "photo": {"slug": "phoenix-west-valley", "alt": "PHOTO ALT", "pos": "50% 50%"}
 }
 ];
