@@ -6415,5 +6415,29 @@
   "h": 640,
   "caption": "The historic dairy barn at Sahuaro Ranch Park in Glendale.",
   "credit_html": "G-Sahuaro Ranch Dairy Barn-1927, Tony the Marine, via <a href=\"https://commons.wikimedia.org/wiki/File:G-Sahuaro_Ranch_Dairy_Barn-1927.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display; share-alike applies."
+ },
+ "washington-dc": {
+  "slug": "washington-dc",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "Aerial view of the Washington Monument on the National Mall with the White House and its lawn beyond, looking north over downtown Washington",
+  "w": 960,
+  "h": 640,
+  "caption": "The Washington Monument and the White House from the air, 2003.",
+  "credit_html": "WashMonument WhiteHouse, U.S. Air Force Tech. Sgt. Andy Dunaway, public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:WashMonument_WhiteHouse.jpg\">Wikimedia Commons</a>. Cropped and resized for display."
+ },
+ "manassas-northern-virginia": {
+  "slug": "manassas-northern-virginia",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "Fountain in Market Square in front of Alexandria City Hall, with a large American flag on the brick building and a farmers market under tents",
+  "w": 960,
+  "h": 640,
+  "caption": "Market Square and City Hall in Old Town Alexandria, about 25 miles from Manassas.",
+  "credit_html": "Fountain and farmers market at Market Square, Old Town Alexandria, 2007, DimiTalen, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Fountain_and_farmers_market_at_Market_Square,_Old_Town_Alexandria,_2007.jpg\">Wikimedia Commons</a>. Cropped and resized for display."
  }
 }

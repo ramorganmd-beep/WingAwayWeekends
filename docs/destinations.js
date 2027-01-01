@@ -10041,7 +10041,7 @@ window.WINGAWAY_DESTINATIONS=[
  "draft": true,
  "photo": {
   "slug": "washington-dc",
-  "alt": "PHOTO ALT washington-dc",
+  "alt": "Aerial view of the Washington Monument on the National Mall with the White House and its lawn beyond, looking north over downtown Washington",
   "pos": "50% 50%"
  }
 },
@@ -10087,7 +10087,7 @@ window.WINGAWAY_DESTINATIONS=[
  "draft": true,
  "photo": {
   "slug": "manassas-northern-virginia",
-  "alt": "PHOTO ALT manassas-northern-virginia",
+  "alt": "Fountain in Market Square in front of Alexandria City Hall, with a large American flag on the brick building and a farmers market under tents",
   "pos": "50% 50%"
  }
 }
