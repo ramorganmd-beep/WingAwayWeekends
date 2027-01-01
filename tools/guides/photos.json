@@ -6391,5 +6391,17 @@
   "h": 640,
   "caption": "The Desert Botanical Garden in Phoenix.",
   "credit_html": "23-04-05 DesertBotanicalGarden-5081, mbaylor, via <a href=\"https://commons.wikimedia.org/wiki/File:23-04-05_DesertBotanicalGarden-5081.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+ },
+ "tempe-mesa-chandler": {
+  "slug": "tempe-mesa-chandler",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "A World War I Nieuport 28 biplane on display in the Arizona Commemorative Air Force Museum hangar in Mesa",
+  "w": 960,
+  "h": 640,
+  "caption": "A Nieuport 28 biplane at the Arizona Commemorative Air Force Museum in Mesa.",
+  "credit_html": "Mesa-Arizona Commemorative Air Force Museum-Nieuport 28, Marine 69-71, via <a href=\"https://commons.wikimedia.org/wiki/File:Mesa-Arizona_Commemorative_Air_Force_Museum-Nieuport_28.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display; share-alike applies."
  }
 }

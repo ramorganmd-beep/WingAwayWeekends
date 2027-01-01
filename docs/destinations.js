@@ -9960,7 +9960,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "AZ",
  "region": "Mountain West",
  "draft": true,
- "photo": {"slug": "tempe-mesa-chandler", "alt": "PHOTO ALT", "pos": "50% 50%"}
+ "photo": {"slug": "tempe-mesa-chandler", "alt": "A World War I Nieuport 28 biplane on display in the Arizona Commemorative Air Force Museum hangar in Mesa", "pos": "50% 50%"}
 }
 ,
 {

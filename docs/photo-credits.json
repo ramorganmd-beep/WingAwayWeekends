@@ -16755,5 +16755,32 @@
         "path": "docs/assets/destinations/phoenix-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Tempe, Mesa & Chandler",
+    "title": "Mesa-Arizona Commemorative Air Force Museum-Nieuport 28.jpg",
+    "photographer": "Marine 69-71",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Mesa-Arizona_Commemorative_Air_Force_Museum-Nieuport_28.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A World War I Nieuport 28 biplane on display in the Arizona Commemorative Air Force Museum hangar in Mesa",
+    "files": [
+      {
+        "path": "docs/assets/destinations/tempe-mesa-chandler-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/tempe-mesa-chandler-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/tempe-mesa-chandler-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/tempe-mesa-chandler-480.jpg"
+      }
+    ]
   }
 ]
