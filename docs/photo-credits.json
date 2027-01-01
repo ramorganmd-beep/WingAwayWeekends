@@ -16404,5 +16404,32 @@
         "path": "docs/assets/destinations/gwinnett-suwanee-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Marietta & Kennesaw Mountain",
+    "title": "Kennesaw mountain cannon01.jpg",
+    "photographer": "Mikereichold",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Kennesaw_mountain_cannon01.jpg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A Civil War cannon behind a split-rail fence at Kennesaw Mountain, Georgia",
+    "files": [
+      {
+        "path": "docs/assets/destinations/marietta-kennesaw-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/marietta-kennesaw-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/marietta-kennesaw-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/marietta-kennesaw-480.jpg"
+      }
+    ]
   }
 ]

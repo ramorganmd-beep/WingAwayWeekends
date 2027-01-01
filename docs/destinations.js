@@ -9730,5 +9730,22 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Southeast",
  "draft": true,
  "photo": {"slug": "gwinnett-suwanee", "alt": "A curved white elevated pedestrian bridge on V-shaped supports crossing a pond under a blue sky", "pos": "50% 50%"}
+},
+{
+ "name": "Marietta & Kennesaw Mountain",
+ "state": "Georgia",
+ "airport": "KRYY",
+ "rwy": 6295,
+ "lat": 34.0132,
+ "lon": -84.597,
+ "desc": "Marietta and Kennesaw from Cobb County–McCollum Field: Civil War history at Kennesaw Mountain, Marietta Square and the Battery Atlanta.",
+ "tags": ["History", "Outdoors", "Dining"],
+ "guide": "marietta-kennesaw/",
+ "mainDist": "21 miles northwest of Atlanta",
+ "alts": [{"code": "KPDK", "name": "DeKalb-Peachtree Airport", "dist": "8 miles northeast of Atlanta", "rwy": 6001, "fbo": "Atlantic Aviation 770-454-5000; Signature Aviation 770-452-0010; Aero Center Atlanta 770-458-9851", "note": "Our main Atlanta airport, for Buckhead, Midtown and Piedmont Park. It has a tower, a 6,001 ft runway and a landing fee (see pdkairport.org).", "lat": 33.876, "lon": -84.302}],
+ "stateCode": "GA",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {"slug": "marietta-kennesaw", "alt": "A Civil War cannon behind a split-rail fence at Kennesaw Mountain, Georgia", "pos": "50% 50%"}
 }
 ];
