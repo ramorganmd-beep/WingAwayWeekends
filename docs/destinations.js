@@ -3036,6 +3036,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "chicago/",
+ "mainDist": "18 miles northwest of Chicago",
+ "alts": [{"code": "KDPA", "name": "DuPage Airport", "dist": "29 miles west of Chicago", "rwy": 7571, "fbo": "DuPage Flight Center 630-208-5600", "note": "For Naperville, Wheaton and the Morton Arboretum. AirNav lists U.S. Customs by prior permission. See our Naperville, Wheaton & the Western Suburbs guide.", "lat": 41.9071, "lon": -88.248}, {"code": "KUGN", "name": "Waukegan National Airport", "dist": "35 miles north of Chicago", "rwy": 6001, "fbo": "North Shore Jet Center 847-847-5311", "note": "For Lake Forest and Highland Park. Tower hours are listed 0600-2000. See our Lake Forest, Highland Park & the North Shore guide.", "lat": 42.4221, "lon": -87.8679}, {"code": "KGYY", "name": "Gary/Chicago International Airport", "dist": "25 miles southeast of Chicago, in Indiana", "rwy": 8859, "fbo": "Gary Jet Center 219-944-1210; B. Coleman Aviation 219-750-1508", "note": "Has an 8,859-ft runway and AirNav lists a landing fee. Tower listed 0600-2300.", "lat": 41.6172, "lon": -87.4145}],
  "stateCode": "IL",
  "region": "Midwest",
  "family": true,
@@ -9839,5 +9841,40 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "TX",
  "region": "Texas",
  "photo": {"slug": "houston", "alt": "The downtown Houston skyline under a clear blue sky, with trees and rooftops in the foreground", "pos": "50% 50%"}
+},
+{
+ "name": "Naperville, Wheaton & the Western Suburbs",
+ "state": "Illinois",
+ "airport": "KDPA",
+ "rwy": 7571,
+ "lat": 41.9071,
+ "lon": -88.248,
+ "desc": "The Naperville Riverwalk, the Morton Arboretum, Cantigny Park and Fox River towns from DuPage Airport.",
+ "tags": ["Outdoors", "Dining", "Family"],
+ "guide": "chicago-western-suburbs/",
+ "mainDist": "29 miles west of Chicago",
+ "alts": [{"code": "KPWK", "name": "Chicago Executive Airport", "dist": "18 miles northwest of Chicago", "rwy": 5001, "fbo": "Atlantic 847-808-0812; Signature 847-537-1200", "note": "For the Loop, Magnificent Mile and lakefront. See our Chicago guide.", "lat": 42.1149, "lon": -87.902}],
+ "stateCode": "IL",
+ "region": "Midwest",
+ "draft": true,
+ "photo": {"slug": "chicago-western-suburbs", "alt": "PHOTO ALT", "pos": "50% 50%"}
+}
+,
+{
+ "name": "Lake Forest, Highland Park & the North Shore",
+ "state": "Illinois",
+ "airport": "KUGN",
+ "rwy": 6001,
+ "lat": 42.4221,
+ "lon": -87.8679,
+ "desc": "Lake Forest, Highland Park, Ravinia and the Lake Michigan shore from Waukegan National Airport.",
+ "tags": ["Parks", "Dining", "Family"],
+ "guide": "chicago-north-shore/",
+ "mainDist": "35 miles north of Chicago",
+ "alts": [{"code": "KPWK", "name": "Chicago Executive Airport", "dist": "18 miles northwest of Chicago", "rwy": 5001, "fbo": "Atlantic 847-808-0812; Signature 847-537-1200", "note": "For the Loop, Magnificent Mile and lakefront. See our Chicago guide.", "lat": 42.1149, "lon": -87.902}],
+ "stateCode": "IL",
+ "region": "Midwest",
+ "draft": true,
+ "photo": {"slug": "chicago-north-shore", "alt": "PHOTO ALT", "pos": "50% 50%"}
 }
 ];
