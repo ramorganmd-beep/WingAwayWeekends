@@ -16662,5 +16662,137 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:Kennesaw_mountain_cannon01.jpg"
+  },
+  {
+    "destination": "Frisco, Plano & McKinney",
+    "title": "Collin county tx courthouse.jpg",
+    "photographer": "Larry D. Moore",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Collin_county_tx_courthouse.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Collin County Courthouse in McKinney: a brick and limestone building with a glass dome, seen down its entrance drive under a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/frisco-mckinney-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 53138,
+        "sha256": "f139a8cae2c9e6ef4265e41bff980aa27f16a029603df84a1d4986fbba0887fe"
+      },
+      {
+        "path": "docs/assets/destinations/frisco-mckinney-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 90041,
+        "sha256": "9b42ccccfcbde26840fbb48722e74acdc7a3bdeaa706d80dd0af53a75278177a"
+      },
+      {
+        "path": "docs/assets/destinations/frisco-mckinney-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 16616,
+        "sha256": "0721c7a9ce48af0a5c42f12343a73193ed3b8012836081c288b8fd7245e6317b"
+      },
+      {
+        "path": "docs/assets/destinations/frisco-mckinney-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 25840,
+        "sha256": "b26bcd5caee9142bf597dabe52697c017f66a59e9b7abc14e9ff77005122e665"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Collin_county_tx_courthouse.jpg"
+  },
+  {
+    "destination": "Dallas: Uptown & Downtown",
+    "title": "Dallas Skyline at Dusk.jpg",
+    "photographer": "Matthew T Rader",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Dallas_Skyline_at_Dusk.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Dallas skyline at dusk, with lit towers against an orange and gray sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/dallas-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 44430,
+        "sha256": "bc8e7b44c5702835d84e74c17ad6542cbc5be0af6cbe29dce0fa4ffc21a6141b"
+      },
+      {
+        "path": "docs/assets/destinations/dallas-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 75853,
+        "sha256": "f1f54a1886e0df91563f21807cdbbdce79ed99ed29951b5c9d2d692796976743"
+      },
+      {
+        "path": "docs/assets/destinations/dallas-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 16708,
+        "sha256": "d07ca93e499a9023bbcfa797b1cd372c1ce7aacfb9a6884584d8fb9afdb3858b"
+      },
+      {
+        "path": "docs/assets/destinations/dallas-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 24731,
+        "sha256": "313a693be11a8a5c93fc5499777fbe79a4f9b4447e5e92f6dd99e15f745f2f7c"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Dallas_Skyline_at_Dusk.jpg"
+  },
+  {
+    "destination": "Arlington & Grand Prairie",
+    "title": "Cowboys Stadium 2.jpg",
+    "photographer": "bobbyh_80 (Flickr); uploaded to Commons by Mahanga",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Cowboys_Stadium_2.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "AT&T Stadium in Arlington, with its white arched roof and glass end wall, seen across a lake at dusk",
+    "files": [
+      {
+        "path": "docs/assets/destinations/arlington-grand-prairie-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 62676,
+        "sha256": "dd36d74ed1d8d36ca56f4ccf142c47f127d478a3e12883a9800d70ce29f9a425"
+      },
+      {
+        "path": "docs/assets/destinations/arlington-grand-prairie-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 97558,
+        "sha256": "b0f78498d3cdfd3bfb20496199464e084ce7071ea69014146c5ada791500f3dc"
+      },
+      {
+        "path": "docs/assets/destinations/arlington-grand-prairie-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 19590,
+        "sha256": "05a587c1cac18893397841a840bb7aa7b4e6aa8bd21d10067ac74b810d235a12"
+      },
+      {
+        "path": "docs/assets/destinations/arlington-grand-prairie-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 28710,
+        "sha256": "cad3d1da136f52f8fac346f9a1e251036c0406a0f9ab45a4c432790229d177b7"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Cowboys_Stadium_2.jpg"
   }
 ]
