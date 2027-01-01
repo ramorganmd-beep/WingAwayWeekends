@@ -1,28 +1,19 @@
 
 
-## Clear Lake, NASA & Kemah
+## Naperville, Wheaton & the Western Suburbs
 
-- Title: 2025-05-25 - Space Center Houston - 102.jpg
-- Photographer: Oleg Yunakov
-- Source: https://commons.wikimedia.org/wiki/File:2025-05-25_-_Space_Center_Houston_-_102.jpg
-- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
-- Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
+- Title: Naperville riverwalk.jpg
+- Photographer: David Jakes
+- Source: https://commons.wikimedia.org/wiki/File:Naperville_riverwalk.jpg
+- License: CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/
+- Requirements: Attribution: credit the photographer, link the license, and indicate changes.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
 
-## The Woodlands & Conroe
+## Lake Forest, Highland Park & the North Shore
 
-- Title: The Woodlands Towers at The Waterway lower res.jpg
-- Photographer: HowardHughesCo
-- Source: https://commons.wikimedia.org/wiki/File:The_Woodlands_Towers_at_The_Waterway_lower_res.jpg
-- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
-- Requirements: Attribution: credit the author, link the license, and indicate changes. Share-alike applies to derivatives.
-- Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.
-
-## Houston: Downtown & Museum District
-
-- Title: Buildings-city-houston-skyline-1870617.jpg
-- Photographer: Jason Villanueva
-- Source: https://commons.wikimedia.org/wiki/File:Buildings-city-houston-skyline-1870617.jpg
-- License: CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- Title: Ravinia Metra 080323.jpg
+- Photographer: JeremyA
+- Source: https://commons.wikimedia.org/wiki/File:Ravinia_Metra_080323.jpg
+- License: CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
 - Requirements: Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.
 - Changes: Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.

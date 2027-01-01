@@ -16926,5 +16926,93 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:Buildings-city-houston-skyline-1870617.jpg"
+  },
+  {
+    "destination": "Naperville, Wheaton & the Western Suburbs",
+    "title": "Naperville riverwalk.jpg",
+    "photographer": "David Jakes",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Naperville_riverwalk.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A stone bridge with flower planters over the West Branch of the DuPage River on the Naperville Riverwalk, framed by trees",
+    "files": [
+      {
+        "path": "docs/assets/destinations/chicago-western-suburbs-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 149176,
+        "sha256": "75d2d81068bc16583a6e8aa8094120ac469943da5c608b7c6e5534d65394a0d8"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-western-suburbs-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 172904,
+        "sha256": "ed1db72d46b1183440221cf6ec2e79ab88f3e1b3681280f8c41406b5ea7e20ee"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-western-suburbs-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 42722,
+        "sha256": "272c173e725e59745171b72d34060f2eee242266785d532a32e72ed54540b413"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-western-suburbs-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 48045,
+        "sha256": "24e2e45b4726b9bfe9aa20c6ae3e7472a51b5f1d54ea98b0d34b7bf352de2e65"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Naperville_riverwalk.jpg"
+  },
+  {
+    "destination": "Lake Forest, Highland Park & the North Shore",
+    "title": "Ravinia Metra 080323.jpg",
+    "photographer": "JeremyA",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Ravinia_Metra_080323.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The historic Ravinia commuter rail station in Highland Park, Illinois, with a shingled roof and light snow beside the tracks",
+    "files": [
+      {
+        "path": "docs/assets/destinations/chicago-north-shore-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 68230,
+        "sha256": "b7d99b41fb2e52aa232527c7286c5196fa1370118463eeadba5b4877fa432458"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-north-shore-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 102983,
+        "sha256": "0ddb93bcc29aa0ff4322db449b0c60f2c5793186455c139e7059017868df2f61"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-north-shore-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 21908,
+        "sha256": "b3261b6dbaf00094e9bcd01b18c0ef6853e391be4ce74cc2feb04fe1460926fa"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-north-shore-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 30812,
+        "sha256": "7fd510a3f55f05a2cf853036075fa3e629a7ae652f63f0d69b7994e10fd789f3"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Ravinia_Metra_080323.jpg"
   }
 ]

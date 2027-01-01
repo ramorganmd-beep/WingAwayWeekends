@@ -9856,7 +9856,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KPWK", "name": "Chicago Executive Airport", "dist": "18 miles northwest of Chicago", "rwy": 5001, "fbo": "Atlantic 847-808-0812; Signature 847-537-1200", "note": "For the Loop, Magnificent Mile and lakefront. See our Chicago guide.", "lat": 42.1149, "lon": -87.902}],
  "stateCode": "IL",
  "region": "Midwest",
- "draft": true,
  "photo": {"slug": "chicago-western-suburbs", "alt": "A stone bridge with flower planters over the West Branch of the DuPage River on the Naperville Riverwalk, framed by trees", "pos": "50% 50%"}
 }
 ,
@@ -9874,7 +9873,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KPWK", "name": "Chicago Executive Airport", "dist": "18 miles northwest of Chicago", "rwy": 5001, "fbo": "Atlantic 847-808-0812; Signature 847-537-1200", "note": "For the Loop, Magnificent Mile and lakefront. See our Chicago guide.", "lat": 42.1149, "lon": -87.902}],
  "stateCode": "IL",
  "region": "Midwest",
- "draft": true,
  "photo": {"slug": "chicago-north-shore", "alt": "The historic Ravinia commuter rail station in Highland Park, Illinois, with a shingled roof and light snow beside the tracks", "pos": "50% 50%"}
 }
 ];
