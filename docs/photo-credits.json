@@ -16539,5 +16539,32 @@
         "path": "docs/assets/destinations/clear-lake-kemah-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "The Woodlands & Conroe",
+    "title": "The Woodlands Towers at The Waterway lower res.jpg",
+    "photographer": "HowardHughesCo",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:The_Woodlands_Towers_at_The_Waterway_lower_res.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the author, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Two glass office towers beside the Waterway in The Woodlands, seen from the air on a clear day",
+    "files": [
+      {
+        "path": "docs/assets/destinations/the-woodlands-conroe-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/the-woodlands-conroe-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/the-woodlands-conroe-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/the-woodlands-conroe-480.jpg"
+      }
+    ]
   }
 ]

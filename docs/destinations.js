@@ -9808,5 +9808,22 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Texas",
  "draft": true,
  "photo": {"slug": "clear-lake-kemah", "alt": "A Saturn V rocket on display inside a hangar-like building at Space Center Houston, with a few visitors in the distance", "pos": "50% 50%"}
+},
+{
+ "name": "The Woodlands & Conroe",
+ "state": "Texas",
+ "airport": "KCXO",
+ "rwy": 7501,
+ "lat": 30.3534,
+ "lon": -95.4151,
+ "desc": "The Waterway, Market Street, Lake Conroe and the Sam Houston National Forest from Conroe-North Houston Regional.",
+ "tags": ["Outdoors", "Dining", "Family"],
+ "guide": "the-woodlands-conroe/",
+ "mainDist": "37 miles north of Houston",
+ "alts": [{"code": "KSGR", "name": "Sugar Land Regional Airport", "dist": "17 miles southwest of Houston", "rwy": 8000, "fbo": "GlobalSelect 281-275-2400", "note": "For the Museum District, Montrose and the Galleria. AirNav lists a ramp fee for civil aircraft, waived with a fuel purchase. See our Houston guide.", "lat": 29.6222, "lon": -95.6565}, {"code": "KDWH", "name": "David Wayne Hooks Memorial Airport", "dist": "17 miles northwest of Houston", "rwy": 7009, "fbo": "Gill Aviation 281-376-5436", "note": "On the north side of Houston, about 19 miles south-southwest of Conroe. Tower hours are listed 0700-2200.", "lat": 30.0618, "lon": -95.5528}],
+ "stateCode": "TX",
+ "region": "Texas",
+ "draft": true,
+ "photo": {"slug": "the-woodlands-conroe", "alt": "Two glass office towers beside the Waterway in The Woodlands, seen from the air on a clear day", "pos": "50% 50%"}
 }
 ];
