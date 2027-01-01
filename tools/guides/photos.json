@@ -6307,5 +6307,17 @@
   "h": 640,
   "caption": "Office towers beside the Waterway in The Woodlands.",
   "credit_html": "The Woodlands Towers at The Waterway, HowardHughesCo, via <a href=\"https://commons.wikimedia.org/wiki/File:The_Woodlands_Towers_at_The_Waterway_lower_res.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display; share-alike applies."
+ },
+ "houston": {
+  "slug": "houston",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The downtown Houston skyline under a clear blue sky, with trees and rooftops in the foreground",
+  "w": 960,
+  "h": 640,
+  "caption": "The downtown Houston skyline.",
+  "credit_html": "Buildings-city-houston-skyline-1870617, Jason Villanueva, via <a href=\"https://commons.wikimedia.org/wiki/File:Buildings-city-houston-skyline-1870617.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped from a panorama and resized for display; share-alike applies."
  }
 }

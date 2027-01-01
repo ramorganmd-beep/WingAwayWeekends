@@ -16566,5 +16566,32 @@
         "path": "docs/assets/destinations/the-woodlands-conroe-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Houston: Downtown & Museum District",
+    "title": "Buildings-city-houston-skyline-1870617.jpg",
+    "photographer": "Jason Villanueva",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Buildings-city-houston-skyline-1870617.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The downtown Houston skyline under a clear blue sky, with trees and rooftops in the foreground",
+    "files": [
+      {
+        "path": "docs/assets/destinations/houston-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/houston-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/houston-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/houston-480.jpg"
+      }
+    ]
   }
 ]
