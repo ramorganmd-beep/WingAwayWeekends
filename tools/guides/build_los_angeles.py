@@ -29,15 +29,17 @@ GUIDE = {'slug': 'los-angeles',
             'intro': 'KVNY has two runways, 16R/34L at 8,001 x 150 ft and 16L/34R at 4,013 x 75 ft, at about 802 ft elevation. Van Nuys Tower is '
                      '119.3 and Ground 121.7, both listed 0600-2245, with ATIS 127.55. AirNav lists several FBOs: Signature Aviation (West) '
                      '818-464-9500, Signature (East) 818-989-2300, Jet Aviation 818-988-8385, and Clay Lacy Aviation 818-989-2900. AirNav remarks '
-                     'list a noise ordinance: no takeoffs for aircraft exceeding 74 dBA between 2200 and 0700, and repetitive operations such as '
-                     'touch-and-goes are prohibited for propeller aircraft at set times. We did not verify fuel prices, fees, crew cars or hours: '
-                     'call ahead.',
+                     'list a noise ordinance. The airport\'s own noise page describes a partial curfew: Stage 2 aircraft may not depart between 2200 and 0700 '
+                     '(Stage 3 jets until 2300), with no restrictions on landings or helicopters, and touch-and-go operations are prohibited '
+                     'between 2100 and 0700. A voluntary Quieter Nights Program asks jet operators to avoid flights 2300-0700. We did not verify '
+                     'fuel prices, fees, crew cars or hours: call ahead.',
             'fbo': ['Signature Aviation (West)',
                     '818-464-9500',
                     'Other FBOs: Jet Aviation, Clay Lacy, Signature (East)',
                     'https://www.airnav.com/airport/KVNY'],
-            'notes': ['Noise ordinance: AirNav lists a curfew on loud takeoffs 2200-0700 and limits on repetitive operations. Read the remarks '
-                      'before you plan a night departure.',
+            'notes': ['Noise rules: the airport lists a partial curfew (Stage 2 departures 2200-0700, Stage 3 until 2300), no touch-and-gos 2100-0700, and '
+                      'a voluntary jet Quieter Nights program 2300-0700. Jets are asked to prefer Runway 16R and not to do repetitive operations. '
+                      'The airport\'s noise office is 818-442-6506; check before you plan a night departure.',
                       'Tower hours are listed 0600-2245.',
                       'The area is busy Class B airspace shared with Burbank and LAX: brief the arrival and the SoCal Approach frequencies.'],
             'around_title': 'You will want a car or rideshare.',
@@ -115,7 +117,7 @@ GUIDE = {'slug': 'los-angeles',
                          'Downtown',
                          [('Morning', 'The Broad and Grand Avenue.'), ('Afternoon', 'Head back to Van Nuys before you fly home.')])]},
  'know': [('Airport', 'KVNY is a large GA field in the San Fernando Valley.'),
-          ('Curfew', 'A noise ordinance limits loud takeoffs 2200-0700.'),
+          ('Noise rules', 'Partial curfew on departures 2200-0700 and no touch-and-gos 2100-0700; landings are not restricted.'),
           ('Car', 'Car or rideshare needed; traffic is heavy.'),
           ('Other guides', 'See the Santa Monica and Long Beach guides, and Anaheim & Disneyland.')]}
 
