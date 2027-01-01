@@ -9890,7 +9890,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "CA",
  "region": "Southern California",
  "draft": true,
- "photo": {"slug": "los-angeles", "alt": "PHOTO ALT", "pos": "50% 50%"}
+ "photo": {"slug": "los-angeles", "alt": "The white Art Deco Griffith Observatory with its copper domes above the Los Angeles neighborhoods below, in warm evening light", "pos": "50% 50%"}
 }
 ,
 {

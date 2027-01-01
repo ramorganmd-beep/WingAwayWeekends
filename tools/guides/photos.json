@@ -6343,5 +6343,17 @@
   "h": 640,
   "caption": "The Ravinia Metra station in Highland Park, in winter.",
   "credit_html": "Ravinia Metra 080323, JeremyA, via <a href=\"https://commons.wikimedia.org/wiki/File:Ravinia_Metra_080323.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display; share-alike applies."
+ },
+ "los-angeles": {
+  "slug": "los-angeles",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The white Art Deco Griffith Observatory with its copper domes above the Los Angeles neighborhoods below, in warm evening light",
+  "w": 960,
+  "h": 640,
+  "caption": "Griffith Observatory above Hollywood, Los Angeles.",
+  "credit_html": "Griffith observatory 2006, Matthew Field, via <a href=\"https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.5/\">CC BY 2.5</a>. Cropped from a four-image stitch and resized for display."
  }
 }
