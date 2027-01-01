@@ -9977,4 +9977,118 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Mountain West",
  "photo": {"slug": "phoenix-west-valley", "alt": "White historic farm buildings and a dairy barn at Sahuaro Ranch Park in Glendale, Arizona, with palm trees behind and an old plow in the foreground", "pos": "50% 50%"}
 }
+
+,
+{
+ "name": "Washington, DC: Monuments, Museums & Georgetown",
+ "state": "Washington, DC area",
+ "airport": "KGAI",
+ "rwy": 4202,
+ "lat": 39.1683,
+ "lon": -77.166,
+ "desc": "The National Mall, the Smithsonian museums and Georgetown from Montgomery County Airpark, with a section on the DC SFRA.",
+ "tags": [
+  "Museums",
+  "History",
+  "Dining"
+ ],
+ "guide": "washington-dc/",
+ "mainDist": "3 miles northeast of Gaithersburg",
+ "alts": [
+  {
+   "code": "KHEF",
+   "name": "Manassas Regional Airport",
+   "dist": "28 miles west-southwest of Washington",
+   "rwy": 6200,
+   "fbo": "APP Jet Center 703-392-5387",
+   "note": "Tower listed 0630-2230. For Manassas, the Udvar-Hazy Center and Old Town Alexandria. Inside the DC SFRA.",
+   "lat": 38.721,
+   "lon": -77.5151
+  },
+  {
+   "code": "KJYO",
+   "name": "Leesburg Executive Airport",
+   "dist": "3 miles south of Leesburg",
+   "rwy": 5500,
+   "fbo": "Kuhn Jet Center 703-665-3000",
+   "note": "Tower listed 1300-2300Z. See our Virginia Hunt Country guide. Inside the DC SFRA.",
+   "lat": 39.078,
+   "lon": -77.5575
+  },
+  {
+   "code": "KFDK",
+   "name": "Frederick Municipal Airport",
+   "dist": "Frederick, Maryland",
+   "rwy": 5819,
+   "fbo": "Signature Aviation 301-662-8156",
+   "note": "Tower listed 0700-2100. See our Frederick guide. Outside the SFRA by our calculation (about 37 nm from DCA).",
+   "lat": 39.417,
+   "lon": -77.3747
+  },
+  {
+   "code": "KANP",
+   "name": "Lee Airport",
+   "dist": "5 miles southwest of Annapolis",
+   "rwy": 2505,
+   "fbo": "Lee Runway Manager 410-956-1280",
+   "note": "Short 2,505-ft runway, landing fee listed, approval needed for operations 2200-0700 local. See our Annapolis guide.",
+   "lat": 38.9429,
+   "lon": -76.5684
+  }
+ ],
+ "stateCode": "DC",
+ "region": "Mid-Atlantic",
+ "draft": true,
+ "photo": {
+  "slug": "washington-dc",
+  "alt": "PHOTO ALT washington-dc",
+  "pos": "50% 50%"
+ }
+},
+{
+ "name": "Manassas, Alexandria & Northern Virginia",
+ "state": "Virginia",
+ "airport": "KHEF",
+ "rwy": 6200,
+ "lat": 38.721,
+ "lon": -77.5151,
+ "desc": "Manassas National Battlefield, the Udvar-Hazy Center, Old Town Alexandria and Mount Vernon from Manassas Regional Airport.",
+ "tags": [
+  "Aviation museums",
+  "History",
+  "Family"
+ ],
+ "guide": "manassas-northern-virginia/",
+ "mainDist": "28 miles west-southwest of Washington",
+ "alts": [
+  {
+   "code": "KGAI",
+   "name": "Montgomery County Airpark",
+   "dist": "3 miles northeast of Gaithersburg",
+   "rwy": 4202,
+   "fbo": "DC Metro Aviation Services 301-963-8043",
+   "note": "Untowered, the closest GA field to the city. For the monuments and museums. See our Washington, DC guide.",
+   "lat": 39.1683,
+   "lon": -77.166
+  },
+  {
+   "code": "KJYO",
+   "name": "Leesburg Executive Airport",
+   "dist": "3 miles south of Leesburg",
+   "rwy": 5500,
+   "fbo": "Kuhn Jet Center 703-665-3000",
+   "note": "Tower listed 1300-2300Z. See our Virginia Hunt Country guide.",
+   "lat": 39.078,
+   "lon": -77.5575
+  }
+ ],
+ "stateCode": "VA",
+ "region": "Mid-Atlantic",
+ "draft": true,
+ "photo": {
+  "slug": "manassas-northern-virginia",
+  "alt": "PHOTO ALT manassas-northern-virginia",
+  "pos": "50% 50%"
+ }
+}
 ];
