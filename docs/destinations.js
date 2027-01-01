@@ -10108,7 +10108,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [],
  "stateCode": "NC",
  "region": "Southeast",
- "draft": true,
  "photo": {
   "slug": "hickory",
   "alt": "Downtown Hickory looking down First Avenue, with the brick Carolina Theatre and its red sign on the right and a church steeple in the distance",

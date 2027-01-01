@@ -17366,5 +17366,49 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:Fountain_and_farmers_market_at_Market_Square,_Old_Town_Alexandria,_2007.jpg"
+  },
+  {
+    "destination": "Hickory, North Carolina: Aviation Museum, Art & Lake Hickory",
+    "title": "Old theater in Hickory, NC.jpg",
+    "photographer": "Vitusha232",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Old_theater_in_Hickory,_NC.jpg",
+    "license": "Public domain (released by author)",
+    "license_url": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "None: released into the public domain by the author.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Downtown Hickory looking down First Avenue, with the brick Carolina Theatre and its red sign on the right and a church steeple in the distance",
+    "files": [
+      {
+        "path": "docs/assets/destinations/hickory-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 39214,
+        "sha256": "e9f849472af60782a9400d923e3a63cb5784a3e9a8039f167680ffb3220ef6c4"
+      },
+      {
+        "path": "docs/assets/destinations/hickory-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 76176,
+        "sha256": "61d9bf3e0fcb93ed852161b0495cef0328a999c403829b7725a526030e77763a"
+      },
+      {
+        "path": "docs/assets/destinations/hickory-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 15370,
+        "sha256": "2f29e16fe3f2731dc31b50893f960bcdabf4cae643e251bf41d3776059c1df1a"
+      },
+      {
+        "path": "docs/assets/destinations/hickory-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 25564,
+        "sha256": "54d0fcd6f88ba196335cc15d1e6eb6d2c02fd941120319981613e3e96051fcb6"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Old_theater_in_Hickory,_NC.jpg"
   }
 ]
