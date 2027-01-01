@@ -1491,6 +1491,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "fort-worth/",
+ "mainDist": "5 miles north of Fort Worth",
+ "alts": [{"code": "KAFW", "name": "Fort Worth Alliance Airport", "dist": "14 miles north of Fort Worth", "rwy": 11125, "fbo": "FBO on the field 817-890-1000", "note": "about 12 miles north of Fort Worth Meacham (KFTW). Two runways of about 11,000 ft, far north of the city. KFTW is closer to downtown and the Stockyards.", "lat": 32.9903, "lon": -97.3194}],
  "stateCode": "TX",
  "region": "Texas",
  "family": true,
@@ -1746,6 +1748,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "birmingham/",
+ "mainDist": "4 miles northeast of Birmingham",
+ "alts": [{"code": "KEKY", "name": "Bessemer Airport", "dist": "3 miles southeast of Bessemer, Alabama", "rwy": 6007, "fbo": "Fly EKY FBO 205-428-9292 (UNICOM 123.00)", "note": "about 20 miles southwest of Birmingham (KBHM). A 6,007 x 100 ft runway and no airline traffic. KBHM has a 12,007 ft runway and two FBOs.", "lat": 33.3126, "lon": -86.9263}],
  "pets": true,
  "stateCode": "AL",
  "region": "Southeast",
@@ -1765,6 +1769,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "memphis/",
+ "mainDist": "3 miles south of Memphis",
+ "alts": [{"code": "KOLV", "name": "Olive Branch Airport", "dist": "3 miles northeast of Olive Branch, Mississippi", "rwy": 6000, "fbo": "FBO on the field 662-895-2978 (UNICOM 122.95)", "note": "about 12 miles east of Memphis (KMEM). A 6,000 x 100 ft runway and no airline traffic. KMEM has 11,120 and 9,320 ft runways.", "lat": 34.9787, "lon": -89.7869}],
  "pets": true,
  "stateCode": "TN",
  "region": "Southeast",
@@ -1862,6 +1868,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "little-rock/",
+ "mainDist": "2 miles east of Little Rock",
+ "alts": [{"code": "KORK", "name": "North Little Rock Municipal Airport", "dist": "4 miles north of North Little Rock", "rwy": 5002, "fbo": "North Little Rock Jet Center 501-833-5600; North Little Rock Air 501-835-7767", "note": "North of the river, with a 5,002 x 75 ft runway and no airline traffic. KLIT is closer to downtown Little Rock.", "lat": 34.8331, "lon": -92.2541}],
  "stateCode": "AR",
  "region": "Heartland",
  "family": true,
@@ -4437,6 +4445,8 @@ window.WINGAWAY_DESTINATIONS=[
   "Spa"
  ],
  "guide": "reno-virginia-city/",
+ "mainDist": "3 miles southeast of Reno",
+ "alts": [{"code": "KRTS", "name": "Reno/Stead Airport", "dist": "10 miles northwest of Reno", "rwy": 9000, "fbo": "Aviation Classics 775-972-5540", "note": "Quieter and north of the city, with a 9,000 ft runway at about 5,050 ft elevation. KRNO has the airline traffic and the big FBOs.", "lat": 39.6682, "lon": -119.8764}, {"code": "KCXP", "name": "Carson Airport", "dist": "3 miles northeast of Carson City", "rwy": 6101, "fbo": "Mountain West Aviation 775-883-1500", "note": "about 21 miles south of Reno (KRNO). A 6,101 x 75 ft runway in Carson City at about 4,704 ft elevation, so check your density altitude.", "lat": 39.1923, "lon": -119.7326}],
  "stateCode": "NV",
  "region": "Mountain West",
  "family": true,
@@ -4744,6 +4754,8 @@ window.WINGAWAY_DESTINATIONS=[
  "kidsWhy": "Big outdoors and a mountain zoo, with a train to the top of a 14,000-foot peak.",
  "kidsAges": "5 to 12",
  "guide": "colorado-springs/",
+ "mainDist": "6 miles southeast of Colorado Springs",
+ "alts": [{"code": "KFLY", "name": "Meadow Lake Airport", "dist": "14 miles northeast of Colorado Springs", "rwy": 6001, "fbo": "Phantom Fuel 719-683-2202 (self-serve fuel); Rudy Welch GA Terminal 719-208-7049", "note": "A quieter general aviation field northeast of the city. The main runway is 6,001 x 60 ft at about 6,878 ft elevation, so check your density altitude.", "lat": 38.9428, "lon": -104.5699}],
  "kids": true,
  "stateCode": "CO",
  "region": "Mountain West",
@@ -7392,6 +7404,8 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "ottawa/",
+ "mainDist": "Ottawa's international airport, with customs",
+ "alts": [{"code": "CYRO", "name": "Rockcliffe Airport", "dist": "about 10 minutes from downtown Ottawa, on the river", "rwy": 3319, "fbo": "Rockcliffe Flying Club 613-746-4425", "note": "A 3,319-ft runway, 100LL with one hour's notice, and the aviation museum next door. Customs is listed only for CANPASS permit holders (AOE/CAN); without CANPASS, clear at CYOW first.", "lat": 45.4603, "lon": -75.6461}],
  "entry": "Airport of entry: customs available (confirm hours)",
  "entryKind": "aoe",
  "stateCode": "ON",
@@ -8015,6 +8029,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "A Red River weekend: Sci-Port, riverfront casinos, Creole and Cajun dinners and a long runway at a towered airport.",
  "tags": ["Dining", "History"],
  "guide": "shreveport/",
+ "mainDist": "4 miles southwest of Shreveport",
+ "alts": [{"code": "KDTN", "name": "Shreveport Downtown Airport", "dist": "3 miles north of Shreveport", "rwy": 5017, "fbo": "Tubreaux Aviation 318-510-4330", "note": "A general aviation field with a 5,017 x 100 ft runway, north of the city. KSHV has the airline traffic and the longer runways.", "lat": 32.5408, "lon": -93.7438}],
  "stateCode": "LA",
  "region": "Southeast",
  "photo": {"slug": "shreveport", "remote": "https://images.unsplash.com/photo-1564669545744-829dfe264fca?ixid=M3wxMTIxNjY2fDB8MXxhbGx8fHx8fHx8fHwxNzk4NDA1OTIxfA&ixlib=rb-4.1.0", "alt": "Sunrise over a green forest canopy seen from above near Shreveport", "pos": "50% 50%"}
@@ -8773,6 +8789,8 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "Idaho’s capital, with a walkable downtown, a Basque quarter and a river greenbelt.",
  "tags": ["Dining", "History", "Outdoors"],
  "guide": "boise/",
+ "mainDist": "3 miles south of Boise",
+ "alts": [{"code": "KEUL", "name": "Caldwell Executive Airport", "dist": "3 miles southeast of Caldwell", "rwy": 5500, "fbo": "FBO on the field 208-459-2360 (UNICOM 122.85); Midfield Aviation 208-371-3449", "note": "about 21 miles west of Boise (KBOI). A 5,500 x 100 ft runway and no airline traffic. KBOI is closer to downtown and the Greenbelt.", "lat": 43.6418, "lon": -116.6358}],
  "stateCode": "ID",
  "region": "Mountain West",
  "photo": {"slug": "boise", "alt": "A view over downtown Boise and its tree-lined neighborhoods from the foothills of Table Rock", "pos": "50% 50%"}
