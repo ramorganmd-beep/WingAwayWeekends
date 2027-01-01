@@ -17014,5 +17014,137 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:Ravinia_Metra_080323.jpg"
+  },
+  {
+    "destination": "Los Angeles: Hollywood, Downtown & the Valley",
+    "title": "Griffith observatory 2006.jpg",
+    "photographer": "Matthew Field",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The white Art Deco Griffith Observatory with its copper domes above the Los Angeles neighborhoods below, in warm evening light",
+    "files": [
+      {
+        "path": "docs/assets/destinations/los-angeles-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 75644,
+        "sha256": "f2f6496c06078f0698da0d737d63232dcd8753649fb3332d31ffd44ff59ee845"
+      },
+      {
+        "path": "docs/assets/destinations/los-angeles-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 117250,
+        "sha256": "2fd0607d7b9e5d83b967af522bcc7cd57ab67aa04b97c1216d4793a9c16f4186"
+      },
+      {
+        "path": "docs/assets/destinations/los-angeles-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 25532,
+        "sha256": "499aa29052aec1a4fd772a0bb27d792e9a93bb3c6f90f8000f3b280d6836c393"
+      },
+      {
+        "path": "docs/assets/destinations/los-angeles-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 35516,
+        "sha256": "ac11ea9254e87e639b188229567c81100f6f785fbb7c21e4ea7f1c9d405ba14b"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Griffith_observatory_2006.jpg"
+  },
+  {
+    "destination": "Long Beach & the South Bay",
+    "title": "RMS Queen Mary Long Beach January 2011 view.jpg",
+    "photographer": "David Jones",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_Long_Beach_January_2011_view.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The ocean liner RMS Queen Mary, with three orange and black funnels, moored in Long Beach harbor beside a white geodesic dome",
+    "files": [
+      {
+        "path": "docs/assets/destinations/long-beach-south-bay-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 43596,
+        "sha256": "e784698180c3b7eed9abe2625b6411b96eb918731907fe0596af685858089cb7"
+      },
+      {
+        "path": "docs/assets/destinations/long-beach-south-bay-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 80435,
+        "sha256": "afca5ad2edbb7fd79bfdd3510ef76993ec5d33d155ed85453f710e440eff724d"
+      },
+      {
+        "path": "docs/assets/destinations/long-beach-south-bay-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 14120,
+        "sha256": "b8908626cc86c3387f094567846e4a28f5d09a831af5a52d400f1795ba34a1f2"
+      },
+      {
+        "path": "docs/assets/destinations/long-beach-south-bay-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 23457,
+        "sha256": "9be55339e276c698ca9d2a082874f23db490a08087fd819fef132ae4d05c61c8"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:RMS_Queen_Mary_Long_Beach_January_2011_view.jpg"
+  },
+  {
+    "destination": "Santa Monica, Venice & the Westside",
+    "title": "Santa Monica Pier (22944807230).jpg",
+    "photographer": "CucombreLibre",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_(22944807230).jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "An aerial view of the Santa Monica Pier at sunset, with its Ferris wheel and roller coaster beside the beach and the Pacific",
+    "files": [
+      {
+        "path": "docs/assets/destinations/santa-monica-westside-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 60894,
+        "sha256": "8b99f1305972f60649668208d05a2c6b42c12b9772e26b6ac255755c435bcb6c"
+      },
+      {
+        "path": "docs/assets/destinations/santa-monica-westside-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 93156,
+        "sha256": "4cbc356cb05d7efa992a765b361e7c8bb7c1b51df57e4f0da8d4c66f20448f47"
+      },
+      {
+        "path": "docs/assets/destinations/santa-monica-westside-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 17992,
+        "sha256": "5707bd9df8226c0f946387dc6d547deb963567e3eacaba66b1fe477d7ed86f84"
+      },
+      {
+        "path": "docs/assets/destinations/santa-monica-westside-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 25587,
+        "sha256": "6a777d233e08bffac8351de652ba45ebe72f406b20f7abf470ad7b13bf6dabdb"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Santa_Monica_Pier_(22944807230).jpg"
   }
 ]

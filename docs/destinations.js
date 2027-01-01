@@ -9889,7 +9889,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KSMO", "name": "Santa Monica Airport", "dist": "3 miles east of Santa Monica", "rwy": 3500, "fbo": "Atlantic Aviation 310-396-6770", "note": "For the pier, Venice and the Getty. Short 3,500-ft runway, night curfew and a landing fee per AirNav. See our Santa Monica, Venice & the Westside guide.", "lat": 34.0158, "lon": -118.4513}, {"code": "KLGB", "name": "Long Beach Airport", "dist": "3 miles northeast of Long Beach", "rwy": 10000, "fbo": "Atlantic Aviation 562-490-6200; Signature Aviation 562-997-0700", "note": "For the Queen Mary, the aquarium and the beach towns. Tower listed 0615-2345. See our Long Beach & the South Bay guide.", "lat": 33.8179, "lon": -118.1519}, {"code": "KBUR", "name": "Hollywood Burbank Airport", "dist": "In Burbank, 10 miles from Hollywood", "rwy": 6886, "fbo": "Hollywood Burbank Jet Center 818-843-8311; Atlantic Aviation 818-841-2966", "note": "An airline airport on the east side of the Valley, close to Universal and Hollywood. Not covered by its own guide.", "lat": 34.2007, "lon": -118.3587}],
  "stateCode": "CA",
  "region": "Southern California",
- "draft": true,
  "photo": {"slug": "los-angeles", "alt": "The white Art Deco Griffith Observatory with its copper domes above the Los Angeles neighborhoods below, in warm evening light", "pos": "50% 50%"}
 }
 ,
@@ -9907,7 +9906,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KVNY", "name": "Van Nuys Airport", "dist": "In the San Fernando Valley, north of Hollywood", "rwy": 8001, "fbo": "Signature Aviation (West) 818-464-9500", "note": "For Hollywood, Griffith Observatory and Universal. AirNav lists a noise ordinance: no loud takeoffs 2200-0700. See our Los Angeles guide.", "lat": 34.2098, "lon": -118.49}, {"code": "KLGB", "name": "Long Beach Airport", "dist": "3 miles northeast of Long Beach", "rwy": 10000, "fbo": "Atlantic Aviation 562-490-6200; Signature Aviation 562-997-0700", "note": "For the Queen Mary, the aquarium and the beach towns. Tower listed 0615-2345. See our Long Beach & the South Bay guide.", "lat": 33.8179, "lon": -118.1519}],
  "stateCode": "CA",
  "region": "Southern California",
- "draft": true,
  "photo": {"slug": "santa-monica-westside", "alt": "An aerial view of the Santa Monica Pier at sunset, with its Ferris wheel and roller coaster beside the beach and the Pacific", "pos": "50% 50%"}
 }
 ,
@@ -9925,7 +9923,6 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [{"code": "KVNY", "name": "Van Nuys Airport", "dist": "In the San Fernando Valley, north of Hollywood", "rwy": 8001, "fbo": "Signature Aviation (West) 818-464-9500", "note": "For Hollywood, Griffith Observatory and Universal. AirNav lists a noise ordinance: no loud takeoffs 2200-0700. See our Los Angeles guide.", "lat": 34.2098, "lon": -118.49}, {"code": "KSMO", "name": "Santa Monica Airport", "dist": "3 miles east of Santa Monica", "rwy": 3500, "fbo": "Atlantic Aviation 310-396-6770", "note": "For the pier, Venice and the Getty. Short 3,500-ft runway, night curfew and a landing fee per AirNav. See our Santa Monica, Venice & the Westside guide.", "lat": 34.0158, "lon": -118.4513}],
  "stateCode": "CA",
  "region": "Southern California",
- "draft": true,
  "photo": {"slug": "long-beach-south-bay", "alt": "The ocean liner RMS Queen Mary, with three orange and black funnels, moored in Long Beach harbor beside a white geodesic dome", "pos": "50% 50%"}
 }
 ];
