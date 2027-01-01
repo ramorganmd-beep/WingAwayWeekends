@@ -9908,7 +9908,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "CA",
  "region": "Southern California",
  "draft": true,
- "photo": {"slug": "santa-monica-westside", "alt": "The ocean liner RMS Queen Mary, with three orange and black funnels, moored in Long Beach harbor beside a white geodesic dome", "pos": "50% 50%"}
+ "photo": {"slug": "santa-monica-westside", "alt": "PHOTO ALT", "pos": "50% 50%"}
 }
 ,
 {
@@ -9926,6 +9926,6 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "CA",
  "region": "Southern California",
  "draft": true,
- "photo": {"slug": "long-beach-south-bay", "alt": "PHOTO ALT", "pos": "50% 50%"}
+ "photo": {"slug": "long-beach-south-bay", "alt": "The ocean liner RMS Queen Mary, with three orange and black funnels, moored in Long Beach harbor beside a white geodesic dome", "pos": "50% 50%"}
 }
 ];
