@@ -9743,5 +9743,22 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "GA",
  "region": "Southeast",
  "photo": {"slug": "marietta-kennesaw", "alt": "A Civil War cannon behind a split-rail fence at Kennesaw Mountain, Georgia", "pos": "50% 50%"}
+},
+{
+ "name": "Frisco, Plano & McKinney",
+ "state": "Texas",
+ "airport": "KTKI",
+ "rwy": 7002,
+ "lat": 33.1771,
+ "lon": -96.5888,
+ "desc": "Historic Downtown McKinney, Frisco's sports venues and resorts, and Legacy West dining, from McKinney National.",
+ "tags": ["History", "Family", "Dining"],
+ "guide": "frisco-mckinney/",
+ "mainDist": "32 miles north of Dallas",
+ "alts": [{"code": "KADS", "name": "Addison Airport", "dist": "9 miles north of Dallas", "rwy": 7203, "fbo": "Atlantic Aviation 972-713-7000; Million Air Dallas 972-248-1600; Galaxy FBO 972-214-2002", "note": "For Uptown, the Arts District and Turtle Creek. AirNav lists it as a user-fee airport. See our Dallas guide.", "lat": 32.9686, "lon": -96.8365}],
+ "stateCode": "TX",
+ "region": "Texas",
+ "draft": true,
+ "photo": {"slug": "frisco-mckinney", "alt": "The Collin County Courthouse in McKinney: a brick and limestone building with a glass dome, seen down its entrance drive under a blue sky", "pos": "50% 50%"}
 }
 ];

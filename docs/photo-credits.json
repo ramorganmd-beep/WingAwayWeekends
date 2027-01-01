@@ -16431,5 +16431,32 @@
         "path": "docs/assets/destinations/marietta-kennesaw-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Frisco, Plano & McKinney",
+    "title": "Collin county tx courthouse.jpg",
+    "photographer": "Larry D. Moore",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Collin_county_tx_courthouse.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Collin County Courthouse in McKinney: a brick and limestone building with a glass dome, seen down its entrance drive under a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/frisco-mckinney-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/frisco-mckinney-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/frisco-mckinney-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/frisco-mckinney-480.jpg"
+      }
+    ]
   }
 ]

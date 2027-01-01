@@ -6247,5 +6247,17 @@
   "h": 640,
   "caption": "A cannon at Kennesaw Mountain, Georgia.",
   "credit_html": "Kennesaw mountain cannon01, Mikereichold, via <a href=\"https://commons.wikimedia.org/wiki/File:Kennesaw_mountain_cannon01.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\">CC BY-SA 2.5</a>. Cropped and resized for display; share-alike applies."
+ },
+ "frisco-mckinney": {
+  "slug": "frisco-mckinney",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The Collin County Courthouse in McKinney: a brick and limestone building with a glass dome, seen down its entrance drive under a blue sky",
+  "w": 960,
+  "h": 640,
+  "caption": "The Collin County Courthouse in McKinney, Texas.",
+  "credit_html": "Collin county tx courthouse, Larry D. Moore, via <a href=\"https://commons.wikimedia.org/wiki/File:Collin_county_tx_courthouse.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
  }
 }
