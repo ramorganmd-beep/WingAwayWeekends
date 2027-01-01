@@ -17278,5 +17278,93 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:G-Sahuaro_Ranch_Dairy_Barn-1927.jpg"
+  },
+  {
+    "destination": "Washington, DC: Monuments, Museums & Georgetown",
+    "title": "Washington Monument and White House (aerial, 2003)",
+    "photographer": "U.S. Air Force Tech. Sgt. Andy Dunaway",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:WashMonument_WhiteHouse.jpg",
+    "license": "Public domain (U.S. federal government work)",
+    "license_url": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags/Federal_government_of_the_United_States",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Public domain: credit is courteous, not required.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Aerial view of the Washington Monument on the National Mall with the White House and its lawn beyond, looking north over downtown Washington",
+    "files": [
+      {
+        "path": "docs/assets/destinations/washington-dc-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 161636,
+        "sha256": "75a9de66c41ba0d237252ee9e535a9fcce1204ea1a25ac55e779d955061e47d3"
+      },
+      {
+        "path": "docs/assets/destinations/washington-dc-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 182985,
+        "sha256": "8e64984be9b0a76ff90715bcbaa20ae7a4598a9eba0ece08a7d5ec3eed14903a"
+      },
+      {
+        "path": "docs/assets/destinations/washington-dc-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 41012,
+        "sha256": "b6a7f76095ec242c89477a0624e6572c28c095eec344d660dfd7dd99ccbbcc5c"
+      },
+      {
+        "path": "docs/assets/destinations/washington-dc-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 47013,
+        "sha256": "72af5d07d199b2b1bd312b48b16a47f8351927b1df7d3e39052a168ba43fa4b3"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:WashMonument_WhiteHouse.jpg"
+  },
+  {
+    "destination": "Manassas, Alexandria & Northern Virginia",
+    "title": "Fountain and farmers market at Market Square, Old Town Alexandria, 2007",
+    "photographer": "DimiTalen",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Fountain_and_farmers_market_at_Market_Square,_Old_Town_Alexandria,_2007.jpg",
+    "license": "CC0 1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "None: CC0 public domain dedication.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Fountain in Market Square in front of Alexandria City Hall, with a large American flag on the brick building and a farmers market under tents",
+    "files": [
+      {
+        "path": "docs/assets/destinations/manassas-northern-virginia-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 81752,
+        "sha256": "6efb0b102352435309b1592a93bf0612a9597feb72059caba8bee1472c8eb033"
+      },
+      {
+        "path": "docs/assets/destinations/manassas-northern-virginia-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 118205,
+        "sha256": "75ad364b49b4badf07c27b2b57546e0e1ccf54edec72923ddd44b15768053e2a"
+      },
+      {
+        "path": "docs/assets/destinations/manassas-northern-virginia-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 24082,
+        "sha256": "14d089ce2889b7e49aed05ebfc3aea8f3a43324467c4aa4407ec1c130cebaddd"
+      },
+      {
+        "path": "docs/assets/destinations/manassas-northern-virginia-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 32282,
+        "sha256": "cdb79e99e7a1c3b1acb10573560258e345295457af78ffd96338becd93d85cbc"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Fountain_and_farmers_market_at_Market_Square,_Old_Town_Alexandria,_2007.jpg"
   }
 ]

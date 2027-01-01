@@ -10038,7 +10038,6 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "DC",
  "region": "Mid-Atlantic",
- "draft": true,
  "photo": {
   "slug": "washington-dc",
   "alt": "Aerial view of the Washington Monument on the National Mall with the White House and its lawn beyond, looking north over downtown Washington",
@@ -10084,7 +10083,6 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "VA",
  "region": "Mid-Atlantic",
- "draft": true,
  "photo": {
   "slug": "manassas-northern-virginia",
   "alt": "Fountain in Market Square in front of Alexandria City Hall, with a large American flag on the brick building and a farmers market under tents",
