@@ -6283,5 +6283,17 @@
   "h": 640,
   "caption": "AT&T Stadium in Arlington, photographed in 2009 when it was called Cowboys Stadium.",
   "credit_html": "Cowboys Stadium 2, bobbyh_80, via <a href=\"https://commons.wikimedia.org/wiki/File:Cowboys_Stadium_2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Resized for display."
+ },
+ "clear-lake-kemah": {
+  "slug": "clear-lake-kemah",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "A Saturn V rocket on display inside a hangar-like building at Space Center Houston, with a few visitors in the distance",
+  "w": 960,
+  "h": 640,
+  "caption": "A Saturn V rocket on display at Space Center Houston.",
+  "credit_html": "2025-05-25 - Space Center Houston - 102, Oleg Yunakov, via <a href=\"https://commons.wikimedia.org/wiki/File:2025-05-25_-_Space_Center_Houston_-_102.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display; share-alike applies."
  }
 }

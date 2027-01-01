@@ -16512,5 +16512,32 @@
         "path": "docs/assets/destinations/arlington-grand-prairie-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Clear Lake, NASA & Kemah",
+    "title": "2025-05-25 - Space Center Houston - 102.jpg",
+    "photographer": "Oleg Yunakov",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:2025-05-25_-_Space_Center_Houston_-_102.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A Saturn V rocket on display inside a hangar-like building at Space Center Houston, with a few visitors in the distance",
+    "files": [
+      {
+        "path": "docs/assets/destinations/clear-lake-kemah-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/clear-lake-kemah-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/clear-lake-kemah-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/clear-lake-kemah-480.jpg"
+      }
+    ]
   }
 ]

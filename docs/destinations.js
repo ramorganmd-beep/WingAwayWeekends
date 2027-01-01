@@ -9791,5 +9791,22 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "TX",
  "region": "Texas",
  "photo": {"slug": "arlington-grand-prairie", "alt": "AT&T Stadium in Arlington, with its white arched roof and glass end wall, seen across a lake at dusk", "pos": "50% 50%"}
+},
+{
+ "name": "Clear Lake, NASA & Kemah",
+ "state": "Texas",
+ "airport": "KEFD",
+ "rwy": 9001,
+ "lat": 29.6073,
+ "lon": -95.1587,
+ "desc": "Space Center Houston, the Kemah Boardwalk, Armand Bayou and the San Jacinto Battleground from Ellington.",
+ "tags": ["Family", "History", "Dining"],
+ "guide": "clear-lake-kemah/",
+ "mainDist": "15 miles southeast of Houston",
+ "alts": [{"code": "KSGR", "name": "Sugar Land Regional Airport", "dist": "17 miles southwest of Houston", "rwy": 8000, "fbo": "GlobalSelect 281-275-2400", "note": "For the Museum District, Montrose and the Galleria. AirNav lists a ramp fee for civil aircraft, waived with a fuel purchase. See our Houston guide.", "lat": 29.6222, "lon": -95.6565}],
+ "stateCode": "TX",
+ "region": "Texas",
+ "draft": true,
+ "photo": {"slug": "clear-lake-kemah", "alt": "A Saturn V rocket on display inside a hangar-like building at Space Center Houston, with a few visitors in the distance", "pos": "50% 50%"}
 }
 ];
