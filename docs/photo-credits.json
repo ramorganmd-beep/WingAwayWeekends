@@ -16863,5 +16863,32 @@
         "path": "docs/assets/destinations/manassas-northern-virginia-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Hickory, North Carolina: Aviation Museum, Art & Lake Hickory",
+    "title": "Old theater in Hickory, NC.jpg",
+    "photographer": "Vitusha232",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Old_theater_in_Hickory,_NC.jpg",
+    "license": "Public domain (released by author)",
+    "license_url": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "None: released into the public domain by the author.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Downtown Hickory looking down First Avenue, with the brick Carolina Theatre and its red sign on the right and a church steeple in the distance",
+    "files": [
+      {
+        "path": "docs/assets/destinations/hickory-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/hickory-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/hickory-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/hickory-480.jpg"
+      }
+    ]
   }
 ]

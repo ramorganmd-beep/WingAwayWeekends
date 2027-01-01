@@ -10111,7 +10111,7 @@ window.WINGAWAY_DESTINATIONS=[
  "draft": true,
  "photo": {
   "slug": "hickory",
-  "alt": "PHOTO ALT hickory",
+  "alt": "Downtown Hickory looking down First Avenue, with the brick Carolina Theatre and its red sign on the right and a church steeple in the distance",
   "pos": "50% 50%"
  }
 }

@@ -6439,5 +6439,17 @@
   "h": 640,
   "caption": "Market Square and City Hall in Old Town Alexandria, about 25 miles from Manassas.",
   "credit_html": "Fountain and farmers market at Market Square, Old Town Alexandria, 2007, DimiTalen, <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>, via <a href=\"https://commons.wikimedia.org/wiki/File:Fountain_and_farmers_market_at_Market_Square,_Old_Town_Alexandria,_2007.jpg\">Wikimedia Commons</a>. Cropped and resized for display."
+ },
+ "hickory": {
+  "slug": "hickory",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "Downtown Hickory looking down First Avenue, with the brick Carolina Theatre and its red sign on the right and a church steeple in the distance",
+  "w": 960,
+  "h": 640,
+  "caption": "First Avenue in downtown Hickory, with the Carolina Theatre.",
+  "credit_html": "Old theater in Hickory, NC, Vitusha232, public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:Old_theater_in_Hickory,_NC.jpg\">Wikimedia Commons</a>. Cropped and resized for display."
  }
 }
