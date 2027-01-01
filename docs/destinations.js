@@ -10089,4 +10089,30 @@ window.WINGAWAY_DESTINATIONS=[
   "pos": "50% 50%"
  }
 }
+,
+{
+ "name": "Hickory, North Carolina: Aviation Museum, Art & Lake Hickory",
+ "state": "North Carolina",
+ "airport": "KHKY",
+ "rwy": 6401,
+ "lat": 35.7411,
+ "lon": -81.3896,
+ "desc": "The Hickory Aviation Museum, the Hickory Museum of Art and Lake Hickory from Hickory Regional Airport.",
+ "tags": [
+  "Aviation museums",
+  "Museums",
+  "Dining"
+ ],
+ "guide": "hickory/",
+ "mainDist": "3 miles west of Hickory",
+ "alts": [],
+ "stateCode": "NC",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {
+  "slug": "hickory",
+  "alt": "PHOTO ALT hickory",
+  "pos": "50% 50%"
+ }
+}
 ];

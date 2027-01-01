@@ -247,6 +247,15 @@ GROUND = {
         'norental': 'No: plan on a car or rideshare',
         'checked': 'Jan 2027',
     },
+    'hickory': {
+        'fbo': 'City of Hickory (airport FBO) 828-327-0147',
+        'crew': 'Not confirmed; ask the FBO',
+        'rental': 'Not confirmed; ask the FBO',
+        'ride': 'Rideshare and taxis may be limited: ask the FBO',
+        'town': 'The airport is listed 3 miles west of Hickory',
+        'norental': 'No: plan on a car or rideshare',
+        'checked': 'Jan 2027',
+    },
     'lake-oconee': {
         'fbo': 'Spirit Aviation · 706-453-2715',
         'crew': 'Not confirmed; ask when you call ahead',
