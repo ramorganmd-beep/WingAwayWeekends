@@ -1492,7 +1492,7 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "guide": "fort-worth/",
  "mainDist": "5 miles north of Fort Worth",
- "alts": [{"code": "KAFW", "name": "Fort Worth Alliance Airport", "dist": "14 miles north of Fort Worth", "rwy": 11125, "fbo": "FBO on the field 817-890-1000", "note": "about 12 miles north of Fort Worth Meacham (KFTW). Two runways of about 11,000 ft, far north of the city. KFTW is closer to downtown and the Stockyards.", "lat": 32.9903, "lon": -97.3194}],
+ "alts": [{"code": "KAFW", "name": "Fort Worth Alliance Airport", "dist": "14 miles north of Fort Worth", "rwy": 11125, "fbo": "FBO on the field 817-890-1000", "note": "about 12 miles north of Fort Worth Meacham (KFTW). Two runways of about 11,000 ft, far north of the city. KFTW is closer to downtown and the Stockyards.", "lat": 32.9903, "lon": -97.3194}, {"code": "KGKY", "name": "Arlington Municipal Airport", "dist": "4 miles south of Arlington", "rwy": 6080, "fbo": "Arlington Air Center 817-557-0350", "note": "About 16 nm east of Fort Worth Meacham (KFTW), between Fort Worth and Dallas. For AT&T Stadium, Globe Life Field and Six Flags. See our Arlington & Grand Prairie guide.", "lat": 32.6639, "lon": -97.0943}, {"code": "KADS", "name": "Addison Airport", "dist": "9 miles north of Dallas", "rwy": 7203, "fbo": "Atlantic Aviation 972-713-7000; Million Air Dallas 972-248-1600; Galaxy FBO 972-214-2002", "note": "About 28 nm east of Fort Worth Meacham (KFTW), on the Dallas side. For Uptown and the Arts District. See our Dallas guide.", "lat": 32.9686, "lon": -96.8365}],
  "stateCode": "TX",
  "region": "Texas",
  "family": true,

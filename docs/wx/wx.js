@@ -24,7 +24,7 @@
     if (!t) return null;
     const d = DEST.find(x => destLabel(x).toLowerCase() === t.toLowerCase() || x.guide === t.replace(/\/?$/, '/') || x.name.toLowerCase() === t.toLowerCase());
     const code = (d ? d.airport : (t.match(/\(([A-Z0-9]{3,4})\)\s*$/) || [, t])[1]).toUpperCase();
-    const par = d || DEST.find(x => (x.alts || []).some(y => y.code === code));
+    const par = d || DEST.find(x => x.airport === code) || DEST.find(x => (x.alts || []).some(y => y.code === code));
     const isAlt = !!par && par.airport !== code;
     const row = byCode[code] || byCode['K' + code] || (code.length === 4 && code[0] === 'K' ? byCode[code.slice(1)] : null);
     if (row) return Object.assign(fromRow(row), { guide: par ? par.guide : null, town: par ? par.name : null, isAlt, par });
