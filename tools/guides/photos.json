@@ -6331,5 +6331,17 @@
   "h": 640,
   "caption": "The Naperville Riverwalk on the West Branch of the DuPage River.",
   "credit_html": "Naperville riverwalk, David Jakes, via <a href=\"https://commons.wikimedia.org/wiki/File:Naperville_riverwalk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+ },
+ "chicago-north-shore": {
+  "slug": "chicago-north-shore",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The historic Ravinia commuter rail station in Highland Park, Illinois, with a shingled roof and light snow beside the tracks",
+  "w": 960,
+  "h": 640,
+  "caption": "The Ravinia Metra station in Highland Park, in winter.",
+  "credit_html": "Ravinia Metra 080323, JeremyA, via <a href=\"https://commons.wikimedia.org/wiki/File:Ravinia_Metra_080323.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a>. Cropped and resized for display; share-alike applies."
  }
 }

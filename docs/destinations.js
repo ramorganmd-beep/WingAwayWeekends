@@ -9875,6 +9875,6 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "IL",
  "region": "Midwest",
  "draft": true,
- "photo": {"slug": "chicago-north-shore", "alt": "PHOTO ALT", "pos": "50% 50%"}
+ "photo": {"slug": "chicago-north-shore", "alt": "The historic Ravinia commuter rail station in Highland Park, Illinois, with a shingled roof and light snow beside the tracks", "pos": "50% 50%"}
 }
 ];

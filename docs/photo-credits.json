@@ -16620,5 +16620,32 @@
         "path": "docs/assets/destinations/chicago-western-suburbs-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Lake Forest, Highland Park & the North Shore",
+    "title": "Ravinia Metra 080323.jpg",
+    "photographer": "JeremyA",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Ravinia_Metra_080323.jpg",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes. Share-alike applies to derivatives.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The historic Ravinia commuter rail station in Highland Park, Illinois, with a shingled roof and light snow beside the tracks",
+    "files": [
+      {
+        "path": "docs/assets/destinations/chicago-north-shore-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-north-shore-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-north-shore-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-north-shore-480.jpg"
+      }
+    ]
   }
 ]
