@@ -188,6 +188,7 @@ $('ics').onclick=()=>{if(!stops.length){say('Add a stop first.');return;}const s
     ev.push('BEGIN:VEVENT\r\nUID:wingaway-'+f(day)+'-'+s.slug+'@wingawayweekends.com\r\nDTSTAMP:'+stamp+'\r\nDTSTART;VALUE=DATE:'+f(day)+'\r\nDTEND;VALUE=DATE:'+f(out)+'\r\nSUMMARY:'+d.name.replace(/[,;]/g,' ')+' ('+d.airport+')\r\nDESCRIPTION:WingAway Weekends guide: https://wingawayweekends.com/'+d.guide+'\r\nEND:VEVENT');day=out;});
   const blob=new Blob(['BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//WingAway Weekends//Trip//EN\r\n'+ev.join('\r\n')+'\r\nEND:VCALENDAR\r\n'],{type:'text/calendar'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='wingaway-'+T.id+'-trip.ics';document.body.appendChild(a);a.click();a.remove();say('Calendar file downloaded.');};
+document.addEventListener('click',e=>{const l=e.target.closest&&e.target.closest('a.tp-wx');if(l){try{sessionStorage.setItem('wa-wx-return',JSON.stringify({u:toURL(),t:(document.querySelector('h1')||{}).textContent||'trip'}));}catch(x){}}});
 d3.json('../../map/states-10m.json').then(us=>{states=topojson.feature(us,us.objects.states).features;draw();});
 draw();
 })();

@@ -534,6 +534,9 @@
     if (isFinite(dep)) h += await leg('Going', from, to, dep, win, prof, setFor(S, WHO, from, from), setFor(S, WHO, to, from), [dep, isFinite(ret) ? ret : dep]);
     if (isFinite(ret)) h += await leg('Coming home', to, from, ret, win, prof, setFor(S, WHO, to, from), setFor(S, WHO, from, from), [isFinite(dep) ? dep : ret, ret]);
     if (to.guide) h += '<p class="wx-meta"><a href="../' + esc(to.guide) + '">Open the ' + esc(to.town) + ' guide</a></p>';
+    const tb = $('wx-back-trip'); if (tb) { let r = null; try { r = JSON.parse(sessionStorage.getItem('wa-wx-return') || 'null'); } catch (e) {}
+      let ok = false; try { const u = new URL(r.u, location.href); ok = u.origin === location.origin && /\/trips\//.test(u.pathname); if (ok) tb.querySelector('a').href = u.href; } catch (e) {}
+      tb.hidden = !ok; }
     const bk = $('wx-back'); if (bk) { bk.hidden = !to.guide; if (to.guide) { const ba = $('wx-back-a'); ba.href = '../' + to.guide; ba.textContent = '← Back to the ' + to.town + ' guide'; } }
     out.innerHTML = h;
     // On a phone the chart scrolls sideways: open it with the takeoff marker in view.
