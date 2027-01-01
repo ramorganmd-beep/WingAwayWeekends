@@ -9857,7 +9857,7 @@ window.WINGAWAY_DESTINATIONS=[
  "stateCode": "IL",
  "region": "Midwest",
  "draft": true,
- "photo": {"slug": "chicago-western-suburbs", "alt": "PHOTO ALT", "pos": "50% 50%"}
+ "photo": {"slug": "chicago-western-suburbs", "alt": "A stone bridge with flower planters over the West Branch of the DuPage River on the Naperville Riverwalk, framed by trees", "pos": "50% 50%"}
 }
 ,
 {

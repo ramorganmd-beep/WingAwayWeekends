@@ -6319,5 +6319,17 @@
   "h": 640,
   "caption": "The downtown Houston skyline.",
   "credit_html": "Buildings-city-houston-skyline-1870617, Jason Villanueva, via <a href=\"https://commons.wikimedia.org/wiki/File:Buildings-city-houston-skyline-1870617.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped from a panorama and resized for display; share-alike applies."
+ },
+ "chicago-western-suburbs": {
+  "slug": "chicago-western-suburbs",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "A stone bridge with flower planters over the West Branch of the DuPage River on the Naperville Riverwalk, framed by trees",
+  "w": 960,
+  "h": 640,
+  "caption": "The Naperville Riverwalk on the West Branch of the DuPage River.",
+  "credit_html": "Naperville riverwalk, David Jakes, via <a href=\"https://commons.wikimedia.org/wiki/File:Naperville_riverwalk.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
  }
 }

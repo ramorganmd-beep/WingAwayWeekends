@@ -16593,5 +16593,32 @@
         "path": "docs/assets/destinations/houston-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Naperville, Wheaton & the Western Suburbs",
+    "title": "Naperville riverwalk.jpg",
+    "photographer": "David Jakes",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Naperville_riverwalk.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, and indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A stone bridge with flower planters over the West Branch of the DuPage River on the Naperville Riverwalk, framed by trees",
+    "files": [
+      {
+        "path": "docs/assets/destinations/chicago-western-suburbs-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-western-suburbs-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-western-suburbs-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/chicago-western-suburbs-480.jpg"
+      }
+    ]
   }
 ]
