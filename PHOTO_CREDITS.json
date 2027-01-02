@@ -17410,5 +17410,93 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:Old_theater_in_Hickory,_NC.jpg"
+  },
+  {
+    "destination": "New York City: Manhattan, Museums & the Waterfront",
+    "title": "Aircraft Carrier USS Intrepid CV-11 June 2019.jpg",
+    "photographer": "Stefan Kemmerling",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Aircraft_Carrier_USS_Intrepid_CV-11_June_2019.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes; share-alike applies.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The aircraft carrier USS Intrepid moored on the Hudson River in New York, with fighter jets on its flight deck",
+    "files": [
+      {
+        "path": "docs/assets/destinations/new-york-city-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 57562,
+        "sha256": "86443bb10333b5d831807497d2cbe19edd6866cfbdac34828a79a0f12aa4a0f8"
+      },
+      {
+        "path": "docs/assets/destinations/new-york-city-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 83147,
+        "sha256": "4c9d8a4de6fea669cdad1ce78ff78e77b6720e5e3ad8fff65e9929ade7bc37d8"
+      },
+      {
+        "path": "docs/assets/destinations/new-york-city-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 15680,
+        "sha256": "caeca94fe82a5a35505054ab355d8eaf38c65bd92128deedc89973d2f32827aa"
+      },
+      {
+        "path": "docs/assets/destinations/new-york-city-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 22916,
+        "sha256": "a1e3d5cde106d7f432984b1d2d22b477ede773de750c15719baad448e2a6af1d"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Aircraft_Carrier_USS_Intrepid_CV-11_June_2019.jpg"
+  },
+  {
+    "destination": "Long Island: Aviation Museums, Jones Beach & the Gold Coast",
+    "title": "At American Airpower Museum 2024 029 - Douglas C-47 Skytrain.jpg",
+    "photographer": "Mike Peel",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:At_American_Airpower_Museum_2024_029_-_Douglas_C-47_Skytrain.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes; share-alike applies.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A Douglas C-47 Skytrain with the nose art Second Chance inside a hangar at the American Airpower Museum",
+    "files": [
+      {
+        "path": "docs/assets/destinations/long-island-ny-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 108648,
+        "sha256": "dda9cf62871545bfe0354ac9ec8f80f1f0adfce4b25be0489392c056bcf37fa1"
+      },
+      {
+        "path": "docs/assets/destinations/long-island-ny-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 149513,
+        "sha256": "6e26f5f846d600095f46c47da93d92f90295b287b5a1478b82f4a493dff102e2"
+      },
+      {
+        "path": "docs/assets/destinations/long-island-ny-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 37202,
+        "sha256": "be7bb87842a4e578a333852a4821768feba1c48b6aabf9e86b98233d444ed9a7"
+      },
+      {
+        "path": "docs/assets/destinations/long-island-ny-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 45939,
+        "sha256": "1563931c53f666f6f15e272dceafdcd5eaa0956d4482f880f1c1365f9050d7ac"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:At_American_Airpower_Museum_2024_029_-_Douglas_C-47_Skytrain.jpg"
   }
 ]

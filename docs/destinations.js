@@ -10174,7 +10174,6 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "NY",
  "region": "Northeast",
- "draft": true,
  "photo": {
   "slug": "new-york-city",
   "alt": "The aircraft carrier USS Intrepid moored on the Hudson River in New York, with fighter jets on its flight deck",
@@ -10221,7 +10220,6 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "NY",
  "region": "Northeast",
- "draft": true,
  "photo": {
   "slug": "long-island-ny",
   "alt": "A Douglas C-47 Skytrain with the nose art Second Chance inside a hangar at the American Airpower Museum",
