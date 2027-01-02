@@ -6523,5 +6523,41 @@
   "h": 640,
   "caption": "The Old North Bridge in Concord.",
   "credit_html": "Old North Bridge, Concord (20250726- DSC0706), Jmeola2025, via <a href=\"https://commons.wikimedia.org/wiki/File:20250726-_DSC0706.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+ },
+ "miami": {
+  "slug": "miami",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "A row of pastel Art Deco hotels along Ocean Drive in South Beach under a deep blue sky, with palm trees in front",
+  "w": 960,
+  "h": 640,
+  "caption": "Art Deco hotels on Ocean Drive in South Beach.",
+  "credit_html": "Art Deco Hotels Ocean Drive South Beach, Phillip Pessar, via <a href=\"https://commons.wikimedia.org/wiki/File:Art_Deco_Hotels_Ocean_Drive_South_Beach.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+ },
+ "coral-gables-coconut-grove": {
+  "slug": "coral-gables-coconut-grove",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The main tower of the Biltmore Hotel in Coral Gables rising above palm trees and lawn against a clear blue sky",
+  "w": 960,
+  "h": 640,
+  "caption": "The Biltmore Hotel tower in Coral Gables.",
+  "credit_html": "Coral Gables - The Biltmore Hotel, P. Hughes, via <a href=\"https://commons.wikimedia.org/wiki/File:Coral_Gables_-_The_Biltmore_Hotel.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+ },
+ "boca-raton": {
+  "slug": "boca-raton",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "Palm trees and pink and cream Mediterranean-style buildings around the Mizner Park plaza in Boca Raton",
+  "w": 960,
+  "h": 640,
+  "caption": "The Mizner Park plaza in Boca Raton.",
+  "credit_html": "Mizner Park Apartments on plaza - Boca Raton Florida, Brett VA, via <a href=\"https://commons.wikimedia.org/wiki/File:Mizner_Park_Apartments_on_plaza_-_Boca_Raton_Florida.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
  }
 }

@@ -10429,10 +10429,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "FL",
  "region": "Southeast",
- "draft": true,
  "photo": {
   "slug": "miami",
-  "alt": "PHOTO ALT miami",
+  "alt": "A row of pastel Art Deco hotels along Ocean Drive in South Beach under a deep blue sky, with palm trees in front",
   "pos": "50% 50%"
  }
 }
@@ -10466,10 +10465,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "FL",
  "region": "Southeast",
- "draft": true,
  "photo": {
   "slug": "coral-gables-coconut-grove",
-  "alt": "PHOTO ALT coral-gables-coconut-grove",
+  "alt": "The main tower of the Biltmore Hotel in Coral Gables rising above palm trees and lawn against a clear blue sky",
   "pos": "50% 50%"
  }
 }
@@ -10523,10 +10521,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "FL",
  "region": "Southeast",
- "draft": true,
  "photo": {
   "slug": "boca-raton",
-  "alt": "PHOTO ALT boca-raton",
+  "alt": "Palm trees and pink and cream Mediterranean-style buildings around the Mizner Park plaza in Boca Raton",
   "pos": "50% 50%"
  }
 }

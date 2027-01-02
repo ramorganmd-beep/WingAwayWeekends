@@ -17052,5 +17052,86 @@
         "path": "docs/assets/destinations/lexington-concord-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Miami & South Beach: Art Deco, Wynwood & Little Havana",
+    "title": "Art Deco Hotels Ocean Drive South Beach.jpg",
+    "photographer": "Phillip Pessar",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Art_Deco_Hotels_Ocean_Drive_South_Beach.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A row of pastel Art Deco hotels along Ocean Drive in South Beach under a deep blue sky, with palm trees in front",
+    "files": [
+      {
+        "path": "docs/assets/destinations/miami-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/miami-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/miami-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/miami-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Coral Gables, Coconut Grove & Key Biscayne: Gardens, Villas & Everglades",
+    "title": "Coral Gables - The Biltmore Hotel.jpg",
+    "photographer": "P. Hughes",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Coral_Gables_-_The_Biltmore_Hotel.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The main tower of the Biltmore Hotel in Coral Gables rising above palm trees and lawn against a clear blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/coral-gables-coconut-grove-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/coral-gables-coconut-grove-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/coral-gables-coconut-grove-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/coral-gables-coconut-grove-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Boca Raton: Mizner Park, Red Reef & Morikami Gardens",
+    "title": "Mizner Park Apartments on plaza - Boca Raton Florida.jpg",
+    "photographer": "Brett VA",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Mizner_Park_Apartments_on_plaza_-_Boca_Raton_Florida.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Palm trees and pink and cream Mediterranean-style buildings around the Mizner Park plaza in Boca Raton",
+    "files": [
+      {
+        "path": "docs/assets/destinations/boca-raton-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/boca-raton-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/boca-raton-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/boca-raton-480.jpg"
+      }
+    ]
   }
 ]
