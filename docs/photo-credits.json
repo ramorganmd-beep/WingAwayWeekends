@@ -16944,5 +16944,32 @@
         "path": "docs/assets/destinations/long-island-ny-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Westchester & Tarrytown: Mansions, Sleepy Hollow & the Hudson",
+    "title": "Broadway in Sleepy Hollow with Old Dutch Church and milestone.jpg",
+    "photographer": "Irina S.B.",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Broadway_in_Sleepy_Hollow_with_Old_Dutch_Church_and_milestone.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The green Old Dutch Church of Sleepy Hollow sign beside Broadway, with the stone church and its iron fence behind it in autumn",
+    "files": [
+      {
+        "path": "docs/assets/destinations/westchester-tarrytown-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/westchester-tarrytown-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/westchester-tarrytown-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/westchester-tarrytown-480.jpg"
+      }
+    ]
   }
 ]

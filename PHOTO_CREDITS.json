@@ -17498,5 +17498,49 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:At_American_Airpower_Museum_2024_029_-_Douglas_C-47_Skytrain.jpg"
+  },
+  {
+    "destination": "Westchester & Tarrytown: Mansions, Sleepy Hollow & the Hudson",
+    "title": "Broadway in Sleepy Hollow with Old Dutch Church and milestone.jpg",
+    "photographer": "Irina S.B.",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Broadway_in_Sleepy_Hollow_with_Old_Dutch_Church_and_milestone.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The green Old Dutch Church of Sleepy Hollow sign beside Broadway, with the stone church and its iron fence behind it in autumn",
+    "files": [
+      {
+        "path": "docs/assets/destinations/westchester-tarrytown-960.webp",
+        "width": 960,
+        "height": 640,
+        "bytes": 144756,
+        "sha256": "71a95eadad8e1e73aa7c9352dafcfd968bf853fa22c08613518549bd343eb75f"
+      },
+      {
+        "path": "docs/assets/destinations/westchester-tarrytown-960.jpg",
+        "width": 960,
+        "height": 640,
+        "bytes": 169519,
+        "sha256": "a4b90bedd64f07efb301acf2dfb938d89ba9856d41860332bed36d639055ce1a"
+      },
+      {
+        "path": "docs/assets/destinations/westchester-tarrytown-480.webp",
+        "width": 480,
+        "height": 320,
+        "bytes": 47760,
+        "sha256": "e98e645ffaf5681c140f39ed99fd3adf2dc305f11f2a024ea1f7811df3af1ae2"
+      },
+      {
+        "path": "docs/assets/destinations/westchester-tarrytown-480.jpg",
+        "width": 480,
+        "height": 320,
+        "bytes": 50637,
+        "sha256": "89d6ec1539ebb5c354af0171ccb8ef6d5b381f2c4f0bf42dcc390fb9f34e6535"
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Broadway_in_Sleepy_Hollow_with_Old_Dutch_Church_and_milestone.jpg"
   }
 ]

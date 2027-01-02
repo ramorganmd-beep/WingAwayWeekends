@@ -10256,10 +10256,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "NY",
  "region": "Northeast",
- "draft": true,
  "photo": {
   "slug": "westchester-tarrytown",
-  "alt": "PHOTO ALT westchester-tarrytown",
+  "alt": "The green Old Dutch Church of Sleepy Hollow sign beside Broadway, with the stone church and its iron fence behind it in autumn",
   "pos": "50% 50%"
  }
 }
