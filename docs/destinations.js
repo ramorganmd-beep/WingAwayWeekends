@@ -10945,10 +10945,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "PA",
  "region": "Mid-Atlantic",
- "draft": true,
  "photo": {
   "slug": "philadelphia",
-  "alt": "PHOTO ALT philadelphia",
+  "alt": "Independence Hall in Philadelphia at night, its white clock tower lit against a dark sky above the red brick building",
   "pos": "50% 50%"
  }
 }

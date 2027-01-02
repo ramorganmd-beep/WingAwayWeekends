@@ -17241,5 +17241,32 @@
         "path": "docs/assets/destinations/valley-forge-main-line-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Philadelphia: History, Art & Food",
+    "title": "Independence Hall at Night.jpg",
+    "photographer": "Abhiram Juvvadi",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Independence_Hall_at_Night.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Independence Hall in Philadelphia at night, its white clock tower lit against a dark sky above the red brick building",
+    "files": [
+      {
+        "path": "docs/assets/destinations/philadelphia-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/philadelphia-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/philadelphia-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/philadelphia-480.jpg"
+      }
+    ]
   }
 ]

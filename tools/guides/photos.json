@@ -6607,5 +6607,17 @@
   "h": 640,
   "caption": "The National Memorial Arch at Valley Forge.",
   "credit_html": "Valley Forge National Historical Park - National Memorial Arch, P. Hughes, via <a href=\"https://commons.wikimedia.org/wiki/File:Valley_Forge_National_Historical_Park_-_National_Memorial_Arch.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+ },
+ "philadelphia": {
+  "slug": "philadelphia",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "Independence Hall in Philadelphia at night, its white clock tower lit against a dark sky above the red brick building",
+  "w": 960,
+  "h": 640,
+  "caption": "Independence Hall at night.",
+  "credit_html": "Independence Hall at Night, Abhiram Juvvadi, via <a href=\"https://commons.wikimedia.org/wiki/File:Independence_Hall_at_Night.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Resized for display."
  }
 }
