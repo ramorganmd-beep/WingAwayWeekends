@@ -265,7 +265,7 @@ GROUND = {
         'norental': 'No: plan on a car or rideshare',
         'checked': 'Jan 2027',
     },
-    'long-island': {
+    'long-island-ny': {
         'fbo': 'APP Jet Center 631-752-9022 and Modern Aviation 631-843-9488',
         'crew': 'Not confirmed; ask the FBO',
         'rental': 'Not confirmed; ask the FBO',

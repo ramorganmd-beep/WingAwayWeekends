@@ -16890,5 +16890,59 @@
         "path": "docs/assets/destinations/hickory-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "New York City: Manhattan, Museums & the Waterfront",
+    "title": "Aircraft Carrier USS Intrepid CV-11 June 2019.jpg",
+    "photographer": "Stefan Kemmerling",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Aircraft_Carrier_USS_Intrepid_CV-11_June_2019.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes; share-alike applies.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The aircraft carrier USS Intrepid moored on the Hudson River in New York, with fighter jets on its flight deck",
+    "files": [
+      {
+        "path": "docs/assets/destinations/new-york-city-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/new-york-city-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/new-york-city-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/new-york-city-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Long Island: Aviation Museums, Jones Beach & the Gold Coast",
+    "title": "At American Airpower Museum 2024 029 - Douglas C-47 Skytrain.jpg",
+    "photographer": "Mike Peel",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:At_American_Airpower_Museum_2024_029_-_Douglas_C-47_Skytrain.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes; share-alike applies.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "A Douglas C-47 Skytrain with the nose art Second Chance inside a hangar at the American Airpower Museum",
+    "files": [
+      {
+        "path": "docs/assets/destinations/long-island-ny-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/long-island-ny-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/long-island-ny-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/long-island-ny-480.jpg"
+      }
+    ]
   }
 ]

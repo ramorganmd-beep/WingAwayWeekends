@@ -10177,7 +10177,7 @@ window.WINGAWAY_DESTINATIONS=[
  "draft": true,
  "photo": {
   "slug": "new-york-city",
-  "alt": "PHOTO ALT new-york-city",
+  "alt": "The aircraft carrier USS Intrepid moored on the Hudson River in New York, with fighter jets on its flight deck",
   "pos": "50% 50%"
  }
 }
@@ -10195,7 +10195,7 @@ window.WINGAWAY_DESTINATIONS=[
   "Beach",
   "History"
  ],
- "guide": "long-island/",
+ "guide": "long-island-ny/",
  "mainDist": "1 mile east of Farmingdale",
  "alts": [
   {
@@ -10223,8 +10223,8 @@ window.WINGAWAY_DESTINATIONS=[
  "region": "Northeast",
  "draft": true,
  "photo": {
-  "slug": "long-island",
-  "alt": "PHOTO ALT long-island",
+  "slug": "long-island-ny",
+  "alt": "A Douglas C-47 Skytrain with the nose art Second Chance inside a hangar at the American Airpower Museum",
   "pos": "50% 50%"
  }
 }

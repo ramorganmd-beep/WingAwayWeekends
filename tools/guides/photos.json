@@ -6451,5 +6451,29 @@
   "h": 640,
   "caption": "First Avenue in downtown Hickory, with the Carolina Theatre.",
   "credit_html": "Old theater in Hickory, NC, Vitusha232, public domain, via <a href=\"https://commons.wikimedia.org/wiki/File:Old_theater_in_Hickory,_NC.jpg\">Wikimedia Commons</a>. Cropped and resized for display."
+ },
+ "new-york-city": {
+  "slug": "new-york-city",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The aircraft carrier USS Intrepid moored on the Hudson River in New York, with fighter jets on its flight deck",
+  "w": 960,
+  "h": 640,
+  "caption": "The USS Intrepid, home of the Intrepid Sea, Air & Space Museum, on the Hudson River.",
+  "credit_html": "Aircraft Carrier USS Intrepid CV-11 June 2019, Stefan Kemmerling, via <a href=\"https://commons.wikimedia.org/wiki/File:Aircraft_Carrier_USS_Intrepid_CV-11_June_2019.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display; share-alike applies."
+ },
+ "long-island-ny": {
+  "slug": "long-island-ny",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "A Douglas C-47 Skytrain with the nose art Second Chance inside a hangar at the American Airpower Museum",
+  "w": 960,
+  "h": 640,
+  "caption": "A C-47 Skytrain at the American Airpower Museum in Farmingdale.",
+  "credit_html": "At American Airpower Museum 2024 029 - Douglas C-47 Skytrain, Mike Peel (www.mikepeel.net), via <a href=\"https://commons.wikimedia.org/wiki/File:At_American_Airpower_Museum_2024_029_-_Douglas_C-47_Skytrain.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display; share-alike applies."
  }
 }
