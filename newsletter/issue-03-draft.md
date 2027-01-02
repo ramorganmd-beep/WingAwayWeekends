@@ -111,9 +111,9 @@ Leaving the U.S. is a separate step: file departure eAPIS, then wait for CBP dep
 [Read the Flying to the Bahamas checklist →](https://wingawayweekends.com/flying-to-the-bahamas/)
 [Flying to the U.S. from Canada →](https://wingawayweekends.com/flying-to-the-us-from-canada/)
 
-## Now 534 guides, and two new tools
+## Now 537 guides, and two new tools
 
-The site has grown to **534 getaways** across the U.S., Canada, Mexico and the Bahamas, including Hilo, Oahu and Maui in Hawaii, Anchorage, and in Atlantic Canada Fredericton, Gander, Yarmouth and Moncton with the tidal flowerpot rocks of Hopewell Rocks.
+The site has grown to **537 getaways** across the U.S., Canada, Mexico and the Bahamas, including Hilo, Oahu and Maui in Hawaii, Anchorage, and in Atlantic Canada Fredericton, Gander, Yarmouth and Moncton with the tidal flowerpot rocks of Hopewell Rocks.
 
 The newest five came from pilot suggestions: **Troy, Ohio** (the WACO Air Museum and its September fly-in, with a note that Waco Field is a short grass strip), **Springfield, Ohio** (a 9,010-ft runway and the Dawn Patrol WWI fly-in), **Ramona, California** (backcountry wine country and a towered airport), **Mountain Empire, Virginia** (Appalachian Trail country, Mount Rogers and the Grayson Highlands ponies) and **Urbana, Ohio** (a B-17 restoration at the airport itself, at the Champaign Aviation Museum).
 
@@ -122,7 +122,7 @@ The newest five came from pilot suggestions: **Troy, Ohio** (the WACO Air Museum
 
 ## A pilot Q&A on every guide
 
-All 534 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
+All 537 guides now end with a short Q&A built from what we've checked: which airport to use, which FBO, whether there's a crew car, how to get into town, whether you need a rental car, and what to know before you fly in. Canada and Bahamas guides add the customs steps both ways.
 
 ## Send us a pilot report
 
