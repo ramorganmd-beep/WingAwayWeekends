@@ -10567,10 +10567,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "CO",
  "region": "Mountain West",
- "draft": true,
  "photo": {
   "slug": "denver",
-  "alt": "PHOTO ALT denver",
+  "alt": "The Denver skyline lit up at night, with a tall office tower and other downtown buildings above the city lights",
   "pos": "50% 50%"
  }
 }
@@ -10624,10 +10623,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "CO",
  "region": "Mountain West",
- "draft": true,
  "photo": {
   "slug": "boulder",
-  "alt": "PHOTO ALT boulder",
+  "alt": "The Flatirons above Boulder glowing orange at sunrise in winter, with snow on the pines below",
   "pos": "50% 50%"
  }
 }
@@ -10671,10 +10669,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "CO",
  "region": "Mountain West",
- "draft": true,
  "photo": {
   "slug": "golden-red-rocks",
-  "alt": "PHOTO ALT golden-red-rocks",
+  "alt": "Rows of curved seating at Red Rocks Amphitheatre beside a huge tilted red sandstone rock under a blue sky",
   "pos": "50% 50%"
  }
 }

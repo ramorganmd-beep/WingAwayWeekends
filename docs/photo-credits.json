@@ -17133,5 +17133,86 @@
         "path": "docs/assets/destinations/boca-raton-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Denver: Art Museum, Larimer Square & the Botanic Gardens",
+    "title": "2006-07-14-Denver Skyline Midnight.jpg",
+    "photographer": "Matt Wright",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:2006-07-14-Denver_Skyline_Midnight.jpg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Denver skyline lit up at night, with a tall office tower and other downtown buildings above the city lights",
+    "files": [
+      {
+        "path": "docs/assets/destinations/denver-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/denver-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/denver-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/denver-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Boulder: Pearl Street, Chautauqua & the Flatirons",
+    "title": "Flatirons Sunrise.jpg",
+    "photographer": "Tyler Cipriani",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Flatirons above Boulder glowing orange at sunrise in winter, with snow on the pines below",
+    "files": [
+      {
+        "path": "docs/assets/destinations/boulder-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/boulder-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/boulder-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/boulder-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Golden & Red Rocks: Amphitheatre, Railroad Museum & Buffalo Bill",
+    "title": "Red Rocks Amphitheatre, Colorado 3.jpg",
+    "photographer": "Sarbjit Bahga",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Red_Rocks_Amphitheatre,_Colorado_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Rows of curved seating at Red Rocks Amphitheatre beside a huge tilted red sandstone rock under a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/golden-red-rocks-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/golden-red-rocks-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/golden-red-rocks-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/golden-red-rocks-480.jpg"
+      }
+    ]
   }
 ]

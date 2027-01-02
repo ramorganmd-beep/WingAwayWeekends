@@ -6559,5 +6559,41 @@
   "h": 640,
   "caption": "The Mizner Park plaza in Boca Raton.",
   "credit_html": "Mizner Park Apartments on plaza - Boca Raton Florida, Brett VA, via <a href=\"https://commons.wikimedia.org/wiki/File:Mizner_Park_Apartments_on_plaza_-_Boca_Raton_Florida.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a>. Cropped and resized for display."
+ },
+ "denver": {
+  "slug": "denver",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The Denver skyline lit up at night, with a tall office tower and other downtown buildings above the city lights",
+  "w": 960,
+  "h": 640,
+  "caption": "The Denver skyline at night (photo from 2006).",
+  "credit_html": "2006-07-14-Denver Skyline Midnight, Matt Wright, via <a href=\"https://commons.wikimedia.org/wiki/File:2006-07-14-Denver_Skyline_Midnight.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\">CC BY-SA 2.5</a>. Photo taken in 2006. Cropped and resized for display."
+ },
+ "boulder": {
+  "slug": "boulder",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The Flatirons above Boulder glowing orange at sunrise in winter, with snow on the pines below",
+  "w": 960,
+  "h": 640,
+  "caption": "The Flatirons at sunrise, seen from Chautauqua.",
+  "credit_html": "Flatirons Sunrise, Tyler Cipriani, via <a href=\"https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+ },
+ "golden-red-rocks": {
+  "slug": "golden-red-rocks",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "Rows of curved seating at Red Rocks Amphitheatre beside a huge tilted red sandstone rock under a blue sky",
+  "w": 960,
+  "h": 640,
+  "caption": "Red Rocks Amphitheatre and its sandstone monolith.",
+  "credit_html": "Red Rocks Amphitheatre, Colorado 3, Sarbjit Bahga, via <a href=\"https://commons.wikimedia.org/wiki/File:Red_Rocks_Amphitheatre,_Colorado_3.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
  }
 }

@@ -17806,5 +17806,137 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:Mizner_Park_Apartments_on_plaza_-_Boca_Raton_Florida.jpg"
+  },
+  {
+    "destination": "Denver: Art Museum, Larimer Square & the Botanic Gardens",
+    "title": "2006-07-14-Denver Skyline Midnight.jpg",
+    "photographer": "Matt Wright",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:2006-07-14-Denver_Skyline_Midnight.jpg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Denver skyline lit up at night, with a tall office tower and other downtown buildings above the city lights",
+    "files": [
+      {
+        "path": "docs/assets/destinations/denver-960.webp",
+        "bytes": 67880,
+        "sha256": "f5a309d4fff6639bd4c26f0751ec7b03bf68d2f46ace96db53e2d76174a3c4ee",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/denver-960.jpg",
+        "bytes": 98424,
+        "sha256": "19f69ed7c1a24f273601561c2420a32702901e1ca22be1a904c014d7b32f4491",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/denver-480.webp",
+        "bytes": 26404,
+        "sha256": "0f369a537b1b8ddd8c0795aed6f90e5509b63343cba0682435bfa14fef5ce213",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "path": "docs/assets/destinations/denver-480.jpg",
+        "bytes": 32872,
+        "sha256": "a0ee6af8d28771a0897ff0f2028a486d7a5d21e120aaf2888728085a18700265",
+        "width": 480,
+        "height": 320
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:2006-07-14-Denver_Skyline_Midnight.jpg"
+  },
+  {
+    "destination": "Boulder: Pearl Street, Chautauqua & the Flatirons",
+    "title": "Flatirons Sunrise.jpg",
+    "photographer": "Tyler Cipriani",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Flatirons above Boulder glowing orange at sunrise in winter, with snow on the pines below",
+    "files": [
+      {
+        "path": "docs/assets/destinations/boulder-960.webp",
+        "bytes": 145016,
+        "sha256": "d7eb394ea8e40f3d0a427dd76043aaee0eef4dc848cdd62b8cedf70bf1909058",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/boulder-960.jpg",
+        "bytes": 161534,
+        "sha256": "da7209be73fcf0d65f781c7ca1ed915a3f8bebfe19775d8a046722ad758533ea",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/boulder-480.webp",
+        "bytes": 38988,
+        "sha256": "32df3d4cfef90b2121776077a695ceb1f073dc660d7f62abb53d85dc32a2a873",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "path": "docs/assets/destinations/boulder-480.jpg",
+        "bytes": 42845,
+        "sha256": "db04f364447021d51cb2dc698c81466cdc8a9fad42f8d98e45cbdd449ed34e3a",
+        "width": 480,
+        "height": 320
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Flatirons_Sunrise.jpg"
+  },
+  {
+    "destination": "Golden & Red Rocks: Amphitheatre, Railroad Museum & Buffalo Bill",
+    "title": "Red Rocks Amphitheatre, Colorado 3.jpg",
+    "photographer": "Sarbjit Bahga",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Red_Rocks_Amphitheatre,_Colorado_3.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "Rows of curved seating at Red Rocks Amphitheatre beside a huge tilted red sandstone rock under a blue sky",
+    "files": [
+      {
+        "path": "docs/assets/destinations/golden-red-rocks-960.webp",
+        "bytes": 84106,
+        "sha256": "15c1ade67c2a860d0c0a22b60526882bcc48a23a94b091ab467bd29f3abfd0cf",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/golden-red-rocks-960.jpg",
+        "bytes": 116600,
+        "sha256": "93270e64e7bf337fd55987bcea8674d74a9f19786c5b3b465b0b4cf27dad33c3",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/golden-red-rocks-480.webp",
+        "bytes": 28874,
+        "sha256": "aae0b6c6ade003cfeddbaa015953f27fe6c9715f47453d58d82ba4d8255f6aed",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "path": "docs/assets/destinations/golden-red-rocks-480.jpg",
+        "bytes": 35949,
+        "sha256": "c4dba1c249826abec4815f1bd2b0902321d68602b5cffed9c882edb7198cef32",
+        "width": 480,
+        "height": 320
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Red_Rocks_Amphitheatre,_Colorado_3.jpg"
   }
 ]
