@@ -34,7 +34,7 @@ GUIDE = {'slug': 'washington-dc',
                      'because of a building, and that deer and birds are on and around the airport. DC Metro Aviation Services (301-963-8043) is the '
                      "listed FBO, and its own listing calls the field the closest general aviation airport to the nation's capital. We did not "
                      'verify fuel prices, fees, crew cars or hours: call ahead.',
-            'fbo': ['DC Metro Aviation Services', '301-963-8043 · UNICOM 123.075', 'Listed on AirNav', 'https://www.airnav.com/airport/KGAI'],
+            'fbo': ['DC Metro Aviation Services', 'Listed on AirNav · UNICOM 123.075', '301-963-8043', 'https://www.airnav.com/airport/KGAI'],
             'notes': ['SFRA: KGAI is about 20 nm from the DCA VOR/DME by our calculation, so it is inside the DC SFRA. Read <a href="#sfra">the SFRA '
                       'section</a> before you go.',
                       'Runway 14/32 is 4,202 ft by 75 ft with no tower: check your performance numbers and the noise abatement departure.',

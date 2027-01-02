@@ -30,7 +30,7 @@ GUIDE = {'slug': 'hickory',
                      'delivery then comes from Atlanta Center on 124.25. The City of Hickory runs the FBO (828-327-0147, 130.15) and lists fuel, '
                      'ground handling, a passenger terminal and lounge and flight training. AirNav lists 100LL and Jet A prices updated in December '
                      '2026. We did not verify fees, crew cars or hours: call ahead.',
-            'fbo': ['City of Hickory (airport FBO)', '828-327-0147 · 130.15', 'Listed on AirNav', 'https://www.airnav.com/airport/KHKY'],
+            'fbo': ['City of Hickory (airport FBO)', 'Listed on AirNav · 130.15', '828-327-0147', 'https://www.airnav.com/airport/KHKY'],
             'notes': ['Tower hours are listed 0700-2100: confirm them for an early or late arrival.',
                       'AirNav lists the airport closed to unscheduled air carrier operations with more than 30 passenger seats except with 24-hour '
                       'PPR; that does not apply to light GA.'],

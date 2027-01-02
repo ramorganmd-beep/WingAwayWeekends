@@ -10114,4 +10114,155 @@ window.WINGAWAY_DESTINATIONS=[
   "pos": "50% 50%"
  }
 }
+,
+{
+ "name": "New York City: Manhattan, Museums & the Waterfront",
+ "state": "New York",
+ "airport": "KTEB",
+ "rwy": 6997,
+ "lat": 40.8501,
+ "lon": -74.0608,
+ "desc": "The Met, the Intrepid, the High Line and the waterfront from Teterboro, the closest general aviation airport to Manhattan.",
+ "tags": [
+  "Museums",
+  "Dining",
+  "Aviation museums"
+ ],
+ "guide": "new-york-city/",
+ "mainDist": "1 mile southwest of Teterboro, NJ",
+ "alts": [
+  {
+   "code": "KHPN",
+   "name": "Westchester County Airport",
+   "dist": "3 miles northeast of White Plains",
+   "rwy": 6549,
+   "fbo": "Signature Aviation (East) 914-682-7770",
+   "note": "Tower listed 0600-2300. For Tarrytown and Sleepy Hollow; a train or drive to the city. See our Westchester guide.",
+   "lat": 41.067,
+   "lon": -73.7076
+  },
+  {
+   "code": "KFRG",
+   "name": "Republic Airport",
+   "dist": "1 mile east of Farmingdale",
+   "rwy": 6833,
+   "fbo": "APP Jet Center 631-752-9022",
+   "note": "Tower listed 0700-2300. For Long Island and two aviation museums. See our Long Island guide.",
+   "lat": 40.7293,
+   "lon": -73.4134
+  },
+  {
+   "code": "KMMU",
+   "name": "Morristown Municipal Airport",
+   "dist": "3 miles east of Morristown",
+   "rwy": 5998,
+   "fbo": "Atlantic Aviation 973-401-1900",
+   "note": "Tower listed 0645-2230. See our Morristown guide.",
+   "lat": 40.7993,
+   "lon": -74.4149
+  },
+  {
+   "code": "KCDW",
+   "name": "Essex County Airport",
+   "dist": "2 miles north of Caldwell",
+   "rwy": 4552,
+   "fbo": "Air Bound 973-575-1833",
+   "note": "Tower listed 0700-2300; 4,552-ft runway and a landing fee.",
+   "lat": 40.8752,
+   "lon": -74.2814
+  }
+ ],
+ "stateCode": "NY",
+ "region": "Northeast",
+ "draft": true,
+ "photo": {
+  "slug": "new-york-city",
+  "alt": "PHOTO ALT new-york-city",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Long Island: Aviation Museums, Jones Beach & the Gold Coast",
+ "state": "New York",
+ "airport": "KFRG",
+ "rwy": 6833,
+ "lat": 40.7293,
+ "lon": -73.4134,
+ "desc": "The American Airpower Museum, the Cradle of Aviation, Sagamore Hill and Jones Beach from Republic Airport.",
+ "tags": [
+  "Aviation museums",
+  "Beach",
+  "History"
+ ],
+ "guide": "long-island/",
+ "mainDist": "1 mile east of Farmingdale",
+ "alts": [
+  {
+   "code": "KISP",
+   "name": "Long Island MacArthur Airport",
+   "dist": "40 miles east of New York",
+   "rwy": 7006,
+   "fbo": "Modern Aviation 631-588-0303",
+   "note": "Tower listed 0600-2400; 7,006-ft runway and a landing fee. Farther east on the island.",
+   "lat": 40.7961,
+   "lon": -73.1007
+  },
+  {
+   "code": "KTEB",
+   "name": "Teterboro Airport",
+   "dist": "1 mile southwest of Teterboro, NJ",
+   "rwy": 6997,
+   "fbo": "Jet Aviation 201-462-4000",
+   "note": "For Manhattan. See our New York City guide.",
+   "lat": 40.8501,
+   "lon": -74.0608
+  }
+ ],
+ "stateCode": "NY",
+ "region": "Northeast",
+ "draft": true,
+ "photo": {
+  "slug": "long-island",
+  "alt": "PHOTO ALT long-island",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Westchester & Tarrytown: Mansions, Sleepy Hollow & the Hudson",
+ "state": "New York",
+ "airport": "KHPN",
+ "rwy": 6549,
+ "lat": 41.067,
+ "lon": -73.7076,
+ "desc": "Lyndhurst, Sleepy Hollow and Rockefeller State Park Preserve from Westchester County Airport.",
+ "tags": [
+  "History",
+  "Outdoors",
+  "Dining"
+ ],
+ "guide": "westchester-tarrytown/",
+ "mainDist": "3 miles northeast of White Plains",
+ "alts": [
+  {
+   "code": "KTEB",
+   "name": "Teterboro Airport",
+   "dist": "1 mile southwest of Teterboro, NJ",
+   "rwy": 6997,
+   "fbo": "Jet Aviation 201-462-4000",
+   "note": "For Manhattan. See our New York City guide.",
+   "lat": 40.8501,
+   "lon": -74.0608
+  }
+ ],
+ "stateCode": "NY",
+ "region": "Northeast",
+ "draft": true,
+ "photo": {
+  "slug": "westchester-tarrytown",
+  "alt": "PHOTO ALT westchester-tarrytown",
+  "pos": "50% 50%"
+ }
+}
 ];
