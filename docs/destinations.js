@@ -10997,4 +10997,155 @@ window.WINGAWAY_DESTINATIONS=[
   "pos": "50% 50%"
  }
 }
+,
+{
+ "name": "Tampa: Ybor City, Riverwalk & Busch Gardens",
+ "state": "Florida",
+ "airport": "KTPF",
+ "rwy": 3583,
+ "lat": 27.9156,
+ "lon": -82.4493,
+ "desc": "Ybor City, the Tampa Riverwalk, the Florida Aquarium and Busch Gardens from Peter O. Knight Airport on Davis Islands.",
+ "tags": [
+  "Dining",
+  "History",
+  "Family"
+ ],
+ "guide": "tampa/",
+ "mainDist": "about 3 miles south of downtown Tampa",
+ "alts": [
+  {
+   "code": "KVDF",
+   "name": "Tampa Executive Airport",
+   "dist": "6 miles east of Tampa",
+   "rwy": 5000,
+   "fbo": "Skyport Aviation 813-626-1515",
+   "note": "Untowered; 5,000-ft runway. AirNav lists noise abatement for runway 18.",
+   "lat": 28.014,
+   "lon": -82.3453
+  },
+  {
+   "code": "KTPA",
+   "name": "Tampa International Airport",
+   "dist": "6 miles west of Tampa",
+   "rwy": 11002,
+   "fbo": "Sheltair 813-319-8000; Signature Aviation 813-870-3813",
+   "note": "Towered Class B airport with an 11,002-ft runway and two FBOs. Expect a busy ramp and airline traffic.",
+   "lat": 27.9755,
+   "lon": -82.5332
+  },
+  {
+   "code": "KPIE",
+   "name": "St. Petersburg-Clearwater International Airport",
+   "dist": "8 miles north of St. Petersburg",
+   "rwy": 9730,
+   "fbo": "Sheltair 727-530-3453; Signature Aviation 727-531-1441",
+   "note": "Towered 0600-2300 per AirNav; 9,730-ft runway. See our Clearwater Beach guide.",
+   "lat": 27.9102,
+   "lon": -82.6874
+  }
+ ],
+ "stateCode": "FL",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {
+  "slug": "tampa",
+  "alt": "PHOTO ALT tampa",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Clearwater Beach & Tarpon Springs: Beaches, Sponge Docks & Dunedin",
+ "state": "Florida",
+ "airport": "KCLW",
+ "rwy": 4108,
+ "lat": 27.9767,
+ "lon": -82.7587,
+ "desc": "Clearwater Beach, the Tarpon Springs Sponge Docks, Honeymoon Island and Dunedin from Clearwater Executive Airport.",
+ "tags": [
+  "Beach",
+  "Dining",
+  "Outdoors"
+ ],
+ "guide": "clearwater-tarpon-springs/",
+ "mainDist": "3 miles northeast of Clearwater",
+ "alts": [
+  {
+   "code": "KPIE",
+   "name": "St. Petersburg-Clearwater International Airport",
+   "dist": "8 miles north of St. Petersburg",
+   "rwy": 9730,
+   "fbo": "Sheltair 727-530-3453; Signature Aviation 727-531-1441",
+   "note": "Towered 0600-2300 per AirNav; 9,730-ft runway and customs listed on the FBO pages. The big-runway option.",
+   "lat": 27.9102,
+   "lon": -82.6874
+  },
+  {
+   "code": "KSPG",
+   "name": "Albert Whitted Airport",
+   "dist": "downtown St. Petersburg",
+   "rwy": 3676,
+   "fbo": "FBO listed on AirNav 727-824-2880",
+   "note": "Towered; 3,676-ft runway on the bay. See our St. Petersburg guide.",
+   "lat": 27.7651,
+   "lon": -82.627
+  }
+ ],
+ "stateCode": "FL",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {
+  "slug": "clearwater-tarpon-springs",
+  "alt": "PHOTO ALT clearwater-tarpon-springs",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Sarasota & Siesta Key: Ringling, St. Armands & the Beaches",
+ "state": "Florida",
+ "airport": "KSRQ",
+ "rwy": 9500,
+ "lat": 27.3946,
+ "lon": -82.5544,
+ "desc": "The Ringling Museum, St. Armands Circle, Selby Gardens and Siesta Key Beach from Sarasota Bradenton International Airport.",
+ "tags": [
+  "Museums",
+  "Beach",
+  "Gardens"
+ ],
+ "guide": "sarasota-siesta-key/",
+ "mainDist": "3 miles north of central Sarasota",
+ "alts": [
+  {
+   "code": "KVNC",
+   "name": "Venice Municipal Airport",
+   "dist": "2 miles south of Venice",
+   "rwy": 5640,
+   "fbo": "Skyport Aviation 941-485-1799; Florida Flight Maintenance 941-485-1149",
+   "note": "Untowered; AirNav lists noise abatement procedures (call the airport manager 941-486-2711). A quieter field south of Sarasota.",
+   "lat": 27.0705,
+   "lon": -82.4408
+  },
+  {
+   "code": "KSPG",
+   "name": "Albert Whitted Airport",
+   "dist": "downtown St. Petersburg",
+   "rwy": 3676,
+   "fbo": "FBO listed on AirNav 727-824-2880",
+   "note": "Towered; 3,676-ft runway across the bay. See our St. Petersburg guide.",
+   "lat": 27.7651,
+   "lon": -82.627
+  }
+ ],
+ "stateCode": "FL",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {
+  "slug": "sarasota-siesta-key",
+  "alt": "PHOTO ALT sarasota-siesta-key",
+  "pos": "50% 50%"
+ }
+}
 ];
