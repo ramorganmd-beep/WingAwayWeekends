@@ -43,6 +43,29 @@ window.WINGAWAY_DESTINATIONS=[
    "No rental car"
   ],
   "guide": "savannah/",
+ "mainDist": "7 miles northwest of Savannah",
+ "alts": [
+  {
+   "code": "KHXD",
+   "name": "Hilton Head Airport",
+   "dist": "3 miles east of Hilton Head Island (about 26 nm from KSAV)",
+   "rwy": 5000,
+   "fbo": "Signature Aviation 843-689-3200",
+   "note": "Towered 0700-2100 per AirNav. Choose it if your weekend is on the island.",
+   "lat": 32.2244,
+   "lon": -80.6975
+  },
+  {
+   "code": "KARW",
+   "name": "Beaufort Executive Airport",
+   "dist": "3 miles southeast of Beaufort, SC (about 33 nm from KSAV)",
+   "rwy": 3434,
+   "fbo": "Beaufort County Airport 843-255-2972",
+   "note": "Untowered. The short runway is the trade-off; check your numbers.",
+   "lat": 32.4122,
+   "lon": -80.6344
+  }
+ ],
  "pets": true,
   "photo": {
    "slug": "savannah",
@@ -2163,6 +2186,29 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "portland-maine/",
+ "mainDist": "2 miles west of Portland",
+ "alts": [
+  {
+   "code": "KBXM",
+   "name": "Brunswick Executive Airport",
+   "dist": "2 miles southeast of Brunswick, ME (about 22 nm from KPWM)",
+   "rwy": 8000,
+   "fbo": "FlightLevel Brunswick 207-406-2081",
+   "note": "Untowered. Two 8,000-foot parallel runways and an ILS, per AirNav.",
+   "lat": 43.8922,
+   "lon": -69.9386
+  },
+  {
+   "code": "KSFM",
+   "name": "Sanford Seacoast Regional Airport",
+   "dist": "4 miles southeast of Sanford, ME (about 23 nm from KPWM)",
+   "rwy": 6389,
+   "fbo": "Southern Maine Aviation 207-324-8919",
+   "note": "Untowered. ILS per AirNav. Sits inland, toward the southern Maine lakes.",
+   "lat": 43.3939,
+   "lon": -70.708
+  }
+ ],
  "stateCode": "ME",
  "region": "Northeast",
  "family": false,
@@ -2241,6 +2287,29 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "providence/",
+ "mainDist": "6 miles south of Providence",
+ "alts": [
+  {
+   "code": "KOQU",
+   "name": "Quonset State Airport",
+   "dist": "3 miles northeast of North Kingstown, RI (about 8 nm from KPVD)",
+   "rwy": 7000,
+   "fbo": "FlightLevel Rhode Island 401-295-5020",
+   "note": "Towered, weekday hours longer than weekend, per AirNav. See our Quonset guide.",
+   "lat": 41.5971,
+   "lon": -71.4121
+  },
+  {
+   "code": "KUUU",
+   "name": "Newport State Airport",
+   "dist": "2 miles northeast of Newport, RI (about 13 nm from KPVD)",
+   "rwy": 2999,
+   "fbo": "FlightLevel Rhode Island 401-846-9400",
+   "note": "Untowered. Short runway. See our Newport guide.",
+   "lat": 41.5322,
+   "lon": -71.281
+  }
+ ],
  "stateCode": "RI",
  "region": "Northeast",
  "family": false,
@@ -2414,6 +2483,29 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "burlington-vt/",
+ "mainDist": "3 miles east of Burlington",
+ "alts": [
+  {
+   "code": "KPBG",
+   "name": "Plattsburgh International Airport",
+   "dist": "3 miles south of Plattsburgh, NY (about 17 nm from KBTV)",
+   "rwy": 11759,
+   "fbo": "Avflight Plattsburgh 518-324-4300",
+   "note": "Across Lake Champlain in New York. AirNav lists landing fees for aircraft over 12,500 lb only.",
+   "lat": 44.6509,
+   "lon": -73.4681
+  },
+  {
+   "code": "KMPV",
+   "name": "Edward F. Knapp State Airport (Barre/Montpelier)",
+   "dist": "Barre and Montpelier, Vermont (about 30 nm from KBTV)",
+   "rwy": 5000,
+   "fbo": "Vermont Flying Service 802-223-2221",
+   "note": "Untowered. ILS to runway 17 per AirNav. Handy for Montpelier and the Stowe side.",
+   "lat": 44.2035,
+   "lon": -72.5623
+  }
+ ],
  "stateCode": "VT",
  "region": "Northeast",
  "family": true,
@@ -2881,6 +2973,19 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "madison/",
+ "mainDist": "5 miles northeast of Madison",
+ "alts": [
+  {
+   "code": "C29",
+   "name": "Middleton Municipal Airport - Morey Field",
+   "dist": "5 miles northwest of Middleton, WI (about 9 nm from KMSN)",
+   "rwy": 4001,
+   "fbo": "Morey Airplane Co. 608-836-1711",
+   "note": "Untowered. AirNav asks pilots to avoid the noise-sensitive area a mile southwest of the field.",
+   "lat": 43.1143,
+   "lon": -89.5315
+  }
+ ],
  "stateCode": "WI",
  "region": "Midwest",
  "family": true,
@@ -3727,6 +3832,19 @@ window.WINGAWAY_DESTINATIONS=[
   "No rental car"
  ],
  "guide": "aspen/",
+ "mainDist": "3 miles northwest of Aspen",
+ "alts": [
+  {
+   "code": "KEGE",
+   "name": "Eagle County Regional Airport",
+   "dist": "4 miles west of Eagle, CO (about 25 nm from KASE)",
+   "rwy": 9000,
+   "fbo": "Signature Aviation 970-524-7700",
+   "note": "Towered 0700-1900 per AirNav, with a landing fee. A longer, lower runway than Aspen, useful when Aspen weather or its noise curfew rules it out.",
+   "lat": 39.6426,
+   "lon": -106.918
+  }
+ ],
  "stateCode": "CO",
  "region": "Mountain West",
  "family": true,
@@ -4193,6 +4311,39 @@ window.WINGAWAY_DESTINATIONS=[
   "Scenic views"
  ],
  "guide": "san-francisco/",
+ "mainDist": "4 miles south of Oakland",
+ "alts": [
+  {
+   "code": "KPAO",
+   "name": "Palo Alto Airport",
+   "dist": "Palo Alto (about 16 nm from KOAK)",
+   "rwy": 2441,
+   "fbo": "Rossi Aircraft 650-493-3326",
+   "note": "Towered 0700-2100 per AirNav. Short runway and a noise-sensitive area around the field; check your numbers and the wind.",
+   "lat": 37.4611,
+   "lon": -122.115
+  },
+  {
+   "code": "KSQL",
+   "name": "San Carlos Airport",
+   "dist": "2 miles northeast of San Carlos, CA (about 13 nm from KOAK)",
+   "rwy": 2621,
+   "fbo": "Rabbit Aviation 650-716-6579",
+   "note": "Towered 0700-2100 per AirNav. Short runway with noise-sensitive areas around it.",
+   "lat": 37.5131,
+   "lon": -122.2508
+  },
+  {
+   "code": "KHAF",
+   "name": "Half Moon Bay Airport",
+   "dist": "5 miles northwest of Half Moon Bay, CA (about 18 nm from KOAK)",
+   "rwy": 5000,
+   "fbo": "County of San Mateo 650-573-3701",
+   "note": "Untowered. AirNav lists noise-sensitive areas to the northwest and northeast; coastal fog is common.",
+   "lat": 37.5134,
+   "lon": -122.501
+  }
+ ],
  "stateCode": "CA",
  "region": "Northern California",
  "family": true,
@@ -4920,6 +5071,19 @@ window.WINGAWAY_DESTINATIONS=[
   "Stays"
  ],
  "guide": "tucson/",
+ "mainDist": "6 miles south of Tucson",
+ "alts": [
+  {
+   "code": "KRYN",
+   "name": "Ryan Field",
+   "dist": "10 miles southwest of Tucson (about 12 nm from KTUS)",
+   "rwy": 5500,
+   "fbo": "Velocity Air 520-744-7474",
+   "note": "Towered 0600-2000 per AirNav, so plan around the tower hours.",
+   "lat": 32.1422,
+   "lon": -111.175
+  }
+ ],
  "stateCode": "AZ",
  "region": "Mountain West",
  "family": true,
@@ -5079,6 +5243,39 @@ window.WINGAWAY_DESTINATIONS=[
   "Romance"
  ],
  "guide": "austin/",
+ "mainDist": "5 miles southeast of Austin",
+ "alts": [
+  {
+   "code": "KEDC",
+   "name": "Austin Executive Airport",
+   "dist": "12 miles northeast of Austin (about 13 nm from KAUS)",
+   "rwy": 6025,
+   "fbo": "Henriksen Jet Center 512-247-7678",
+   "note": "Towered 0700-2200 per AirNav. A quieter ramp than KAUS on race and festival weekends.",
+   "lat": 30.398,
+   "lon": -97.5669
+  },
+  {
+   "code": "KGTU",
+   "name": "Georgetown Municipal Airport",
+   "dist": "3 miles north of Georgetown, TX (about 29 nm from KAUS)",
+   "rwy": 5004,
+   "fbo": "Cutter Aviation 512-869-0900",
+   "note": "Towered 0700-2200 per AirNav. Best for the Georgetown side of the metro.",
+   "lat": 30.6775,
+   "lon": -97.6785
+  },
+  {
+   "code": "KHYI",
+   "name": "San Marcos Regional Airport",
+   "dist": "San Marcos, TX (about 21 nm from KAUS)",
+   "rwy": 6330,
+   "fbo": "No FBO listed on AirNav; call the airport",
+   "note": "Towered 0700-2100 per AirNav.",
+   "lat": 29.8927,
+   "lon": -97.863
+  }
+ ],
  "stateCode": "TX",
  "region": "Texas",
  "family": true,
@@ -8457,6 +8654,29 @@ window.WINGAWAY_DESTINATIONS=[
  "desc": "One of the largest aviation museums in the Northeast, on the field at Bradley International.",
  "tags": ["Aviation museums", "History", "Stays"],
  "guide": "windsor-locks/",
+ "mainDist": "3 miles west of Windsor Locks",
+ "alts": [
+  {
+   "code": "KHFD",
+   "name": "Hartford-Brainard Airport",
+   "dist": "3 miles southeast of Hartford, CT (about 12 nm from KBDL)",
+   "rwy": 4417,
+   "fbo": "Hartford Jet Center 860-548-9334",
+   "note": "Towered 0600-midnight per AirNav. Closer to downtown Hartford than Bradley.",
+   "lat": 41.7367,
+   "lon": -72.6494
+  },
+  {
+   "code": "KOXC",
+   "name": "Waterbury-Oxford Airport",
+   "dist": "3 miles north of Oxford, CT (about 34 nm from KBDL)",
+   "rwy": 5801,
+   "fbo": "Clay Lacy Aviation 860-351-7499; Atlantic Aviation 203-264-6525",
+   "note": "Towered 0600-2100 per AirNav. Farther from Hartford, so it suits a trip that starts in western Connecticut.",
+   "lat": 41.4786,
+   "lon": -73.1352
+  }
+ ],
  "stateCode": "CT",
  "region": "Northeast",
  "photo": {"slug": "windsor-locks", "alt": "The hangar wall of the New England Air Museum with its logo and name painted in large letters", "pos": "50% 50%"}
