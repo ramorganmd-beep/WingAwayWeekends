@@ -10675,4 +10675,108 @@ window.WINGAWAY_DESTINATIONS=[
   "pos": "50% 50%"
  }
 }
+,
+{
+ "name": "Philadelphia: Independence Hall, Art Museum & Reading Terminal",
+ "state": "Pennsylvania",
+ "airport": "KPNE",
+ "rwy": 7000,
+ "lat": 40.0819,
+ "lon": -75.0106,
+ "desc": "Independence Hall, the Philadelphia Museum of Art, Reading Terminal Market and Eastern State Penitentiary from Northeast Philadelphia Airport.",
+ "tags": [
+  "History",
+  "Museums",
+  "Dining"
+ ],
+ "guide": "philadelphia/",
+ "mainDist": "about 10 miles northeast of Philadelphia",
+ "alts": [
+  {
+   "code": "KLOM",
+   "name": "Wings Field",
+   "dist": "in Blue Bell, northwest of Philadelphia",
+   "rwy": 3700,
+   "fbo": "flyADVANCED Aviation 215-646-0400",
+   "note": "Untowered; short 3,700-ft runway. See our Valley Forge guide.",
+   "lat": 40.1376,
+   "lon": -75.2651
+  },
+  {
+   "code": "KDYL",
+   "name": "Doylestown Airport",
+   "dist": "about 26 miles north of Center City",
+   "rwy": 3004,
+   "fbo": "Leading Edge Aviation 215-340-0707",
+   "note": "Untowered; short 3,004-ft runway. See our Bucks County guide.",
+   "lat": 40.3331,
+   "lon": -75.1223
+  },
+  {
+   "code": "KVAY",
+   "name": "South Jersey Regional Airport",
+   "dist": "4 miles southwest of Mount Holly, NJ",
+   "rwy": 3881,
+   "fbo": "South Jersey Airport services listed on AirNav",
+   "note": "Untowered; 3,881 x 50 ft runway; across the river in New Jersey.",
+   "lat": 39.9429,
+   "lon": -74.8457
+  }
+ ],
+ "stateCode": "PA",
+ "region": "Mid-Atlantic",
+ "draft": true,
+ "photo": {
+  "slug": "philadelphia",
+  "alt": "PHOTO ALT philadelphia",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Valley Forge & the Main Line: Battlefield, Arboretum & Bryn Athyn",
+ "state": "Pennsylvania",
+ "airport": "KLOM",
+ "rwy": 3700,
+ "lat": 40.1376,
+ "lon": -75.2651,
+ "desc": "Valley Forge National Historical Park, Morris Arboretum and the Main Line from Wings Field in Blue Bell.",
+ "tags": [
+  "History",
+  "Gardens",
+  "Outdoors"
+ ],
+ "guide": "valley-forge-main-line/",
+ "mainDist": "in Blue Bell, northwest of Philadelphia",
+ "alts": [
+  {
+   "code": "KPNE",
+   "name": "Northeast Philadelphia Airport",
+   "dist": "about 10 miles northeast of Philadelphia",
+   "rwy": 7000,
+   "fbo": "Atlantic Aviation 215-698-3100",
+   "note": "Tower listed 0600-2300; 7,000-ft runway. See our Philadelphia guide.",
+   "lat": 40.0819,
+   "lon": -75.0106
+  },
+  {
+   "code": "KPTW",
+   "name": "Heritage Field (Pottstown)",
+   "dist": "3 miles east of Pottstown",
+   "rwy": 3371,
+   "fbo": "Listed on AirNav, 610-495-7000",
+   "note": "Untowered; 3,371-ft runway; AirNav lists a landing fee.",
+   "lat": 40.2396,
+   "lon": -75.5567
+  }
+ ],
+ "stateCode": "PA",
+ "region": "Mid-Atlantic",
+ "draft": true,
+ "photo": {
+  "slug": "valley-forge-main-line",
+  "alt": "PHOTO ALT valley-forge-main-line",
+  "pos": "50% 50%"
+ }
+}
 ];
