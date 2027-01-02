@@ -10262,4 +10262,124 @@ window.WINGAWAY_DESTINATIONS=[
   "pos": "50% 50%"
  }
 }
+,
+{
+ "name": "Boston: Freedom Trail, Museums & Back Bay",
+ "state": "Massachusetts",
+ "airport": "KBED",
+ "rwy": 7011,
+ "lat": 42.4699,
+ "lon": -71.289,
+ "desc": "The Freedom Trail, the Museum of Fine Arts, Fenway Park and Back Bay from Hanscom Field.",
+ "tags": [
+  "History",
+  "Museums",
+  "Dining"
+ ],
+ "guide": "boston/",
+ "mainDist": "in Bedford, 14 miles northwest of Boston",
+ "alts": [
+  {
+   "code": "KBVY",
+   "name": "Beverly Regional Airport",
+   "dist": "3 miles northwest of Beverly",
+   "rwy": 5001,
+   "fbo": "FlightLevel Aviation 978-774-2070",
+   "note": "Tower listed 0700-2100 in summer, 0700-2000 in winter. For Salem and Cape Ann. See our Salem guide.",
+   "lat": 42.5841,
+   "lon": -70.9161
+  },
+  {
+   "code": "KOWD",
+   "name": "Norwood Memorial Airport",
+   "dist": "2 miles east of Norwood",
+   "rwy": 4007,
+   "fbo": "FlightLevel Norwood 781-769-8680",
+   "note": "Tower hours seasonal (listed 0700-2000 Nov-Apr, 0700-2200 May-Oct). Closer to the south side of the city; AirNav lists noise limits.",
+   "lat": 42.1905,
+   "lon": -71.1729
+  },
+  {
+   "code": "KPYM",
+   "name": "Plymouth Municipal Airport",
+   "dist": "4 miles southwest of Plymouth",
+   "rwy": 4650,
+   "fbo": "Plymouth Airport 508-746-2020",
+   "note": "Untowered. See our Plymouth guide.",
+   "lat": 41.9088,
+   "lon": -70.7276
+  }
+ ],
+ "stateCode": "MA",
+ "region": "Northeast",
+ "draft": true,
+ "photo": {
+  "slug": "boston",
+  "alt": "PHOTO ALT boston",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Salem, Gloucester & Cape Ann: Museums, Harbors & Rockport",
+ "state": "Massachusetts",
+ "airport": "KBVY",
+ "rwy": 5001,
+ "lat": 42.5841,
+ "lon": -70.9161,
+ "desc": "The Peabody Essex Museum, Salem, Gloucester and Rockport from Beverly Regional Airport.",
+ "tags": [
+  "History",
+  "Waterfront",
+  "Museums"
+ ],
+ "guide": "salem-north-shore/",
+ "mainDist": "3 miles northwest of Beverly",
+ "alts": [
+  {
+   "code": "KBED",
+   "name": "Hanscom Field",
+   "dist": "in Bedford, 14 miles northwest of Boston",
+   "rwy": 7011,
+   "fbo": "Atlantic Aviation 978-341-8400",
+   "note": "Tower listed 0700-2300; 7,011-ft runway. See our Boston guide.",
+   "lat": 42.4699,
+   "lon": -71.289
+  }
+ ],
+ "stateCode": "MA",
+ "region": "Northeast",
+ "draft": true,
+ "photo": {
+  "slug": "salem-north-shore",
+  "alt": "PHOTO ALT salem-north-shore",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Lexington & Concord: Minute Man Park, Walden Pond & Orchard House",
+ "state": "Massachusetts",
+ "airport": "KBED",
+ "rwy": 7011,
+ "lat": 42.4699,
+ "lon": -71.289,
+ "desc": "Minute Man National Historical Park, Walden Pond and Orchard House from Hanscom Field.",
+ "tags": [
+  "History",
+  "Outdoors",
+  "Museums"
+ ],
+ "guide": "lexington-concord/",
+ "mainDist": "in Bedford, 3 miles from Concord",
+ "alts": [],
+ "stateCode": "MA",
+ "region": "Northeast",
+ "draft": true,
+ "photo": {
+  "slug": "lexington-concord",
+  "alt": "PHOTO ALT lexington-concord",
+  "pos": "50% 50%"
+ }
+}
 ];
