@@ -10379,4 +10379,155 @@ window.WINGAWAY_DESTINATIONS=[
   "pos": "50% 50%"
  }
 }
+,
+{
+ "name": "Miami & South Beach: Art Deco, Wynwood & Little Havana",
+ "state": "Florida",
+ "airport": "KOPF",
+ "rwy": 8002,
+ "lat": 25.9074,
+ "lon": -80.2782,
+ "desc": "South Beach, Wynwood, Little Havana and Brickell from Opa-locka Executive Airport.",
+ "tags": [
+  "Beach",
+  "Art",
+  "Dining"
+ ],
+ "guide": "miami/",
+ "mainDist": "10 miles north of Miami",
+ "alts": [
+  {
+   "code": "KTMB",
+   "name": "Miami Executive Airport",
+   "dist": "13 miles southwest of Miami",
+   "rwy": 6000,
+   "fbo": "Reliance Aviation 305-233-0310",
+   "note": "Tower listed 0700-2300. Closer to Coral Gables and Coconut Grove. See our Coral Gables guide.",
+   "lat": 25.6476,
+   "lon": -80.4332
+  },
+  {
+   "code": "KFXE",
+   "name": "Fort Lauderdale Executive Airport",
+   "dist": "5 miles north of Fort Lauderdale",
+   "rwy": 6002,
+   "fbo": "Banyan Air Service 954-491-3170",
+   "note": "Towered; AirNav lists a customs ramp. See our Fort Lauderdale guide.",
+   "lat": 26.1973,
+   "lon": -80.1707
+  },
+  {
+   "code": "KHWO",
+   "name": "North Perry Airport",
+   "dist": "5 miles west of Hollywood",
+   "rwy": 3463,
+   "fbo": "North Perry FBOs listed on AirNav",
+   "note": "Tower listed 0700-2100; shorter runways (3,463 ft longest).",
+   "lat": 26.0013,
+   "lon": -80.2407
+  }
+ ],
+ "stateCode": "FL",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {
+  "slug": "miami",
+  "alt": "PHOTO ALT miami",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Coral Gables, Coconut Grove & Key Biscayne: Gardens, Villas & Everglades",
+ "state": "Florida",
+ "airport": "KTMB",
+ "rwy": 6000,
+ "lat": 25.6476,
+ "lon": -80.4332,
+ "desc": "The Biltmore, Fairchild Tropical Botanic Garden, Vizcaya and Cape Florida from Miami Executive Airport.",
+ "tags": [
+  "Gardens",
+  "History",
+  "Outdoors"
+ ],
+ "guide": "coral-gables-coconut-grove/",
+ "mainDist": "13 miles southwest of Miami",
+ "alts": [
+  {
+   "code": "KOPF",
+   "name": "Opa-locka Executive Airport",
+   "dist": "10 miles north of Miami",
+   "rwy": 8002,
+   "fbo": "Atlantic Aviation 305-455-2295",
+   "note": "Tower listed 0700-2300; longer runway (8,002 ft). Runway 9L/27R closed 0400-1200Z except by permission. See our Miami guide.",
+   "lat": 25.9074,
+   "lon": -80.2782
+  }
+ ],
+ "stateCode": "FL",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {
+  "slug": "coral-gables-coconut-grove",
+  "alt": "PHOTO ALT coral-gables-coconut-grove",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Boca Raton: Mizner Park, Red Reef & Morikami Gardens",
+ "state": "Florida",
+ "airport": "KBCT",
+ "rwy": 6276,
+ "lat": 26.3785,
+ "lon": -80.1077,
+ "desc": "Mizner Park, Red Reef Park, Gumbo Limbo and Morikami Japanese Gardens from Boca Raton Airport.",
+ "tags": [
+  "Beach",
+  "Gardens",
+  "Dining"
+ ],
+ "guide": "boca-raton/",
+ "mainDist": "2 miles northwest of Boca Raton",
+ "alts": [
+  {
+   "code": "KPMP",
+   "name": "Pompano Beach Airpark",
+   "dist": "1 mile northeast of Pompano Beach",
+   "rwy": 4918,
+   "fbo": "Pompano Aviation 954-960-5104",
+   "note": "Tower listed 0700-2100; AirNav lists all runways as noise sensitive.",
+   "lat": 26.2474,
+   "lon": -80.1111
+  },
+  {
+   "code": "KLNA",
+   "name": "Palm Beach County Park Airport",
+   "dist": "13 miles north of Boca Raton",
+   "rwy": 3489,
+   "fbo": "Stellar Aviation 561-656-9815",
+   "note": "Untowered. See our Palm Beach guide.",
+   "lat": 26.593,
+   "lon": -80.0851
+  },
+  {
+   "code": "KFXE",
+   "name": "Fort Lauderdale Executive Airport",
+   "dist": "5 miles north of Fort Lauderdale",
+   "rwy": 6002,
+   "fbo": "Banyan Air Service 954-491-3170",
+   "note": "Towered; AirNav lists a customs ramp. See our Fort Lauderdale guide.",
+   "lat": 26.1973,
+   "lon": -80.1707
+  }
+ ],
+ "stateCode": "FL",
+ "region": "Southeast",
+ "draft": true,
+ "photo": {
+  "slug": "boca-raton",
+  "alt": "PHOTO ALT boca-raton",
+  "pos": "50% 50%"
+ }
+}
 ];
