@@ -10772,10 +10772,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "PA",
  "region": "Mid-Atlantic",
- "draft": true,
  "photo": {
   "slug": "valley-forge-main-line",
-  "alt": "PHOTO ALT valley-forge-main-line",
+  "alt": "The stone National Memorial Arch at Valley Forge with its inscription about the patience of the soldiery, against a blue sky",
   "pos": "50% 50%"
  }
 }
