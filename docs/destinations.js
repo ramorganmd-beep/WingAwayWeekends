@@ -10717,7 +10717,7 @@ window.WINGAWAY_DESTINATIONS=[
    "name": "South Jersey Regional Airport",
    "dist": "4 miles southwest of Mount Holly, NJ",
    "rwy": 3881,
-   "fbo": "South Jersey Airport services listed on AirNav",
+   "fbo": "FBO listed on AirNav",
    "note": "Untowered; 3,881 x 50 ft runway; across the river in New Jersey.",
    "lat": 39.9429,
    "lon": -74.8457
