@@ -10527,4 +10527,155 @@ window.WINGAWAY_DESTINATIONS=[
   "pos": "50% 50%"
  }
 }
+,
+{
+ "name": "Denver: Art Museum, Larimer Square & the Botanic Gardens",
+ "state": "Colorado",
+ "airport": "KAPA",
+ "rwy": 10001,
+ "lat": 39.5701,
+ "lon": -104.8493,
+ "desc": "The Denver Art Museum, Larimer Square, the Botanic Gardens and Coors Field from Centennial Airport.",
+ "tags": [
+  "Museums",
+  "Dining",
+  "Outdoors"
+ ],
+ "guide": "denver/",
+ "mainDist": "15 miles southeast of Denver",
+ "alts": [
+  {
+   "code": "KBJC",
+   "name": "Rocky Mountain Metropolitan Airport",
+   "dist": "9 miles northwest of Denver",
+   "rwy": 9000,
+   "fbo": "Signature Aviation 303-466-2336",
+   "note": "Tower listed 0600-2200; 9,000-ft runway. See our Golden & Red Rocks guide.",
+   "lat": 39.9088,
+   "lon": -105.1172
+  },
+  {
+   "code": "KCFO",
+   "name": "Colorado Air and Space Port",
+   "dist": "19 miles east of Denver",
+   "rwy": 8002,
+   "fbo": "CASP FBO 303-261-9103",
+   "note": "Tower listed 0700-2100; two 8,000-ft runways; AirNav lists noise-sensitive areas to the southeast, south and southwest.",
+   "lat": 39.7842,
+   "lon": -104.5376
+  }
+ ],
+ "stateCode": "CO",
+ "region": "Mountain West",
+ "draft": true,
+ "photo": {
+  "slug": "denver",
+  "alt": "PHOTO ALT denver",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Boulder: Pearl Street, Chautauqua & the Flatirons",
+ "state": "Colorado",
+ "airport": "KBDU",
+ "rwy": 4100,
+ "lat": 40.0394,
+ "lon": -105.2261,
+ "desc": "Pearl Street Mall, Chautauqua Park and the Flatirons from Boulder Municipal Airport.",
+ "tags": [
+  "Outdoors",
+  "Dining",
+  "Shopping"
+ ],
+ "guide": "boulder/",
+ "mainDist": "3 miles northeast of Boulder",
+ "alts": [
+  {
+   "code": "KBJC",
+   "name": "Rocky Mountain Metropolitan Airport",
+   "dist": "about 9 nm southeast of Boulder",
+   "rwy": 9000,
+   "fbo": "Signature Aviation 303-466-2336",
+   "note": "Tower listed 0600-2200; 9,000-ft runway; the better choice if KBDU performance is tight. See our Golden & Red Rocks guide.",
+   "lat": 39.9088,
+   "lon": -105.1172
+  },
+  {
+   "code": "KLMO",
+   "name": "Vance Brand Airport (Longmont)",
+   "dist": "3 miles southwest of Longmont",
+   "rwy": 4799,
+   "fbo": "Fly Elite Aviation 303-774-8081",
+   "note": "Untowered; AirNav lists a request to avoid operations before 8 am and after 8 pm.",
+   "lat": 40.1644,
+   "lon": -105.1636
+  },
+  {
+   "code": "KEIK",
+   "name": "Erie Municipal Airport",
+   "dist": "3 miles south of Erie",
+   "rwy": 4700,
+   "fbo": "Vector Air 303-664-0633",
+   "note": "Untowered; 4,700 x 60 ft runway.",
+   "lat": 40.0102,
+   "lon": -105.0481
+  }
+ ],
+ "stateCode": "CO",
+ "region": "Mountain West",
+ "draft": true,
+ "photo": {
+  "slug": "boulder",
+  "alt": "PHOTO ALT boulder",
+  "pos": "50% 50%"
+ }
+}
+,
+{
+ "name": "Golden & Red Rocks: Amphitheatre, Railroad Museum & Buffalo Bill",
+ "state": "Colorado",
+ "airport": "KBJC",
+ "rwy": 9000,
+ "lat": 39.9088,
+ "lon": -105.1172,
+ "desc": "Red Rocks Park and Amphitheatre, Golden, Morrison and Dinosaur Ridge from Rocky Mountain Metropolitan Airport.",
+ "tags": [
+  "Outdoors",
+  "History",
+  "Music"
+ ],
+ "guide": "golden-red-rocks/",
+ "mainDist": "9 miles northwest of Denver",
+ "alts": [
+  {
+   "code": "KAPA",
+   "name": "Centennial Airport",
+   "dist": "15 miles southeast of Denver",
+   "rwy": 10001,
+   "fbo": "jetCenters of Colorado 303-790-4321",
+   "note": "Busy towered field with customs on site. See our Denver guide.",
+   "lat": 39.5701,
+   "lon": -104.8493
+  },
+  {
+   "code": "KBDU",
+   "name": "Boulder Municipal Airport",
+   "dist": "3 miles northeast of Boulder",
+   "rwy": 4100,
+   "fbo": "Journeys Aviation 303-449-4210",
+   "note": "Untowered; short 4,100-ft runway at altitude, shared with gliders. See our Boulder guide.",
+   "lat": 40.0394,
+   "lon": -105.2261
+  }
+ ],
+ "stateCode": "CO",
+ "region": "Mountain West",
+ "draft": true,
+ "photo": {
+  "slug": "golden-red-rocks",
+  "alt": "PHOTO ALT golden-red-rocks",
+  "pos": "50% 50%"
+ }
+}
 ];
