@@ -17542,5 +17542,137 @@
       }
     ],
     "original_image_url": "https://commons.wikimedia.org/wiki/File:Broadway_in_Sleepy_Hollow_with_Old_Dutch_Church_and_milestone.jpg"
+  },
+  {
+    "destination": "Boston: Freedom Trail, Museums & Back Bay",
+    "title": "Boston skyline from Longfellow Bridge September 2017 panorama 2.jpg",
+    "photographer": "King of Hearts",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Boston_skyline_from_Longfellow_Bridge_September_2017_panorama_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Back Bay skyline across the Charles River at sunset, with sailboats moored at the Community Boating docks and the John Hancock Tower rising behind the trees",
+    "files": [
+      {
+        "path": "docs/assets/destinations/boston-960.webp",
+        "bytes": 83842,
+        "sha256": "8addd6f9e17e1479a9f987bf5375f46eb66f306de0752a03a3a5f1a8b9f3b27f",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/boston-960.jpg",
+        "bytes": 112453,
+        "sha256": "4841d490913c556ead4e76c3b58f0d7b1d46af9ab561509562dd98db41ff7a06",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/boston-480.webp",
+        "bytes": 24848,
+        "sha256": "4d03e556f40935fdd3ce65b6a20c75eb6b713141968d78fc8e44e834ba54ce85",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "path": "docs/assets/destinations/boston-480.jpg",
+        "bytes": 32228,
+        "sha256": "21a9c86e966f488753407a25f024d8880416a76d49464dbc1283776cb58c4f8f",
+        "width": 480,
+        "height": 320
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:Boston_skyline_from_Longfellow_Bridge_September_2017_panorama_2.jpg"
+  },
+  {
+    "destination": "Salem, Gloucester & Cape Ann: Museums, Harbors & Rockport",
+    "title": "FishermanMemorialGloucester.jpg",
+    "photographer": "Bobak (Bobak Ha'Eri)",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:FishermanMemorialGloucester.jpg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The bronze Man at the Wheel fisherman's memorial in Gloucester, ringed with memorial wreaths, with white clapboard houses and trees behind it",
+    "files": [
+      {
+        "path": "docs/assets/destinations/salem-north-shore-960.webp",
+        "bytes": 135758,
+        "sha256": "89b97884278b64d581bb1969a4b883c358c54f80c00d50a95240a6e912c664e0",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/salem-north-shore-960.jpg",
+        "bytes": 163546,
+        "sha256": "ba731ccd5113dba52e52f8b43fef541a9c65984f8ba3c4c405f32c909ffcba46",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/salem-north-shore-480.webp",
+        "bytes": 36332,
+        "sha256": "bca7d7f53d185931a12161c63dc184bfa661b89a49b96b9e7d50bea9ed506b4e",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "path": "docs/assets/destinations/salem-north-shore-480.jpg",
+        "bytes": 43397,
+        "sha256": "577148fbc98d837407b0e57695d53a6a67b4f0f1d4e4d766a3852977be714e99",
+        "width": 480,
+        "height": 320
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:FishermanMemorialGloucester.jpg"
+  },
+  {
+    "destination": "Lexington & Concord: Minute Man Park, Walden Pond & Orchard House",
+    "title": "20250726- DSC0706.jpg",
+    "photographer": "Jmeola2025",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:20250726-_DSC0706.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The wooden Old North Bridge arching over the Concord River in summer, with the Minute Man statue on its granite base beyond",
+    "files": [
+      {
+        "path": "docs/assets/destinations/lexington-concord-960.webp",
+        "bytes": 186440,
+        "sha256": "d62d6808d53ef838cfc2c2020aaaa93fcd9b60c5672baf4883d64af9447e70c1",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/lexington-concord-960.jpg",
+        "bytes": 200257,
+        "sha256": "8b6c1957d75da7fb7cf784012afd72352a4869462780f915bf2234f69e74c748",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "path": "docs/assets/destinations/lexington-concord-480.webp",
+        "bytes": 52022,
+        "sha256": "9bae6871044dbc80f6db9bf5f0c3446e79ec3b299af68a0c860f94aeed611bdc",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "path": "docs/assets/destinations/lexington-concord-480.jpg",
+        "bytes": 53811,
+        "sha256": "7d959980feda8e178208efc1e0f376e2dfd6b725a1557b5f5ae3a8cd4395aa4c",
+        "width": 480,
+        "height": 320
+      }
+    ],
+    "original_image_url": "https://commons.wikimedia.org/wiki/File:20250726-_DSC0706.jpg"
   }
 ]

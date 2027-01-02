@@ -16971,5 +16971,86 @@
         "path": "docs/assets/destinations/westchester-tarrytown-480.jpg"
       }
     ]
+  },
+  {
+    "destination": "Boston: Freedom Trail, Museums & Back Bay",
+    "title": "Boston skyline from Longfellow Bridge September 2017 panorama 2.jpg",
+    "photographer": "King of Hearts",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:Boston_skyline_from_Longfellow_Bridge_September_2017_panorama_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The Back Bay skyline across the Charles River at sunset, with sailboats moored at the Community Boating docks and the John Hancock Tower rising behind the trees",
+    "files": [
+      {
+        "path": "docs/assets/destinations/boston-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/boston-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/boston-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/boston-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Salem, Gloucester & Cape Ann: Museums, Harbors & Rockport",
+    "title": "FishermanMemorialGloucester.jpg",
+    "photographer": "Bobak (Bobak Ha'Eri)",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:FishermanMemorialGloucester.jpg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution and share-alike: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The bronze Man at the Wheel fisherman's memorial in Gloucester, ringed with memorial wreaths, with white clapboard houses and trees behind it",
+    "files": [
+      {
+        "path": "docs/assets/destinations/salem-north-shore-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/salem-north-shore-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/salem-north-shore-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/salem-north-shore-480.jpg"
+      }
+    ]
+  },
+  {
+    "destination": "Lexington & Concord: Minute Man Park, Walden Pond & Orchard House",
+    "title": "20250726- DSC0706.jpg",
+    "photographer": "Jmeola2025",
+    "source_page_url": "https://commons.wikimedia.org/wiki/File:20250726-_DSC0706.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_reuse_verified": true,
+    "verification_date": "2027-01-01",
+    "requirements": "Attribution: credit the photographer, link the license, indicate changes.",
+    "changes": "Cropped to 3:2, resized to 960px and 480px wide and converted to WebP and progressive JPEG. No retouching or color alteration.",
+    "alt": "The wooden Old North Bridge arching over the Concord River in summer, with the Minute Man statue on its granite base beyond",
+    "files": [
+      {
+        "path": "docs/assets/destinations/lexington-concord-960.webp"
+      },
+      {
+        "path": "docs/assets/destinations/lexington-concord-960.jpg"
+      },
+      {
+        "path": "docs/assets/destinations/lexington-concord-480.webp"
+      },
+      {
+        "path": "docs/assets/destinations/lexington-concord-480.jpg"
+      }
+    ]
   }
 ]

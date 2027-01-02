@@ -6487,5 +6487,41 @@
   "h": 640,
   "caption": "The Old Dutch Church of Sleepy Hollow on Broadway.",
   "credit_html": "Broadway in Sleepy Hollow with Old Dutch Church and milestone, Irina S.B., via <a href=\"https://commons.wikimedia.org/wiki/File:Broadway_in_Sleepy_Hollow_with_Old_Dutch_Church_and_milestone.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
+ },
+ "boston": {
+  "slug": "boston",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The Back Bay skyline across the Charles River at sunset, with sailboats moored at the Community Boating docks and the John Hancock Tower rising behind the trees",
+  "w": 960,
+  "h": 640,
+  "caption": "The Back Bay skyline from the Longfellow Bridge.",
+  "credit_html": "Boston skyline from Longfellow Bridge September 2017 panorama 2, King of Hearts, via <a href=\"https://commons.wikimedia.org/wiki/File:Boston_skyline_from_Longfellow_Bridge_September_2017_panorama_2.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a>. Cropped and resized for display."
+ },
+ "salem-north-shore": {
+  "slug": "salem-north-shore",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The bronze Man at the Wheel fisherman's memorial in Gloucester, ringed with memorial wreaths, with white clapboard houses and trees behind it",
+  "w": 960,
+  "h": 640,
+  "caption": "The Fisherman's Memorial in Gloucester (Cape Ann).",
+  "credit_html": "FishermanMemorialGloucester, Bobak, via <a href=\"https://commons.wikimedia.org/wiki/File:FishermanMemorialGloucester.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/2.5/\">CC BY-SA 2.5</a>. Cropped and resized for display."
+ },
+ "lexington-concord": {
+  "slug": "lexington-concord",
+  "widths": [
+   480,
+   960
+  ],
+  "alt": "The wooden Old North Bridge arching over the Concord River in summer, with the Minute Man statue on its granite base beyond",
+  "w": 960,
+  "h": 640,
+  "caption": "The Old North Bridge in Concord.",
+  "credit_html": "Old North Bridge, Concord (20250726- DSC0706), Jmeola2025, via <a href=\"https://commons.wikimedia.org/wiki/File:20250726-_DSC0706.jpg\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Cropped and resized for display."
  }
 }

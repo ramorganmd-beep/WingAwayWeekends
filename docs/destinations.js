@@ -10312,10 +10312,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "MA",
  "region": "Northeast",
- "draft": true,
  "photo": {
   "slug": "boston",
-  "alt": "PHOTO ALT boston",
+  "alt": "The Back Bay skyline across the Charles River at sunset, with sailboats moored at the Community Boating docks and the John Hancock Tower rising behind the trees",
   "pos": "50% 50%"
  }
 }
@@ -10349,10 +10348,9 @@ window.WINGAWAY_DESTINATIONS=[
  ],
  "stateCode": "MA",
  "region": "Northeast",
- "draft": true,
  "photo": {
   "slug": "salem-north-shore",
-  "alt": "PHOTO ALT salem-north-shore",
+  "alt": "The bronze Man at the Wheel fisherman's memorial in Gloucester, ringed with memorial wreaths, with white clapboard houses and trees behind it",
   "pos": "50% 50%"
  }
 }
@@ -10375,10 +10373,9 @@ window.WINGAWAY_DESTINATIONS=[
  "alts": [],
  "stateCode": "MA",
  "region": "Northeast",
- "draft": true,
  "photo": {
   "slug": "lexington-concord",
-  "alt": "PHOTO ALT lexington-concord",
+  "alt": "The wooden Old North Bridge arching over the Concord River in summer, with the Minute Man statue on its granite base beyond",
   "pos": "50% 50%"
  }
 }
