@@ -1,0 +1,34 @@
+PILOTS OF AMERICA: THREAD UPDATE (531 guides)
+Facts checked Jan 2, 2027 against docs/destinations.js (531 guides). Plain text, no asterisks. Check the count again before posting if more guides have been added.
+
+=========================================
+A. EDIT YOUR EXISTING THREAD
+=========================================
+
+New title:
+Free fly-away weekend planner: 531 destinations (U.S., Canada, Mexico and the Bahamas)
+
+Replace the opening text with:
+
+I have been building a free planner for fly-in weekends and it has reached 531 destination guides: all 50 states, 11 Canadian provinces and territories, the Bahamas and Mexico.
+
+Enter your home airport and your airplane (there is a list of common types, or put in your own cruise speed, fuel burn, usable fuel and reserve), and it shows flight times from your field, closest first. Set your own weather minimums for flying alone, with family, and with family into an airport you have not been to, and the weather outlook checks both ends of a trip against them. Each guide covers the airport and FBO, how to get into town, where to stay and eat, what to do, and a sample weekend.
+
+Recent additions:
+- Big-city guides with more than one airport: Atlanta, Dallas, Houston, Chicago, Los Angeles, Phoenix, Washington and New York each have several guides, and an "Other airports" card shows the alternates.
+- The Washington guide has a plain-English section on the DC SFRA (summarized from the regulation and FAA Safety Team material; please check current NOTAMs and take the FAA course).
+- A customs badge on Canada, Mexico and Bahamas results (airport of entry, or clear customs first at another airport).
+- A one-page 10-step guide to using the site.
+
+Flight times are straight-line, no-wind estimates, and the weather outlook is a planning aid, not a briefing, so please get an official briefing before you fly.
+
+wingawayweekends.com
+How it works: wingawayweekends.com/how-it-works/
+
+I would like to hear what is missing or wrong. Which airports and aircraft should I add next?
+
+=========================================
+B. OR BUMP THE THREAD WITH A SHORT REPLY
+=========================================
+
+Update: the planner is now at 531 destination guides across all 50 states, 11 Canadian provinces and territories, the Bahamas and Mexico. New since I last posted: guides for the big metro areas (Atlanta, Dallas, Houston, Chicago, Los Angeles, Phoenix, Washington and New York) with an Other airports card, a DC SFRA section, and a customs badge for Canada, Mexico and Bahamas trips. Tell me what to add next: wingawayweekends.com
